@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels on the Camino Portugués"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=42.53057,-8.64173&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-8.636,42.417"
+  data-zoom="7.5"
+  data-mobile-zoom="7.1"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in the Camino Portugués. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -650,6 +685,8 @@
 
         <li><strong>Address:</strong> Estrada Baiona, 36700 Tui, Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="a-troita-hostel" aria-label="Find A Troita Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://troitahostel.es/" class="blue-link" rel="nofollow">Official A Troita Hostel website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34682757397" class="blue-link">+34 682 75 73 97</a></li>
@@ -703,6 +740,8 @@
 
         <li><strong>Address:</strong> Rúa Palláns, 11, 36712 Tui, Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-pallanes" aria-label="Find Albergue Pallanes on the map">Find on map ›</a></li>
+
         <li><strong>Phone:</strong> <a href="tel:+34679774753" class="blue-link">+34 679 77 47 53</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:alberguepallanes@gmail.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">alberguepallanes@gmail.com</a></li>
@@ -751,6 +790,8 @@
         <li><strong>Area:</strong> Amieiro-Longo, O Porriño</li>
 
         <li><strong>Address:</strong> Camiño Vello de Santiago, 14, 36419 O Porriño, Pontevedra</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-somos" aria-label="Find Albergue SoMos on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://alberguesomos.com/" class="blue-link" rel="nofollow">Official Albergue SoMos website</a></li>
 
@@ -812,6 +853,8 @@
 
         <li><strong>Address:</strong> Rúa Pai Crespo, 60, 36800 Redondela, Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-a-conserveira" aria-label="Find Albergue A Conserveira on the map">Find on map ›</a></li>
+
         <li><strong>Phone:</strong> <a href="tel:+34676667293" class="blue-link">+34 676 66 72 93</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:hostelaconserveira@gmail.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">hostelaconserveira@gmail.com</a></li>
@@ -865,6 +908,8 @@
         <li><strong>Area:</strong> Historic centre, Redondela</li>
 
         <li><strong>Address:</strong> Rúa Isidoro Queimaliños, 35, 36800 Redondela, Pontevedra</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-a-casa-da-herba-redondela" aria-label="Find Albergue A Casa da Herba on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://acasadaherba.es/" class="blue-link" rel="nofollow">Official A Casa da Herba website</a></li>
 
@@ -923,6 +968,8 @@
 
         <li><strong>Address:</strong> Rúa Paio Gómez Charino, 19, 36002 Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="hostel-charino" aria-label="Find Hostel Charino on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://hostelcharino.com/" class="blue-link" rel="nofollow">Official Hostel Charino website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34615641432" class="blue-link">+34 615 64 14 32</a></li>
@@ -980,6 +1027,8 @@
 
         <li><strong>Address:</strong> Rúa Ferrería, 50, 36650 Caldas de Reis, Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="therma-pilgrim-hostel-albergue-camino-de-santiago-caldas-de-reis" aria-label="Find Therma Pilgrim Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://thermapilgrimhostel.com/" class="blue-link" rel="nofollow">Official Therma Pilgrim Hostel website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34659214804" class="blue-link">+34 659 21 48 04</a></li>
@@ -1036,6 +1085,8 @@
         <li><strong>Area:</strong> Tivo, near Caldas de Reis</li>
 
         <li><strong>Address:</strong> 58, 36655 Tivo, Pontevedra</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-vintecatro" aria-label="Find Albergue Vintecatro on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://alberguevintecatro.com/" class="blue-link" rel="nofollow">Official Albergue Vintecatro website</a></li>
 
@@ -1096,6 +1147,8 @@
 
         <li><strong>Address:</strong> Rúa Corredoira da Barca, 10, 15900 Padrón, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-corredoiras-padron" aria-label="Find Albergue Corredoiras on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://alberguecorredoiras.es/" class="blue-link" rel="nofollow">Official Albergue Corredoiras website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34981817266" class="blue-link">+34 981 81 72 66</a></li>
@@ -1155,6 +1208,8 @@
 
         <li><strong>Address:</strong> Rúa Corredoira da Barca, 5, 15900 Padrón, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-rooms-murgadan" aria-label="Find Albergue &amp; Rooms Murgadán on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://alberguemurgadan.es/" class="blue-link" rel="nofollow">Official Murgadán website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34638298437" class="blue-link">+34 638 29 84 37</a></li>
@@ -1211,6 +1266,8 @@
         <li><strong>Area:</strong> A Escravitude, near Padrón</li>
 
         <li><strong>Address:</strong> Camino Portugués, Vilar, 40a, A Escravitude, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="o-lagar-de-jesus" aria-label="Find O Lagar de Jesús on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://olagardejesus.com/" class="blue-link" rel="nofollow">Official O Lagar de Jesús website</a></li>
 
@@ -1716,6 +1773,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

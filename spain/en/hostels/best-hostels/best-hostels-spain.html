@@ -466,16 +466,51 @@
 
 
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Spain"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=40.1,-3.7&z=6"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-3.243,40.196"
+  data-zoom="4.3"
+  data-mobile-zoom="3.9"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Spain. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -1074,6 +1109,8 @@
 
         <li><strong>Address:</strong> Plaça Reial 17, 08002 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="party-hostel-kabul" aria-label="Find Kabul Party Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="http://www.kabul.es/" class="blue-link" rel="nofollow">Official Kabul Party Hostel website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:info@kabul.es?subject=Contact%20from%20BackpackersBible.com" class="blue-link">info@kabul.es</a></li>
@@ -1137,6 +1174,8 @@
         <li><strong>Nearest metro / station:</strong> Badal (L5)</li>
 
         <li><strong>Address:</strong> Carrer de Casteràs, 9, Sants-Montjuïc, 08028 Barcelona</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="onefam-sants-hostel-barcelona" aria-label="Find Onefam Sants on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://onefamhostels.com/sants-onefam-hostel-barcelona/" class="blue-link" rel="nofollow">Official Onefam Sants website / direct bookings</a></li>
 
@@ -1202,6 +1241,8 @@
 
         <li><strong>Address:</strong> C. de Juanelo, 24, Centro, 28012 Madrid</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="ok-hostel-madrid" aria-label="Find OK Hostel Madrid on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="http://www.okhostels.com/" class="blue-link" rel="nofollow">Official OK Hostel Madrid website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:reservations@okhostels.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">reservations@okhostels.com</a></li>
@@ -1265,6 +1306,8 @@
         <li><strong>Nearest metro / station:</strong> Sol (L1, L2, L3) / Ópera (L2, L5, R)</li>
 
         <li><strong>Address:</strong> C. Imperial, 9, Centro, 28012 Madrid</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-hat-madrid" aria-label="Find The Hat Madrid on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="http://www.thehatmadrid.com/" class="blue-link" rel="nofollow">Official The Hat Madrid website / direct bookings</a></li>
 
@@ -1330,6 +1373,8 @@
 
         <li><strong>Address:</strong> C. de la Encomienda, 16, Centro, 28012 Madrid</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-central-house-lavapies" aria-label="Find The Central House Lavapiés on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.thecentralhousegroup.com/" class="blue-link" rel="nofollow">Official The Central House Lavapiés website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:info.lavapies@grouptch.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">info.lavapies@grouptch.com</a></li>
@@ -1391,6 +1436,8 @@
         <li><strong>Area:</strong> Centro, Granada</li>
 
         <li><strong>Address:</strong> Calle Conde de Tendillas 7, 18002 Granada</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="el-granado-hostel" aria-label="Find El Granado Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.elgranado.com/" class="blue-link" rel="nofollow">Official El Granado Hostel website / direct bookings</a></li>
 
@@ -1454,6 +1501,8 @@
 
         <li><strong>Address:</strong> Rúa Paio Gómez Charino, 19, 36002 Pontevedra</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="hostel-charino" aria-label="Find Hostel Charino on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://hostelcharino.com/" class="blue-link" rel="nofollow">Official Hostel Charino website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:reservas@hostelcharino.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">reservas@hostelcharino.com</a></li>
@@ -1514,6 +1563,8 @@
         <li><strong>Area:</strong> Albaicín, Granada</li>
 
         <li><strong>Address:</strong> Calle Quijada 4, 18010 Granada</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="oripando-hostel" aria-label="Find Oripandó Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://hosteloripando.com/indexeng.html" class="blue-link" rel="nofollow">Official Oripandó Hostel website / direct bookings</a></li>
 
@@ -1579,6 +1630,8 @@
 
         <li><strong>Address:</strong> Calle Sierpes, 6, 41004 Seville</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-loft-house-sevilla" aria-label="Find The Loft House Sevilla on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.theloft.house/" class="blue-link" rel="nofollow">Official The Loft House Sevilla website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:sevilla@theloft.house?subject=Contact%20from%20BackpackersBible.com" class="blue-link">sevilla@theloft.house</a></li>
@@ -1642,6 +1695,8 @@
         <li><strong>Nearest metro / station:</strong> Puerta Jerez, about 10 minutes on foot</li>
 
         <li><strong>Address:</strong> Calle Compañía, 1, 41004 Seville</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="joy-setas-coworking-hostel-sevilla" aria-label="Find JOY Setas Coworking Hostel Sevilla on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.joyhostelsevilla.com/joy-setas-coworking.html" class="blue-link" rel="nofollow">Official JOY Setas Coworking Hostel Sevilla website / direct bookings</a></li>
 
@@ -1707,6 +1762,8 @@
 
         <li><strong>Address:</strong> Zabaleta Kalea, 32, 20002 Donostia-San Sebastián</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="surfing-etxea-surf-hostel-san-sebastian" aria-label="Find Surfing Etxea Surf Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://sansebastiansurfhostel.com/" class="blue-link" rel="nofollow">Official Surfing Etxea Surf Hostel website / direct bookings</a></li>
 
         <li><strong>Email:</strong> <a href="mailto:info@surfingetxea.com?subject=Contact%20from%20BackpackersBible.com" class="blue-link">info@surfingetxea.com</a></li>
@@ -1770,6 +1827,8 @@
         <li><strong>Nearest metro / station:</strong> San Mamés (L1, L2), about 15 minutes on foot</li>
 
         <li><strong>Address:</strong> Gordóniz Kalea, 66 (entrance via Altube Kalea, 2), 48002 Bilbao</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="lamia-bbk-women-hostel" aria-label="Find Lamia BBK Women Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://lamiabbkhostel.com/en/" class="blue-link" rel="nofollow">Official Lamia BBK Women Hostel website / direct bookings</a></li>
 
@@ -2298,6 +2357,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

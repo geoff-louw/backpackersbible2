@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Barcelona"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="2.153,41.386"
+  data-zoom="12.2"
+  data-mobile-zoom="11.5"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Barcelona. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -654,6 +689,8 @@
 
         <li><strong>Address:</strong> Plaça Reial 17, 08002 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="party-hostel-kabul" aria-label="Find Kabul Party Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="http://www.kabul.es/" class="blue-link" rel="nofollow">Official Kabul website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34933185190" class="blue-link">+34 933 18 51 90</a></li>
@@ -720,6 +757,8 @@
 
         <li><strong>Address:</strong> Carrer de Casteràs, 9 Sants-Montjuïc, 08028 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="onefam-sants-hostel-barcelona" aria-label="Find Onefam Sants on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://onefamhostels.com/sants-onefam-hostel-barcelona/" class="blue-link" rel="nofollow">Official Onefam Sants website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34933324192" class="blue-link">+34 933 32 41 92</a></li>
@@ -783,6 +822,8 @@
 
         <li><strong>Address:</strong> Carrer de Balmes, 75, Eixample, 08007 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="sant-jordi-hostels-rock-palace" aria-label="Find Sant Jordi Hostels Rock Palace on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.santjordihostels.com/sant-jordi-hostel-rock-palace/" class="blue-link" rel="nofollow">Official Sant Jordi Rock Palace website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34934533281" class="blue-link">+34 934 53 32 81</a></li>
@@ -842,6 +883,8 @@
         <li><strong>Nearest metro:</strong> Paral·lel (L2, L3)</li>
 
         <li><strong>Address:</strong> Carrer de Salvà, 62, Sants-Montjuïc, 08004 Barcelona</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="onefam-paralelo" aria-label="Find Onefam Paralelo on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://onefamhostels.com/paralelo-onefam-hostel-barcelona/" class="blue-link" rel="nofollow">Official Onefam Paralelo website / direct bookings</a></li>
 
@@ -904,6 +947,8 @@
 
         <li><strong>Address:</strong> Carrer de Salvà, 62, Sants-Montjuïc, 08004 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="yeah-hostel" aria-label="Find Yeah Barcelona on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="http://www.yeahhostels.com/" class="blue-link" rel="nofollow">Official Onefam Paralelo website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34935310135" class="blue-link">+34 935 31 01 35</a></li>
@@ -965,6 +1010,8 @@
 
         <li><strong>Address:</strong> Carrer de Sepúlveda, 146, Eixample, 08011 Barcelona</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="pars-tailor-s-hostel" aria-label="Find Pars Tailor Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="http://parshostels.com/tailors-hostel/" class="blue-link" rel="nofollow">Official Pars Tailor website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34932505684" class="blue-link">+34 932 50 56 84</a></li>
@@ -1025,6 +1072,8 @@
         <li><strong>Nearest metro:</strong> Universitat (L1, L2) and Plaça Catalunya (L1, L3)</li>
 
         <li><strong>Address:</strong> Carrer de Bergara, 3, Eixample, 08002 Barcelona</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="st-christopher-s-barcelona" aria-label="Find St Christopher’s Inn Barcelona on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="#" rel="nofollow sponsored">Official St Christopher’s Barcelona website / direct bookings</a></li>
 
@@ -1498,6 +1547,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

@@ -466,16 +466,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels on the Camino Inglés"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=43.26424,-8.23425&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-8.296,43.242"
+  data-zoom="7.8"
+  data-mobile-zoom="7.5"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in the Camino Inglés. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -639,6 +674,8 @@
 
         <li><strong>Address:</strong> Calle San Andrés 4, Ferrol, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="hostal-la-frontera-ferrol" aria-label="Find Hostal La Frontera on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://lafronterahostal.com/" class="blue-link" rel="nofollow">Official Hostal La Frontera website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34881953036" class="blue-link">+34 881 953 036</a></li>
@@ -693,6 +730,8 @@
         <li><strong>Area:</strong> Fene</li>
 
         <li><strong>Address:</strong> Avenida Marqués de Figueroa, 4, Fene, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="o-albergue-de-fene" aria-label="Find O Albergue de Fene on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://alberguedefene.com/en/" class="blue-link" rel="nofollow">Official O Albergue de Fene website</a></li>
 
@@ -750,6 +789,8 @@
 
         <li><strong>Address:</strong> O Empedrón, s/n, Neda, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-de-peregrinos-de-neda" aria-label="Find Albergue de Peregrinos de Neda on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.alberguescaminosantiago.com/camino-ingles/albergue-peregrinos-neda/" class="blue-link" rel="nofollow">Official Camino de Santiago listing</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34682623335" class="blue-link">+34 682 62 33 35</a></li>
@@ -798,6 +839,8 @@
         <li><strong>Area:</strong> O Pereiro, Laraxe, Cabanas</li>
 
         <li><strong>Address:</strong> Lugar Paraje Peón, 1, O Pereiro, Laraxe, Cabanas, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="alda-cabanas-nature" aria-label="Find Alda Cabanas Nature on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.aldahotels.es/hoteles/galicia/a-coruna/cabanas/alda-cabanas-nature" class="blue-link" rel="nofollow">Alda Hotels direct bookings</a></li>
 
@@ -852,6 +895,8 @@
 
         <li><strong>Address:</strong> Rúa Club Firrete, 21 bajo, 15600 Pontedeume, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-rio-eume" aria-label="Find Albergue Río Eume on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.alberguerioeume.es/" class="blue-link" rel="nofollow">Official Albergue Río Eume website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34604036109" class="blue-link">+34 604 036 109</a></li>
@@ -899,6 +944,8 @@
 
         <li><strong>Address:</strong> Rúa Marismas, s/n, 15630 Miño, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-de-peregrinos-de-mino" aria-label="Find Albergue de Peregrinos de Miño on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.caminodesantiago.gal/en/recurso/-/recurso/280380557/albergue-de-peregrinos-de-mino" class="blue-link" rel="nofollow">Official Camino de Santiago listing</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34689233678" class="blue-link">+34 689 233 678</a></li>
@@ -945,6 +992,8 @@
 
         <li><strong>Address:</strong> Rúa Doctor Fleming, 3, 15300 Betanzos, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-rio-mandeo" aria-label="Find Albergue Río Mandeo on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://albergueriomandeo.es/" class="blue-link" rel="nofollow">Official Albergue Río Mandeo website</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34604044448" class="blue-link">+34 604 044 448</a></li>
@@ -989,6 +1038,8 @@
         <li><strong>Area:</strong> Bruma</li>
 
         <li><strong>Address:</strong> Calle Hospital de Bruma, 9, 15865 Mesía, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="hostal-san-lorenzo-de-bruma" aria-label="Find Hostal San Lorenzo de Bruma on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://alberguesanlorenzobruma.com/" class="blue-link" rel="nofollow">Official Hostal San Lorenzo de Bruma website</a></li>
 
@@ -1039,6 +1090,8 @@
         <li><strong>Area:</strong> Sigüeiro</li>
 
         <li><strong>Address:</strong> Rúa Camiño Inglés, 6, bajo, 15888 Sigüeiro, Oroso, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-segue-o-camino" aria-label="Find Albergue Segue o Camiño on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://alberguesegueocamino.com/" class="blue-link" rel="nofollow">Official Albergue Segue o Camiño website</a></li>
 
@@ -1460,6 +1513,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

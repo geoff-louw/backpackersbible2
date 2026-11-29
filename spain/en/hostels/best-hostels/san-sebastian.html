@@ -463,16 +463,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in San Sebastián"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=43.31823,-1.9817&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-1.987,43.318"
+  data-zoom="13.0"
+  data-mobile-zoom="12.2"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in San Sebastián. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -627,6 +662,8 @@
 
     <li><strong>Address:</strong> Calle Carquizano, 5, Bajo, 20001 Donostia-San Sebastián, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="koba-hostel" aria-label="Find Koba Hostel on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://kobahostel.com/en/" target="_blank" rel="noopener">kobahostel.com</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34943165817" class="blue-link">+34 943 165 817</a></li>
@@ -687,6 +724,8 @@
 
     <li><strong>Address:</strong> Easo Kalea, 20 / Manterola Kalea, 15, 20006 Donostia-San Sebastián, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="a-room-in-the-city-hostel-san-sebastian" aria-label="Find A Room in the City on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://www.aroominthecity.eu/" target="_blank" rel="noopener">aroominthecity.eu</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34943429589" class="blue-link">+34 943 42 95 89</a></li>
@@ -746,6 +785,8 @@
 
     <li><strong>Address:</strong> Zabaleta Kalea, 32, 20002 Donostia-San Sebastián, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="surfing-etxea-surf-hostel-san-sebastian" aria-label="Find Surfing Etxea Surf Hostel on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://sansebastiansurfhostel.com/" target="_blank" rel="noopener">sansebastiansurfhostel.com</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34943265832" class="blue-link">+34 943 265 832</a></li>
@@ -804,6 +845,8 @@
     <li><strong>Nearest station:</strong> Donostia train station, approximately 11 minutes on foot</li>
 
     <li><strong>Address:</strong> Arrasate Kalea, 3, 20004 Donostia-San Sebastián, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="colo-colo-hostel-san-sebastian" aria-label="Find Colo Colo the Smart Hostel on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://www.colocolo.com/" target="_blank" rel="noopener">colocolo.com</a></li>
 
@@ -868,6 +911,8 @@
     <li><strong>Nearest station:</strong> Amara station, approximately 10 minutes on foot</li>
 
     <li><strong>Address:</strong> Paseo de Heriz, 38, 20008 Donostia-San Sebastián, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="cats-hostel-san-sebastian" aria-label="Find CATS Hostel San Sebastián on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://catshostels.com/san-sebastian/" target="_blank" rel="noopener">catshostels.com</a></li>
 
@@ -1309,6 +1354,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

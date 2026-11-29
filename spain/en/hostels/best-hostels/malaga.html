@@ -464,16 +464,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Malaga"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=36.71781,-4.42555&z=12"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-4.427,36.715"
+  data-zoom="13.0"
+  data-mobile-zoom="12.8"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Málaga. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -634,6 +669,8 @@
 
         <li><strong>Area:</strong> Historic centre / Hernán Ruiz</li><li><strong>Address:</strong> Calle Hernán Ruiz 2, 4, 6, 29008 Málaga, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="coeo-hernan-ruiz-rooftop-pool-hostel" aria-label="Find Coeo Hernán Ruiz Rooftop Pool Hostel on the map">Find on map ›</a></li>
+
 <li><strong>Location:</strong> 0.8 km from the city centre.</li>
 
         <li><strong>Website:</strong> <a href="https://coeohouse.com/hostel/coeohernan/" class="blue-link" rel="nofollow">Official Coeo Hernán Ruiz website / direct bookings</a></li>
@@ -688,6 +725,8 @@
 
         <li><strong>Address:</strong> Calle Niño de Guevara 8, 29008 Málaga, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-urban-jungle-hostel" aria-label="Find The Urban Jungle Rooftop Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://urbanjunglehostel.com/" class="blue-link" rel="nofollow">Official Urban Jungle website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34951542963" class="blue-link">+34 951 54 29 63</a></li>
@@ -738,6 +777,8 @@
     <ul class="intro-p">
 
         <li><strong>Area:</strong> Historic centre / Calle Beatas</li><li><strong>Address:</strong> Calle Beatas 20, 29008 Málaga, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="coeo-pod-hostel" aria-label="Find Coeo Private Pod Hostel Beatas on the map">Find on map ›</a></li>
 
         <li><strong>Location:</strong> 0.8 km from the city centre</li>
 
@@ -794,6 +835,8 @@
 
         <li><strong>Address:</strong> Calle Torregorda 3, 29005 Málaga, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-lights-hostel-rooms" aria-label="Find The Lights Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.thelights.es/hostel/" class="blue-link" rel="nofollow">Official The Lights website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34951253525" class="blue-link">+34 951 25 35 25</a></li>
@@ -842,6 +885,8 @@
         <li><strong>Area:</strong> Calle Zamorano / north of the historic centre</li>
 
         <li><strong>Address:</strong> Calle Zamorano 66, 29009 Málaga, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="funker-hostel" aria-label="Find Funker Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Location:</strong> 1.35 km from the city centre.</li>
 
@@ -899,6 +944,8 @@
 
         <li><strong>Address:</strong> Calle Héroe de Sostoa 57, 29002 Málaga, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="wostel-malaga" aria-label="Find Wostel Málaga on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.wostelrooms.com/" class="blue-link" rel="nofollow">Official Wostel website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34621155100" class="blue-link">+34 621 15 51 00</a></li>
@@ -944,6 +991,8 @@
     <ul class="intro-p">
 
         <li><strong>Area:</strong> Soho / Calle Alemania</li><li><strong>Address:</strong> Calle Alemania 7, 29001 Málaga, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="literal-hostel" aria-label="Find Literal Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.viveliteral.com/en-gb" class="blue-link" rel="nofollow">Official Literal website / direct bookings</a></li>
 
@@ -1384,6 +1433,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

@@ -462,16 +462,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Santiago de Compostela"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=42.87686,-8.54417&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-8.533,42.882"
+  data-zoom="13.0"
+  data-mobile-zoom="12.0"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Santiago de Compostela. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -654,6 +689,8 @@
 
         <li><strong>Address:</strong> Rúa dos Basquiños, 67, 15704 Santiago de Compostela</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="meiga-backpackers" aria-label="Find Meiga Backpackers Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.meigahostel.com/" class="blue-link" rel="nofollow">Official Meiga Backpackers website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34981570846" class="blue-link">+34 981 57 08 46</a></li>
@@ -721,6 +758,8 @@
         <li><strong>Nearest bus:</strong> Central Santiago bus routes</li>
 
         <li><strong>Address:</strong> Rúa das Galeras, 30, 15705 Santiago de Compostela</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="pr-blanco" aria-label="Find Blanco Albergue on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.blancoalbergue.com/" class="blue-link" rel="nofollow">Official Blanco Albergue website / direct bookings</a></li>
 
@@ -790,6 +829,8 @@
 
         <li><strong>Address:</strong> Avenida de Quiroga Palacios, 2A, 15702 Santiago de Compostela</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-seminario-menor" aria-label="Find Hostal Seminario Menor on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.alberguesdelcamino.com/" class="blue-link" rel="nofollow">Official Albergues del Camino website / information</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34881031768" class="blue-link">+34 881 03 17 68</a></li>
@@ -855,6 +896,8 @@
         <li><strong>Nearest bus:</strong> Central historic centre bus stops</li>
 
         <li><strong>Address:</strong> Rúa do Preguntoiro, 10, 15704 Santiago de Compostela</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-last-stamp-el-ultimo-sello" aria-label="Find The Last Stamp on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://thelaststamp.es/" class="blue-link" rel="nofollow">Official The Last Stamp website / direct bookings</a></li>
 
@@ -924,6 +967,8 @@
 
         <li><strong>Address:</strong> Rúa de Tras Santa Clara, 2, 15704 Santiago de Compostela</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="loop-inn-hotel-santiago-de-compostela" aria-label="Find Loop INN Hostel Santiago on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://loopinnhostels.com/santiago/" class="blue-link" rel="nofollow">Official Loop INN website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34981585667" class="blue-link">+34 981 58 56 67</a></li>
@@ -989,6 +1034,8 @@
         <li><strong>Nearest bus:</strong> San Lázaro</li>
 
         <li><strong>Address:</strong> Rúa de San Lázaro, 81, 15703 Santiago de Compostela</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-dream-in-santiago" aria-label="Find Dream in Santiago on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://dreaminsantiago.com/en/" class="blue-link" rel="nofollow">Official Dream in Santiago website / direct bookings</a></li>
 
@@ -1497,6 +1544,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

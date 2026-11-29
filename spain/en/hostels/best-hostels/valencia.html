@@ -467,16 +467,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in valencia"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=39.47383,-0.37563&z=12"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-0.378,39.466"
+  data-zoom="12.7"
+  data-mobile-zoom="12.4"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Valencia. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -658,6 +693,8 @@
 
         <li><strong>Address:</strong> Carrer de la Llotja, 4, Ciutat Vella, 46001 València</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="home-youth-hostel-valencia" aria-label="Find Hôme Youth Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.feetuphostels.com/en/home-youth-hostel-valencia.html" class="blue-link" rel="nofollow">Official Hôme Youth Hostel website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34963916229" class="blue-link">+34 963 91 62 29</a></li>
@@ -722,6 +759,8 @@
 
         <li><strong>Address:</strong> Plaça de Tetuan, 5, Ciutat Vella, 46003 València</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="purple-nest-hostel-valencia" aria-label="Find Purple Nest Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.feetuphostels.com/en/purple-nest-hostel-valencia.html" class="blue-link" rel="nofollow">Official Purple Nest website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34963532561" class="blue-link">+34 963 53 25 61</a></li>
@@ -785,6 +824,8 @@
         <li><strong>Nearest metro:</strong> Bailén (L7)</li>
 
         <li><strong>Address:</strong> Carrer de Vicent Lleó, 28, Quatre Carreres, 46004 València</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="cantagua-hostel" aria-label="Find Cantagua Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://cantaguahostel.com/" class="blue-link" rel="nofollow">Official Cantagua Hostel website / direct bookings</a></li>
 
@@ -854,6 +895,8 @@
 
         <li><strong>Address:</strong> Plaça del Temple, 6, Ciutat Vella, 46003 València</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="river-hostel" aria-label="Find River Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.riverhostelvalencia.com/" class="blue-link" rel="nofollow">Official River Hostel website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34963913955" class="blue-link">+34 963 91 39 55</a></li>
@@ -918,6 +961,8 @@
 
         <li><strong>Address:</strong> Carrer de Dolores Alcaide, 14, Jesús, 46007 València</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-venue-hostel-boutique" aria-label="Find The Venue Hostel Boutique on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://thevenuehostel.com/en/" class="blue-link" rel="nofollow">Official The Venue website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34664848312" class="blue-link">+34 664 84 83 12</a></li>
@@ -981,6 +1026,8 @@
         <li><strong>Nearest metro:</strong> Àngel Guimerà (L1, L2, L3, L5, L9)</li>
 
         <li><strong>Address:</strong> Carrer del Peu de la Creu, 12, Ciutat Vella, 46001 València</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-central-house-valencia-mercado-central" aria-label="Find The Central House Valencia Mercado Central on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.thecentralhousegroup.com/" class="blue-link" rel="nofollow">Official The Central House website / direct bookings</a></li>
 
@@ -1464,6 +1511,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

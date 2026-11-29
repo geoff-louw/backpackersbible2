@@ -466,16 +466,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels on the Camino Frances"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=42.87799,-8.34649&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-7.897,42.853"
+  data-zoom="8.7"
+  data-mobile-zoom="7.2"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in the Camino Francés. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -664,6 +699,8 @@
 
         <li><strong>Address:</strong> Vilei, 27616 Sarria, Lugo</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="pension-albergue-casa-barbadelo" aria-label="Find Casa Barbadelo on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.barbadelo.com/" class="blue-link" rel="nofollow">Casa Barbadelo website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34982531934" class="blue-link">+34 982 53 19 34</a></li>
@@ -726,6 +763,8 @@
         <li><strong>Camino stage:</strong> Sarria to Portomarín</li>
 
         <li><strong>Address:</strong> San Silvestre, Barbadelo, 27616 Lugo</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-a-casa-de-carmen" aria-label="Find A Casa de Carmen on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.albergueacasadecarmen.eu/" class="blue-link" rel="nofollow">Official A Casa de Carmen website / direct bookings</a></li>
 
@@ -795,6 +834,8 @@
 
         <li><strong>Address:</strong> Rúa da Deputación, 8, 27170 Portomarín, Lugo</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-portosantiago" aria-label="Find Albergue PortoSantiago on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.albergueportosantiago.com/" class="blue-link" rel="nofollow">Official PortoSantiago website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34618826515" class="blue-link">+34 618 82 65 15</a></li>
@@ -858,6 +899,8 @@
         <li><strong>Camino stage:</strong> Portomarín to Palas de Rei / Palas de Rei to Arzúa</li>
 
         <li><strong>Address:</strong> Lugar Ponte Campaña, 27204 Lugo</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-casa-domingo" aria-label="Find Albergue Casa Domingo on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.alberguecasadomingo.com/" class="blue-link" rel="nofollow">Official Casa Domingo website / direct bookings</a></li>
 
@@ -923,6 +966,8 @@
 
         <li><strong>Address:</strong> Rúa Principal, 21, 15800 Melide, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-o-candil" aria-label="Find Albergue O Candil on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.ocandil.gal/" class="blue-link" rel="nofollow">Official O Candil website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34639503550" class="blue-link">+34 639 50 35 50</a></li>
@@ -987,6 +1032,8 @@
 
         <li><strong>Address:</strong> Lugar Boente Arriba, 49, 15826 A Peroxa, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-el-aleman" aria-label="Find Albergue El Alemán on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.albergueelaleman.com/" class="blue-link" rel="nofollow">Official El Alemán website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34981501984" class="blue-link">+34 981 50 19 84</a></li>
@@ -1041,6 +1088,8 @@
         <li><strong>Camino stage:</strong> Palas de Rei to Arzúa</li>
 
         <li><strong>Address:</strong> Ribadiso de Baixo, 15819 Arzúa, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-de-ribadiso" aria-label="Find Albergue de Ribadiso on the map">Find on map ›</a></li>
 
         <li><strong>Type:</strong> Public Xunta pilgrim albergue</li>
 
@@ -1100,6 +1149,8 @@
 
         <li><strong>Address:</strong> Lugar de Taberna Vella, s/n, 15819 As Quintas, A Coruña</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="taberna-vella-albergue-heidi-s-place" aria-label="Find Taberna Vella (Heidi&#x27;s Place) on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.tabernavella.com/" class="blue-link" rel="nofollow">Official Taberna Vella website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34687543810" class="blue-link">+34 687 54 38 10</a></li>
@@ -1155,6 +1206,8 @@
         <li><strong>Camino stage:</strong> Arzúa to O Pedrouzo / O Pedrouzo to Santiago</li>
 
         <li><strong>Address:</strong> Lugar A Rúa, 49–50, 15821 O Pedrouzo, A Coruña</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-espiritu-xacobeo" aria-label="Find Albergue Espíritu Xacobeo on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.albergueespirituxacobeo.com/" class="blue-link" rel="nofollow">Official Espíritu Xacobeo website / direct bookings</a></li>
 
@@ -1687,6 +1740,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

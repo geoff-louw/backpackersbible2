@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Granada"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=37.18246,-3.60116&z=12"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-3.6,37.177"
+  data-zoom="13.0"
+  data-mobile-zoom="13.0"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Granada. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -629,6 +664,8 @@
 
         <li><strong>Area:</strong> Gran Vía / central Granada</li><li><strong>Address:</strong> Calle Gran Vía de Colón 53, entrance via Calle Navarrete 11, Granada, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="host-53" aria-label="Find HOST53 on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://host53.es/en/" class="blue-link" rel="nofollow">Official HOST53 website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34958292924" class="blue-link">+34 958 29 29 24</a></li>
@@ -675,6 +712,8 @@
 
         <li><strong>Area:</strong> Central Granada, near the Cathedral and San Jerónimo</li><li><strong>Address:</strong> Calle Conde de Tendillas 7, 18002 Granada, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="el-granado-hostel" aria-label="Find El Granado Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.elgranado.com/" class="blue-link" rel="nofollow">Official El Granado website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34958960259" class="blue-link">+34 958 96 02 59</a></li>
@@ -720,6 +759,8 @@
     <ul class="intro-p">
 
         <li><strong>Area:</strong> Centro</li><li><strong>Address:</strong> Calle Darro del Boquerón 4, 18001 Granada, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="black-swan-hostel-granada" aria-label="Find Black Swan Hostel Granada on the map">Find on map ›</a></li>
 
         <li><strong>Location:</strong> 0.64 km from the city centre</li>
 
@@ -773,6 +814,8 @@
         <li><strong>Area:</strong> Albaicín</li>
 
         <li><strong>Address:</strong> Calle Quijada 4, 18010 Granada, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="oripando-hostel" aria-label="Find Best characterful hostel in the Albaicín on the map">Find on map ›</a></li>
 
         <li><strong>Location:</strong> 0.25 km from the city centre, in the Albaicín</li>
 
@@ -830,6 +873,8 @@
 
         <li><strong>Address:</strong> Placeta de Castillejos 1, 18001 Granada, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="toc-hostel-granada" aria-label="Find TOC Hostel Granada on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://tochostels.com/destinations/granada/" class="blue-link" rel="nofollow">Official TOC Granada website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34958322214" class="blue-link">+34 958 32 22 14</a></li>
@@ -882,6 +927,8 @@
 
         <li><strong>Address:</strong> Calle San José Baja 6, 18005 Granada, Spain</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="nut-hostel" aria-label="Find Hostel Nut on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://hostelnut.com/en/" class="blue-link" rel="nofollow">Official Hostel Nut website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34958886699" class="blue-link">+34 958 88 66 99</a></li>
@@ -930,6 +977,8 @@
     <ul class="intro-p">
 
         <li><strong>Area:</strong> Central Granada</li><li><strong>Address:</strong> Calle Ángel 8, 18002 Granada, Spain</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="granada-old-town-hostel" aria-label="Find Granada Old Town Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Location:</strong> 0.65 km from the city centre</li>
 
@@ -1361,6 +1410,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

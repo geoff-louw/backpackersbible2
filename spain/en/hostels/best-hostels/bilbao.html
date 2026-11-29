@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Bilbao"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=43.2630,-2.9350&z=13"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-2.933,43.26"
+  data-zoom="12.8"
+  data-mobile-zoom="11.6"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Bilbao. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -652,6 +687,8 @@
 
         <li><strong>Address:</strong> Plaza Circular, 3, Abando, 48001 Bilbao</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="latroupe-la-granja" aria-label="Find Latroupe La Granja on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.latroupe.com/en/hostel-la-granja/hostel/" class="blue-link" rel="nofollow">Official Latroupe La Granja website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34944690044" class="blue-link">+34 944 69 00 44</a></li>
@@ -717,6 +754,8 @@
 
         <li><strong>Address:</strong> Artekale, 15, Ibaiondo, 48005 Bilbao</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="hostel-quartier-bilbao" aria-label="Find Quartier Bilbao Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://quartierbilbao.com/en/" class="blue-link" rel="nofollow">Official Quartier Bilbao website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34944978800" class="blue-link">+34 944 97 88 00</a></li>
@@ -780,6 +819,8 @@
 
         <li><strong>Address:</strong> Heros Kalea, 7, Abando, 48009 Bilbao</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="poshtel-bilbao" aria-label="Find Poshtel Bilbao on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.poshtelbilbao.com/" class="blue-link" rel="nofollow">Official Poshtel Bilbao website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34944256586" class="blue-link">+34 944 25 65 86</a></li>
@@ -842,6 +883,8 @@
 
         <li><strong>Address:</strong> Morgan Kalea, 4-6, Deusto, 48014 Bilbao</li>
 
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="bilbao-akelarre-hostel" aria-label="Find Bilbao Akelarre Hostel on the map">Find on map ›</a></li>
+
         <li><strong>Website:</strong> <a href="https://www.bilbaoakelarrehostel.com/" class="blue-link" rel="nofollow">Official Bilbao Akelarre Hostel website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34944057713" class="blue-link">+34 944 05 77 13</a></li>
@@ -900,6 +943,8 @@
         <li><strong>Nearest metro:</strong> Santutxu (L3), about 7 minutes on foot</li>
 
         <li><strong>Address:</strong> Jose Maria Ugarteburu Kalea, 2, 48007 Bilbao</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="all-iron-hostel" aria-label="Find All Iron Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://www.allironhostel.com/" class="blue-link" rel="nofollow">Official All Iron Hostel website / direct bookings</a></li>
 
@@ -961,6 +1006,8 @@
         <li><strong>Nearest metro:</strong> San Mamés (L1, L2), about 15 minutes on foot; buses run to the Guggenheim and Abando</li>
 
         <li><strong>Address:</strong> Gordóniz Kalea, 66 (entrance via Altube Kalea, 2), 48002 Bilbao</li>
+
+        <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="lamia-bbk-women-hostel" aria-label="Find Lamia BBK Women Hostel on the map">Find on map ›</a></li>
 
         <li><strong>Website:</strong> <a href="https://lamiabbkhostel.com/en/" class="blue-link" rel="nofollow">Official Lamia BBK Women Hostel website / direct bookings</a></li>
 
@@ -1436,6 +1483,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

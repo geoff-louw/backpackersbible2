@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Madrid"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=40.41619,-3.70301&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-3.703,40.419"
+  data-zoom="12.9"
+  data-mobile-zoom="12.5"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Madrid. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -641,6 +676,8 @@
 
             <li><strong>Address:</strong>  Calle de los Cañizares, 6, 28012 Madrid</li>
 
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="cats-hostel-madrid-sol" aria-label="Find Cats Party Hostel on the map">Find on map ›</a></li>
+
             <li><strong>Website:</strong> <a href="https://catshostels.com/madrid-sol/" class="blue-link" rel="nofollow">Official Cats Hostel Madrid Sol website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34913692807" class="blue-link">+34 913 69 28 07</a></li>
@@ -704,6 +741,8 @@
             <li><strong>Nearest metro:</strong> Sol (L1, L2, L3)</li>
 
             <li><strong>Address:</strong> C. del Carmen, 16, 2nd floor, Centro, 28013 Madrid</li>
+
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="onefam-sungate-hostal-madrid" aria-label="Find Onefam Sungate on the map">Find on map ›</a></li>
 
             <li><strong>Website:</strong> <a href="https://onefamhostels.com/sungate-onefam-hostel-madrid/" class="blue-link" rel="nofollow">Official Onefam Sungate website / direct bookings</a></li>
 
@@ -770,6 +809,8 @@
 
             <li><strong>Address:</strong> C. Imperial, 9, Centro, 28012 Madrid</li>
 
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-hat-madrid" aria-label="Find The Hat Madrid on the map">Find on map ›</a></li>
+
             <li><strong>Website:</strong> <a href="http://www.thehatmadrid.com/" class="blue-link" rel="nofollow">Official The Hat Madrid website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34917728572" class="blue-link">+34 917 72 85 72</a></li>
@@ -834,6 +875,8 @@
             <li><strong>Nearest metro:</strong> Lavapiés (L3)</li>
 
             <li><strong>Address:</strong> C. de la Encomienda, 16, Centro, 28012 Madrid</li>
+
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-central-house-lavapies" aria-label="Find The Central House Lavapiés on the map">Find on map ›</a></li>
 
             <li><strong>Website:</strong> <a href="https://www.thecentralhousegroup.com/" class="blue-link" rel="nofollow">Official Central House Lavapiés website / direct bookings</a></li>
 
@@ -900,6 +943,8 @@
 
             <li><strong>Address:</strong> C. de Sagasta, 22, Centro, 28004 Madrid</li>
 
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="safestay-madrid-central" aria-label="Find Safestay Madrid on the map">Find on map ›</a></li>
+
             <li><strong>Website:</strong> <a href="https://www.safestay.com/venue/safestay-madrid-central/" class="blue-link" rel="nofollow">Official Safestay website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34914450300" class="blue-link">+34 914 45 03 00</a></li>
@@ -963,6 +1008,8 @@
 
             <li><strong>Address:</strong> C. de Juanelo, 24, Centro, 28012 Madrid</li>
 
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="ok-hostel-madrid" aria-label="Find OK Hostel Madrid on the map">Find on map ›</a></li>
+
             <li><strong>Website:</strong> <a href="http://www.okhostels.com/" class="blue-link" rel="nofollow">Official OK Hostel Madrid website / direct bookings</a></li>
 
         <li><strong>Phone:</strong> <a href="tel:+34914293744" class="blue-link">+34 914 29 37 44</a></li>
@@ -1025,6 +1072,8 @@
             <li><strong>Nearest metro:</strong> Sevilla (L2) / Sol (L1, L2, L3)</li>
 
             <li><strong>Address:</strong> C. de Ventura de la Vega, 5, Centro, 28014 Madrid</li>
+
+            <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="room007-ventura-hostel" aria-label="Find Room 007 Ventura on the map">Find on map ›</a></li>
 
             <li><strong>Website:</strong> <a href="https://room00hostel.com/madrid/centro/" class="blue-link" rel="nofollow">Official Room 007 Ventura website / direct bookings</a></li>
 
@@ -1487,6 +1536,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 

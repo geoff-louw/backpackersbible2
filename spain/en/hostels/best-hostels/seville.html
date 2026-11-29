@@ -465,16 +465,51 @@
 
 <main id="main-content">
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: best backpacker hostels in Seville"
-    src="https://www.google.com/maps/d/u/0/embed?mid=1DApDSSY85zYEVSXrx22fOnryCzW3uaU&ehbc=2E312F&noprof=1&ll=37.38909,-5.98445&z=10"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="best-spain"
+  data-country="Spain"
+  data-center="-5.994,37.378"
+  data-zoom="12.3"
+  data-mobile-zoom="11.9"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/best-hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/best_hostels_map.webp"
+    alt="Interactive map of the best backpacker hostels in Seville. Tap a hostel icon for contact details and booking links."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    Click the icons<br>for hostel info.
+  </div>
+
 </section>
+<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
@@ -678,6 +713,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
 
     <li><strong>Address:</strong> Calle Dos de Mayo, 16, 41001 Seville, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="la-banda-rooftop-hostel" aria-label="Find La Banda Rooftop Hostel on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://www.labandahostel.com/">Official La Banda Rooftop Hostel website — direct bookings</a></li>
 
     <li><strong>Phone:</strong> <a href="tel:+34621012891" class="blue-link">+34 621 01 28 91</a></li>
@@ -750,6 +787,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
     <li><strong>Nearest metro:</strong> Puerta Jerez, approximately 10 minutes on foot</li>
 
     <li><strong>Address:</strong> Calle Jamerdana, 4, 41004 Seville, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="onefam-catedral" aria-label="Find Onefam Catedral on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://onefamhostels.com/catedral-onefam-hostel-sevilla/">Official Onefam Catedral website — direct bookings</a></li>
 
@@ -826,6 +865,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
     <li><strong>Nearest metro:</strong> Puerta Jerez, approximately 10 minutes on foot</li>
 
     <li><strong>Address:</strong> Calle Compañía, 1, 41004 Seville, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="joy-setas-coworking-hostel-sevilla" aria-label="Find JOY Setas Coworking Hostel Sevilla on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://www.joyhostelsevilla.com/joy-setas-coworking.html" class="blue-link" rel="nofollow">Official JOY Setas Coworking website / direct bookings</a></li>
 
@@ -904,6 +945,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
 
     <li><strong>Address:</strong> Calle Rodrigo de Triana, 69, 41010 Seville, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="triana-backpackers-hostel" aria-label="Find Triana Backpackers on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://www.trianahostel.com/" class="blue-link" rel="nofollow">Official Triana Backpackers website / direct bookings</a></li>
 
     <li><strong>Phone:</strong> <a href="tel:+34954459960" class="blue-link">+34 954 45 99 60</a></li>
@@ -973,6 +1016,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
 
     <li><strong>Address:</strong> Calle Sierpes, 6, 41004 Seville, Spain</li>
 
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="the-loft-house-sevilla" aria-label="Find The Loft House Sevilla on the map">Find on map ›</a></li>
+
     <li><strong>Website:</strong> <a href="https://www.theloft.house/" class="blue-link" rel="nofollow">Official The Loft House Sevilla website / direct bookings</a></li>
 
     <li><strong>Phone:</strong> <a href="tel:+34900264222" class="blue-link">+34 900 264 222</a></li>
@@ -1041,6 +1086,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
     <li><strong>Nearest metro:</strong> Puerta Jerez, approximately 12 minutes on foot</li>
 
     <li><strong>Address:</strong> Calle Bilbao, 10, 41004 Seville, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="black-swan-hostel-sevilla" aria-label="Find Black Swan Hostel Sevilla on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://blackswanhostels.com/sevilla/" class="blue-link" rel="nofollow">Official Black Swan Hostel Sevilla website / direct bookings</a></li>
 
@@ -1113,6 +1160,8 @@ Seville’s hostels are built around a simple idea: you arrive hot, sweaty and s
     <li><strong>Nearest metro:</strong> Nervión (L1), approximately 10 minutes on foot</li>
 
     <li><strong>Address:</strong> Calle Isaac Peral, 2, 41012 Seville, Spain</li>
+
+    <li><a href="#hostel-map" class="bb-find-on-map blue-link" data-hostel="albergue-inturjoven-sevilla" aria-label="Find Albergue Inturjoven Sevilla on the map">Find on map ›</a></li>
 
     <li><strong>Website:</strong> <a href="https://www.inturjoven.com/albergues/sevilla/albergue-inturjoven-sevilla" class="blue-link" rel="nofollow">Official Albergue Inturjoven Sevilla website / direct bookings</a></li>
 
@@ -1607,6 +1656,8 @@ window.BB_TIPS = [
 </div>
 
     <!-- Mobile menu end -->
+
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 
 <script src="/js/script-2.js?v=5" defer></script>
 
