@@ -1,0 +1,33 @@
+{
+  "_note": "Built by build-gyg-tours.mjs from the tour cards on each page. Do not edit by hand.",
+  "spain": {
+    "page": "https://www.getyourguide.com/spain-l169003/",
+    "tours": [
+      {
+        "title": "Barcelona: Sagrada Família Skip-the-Line Tour",
+        "url": "https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-ticket-t50027/"
+      },
+      {
+        "title": "Caminito del Rey",
+        "url": "https://www.getyourguide.com/andalusia-l68/malaga-guided-tour-to-caminito-del-rey-t426133/"
+      },
+      {
+        "title": "Granada: Alhambra Tour",
+        "url": "https://www.getyourguide.com/granada-l207/skip-the-line-alhambra-and-generalife-guided-tour-t54011"
+      },
+      {
+        "title": "Full Day Segovia Tour",
+        "url": "https://www.getyourguide.com/madrid-l46/from-madrid-full-day-segovia-toledo-tour-t117462/"
+      },
+      {
+        "title": "Kayak Nerja Maro Waterfall",
+        "url": "https://www.getyourguide.com/nerja-l90213/nerja-free-kayak-route-no-tour-guide-25-hour-sightseeing-tour-nerja-maro-waterfall-t987541/"
+      },
+      {
+        "title": "Montanejos Thermal Pools",
+        "url": "https://www.getyourguide.com/valencia-l49/from-valencia-montanejos-hiking-tour-thermal-pools-t468119/"
+      }
+    ]
+  },
+  "regions": {}
+}
