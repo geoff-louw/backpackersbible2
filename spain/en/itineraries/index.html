@@ -22,8 +22,12 @@
 <link rel="preload" href="/fonts/CenturyGothic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin>
 
+<!-- Map poster preloads (the interactive map poster) -->
+<link rel="preload" as="image" href="/spain/assets/images/spain_backpacking_map.webp" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" as="image" href="/spain/assets/images/spain_backpacking_map_mobile.webp" media="(max-width: 768px)" fetchpriority="high">
+
 <!-- Stylesheet -->
-<link rel="stylesheet" href="/css/style-2.css">
+<link rel="stylesheet" href="/css/style-2.css?v=5">
 <script src="/js/script-2.js" defer></script>
 
 <!-- Favicon -->
@@ -464,17 +468,54 @@
 
 <main id="main-content">
 
-<!-- ░░ HOSTEL MAP ░░ -->
+<!-- Map description -->
+<div class="map-description" id="hostel-map-description">
+  <span class="map-description__text"><strong>HOSTEL FINDER:</strong> The easiest way to choose the best hostels in Spain. Our interactive map lets you filter hostels by vibe, setup and value. Results are calculated from thousands of traveller reviews across the web.</span>
+</div>
 
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description">
-  <iframe
-    class="sa-hostel-map-iframe"
-    title="Google My Maps: backpacker hostels in Spain"
-    src="https://www.google.com/maps/d/embed?mid=1YaoKUZVLHf7y1Rar6qoNWzn0Q6jRNV0&ehbc=2E312F&noprof=1"
-    width="640" height="480"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="national"
+  data-country="Spain"
+  data-center="-3.6,40.2"
+  data-zoom="5.2"
+  data-mobile-zoom="4.2"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/spain_backpacking_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/spain_backpacking_map.webp"
+    alt="Interactive backpacker hostel map of Spain showing hostels that can be filtered by travel style, budget, solo female travellers, digital nomads, cycling and more."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster or a filter -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    We list ALL the hostels<br>in Spain!<br>Click the icons for info.
+  </div>
+
 </section>
 <!-- ░░ END HOSTEL MAP ░░ -->
 
@@ -509,6 +550,64 @@
 </section>
 
     <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+
+<!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
+<div class="bb-it-intro">
+  <h2>Spain Itinerary Planner</h2>
+  <p>Use our wizard to plan your trip, based on what <strong>you</strong> want to see and do, and your budget. Costs calculated according to 2026 prices.</p>
+  <button type="button" class="bb-it-cta" id="bb-it-open-btn" aria-expanded="false" aria-controls="bb-itinerary-mount">
+Build your own itinerary
+  </button>
+</div>
+
+<div id="bb-itinerary-mount" style="display:none;"></div>
+
+<script>
+(function () {
+  var openBtn   = document.getElementById('bb-it-open-btn');
+  var mount     = document.getElementById('bb-itinerary-mount');
+  var mapFrame  = document.querySelector('.bb-map-iframe');
+  var REGION    = null;            /* ← CHANGE PER PAGE (null, or e.g. 'catalonia') */
+  var loaded    = false;
+
+  openBtn.addEventListener('click', function () {
+    openBtn.style.display = 'none';
+    openBtn.setAttribute('aria-expanded', 'true');
+    mount.style.display = '';
+    mount.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    /* The wizard's first step needs the live map so people can click regions on it,
+       so wake it up here whether or not the visitor has tapped the map yet. */
+    if (window.BB_WakeUpMap) window.BB_WakeUpMap();
+
+    /* The tour guide character can sit invisible-but-clickable over parts of the page;
+       suspend it the instant the wizard is asked to open. */
+    if (window.BB_TourGuide) window.BB_TourGuide.suspend();
+
+    if (loaded) {
+      if (window.BB_ITINERARY_INIT) {
+        window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
+      }
+      return;
+    }
+    loaded = true;
+
+    mount.innerHTML = '<div style="text-align:center;padding:30px 0;font-family:\'Century Gothic\',sans-serif;color:#777;">Loading the itinerary builder…</div>';
+
+    var script = document.createElement('script');
+    script.src = '/spain/assets/js/itinerary-builder.js?v=1';
+    script.onload = function () {
+      window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
+    };
+    script.onerror = function () {
+      mount.innerHTML = '<p style="text-align:center;padding:30px 0;">Sorry — the itinerary builder couldn\'t load. Please check your connection and try again.</p>';
+    };
+    document.head.appendChild(script);
+  });
+})();
+</script>
+
+<!-- ░░ END BUILD YOUR OWN ITINERARY ░░ -->
 
 <nav id="quick-jump-menu" aria-label="Quick itinerary jump menu">
     <a href="#barcelona-5-days">Short Stay</a>
@@ -2667,94 +2766,6 @@ Breakfast at the Atarazanas market, then the short Cercanías train to the airpo
 
     <!-- Mobile menu end -->
 
-<!-- Map lazy-load + filter buttons -->
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const mapIframe = document.querySelector('.sa-hostel-map-iframe');
-    if (!mapIframe) return;
-
-    let iframeReady = false;
-    let pendingFilter = null;
-
-    function wakeUpMap() {
-      if (mapIframe.getAttribute('src') === 'about:blank') {
-        mapIframe.src = mapIframe.getAttribute('data-src');
-        iframeReady = false;
-        const shell = mapIframe.closest('.sa-hostel-map-shell');
-        if (shell) {
-          const poster = shell.querySelector('.sa-hostel-map-poster');
-          if (poster) poster.style.display = 'none';
-          // Mobile: fades .map-overlay-circle out via CSS (see
-          // style-2.css section 33) once the map has actually started
-          // loading — the circle has pointer-events:auto on mobile so
-          // it can be tapped to load the map, and needs to get out of
-          // the way afterwards or it permanently blocks taps to the
-          // map underneath it. Harmless no-op on desktop, where the
-          // circle isn't tap-to-load and the matching CSS rule only
-          // exists inside the mobile media query.
-          shell.classList.add('bb-map-loaded');
-          // NOTE: the yellow info circle (.map-overlay-circle) is not
-          // hidden directly here on desktop. It used to be hidden in
-          // this same call — which on desktop ran immediately on page
-          // load (see below), hiding the circle before it was ever
-          // visible. It's a desktop-only overlay (restricted via CSS)
-          // that's meant to sit on top of the live map, so on desktop
-          // it persists once the map has loaded rather than
-          // disappearing with the poster.
-        }
-      }
-    }
-
-    // Exposed so other components (e.g. the "Build your own itinerary"
-    // button) can wake the map up themselves on mobile, where it would
-    // otherwise only load on a direct tap of the map shell — meaning the
-    // itinerary wizard's region-click step silently didn't work if the
-    // map hadn't been woken up first.
-    window.BB_WakeUpMap = wakeUpMap;
-
-    function sendFilter(filterKey) {
-      if (iframeReady && mapIframe.contentWindow) {
-        mapIframe.contentWindow.postMessage({ type: 'BB_FILTER_MAP', filter: filterKey }, '*');
-      } else {
-        pendingFilter = filterKey;
-      }
-    }
-
-    mapIframe.addEventListener('load', () => {
-      iframeReady = true;
-      if (pendingFilter !== null) {
-        setTimeout(() => {
-          mapIframe.contentWindow.postMessage({ type: 'BB_FILTER_MAP', filter: pendingFilter }, '*');
-          pendingFilter = null;
-        }, 300);
-      }
-    });
-
-    // Desktop: auto-load the map immediately (no click required)
-    if (window.innerWidth >= 1024) {
-      wakeUpMap();
-    }
-
-    // Mobile: load on tap of the poster/shell area
-    mapIframe.closest('.sa-hostel-map-shell').addEventListener('click', wakeUpMap, { once: true });
-
-    // Filter buttons (only needed on pages that have them)
-    const filterButtons = document.querySelectorAll('[data-filter]');
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.preventDefault();
-        wakeUpMap();
-        filterButtons.forEach(b => {
-          b.classList.remove('map-filter-btn--active');
-          b.setAttribute('aria-pressed', 'false');
-        });
-        btn.classList.add('map-filter-btn--active');
-        btn.setAttribute('aria-pressed', 'true');
-        sendFilter(btn.getAttribute('data-filter'));
-      });
-    });
-  });
-</script>
 
 <!-- Statcounter -->
 <script type="text/javascript">
@@ -3066,5 +3077,6 @@ document.addEventListener('click', function (e) {
 });
 </script>
 
+<script src="/assets/js/bb-map-loader.js?v=10" defer></script>
 </body>
 </html>
