@@ -720,12 +720,23 @@ body {
 
 /* -- Downloads Mega Menu -- */
 
-.site-nav__mega-trigger--downloads {
-    color: var(--color-yellow-bright);
+/* Attention pulse: starts orange, eases to the normal bright yellow, and
+   repeats until it has arrived at yellow 5 times (9 half-cycles, alternating),
+   then stays yellow. Reduced-motion users get the final yellow straight away
+   via the global prefers-reduced-motion rule. */
+@keyframes bbbOfferPulse {
+    from { color: #ff7200; }
+    to   { color: var(--color-yellow-bright); }
 }
 
+.site-nav__mega-trigger--downloads {
+    color: var(--color-yellow-bright);
+    animation: bbbOfferPulse 0.7s ease-in-out 0.5s 9 alternate backwards;
+}
+
+/* !important so the hover colour still beats the running animation */
 .site-nav__mega-trigger--downloads:hover {
-    color: var(--color-white);
+    color: var(--color-white) !important;
 }
 
 .site-nav__mega-menu--downloads {
