@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.5: one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -160,7 +160,11 @@
   function applyToMap() {
     var api = window.BB_MAP_API;
     if (!isReady || !api) return;
-    if (!filtersReady) {
+    // v2.6: a region is "complete" once every hostel in it carries rating data. If nothing matches a filter there,
+    // that is a real answer ("none qualify"), not a sign that the ratings are still being compiled.
+    var nRated = api.rated ? api.rated() : null, nTotal = api.total ? api.total() : null;
+    var complete = nRated !== null && nTotal !== null && nTotal > 0 && nRated === nTotal;
+    if (!filtersReady && !complete) {
       // No hostel has any rating or tag yet: keep every pin visible and say why nothing changes
       api.filter([]);
       say(selected.length ? 'Ratings for these filters are still being compiled \u2013 check back soon.' : '', selected.length > 0);
@@ -170,7 +174,9 @@
     var rated = api.rated ? api.rated() : null, total = api.total ? api.total() : null;
     var partial = (selected.length && rated !== null && total !== null && rated < total)
       ? ' Only ' + rated + ' of the ' + total + ' hostels here have been rated for these filters so far.' : '';
-    if (selected.length && n === 0) say((MULTI_SELECT ? 'No hostels match all of those filters. Try removing one.' : 'No hostels match that filter here yet.') + partial, true);
+    var none = MULTI_SELECT ? 'No hostels match all of those filters. Try removing one.'
+                            : (complete ? 'No hostels here match that filter.' : 'No hostels match that filter here yet.');
+    if (selected.length && n === 0) say(none + partial, true);
     else if (partial) say(n + (n === 1 ? ' hostel shown.' : ' hostels shown.') + partial, true);
     else say(selected.length ? n + (n === 1 ? ' hostel shown.' : ' hostels shown.') : '', false);
     dimEmptyCombos();
