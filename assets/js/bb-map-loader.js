@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.4: neighbouring-region pins and a "Show nearby regions" button on regional pages; builder fixes; loads hostel-map.js v5.9)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.5: one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -7,9 +7,13 @@
  * button, a "find on map" link, the keyboard "load map" button, or a ?filter= link.
  * Only then are MapLibre, hostel-map.js and the hostel data downloaded.
  *
- * Filters are multi-select: each click toggles a button on or off, and a hostel must match
- * ALL the active filters. "All Hostels" clears the selection. The selection is mirrored in
- * the address bar as ?filter=party,surfers so a filtered view can be shared or bookmarked.
+ * Filters: ONE AT A TIME by default (v2.5). Clicking a button switches to it; clicking the active button
+ * again, or "All Hostels", clears the selection. Set MULTI_SELECT to true (just below) to bring back the
+ * earlier behaviour, where each click toggles a button on or off and a hostel must match ALL the active
+ * filters. The selection is mirrored in the address bar as ?filter=party (or ?filter=party,surfers when
+ * MULTI_SELECT is on) so a filtered view can be shared or bookmarked.
+ *
+ * Analytics (v2.5): switching a filter on fires the GA4 event filter_used. Does nothing if gtag is missing.
  *
  * Page contract:
  *   <section class="sa-hostel-map-shell" id="hostel-map" data-bb-map data-region="catalonia" ...>
@@ -53,7 +57,15 @@
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
   var ds = shell.dataset;
 
-  var TIP = 'Select one or more to find your perfect hostel.';
+  // true  = several filters can be active together; a hostel must match ALL of them
+  // false = one filter at a time (clicking another button switches to it)
+  var MULTI_SELECT = false;
+
+  var TIP = MULTI_SELECT ? 'Select one or more to find your perfect hostel.' : 'Click to find your perfect hostel.';
+
+  function track(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) { /* ignore */ }
+  }
   var readyPromise = null;
   var isReady = false;
   var selected = [];            // active filter keys (the buttons' own data-filter values)
@@ -132,7 +144,7 @@
   // Dim (but keep clickable) buttons that would leave nothing once added to the current selection
   function dimEmptyCombos() {
     var api = window.BB_MAP_API;
-    if (!api || !filtersReady) return;
+    if (!MULTI_SELECT || !api || !filtersReady) return;   // with one filter at a time there are no combinations to dim
     buttons.forEach(function (b) {
       var k = keyOf(b);
       if (k === 'all' || b.getAttribute('aria-disabled') === 'true') return;
@@ -158,7 +170,7 @@
     var rated = api.rated ? api.rated() : null, total = api.total ? api.total() : null;
     var partial = (selected.length && rated !== null && total !== null && rated < total)
       ? ' Only ' + rated + ' of the ' + total + ' hostels here have been rated for these filters so far.' : '';
-    if (selected.length && n === 0) say('No hostels match all of those filters. Try removing one.' + partial, true);
+    if (selected.length && n === 0) say((MULTI_SELECT ? 'No hostels match all of those filters. Try removing one.' : 'No hostels match that filter here yet.') + partial, true);
     else if (partial) say(n + (n === 1 ? ' hostel shown.' : ' hostels shown.') + partial, true);
     else say(selected.length ? n + (n === 1 ? ' hostel shown.' : ' hostels shown.') : '', false);
     dimEmptyCombos();
@@ -166,13 +178,29 @@
 
   function toggle(key) {
     if (key === 'all') selected = [];
-    else {
+    else if (MULTI_SELECT) {
       var i = selected.indexOf(key);
       if (i === -1) selected.push(key); else selected.splice(i, 1);
+    } else {
+      // one at a time: a new button replaces the old one; the active button again turns the filter off
+      selected = (selected.length === 1 && selected[0] === key) ? [] : [key];
     }
     renderButtons();
     updateUrl();
     applyToMap();
+
+    // Analytics: only when a filter is switched ON (clearing or turning one off is not "using" a filter)
+    if (key !== 'all' && selected.indexOf(key) !== -1) {
+      var params = {
+        filter_name: key,
+        active_filters: selected.join(','),
+        filter_count: selected.length,
+        page_region: ds.region || 'national'
+      };
+      var api = window.BB_MAP_API;
+      if (isReady && api && filtersReady) params.results_count = api.count(selected);   // absent on the very first click, before the map has loaded
+      track('filter_used', params);
+    }
   }
 
   function warmConnections() {
@@ -231,7 +259,7 @@
       window.addEventListener('message', onMsg);
 
       var s = document.createElement('script');
-      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=5.9';
+      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.0';
       s.onerror = function () {
         window.removeEventListener('message', onMsg);
         // Put the poster back so the visitor still sees a map image
@@ -321,7 +349,7 @@
     if (wanted) {
       wanted.split(',').forEach(function (raw) {
         var b = findButton(raw.trim());
-        if (b && keyOf(b) !== 'all' && selected.indexOf(keyOf(b)) === -1) selected.push(keyOf(b));
+        if (b && keyOf(b) !== 'all' && selected.indexOf(keyOf(b)) === -1 && (MULTI_SELECT || selected.length === 0)) selected.push(keyOf(b));
       });
       if (selected.length) { renderButtons(); wake(); }
     }

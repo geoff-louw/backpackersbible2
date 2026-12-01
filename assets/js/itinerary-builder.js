@@ -32,6 +32,13 @@
   const BLUE_LINK    = '#0000e0';
   const FONT_STACK   = "'Century Gothic', 'CenturyGothic', AppleGothic, sans-serif";
 
+  // Google Analytics 4: does nothing if gtag is missing, and must never break the builder.
+  function track(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) { /* ignore */ }
+  }
+  // The last trip reported, so re-drawing the results step for the same answers is not counted twice
+  let lastTrackedTrip = '';
+
   // Approximate EUR conversion for ZAR prices shown to international
   // readers. Updated occasionally — not live-fetched, to avoid an extra
   // network dependency for a "roughly how much is that" figure.
@@ -1584,6 +1591,25 @@
       };
       const trip = computeTrip(answers, regionsData, hostelsGeoJSON);
 
+      // Analytics: itinerary_created, once per distinct set of answers
+      const tripSig = [state.startKey, state.endKey, state.selectedRegions.join('>'), state.totalDays, state.style,
+                       state.accomType, state.transportPref, state.groupSize, state.flights.length].join('|');
+      if (tripSig !== lastTrackedTrip) {
+        lastTrackedTrip = tripSig;
+        track('itinerary_created', {
+          start_region: state.startKey || '',
+          end_region: state.endKey || '',
+          regions_count: state.selectedRegions.length,
+          trip_days: state.totalDays,
+          trip_style: state.style,
+          accom_type: state.accomType || '',
+          transport_pref: state.transportPref || '',
+          group_size: state.groupSize,
+          includes_flights: state.style === 'flash' && state.flights.length > 0,
+          trip_cost_zar: Math.round(trip.grandTotal || 0)
+        });
+      }
+
       // Draw the route on the map: a dashed line through the chosen
       // regions with a numbered, clickable stage marker per leg showing
       // "Day X — A to B" and the chosen transport mode.
@@ -1705,6 +1731,7 @@
       document.getElementById('bb-it-back').addEventListener('click', () => { state.step = state.style === 'flash' ? 5 : 4; renderStep(); });
       document.getElementById('bb-it-restart').addEventListener('click', () => {
         state.step = 1; state.selectedRegions = []; state.flights = [];
+        lastTrackedTrip = '';
         clearRouteFromMap();
         enterSelectMode();
         renderStep();

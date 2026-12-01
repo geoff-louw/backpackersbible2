@@ -80,6 +80,14 @@
  *     "Tap the map to open it full-screen" but that tap is deliberately ignored in select mode, so it could not be moved at all.
  *     Cooperative gestures come back when select mode ends.
  *
+ * v6.0 changes (Google Analytics 4 events; nothing visible changes):
+ *   - hostel_marker_click      a hostel pin was clicked / tapped (or activated with Enter / Space)
+ *   - hostel_detail_open       a hostel's details were opened: source = 'pin' or 'find_on_map'
+ *   - hostel_website_click     a hostel's own website, Booking.com or Hostelworld button was clicked (link_type says which)
+ *   - destination_selected     a region outline was clicked (not counted while the itinerary builder's region-select mode is on)
+ *   Every event goes through track(), which does nothing if gtag is missing (ad-blockers, pages without the GA tag).
+ *   The popup's wrapper now carries data-bb-hostel-id (deliberately NOT data-hostel, which the loader uses for "find on map" links).
+ *
  * v5.8 (continued):
  *   - "More info" on a hostel of this region scrolls to its write-up when the hostel's anchor is a full path to this same page
  *     (it used to reload the page); if the write-up cannot be found on the page it navigates as before.
@@ -110,6 +118,42 @@
   const cfg     = window.BB_MAP_CONFIG || {};
   const REGION  = cfg.region  || 'national';
   const isMobile = window.innerWidth <= 768;
+
+  // v6.0: Google Analytics 4 events. Safe when GA is absent; analytics must never break the map.
+  function track(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) { /* ignore */ }
+  }
+  function hostelParams(h, extra) {
+    const p = {
+      hostel_id: h.id,
+      hostel_name: h.name,
+      hostel_region: h.region || (Array.isArray(h.regions) ? h.regions[0] : '') || '',
+      page_region: REGION
+    };
+    return extra ? Object.assign(p, extra) : p;
+  }
+  // Outbound clicks from a hostel popup / bottom sheet. One capture-phase listener for the whole page (this file
+  // only ever runs once), so it sees the click even if something later stops it from bubbling.
+  document.addEventListener('click', function (ev) {
+    const a = ev.target && ev.target.closest ? ev.target.closest('.bb-popup a') : null;
+    if (!a) return;
+    const box = a.closest('.bb-popup');
+    const id = box && box.getAttribute('data-bb-hostel-id');
+    if (!id) return;                                   // region and coastline popups are not hostels
+    let type = '';
+    if (a.classList.contains('bb-btn-booking')) type = 'booking';
+    else if (a.classList.contains('bb-btn-hostelworld')) type = 'hostelworld';
+    else if (a.target === '_blank' && !a.classList.contains('bb-popup-btn')) type = 'website';
+    if (!type) return;                                 // phone, email, WhatsApp and "More info" are not counted here
+    const h3 = box.querySelector('h3');
+    track('hostel_website_click', {
+      hostel_id: id,
+      hostel_name: h3 ? h3.textContent.trim() : '',
+      link_type: type,
+      link_domain: a.hostname || '',
+      page_region: REGION
+    });
+  }, true);
 
   const CENTER  = cfg.center || [25.0, -29.0];
   const ZOOM    = cfg.zoom   !== undefined ? cfg.zoom : (REGION === 'national' ? (isMobile ? 4 : 5) : 11);
@@ -454,7 +498,7 @@
         ${h.hostelworld ? `<a href="${h.hostelworld}" target="_blank" rel="noopener sponsored" class="bb-popup-btn bb-btn-hostelworld">Book on Hostelworld</a>` : ''}
       </div>` : '';
     return `
-      <div class="bb-popup" role="region" aria-label="${h.name} hostel information">
+      <div class="bb-popup" role="region" aria-label="${h.name} hostel information" data-bb-hostel-id="${h.id}">
         <h3>${h.name}</h3>
         <div class="bb-popup-field"><b>Address:</b> ${h.address||''}</div>
         ${btns}
@@ -954,6 +998,7 @@
               // polygon no longer competes with hostel pins for the
               // immediate navigation.
               showRegionPopup(key, r, e.lngLat);
+              track('destination_selected', { destination: key, destination_name: r.name || key, is_current_region: key === REGION, page_region: REGION });
             }
           });
 
@@ -1733,6 +1778,7 @@
             const coords = target.feature.geometry.coordinates;
             const html   = buildPopup(target.feature.properties);
             map.flyTo({ center: coords, zoom: Math.max(map.getZoom(), 14), duration: 800 });
+            track('hostel_detail_open', hostelParams(target.feature.properties, { source: 'find_on_map', neighbouring: !!target.nb }));
             setTimeout(() => showPopup(coords, html, target.marker.getElement(), e.data.id), 850);
           }
         });
@@ -1887,6 +1933,8 @@
           const openPopup = e => {
             if (selectModeActive) return;
             if(e) e.stopPropagation();
+            track('hostel_marker_click', hostelParams(h, { neighbouring: !!nb }));
+            track('hostel_detail_open', hostelParams(h, { source: 'pin', neighbouring: !!nb }));
             showPopup(coords, html, container, h.id);
           };
           container.addEventListener('click', openPopup);
