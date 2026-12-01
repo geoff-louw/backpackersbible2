@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -61,7 +61,40 @@
   // false = one filter at a time (clicking another button switches to it)
   var MULTI_SELECT = false;
 
-  var TIP = MULTI_SELECT ? 'Select one or more to find your perfect hostel.' : 'Click to find your perfect hostel.';
+  // v2.7: words shown to visitors (tooltips and the status line under the filter bar), chosen by <html lang="...">.
+  // Anything other than "es" gets English. To add a language, copy the "en" block and translate it.
+  var LANG = String(document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+  var STR = {
+    en: {
+      tipMulti:  'Select one or more to find your perfect hostel.',
+      tipOne:    'Click to find your perfect hostel.',
+      clearAll:  'Clear the filters and show all hostels.',
+      comboNone: 'No hostels match this together with your other filters.',
+      noneHere:  'No hostels match this filter here (yet).',
+      compiling: 'Ratings for these filters are still being compiled \u2013 check back soon.',
+      noneMulti: 'No hostels match all of those filters. Try removing one.',
+      noneDone:  'No hostels here match that filter.',
+      noneSoFar: 'No hostels match that filter here yet.',
+      shown:     function (n) { return n + (n === 1 ? ' hostel shown.' : ' hostels shown.'); },
+      partial:   function (r, t) { return ' Only ' + r + ' of the ' + t + ' hostels here have been rated for these filters so far.'; }
+    },
+    es: {
+      tipMulti:  'Elige uno o m\u00e1s para encontrar tu albergue perfecto.',
+      tipOne:    'Haz clic para encontrar tu albergue perfecto.',
+      clearAll:  'Quita los filtros y muestra todos los albergues.',
+      comboNone: 'Ning\u00fan albergue cumple esto junto con tus otros filtros.',
+      noneHere:  'Ning\u00fan albergue cumple este filtro aqu\u00ed (todav\u00eda).',
+      compiling: 'Todav\u00eda estamos preparando las valoraciones para estos filtros \u2013 vuelve pronto.',
+      noneMulti: 'Ning\u00fan albergue cumple todos esos filtros. Prueba a quitar uno.',
+      noneDone:  'Aqu\u00ed ning\u00fan albergue cumple ese filtro.',
+      noneSoFar: 'Todav\u00eda no hay albergues que cumplan ese filtro aqu\u00ed.',
+      shown:     function (n) { return n === 1 ? '1 albergue mostrado.' : n + ' albergues mostrados.'; },
+      partial:   function (r, t) { return ' Hasta ahora solo se han valorado ' + r + ' de los ' + t + ' albergues de esta zona para estos filtros.'; }
+    }
+  };
+  var S = STR[LANG] || STR.en;
+
+  var TIP = MULTI_SELECT ? S.tipMulti : S.tipOne;
 
   function track(name, params) {
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) { /* ignore */ }
@@ -116,7 +149,7 @@
   // Tooltips: the "select one or more" hint on every button that has no title of its own
   buttons.forEach(function (b) {
     if (!b.getAttribute('title')) {
-      b.setAttribute('title', keyOf(b) === 'all' ? 'Clear the filters and show all hostels.' : TIP);
+      b.setAttribute('title', keyOf(b) === 'all' ? S.clearAll : TIP);
     }
   });
 
@@ -152,9 +185,17 @@
       var empty = !already && selected.length > 0 && api.count(selected.concat(k)) === 0;
       b.style.opacity = empty ? '0.55' : '';
       b.setAttribute('data-bb-empty', empty ? 'true' : 'false');
-      b.setAttribute('title', empty ? 'No hostels match this together with your other filters.'
-                                    : (k === 'all' ? 'Clear the filters and show all hostels.' : TIP));
+      b.setAttribute('title', empty ? S.comboNone
+                                    : (k === 'all' ? S.clearAll : TIP));
     });
+  }
+
+  // v2.8: the sentence shown when a chosen filter matches nothing in this region (also used when a button is dropped on load)
+  function noneText(api) {
+    var r = api.rated ? api.rated() : null, t = api.total ? api.total() : null;
+    var complete = r !== null && t !== null && t > 0 && r === t;
+    var partial = (r !== null && t !== null && r < t) ? S.partial(r, t) : '';
+    return (complete ? S.noneDone : S.noneSoFar) + partial;
   }
 
   function applyToMap() {
@@ -167,18 +208,17 @@
     if (!filtersReady && !complete) {
       // No hostel has any rating or tag yet: keep every pin visible and say why nothing changes
       api.filter([]);
-      say(selected.length ? 'Ratings for these filters are still being compiled \u2013 check back soon.' : '', selected.length > 0);
+      say(selected.length ? S.compiling : '', selected.length > 0);
       return;
     }
     var n = api.filter(selected);
     var rated = api.rated ? api.rated() : null, total = api.total ? api.total() : null;
     var partial = (selected.length && rated !== null && total !== null && rated < total)
-      ? ' Only ' + rated + ' of the ' + total + ' hostels here have been rated for these filters so far.' : '';
-    var none = MULTI_SELECT ? 'No hostels match all of those filters. Try removing one.'
-                            : (complete ? 'No hostels here match that filter.' : 'No hostels match that filter here yet.');
+      ? S.partial(rated, total) : '';
+    var none = MULTI_SELECT ? S.noneMulti : (complete ? S.noneDone : S.noneSoFar);
     if (selected.length && n === 0) say(none + partial, true);
-    else if (partial) say(n + (n === 1 ? ' hostel shown.' : ' hostels shown.') + partial, true);
-    else say(selected.length ? n + (n === 1 ? ' hostel shown.' : ' hostels shown.') : '', false);
+    else if (partial) say(S.shown(n) + partial, true);
+    else say(selected.length ? S.shown(n) : '', false);
     dimEmptyCombos();
   }
 
@@ -290,6 +330,7 @@
       // leave every button usable (and say so when one is used) instead of greying them all out
       filtersReady = buttons.some(function (b) { return keyOf(b) !== 'all' && api.count(keyOf(b)) > 0; });
     }
+    var dropped = false;       // v2.8: true when the visitor's chosen filter turned out to match nothing here
     if (api && filtersReady) {
       // Grey out (and disable) filter buttons that match nothing in this view at all
       buttons.forEach(function (b) {
@@ -298,15 +339,20 @@
         if (api.count(k) === 0) {
           b.setAttribute('aria-disabled', 'true');
           b.style.opacity = '0.4';
-          b.title = 'No hostels match this filter here (yet).';
+          b.title = S.noneHere;
           var i = selected.indexOf(k);
-          if (i !== -1) selected.splice(i, 1);   // a deep-linked filter that matches nothing is dropped
+          if (i !== -1) { selected.splice(i, 1); dropped = true; }   // a chosen filter that matches nothing is dropped, and now explained below
         }
       });
       renderButtons();
       updateUrl();
     }
     applyToMap();
+    if (dropped && api) {
+      // applyToMap() has just cleared or rewritten the status line: put the explanation back, in front of whatever it says
+      var rest = selected.length ? ' ' + status.textContent : '';
+      say(noneText(api) + rest, true);
+    }
     // Older code (and the itinerary builder) may listen for an iframe-style load event
     try { wrap.dispatchEvent(new Event('load')); } catch (e) { /* ignore */ }
   }
