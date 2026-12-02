@@ -6383,21 +6383,24 @@ table.centered-table td {
    ===================================== */
 
 
-/* === Backpackers Bible: YouTube video embed (lite, accessible) === */
+
+/* === Backpackers Bible: YouTube video embed === */
+
 .bb-video-heading {
   font-size: 1.75em;
   margin: 15px 0 0 0;
 }
+
 .bb-video-wrapper {
   width: 380px;
   max-width: 100%;
   margin: 20px 0 0 0;
 }
+
 .bb-video-facade {
   position: relative;
   display: block;
-  width: 380px;
-  max-width: 100%;
+  width: 100%;
   aspect-ratio: 16 / 9;
   border: 0;
   padding: 0;
@@ -6405,44 +6408,78 @@ table.centered-table td {
   background: #000;
   overflow: hidden;
   border-radius: 8px;
+  appearance: none;
 }
-.bb-video-facade img.bb-video-thumb {
+
+.bb-video-thumb {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
+/* Play button */
+
 .bb-video-play {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+
   width: 68px;
   height: 48px;
-  background: rgba(33, 33, 33, 0.8);
-  border: 0;
+
+  background: #f00;
   border-radius: 12px;
-  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
 }
+
+/* Perfectly centred triangle */
+
 .bb-video-play::before {
   content: "";
+  width: 0;
+  height: 0;
+
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 17px solid #fff;
+
+  margin-left: 4px;
+}
+
+.bb-video-facade:hover .bb-video-play {
+  background: #cc0000;
+}
+
+.bb-video-facade:focus-visible {
+  outline: 3px solid #FFD400;
+  outline-offset: 3px;
+}
+
+/* Loaded YouTube iframe */
+
+.bb-video-iframe {
   display: block;
-  margin: 0 auto;
-  border-style: solid;
-  border-width: 10px 0 10px 17px;
-  border-color: transparent transparent transparent #fff;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 8px;
 }
-.bb-video-play:hover,
-.bb-video-play:focus-visible {
-  background: #f00;
-}
+
 .bb-video-caption {
   font-size: 1em;
   color: #000;
   margin: 14px 0 30px 0;
 }
+
 .bb-video-caption em {
   color: #000;
-  margin: 14px 0 30px 0;
 }

@@ -4786,11 +4786,12 @@ padding-botto: 0px !important;
 
 
 .mobile-search .search-results {
+  position: fixed;
+  top: auto;
   left: 50%;
   transform: translateX(-50%);
-  right: auto;
   width: 90vw;
-  max-width: 300px;
+  max-width: 320px;
 }
 
 

@@ -26,6 +26,7 @@
    20. WTF button
    21. Vibe Meter
    22. Footer logo animation
+   23. Youtube embed
    ============================================================ */
 
 (function () {
@@ -1960,5 +1961,52 @@ document.addEventListener("DOMContentLoaded", function () {
     window.addEventListener("resize", checkCharacterPosition);
 
     checkCharacterPosition();
+
+});
+
+
+/* =====================================
+   23. YOUTUBE EMBED
+   ===================================== */
+
+
+
+/* === Backpackers Bible: lazy-load YouTube iframe on click === */
+
+document.addEventListener('click', function (event) {
+
+  var btn = event.target.closest('.bb-video-facade');
+
+  if (!btn) return;
+
+  var id = btn.getAttribute('data-video-id');
+
+  if (!id) return;
+
+  var iframe = document.createElement('iframe');
+
+  iframe.className = 'bb-video-iframe';
+
+  iframe.setAttribute('src',
+    'https://www.youtube-nocookie.com/embed/' +
+    encodeURIComponent(id) +
+    '?autoplay=1&rel=0'
+  );
+
+  iframe.setAttribute('title',
+    btn.getAttribute('aria-label') || 'Hostel video tour'
+  );
+
+  iframe.setAttribute('allow',
+    'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+  );
+
+  iframe.setAttribute('referrerpolicy',
+    'strict-origin-when-cross-origin'
+  );
+
+  iframe.setAttribute('allowfullscreen', '');
+
+  btn.replaceWith(iframe);
 
 });
