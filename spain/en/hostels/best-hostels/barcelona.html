@@ -465,52 +465,6 @@
 
 <main id="main-content">
 
-<!-- ░░ HOSTEL MAP ░░ -->
-<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
-  data-bb-map
-  data-region="best-spain"
-  data-country="Spain"
-  data-center="2.153,41.386"
-  data-zoom="12.2"
-  data-mobile-zoom="11.5"
-  data-pitch="0"
-  data-bearing="0"
-  data-hostels-url="/spain/assets/data/best-hostels.json"
-  data-regions-url="/spain/assets/data/regions.json"
-  data-terrain=""
-  data-locate-bounds="-19,27,5,44.5"
-  data-threshold="7"
-  data-neighbours="off"
-  data-autoload="viewport">
-
-<!-- Poster image: shows before the visitor loads the map -->
-<picture class="sa-hostel-map-poster">
-  <!-- Mobile: square poster -->
-  <source
-    media="(max-width: 767px)"
-    srcset="/spain/assets/images/best_hostels_map_mobile.webp">
-
-  <!-- Desktop: wide poster -->
-  <img
-    src="/spain/assets/images/best_hostels_map.webp"
-    alt="Interactive map of the best backpacker hostels in Barcelona. Tap a hostel icon for contact details and booking links."
-    loading="eager"
-    fetchpriority="high"
-    decoding="async">
-</picture>
-
-  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
-  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
-
-  <!-- The map renders here (inline, no iframe) once the visitor taps the poster -->
-  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
-
-  <div class="map-overlay-circle" aria-hidden="true">
-    Click the icons<br>for hostel info.
-  </div>
-
-</section>
-<!-- ░░ END HOSTEL MAP ░░ -->
 
 <!-- Horizontal regional menu -->
 
