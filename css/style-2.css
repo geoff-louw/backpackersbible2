@@ -6386,7 +6386,7 @@ table.centered-table td {
 /* === Backpackers Bible: YouTube video embed (lite, accessible) === */
 .bb-video-heading {
   font-size: 1.75em;
-  margin: 22px 0 20px 0;
+  margin: 15px 0 20px 0;
 }
 .bb-video-wrapper {
   width: 380px;
@@ -6443,5 +6443,5 @@ table.centered-table td {
   margin: 14px 0 0 0;
 }
 .bb-video-caption em {
-  color: #777;
+  color: #000;
 }
