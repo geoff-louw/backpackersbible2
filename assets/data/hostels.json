@@ -3129,7 +3129,7 @@
       "properties": {
         "region": "johannesburg",
         "id": "rosebank-backpackers-central",
-        "name": "ROSEBANK BACKPACKERS CENTRAL",
+        "name": "ROSEBANK LODGE & BACKPACKERS",
         "address": "219 Jan Smuts Avenue, Parktown North, Johannesburg, 2193",
         "phone": "+27114477445",
         "whatsapp": "+27746282222",
@@ -3225,7 +3225,7 @@
         "hwRating": "9.8 / 10",
         "booking": "https://www.booking.com/hotel/za/lebo-39-s-soweto-backpackers.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/19555/lebo-s-soweto-backpackers/",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": false,
         "is_chill": false,
