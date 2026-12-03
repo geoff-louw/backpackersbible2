@@ -2851,44 +2851,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.30718,
-          -26.10576
-        ]
-      },
-      "properties": {
-        "region": "johannesburg",
-        "id": "backpackers-connection",
-        "name": "BACKPACKERS CONNECTION",
-        "address": "16 Beech Avenue, Highway Gardens, Edenvale, Johannesburg, 1609",
-        "phone": "+27114524272",
-        "whatsapp": "+27834542948",
-        "email": "info@backpackersconnection.co.za",
-        "website": "backpackersconnection.co.za",
-        "info": "The essential airport hostel.",
-        "anchor": "/south-africa-hostel-directory/johannesburg#backpackers-connection",
-        "googleRating": "4.4 / 5",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": true,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.08591,
           -26.18015
         ]
