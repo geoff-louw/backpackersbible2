@@ -512,77 +512,6 @@
 </section>
 <!-- ░░ END HOSTEL MAP ░░ -->
 
-<!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
-
-<div class="bb-it-intro">
-  <h2>Spain Itinerary Planner</h2>
-  <p>Use our wizard to plan your trip, based on what <strong>you</strong> want to see and do, and your budget. Costs calculated according to 2026 prices.</p>
-  <button type="button" class="bb-it-cta" id="bb-it-open-btn" aria-expanded="false" aria-controls="bb-itinerary-mount">
-Build your own itinerary
-  </button>
-</div>
-
-<div id="bb-itinerary-mount" style="display:none;"></div>
-
-<script>
-(function () {
-  var openBtn   = document.getElementById('bb-it-open-btn');
-  var mount     = document.getElementById('bb-itinerary-mount');
-  var mapFrame  = document.querySelector('.bb-map-iframe');
-  var REGION    = null;            /* ← CHANGE PER PAGE (null, or e.g. 'catalonia') */
-  var loaded    = false;
-
-  openBtn.addEventListener('click', function () {
-    openBtn.style.display = 'none';
-    openBtn.setAttribute('aria-expanded', 'true');
-    mount.style.display = '';
-    mount.scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-    /* The wizard's first step needs the live map so people can click regions on it,
-       so wake it up here whether or not the visitor has tapped the map yet. */
-    if (window.BB_WakeUpMap) window.BB_WakeUpMap();
-
-    /* The tour guide character can sit invisible-but-clickable over parts of the page;
-       suspend it the instant the wizard is asked to open. */
-    if (window.BB_TourGuide) window.BB_TourGuide.suspend();
-
-    if (loaded) {
-      if (window.BB_ITINERARY_INIT) {
-        window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
-      }
-      return;
-    }
-    loaded = true;
-
-    mount.innerHTML = '<div style="text-align:center;padding:30px 0;font-family:\'Century Gothic\',sans-serif;color:#777;">Loading the itinerary builder…</div>';
-
-    var script = document.createElement('script');
-    script.src = '/spain/assets/js/itinerary-builder.js?v=1';
-    script.onload = function () {
-      window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
-    };
-    script.onerror = function () {
-      mount.innerHTML = '<p style="text-align:center;padding:30px 0;">Sorry — the itinerary builder couldn\'t load. Please check your connection and try again.</p>';
-    };
-    document.head.appendChild(script);
-  });
-})();
-</script>
-
-<!-- ░░ END BUILD YOUR OWN ITINERARY ░░ -->
-
-     <!-- Tour guide initial -->
-
-<div id="ma">
-    <img id="ma-img" src="/assets/_god_6.png" alt="">
-    <div id="ma-bubble">
-        <div id="t-out"></div>
-        <div id="t-in"></div>
-        <p id="ma-text">Welcome to my backpacking guide to Barcelona!</p>
-        <a id="ma-link" href="#faq">Discover more</a>
-    </div>
-</div>
-
      <!-- Jump menu -->
 
 <div class="yellow-menu-backdrop"></div>
@@ -604,8 +533,6 @@ Build your own itinerary
         <li aria-current="page">Barcelona</li>
     </ol>
 </nav>
-
-<div id="tip2"></div>
 
 <section class="area-hero-container text-section--after-parallax" id="best-hostels">
 
@@ -771,12 +698,9 @@ Build your own itinerary
             <a href="https://www.hostelworld.com/hostels/p/722/kabul-party-hostel-barcelona/" target="_blank" class="btn-hostelworld-com" rel="sponsored">HOSTELWORLD</a>
         </div>
 
-
      <!-- Spacer -->
 
 <div class="hostel-grid-spacer"></div>
-
-<div id="tip1"></div>
 
     <h3 class="section-heading-desktop" id="best-solo"><strong>Onefam Sants</strong>  <br>  Best hostel for solo travellers</h3>
 
@@ -1073,8 +997,6 @@ Build your own itinerary
      <!-- Spacer -->
 
 <div class="hostel-grid-spacer"></div>
-
-<div id="tip3"></div>
 
     <h3 class="section-heading-desktop" id="best-social"><strong>Yeah Barcelona</strong>  <br> Best social hostel for meeting people</h3>
 
@@ -1550,32 +1472,6 @@ Build your own itinerary
         </div>
     </div>
 </div>
-
-     <!-- Backpacking Guide -->
-
-<!-- Tour guide popup styles are in style-2.css section 25 -->
-
-
-<script>
-window.BB_TIPS = [
-    { trigger: 'tip2', side: 'right', mobileSide: 'left',
-      img:  '/assets/_god_4.png',
-      text: 'Just passing through Barcelona? Don’t miss my full Barcelona guide, amigo! It’s packed with things to see and do, neighbourhood secrets, local tips and plenty of ways to have fun.',
-      href: '/spain/en/regions/barcelona' },
-
-    { trigger: 'tip1', side: 'left',
-      img:  '/assets/_god_5.png',
-      text: 'Think these are all the hostels in Spain? Not even close! I have a full hostel directory covering the country, with maps, contact details and plenty more places to rest your weary backpack.',
-      href: '/spain/en/hostels' },
-
-    { trigger: 'tip3', side: 'left', mobileSide: 'right',
-      img:  '/assets/_god_3.png',
-      text: 'Found your perfect Barcelona hideaway? Book through my links and you help keep this independent backpacking guide on the road. It costs you no extra, and I get to keep the lights on. ¡Gracias!',
-      href: '#best-hostels' }
-];
-</script>
-
-<script src="/js/tourguide.js" defer></script>
 
 <script src="/js/pwa.js" defer></script>
 
