@@ -4269,42 +4269,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.76873,
-          -25.09558
-        ]
-      },
-      "properties": {
-        "region": "mpumalanga",
-        "id": "billy-bongo-backpackers",
-        "name": "BILLY BONGO BACKPACKERS",
-        "address": "176 Ou Lydenburg Road, Sabie, 1260, Mpumalanga",
-        "phone": "+27723707219",
-        "whatsapp": "+27723707219",
-        "info": "The most characterful hostel in the Lowveld Kruger gateway area.",
-        "anchor": "/south-africa-hostel-directory/mpumalanga#billy-bongo-backpackers",
-        "googleRating": "3.7 / 5",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.96082,
           -25.42708
         ]
@@ -4370,42 +4334,6 @@
         "is_safety": false,
         "is_amenities": false,
         "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.25362,
-          -28.44744
-        ]
-      },
-      "properties": {
-        "region": "northern-cape",
-        "id": "aardwolf-backpackers",
-        "name": "AARDWOLF BACKPACKERS",
-        "address": "22 Doctor Nelson Mandela Drive, Upington, Northern Cape, 8801",
-        "phone": "+27792879315",
-        "email": "aardwolfbackpackers@gmail.com",
-        "info": "The Northern Cape's best backpacker.",
-        "anchor": "/south-africa-hostel-directory/northern-cape#aardwolf-backpackers",
-        "googleRating": "4.4 / 5",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": true,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": true,
         "is_adventure": false,
         "is_nature": false,
         "is_cultural": false,
@@ -4688,44 +4616,6 @@
         "is_cultural": false,
         "is_cheapest": false,
         "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.45553,
-          -34.01259
-        ]
-      },
-      "properties": {
-        "region": "overberg",
-        "id": "swellendam-backpackers",
-        "name": "SWELLENDAM BACKPACKERS",
-        "address": "5 Lichtenstein Street, Swellendam, 6740",
-        "phone": "+27721786785",
-        "whatsapp": "+27721786785",
-        "email": "info@jaminadventures.com",
-        "website": "jaminadventures.com",
-        "info": "The Overberg's most accessible backpacker hostel.",
-        "anchor": "/south-africa-hostel-directory/overberg#swellendam-backpackers",
-        "googleRating": "4.0 / 5",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": true,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": true,
-        "is_cultural": true,
-        "is_cheapest": false,
-        "is_camping": true
       }
     },
     {
@@ -5024,7 +4914,7 @@
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/za/de-bos-backpackers.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/306780/de-bos-backpackers-and-camping/",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": false,
         "is_party": false,
         "is_chill": false,
@@ -5298,7 +5188,7 @@
         "googleRating": "4.2 / 5",
         "bookingRating": "8.3 / 10",
         "booking": "https://www.booking.com/hotel/za/oasis-shanti-backpackers.html",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": false,
         "is_chill": true,
@@ -5338,7 +5228,7 @@
         "googleRating": "4.5 / 5",
         "bookingRating": "8.9 / 10",
         "booking": "https://www.booking.com/hotel/za/swartberg-backpackers-matjiesrivier.html",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": false,
         "is_chill": false,
@@ -5667,42 +5557,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.82757,
-          -34.1652
-        ]
-      },
-      "properties": {
-        "region": "sunshine-coast",
-        "id": "st-francis-bay-backpackers",
-        "name": "ST FRANCIS BAY BACKPACKERS",
-        "address": "3 Assissi Drive, St Francis Bay, 6312, Eastern Cape",
-        "phone": "+27723446451",
-        "whatsapp": "+27723446451",
-        "email": "stfrancisbackpackers@gmail.com",
-        "info": "The best-equipped small backpackers in the St Francis area, in a uniquely beautiful village.",
-        "anchor": "/south-africa-hostel-directory/sunshine-coast#st-francis-bay-backpackers",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": true,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.92491,
           -34.06052
         ]
@@ -5723,7 +5577,7 @@
         "hwRating": "9.3 / 10",
         "booking": "https://www.booking.com/hotel/za/island-vibe-jbay.html",
         "hostelworld": "https://www.hostelworld.com/pwa/hosteldetails.php/Island-Vibe-Jeffreys-Bay/Jeffreys-Bay/1483",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": true,
         "is_chill": false,
@@ -5885,7 +5739,7 @@
         "googleRating": "4.2 / 5",
         "hwRating": "9.5 / 10",
         "hostelworld": "https://www.hostelworld.com/pwa/hosteldetails.php/Lungile-Backpackers/Port-Elizabeth/29026",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": false,
         "is_chill": false,
@@ -5940,44 +5794,6 @@
         "is_adventure": false,
         "is_nature": false,
         "is_cultural": true,
-        "is_cheapest": true,
-        "is_camping": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.60869,
-          -33.9587
-        ]
-      },
-      "properties": {
-        "region": "sunshine-coast",
-        "id": "the-hippo-backpackers",
-        "name": "THE HIPPO BACKPACKERS",
-        "address": "14 Glen Street, Richmond Hill, Gqeberha (Port Elizabeth), 6001",
-        "phone": "+27415856350",
-        "whatsapp": "+27727520952",
-        "email": "fun@thehippo.co.za",
-        "website": "thehippo.co.za",
-        "info": "The most comfortable mid-range backpackers in Gqeberha.",
-        "anchor": "/south-africa-hostel-directory/sunshine-coast#the-hippo-backpackers",
-        "googleRating": "4.0 / 5",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": true,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": true,
-        "is_cultural": false,
         "is_cheapest": true,
         "is_camping": true
       }
@@ -6133,43 +5949,6 @@
         "is_nature": true,
         "is_cultural": false,
         "is_cheapest": true,
-        "is_camping": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.87537,
-          -33.59874
-        ]
-      },
-      "properties": {
-        "region": "sunshine-coast",
-        "id": "kowie-backpackers",
-        "name": "KOWIE BACKPACKERS",
-        "address": "13 Van Riebeeck Street, Port Alfred, Eastern Cape, 6170",
-        "phone": "+27712668899",
-        "email": "kowiebackpackers@gmail.com",
-        "website": "kowiebackpackers.thinklocal.co.za",
-        "info": "Port Alfred's sole backpackers option.",
-        "anchor": "/south-africa-hostel-directory/sunshine-coast#kowie-backpackers",
-        "googleRating": "2.4 / 5",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": true,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
         "is_camping": true
       }
     },
