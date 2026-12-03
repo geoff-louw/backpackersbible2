@@ -6307,45 +6307,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3429,
-          -32.30908
-        ]
-      },
-      "properties": {
-        "region": "west-coast",
-        "id": "surf-shack-house",
-        "name": "THE SURF SHACK HOUSE & BACKPACKERS",
-        "address": "14 Strand St, Elands Bay, 8110",
-        "phone": "+27215566012",
-        "whatsapp": "+27725412936",
-        "email": "info@elandsbayguesthouse.co.za",
-        "website": "elandsbayguesthouse.co.za",
-        "info": "The better-managed Elands Bay surf option.",
-        "anchor": "/south-africa-hostel-directory/west-coast#surf-shack-house",
-        "googleRating": "4.7 / 5",
-        "booking": "https://www.booking.com/hotel/za/elands-bay-guesthouse-elands-bay.html",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": true,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.11023,
           -32.83675
         ]
