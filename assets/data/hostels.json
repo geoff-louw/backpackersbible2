@@ -48,6 +48,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.41165,
+          -33.90959
+        ]
+      },
+      "properties": {
+        "region": "cape-town",
+        "id": "atlantic-point-backpackers",
+        "name": "ATLANTIC POINT BACKPACKERS",
+        "address": "2 Cavalcade Rd, Green Point, Cape Town, 8005",
+        "phone": "+27214331663",
+        "whatsapp": "+27768126006",
+        "email": "info@atlanticpoint.co.za",
+        "website": "atlanticpoint.co.za",
+        "info": "A dependable, quiet budget base for the Atlantic Seaboard explorer.",
+        "anchor": "/south-africa-hostel-directory/cape-town#atlantic-point-backpackers",
+        "googleRating": "4.2 / 5",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.41649,
           -33.92525
         ]
