@@ -48,44 +48,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.41165,
-          -33.90959
-        ]
-      },
-      "properties": {
-        "region": "cape-town",
-        "id": "atlantic-point-backpackers",
-        "name": "ATLANTIC POINT BACKPACKERS",
-        "address": "2 Cavalcade Rd, Green Point, Cape Town, 8005",
-        "phone": "+27214331663",
-        "whatsapp": "+27768126006",
-        "email": "info@atlanticpoint.co.za",
-        "website": "atlanticpoint.co.za",
-        "info": "A dependable, quiet budget base for the Atlantic Seaboard explorer.",
-        "anchor": "/south-africa-hostel-directory/cape-town#atlantic-point-backpackers",
-        "googleRating": "4.2 / 5",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.41649,
           -33.92525
         ]
@@ -114,6 +76,44 @@
         "is_digital_nomad": false,
         "is_surfer": false,
         "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
+      }
+    },
+{
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41165,
+          -33.90959
+        ]
+      },
+      "properties": {
+        "region": "cape-town",
+        "id": "atlantic-point-backpackers",
+        "name": "ATLANTIC POINT BACKPACKERS",
+        "address": "2 Cavalcade Rd, Green Point, Cape Town, 8005",
+        "phone": "+27214331663",
+        "whatsapp": "+27768126006",
+        "email": "info@atlanticpoint.co.za",
+        "website": "atlanticpoint.co.za",
+        "info": "A dependable, quiet budget base for the Atlantic Seaboard explorer.",
+        "anchor": "/south-africa-hostel-directory/cape-town#atlantic-point-backpackers",
+        "googleRating": "4.2 / 5",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
         "is_amenities": false,
         "is_ethical": false,
         "is_adventure": false,
@@ -886,6 +886,46 @@
         "is_value": true,
         "is_party": false,
         "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": true,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.47681,
+          -34.10341
+        ]
+      },
+      "properties": {
+        "region": "cape-town",
+        "id": "cape-nomads",
+        "name": "CAPE NOMADS",
+        "address": "43 Royal Road, Muizenberg, Cape Town, 7945",
+        "phone": "+27824131499",
+        "whatsapp": "+27824131499",
+        "email": "ctbusiness@icloud.com",
+        "website": "capenomads.co.za",
+        "info": "Sleep in a capsule opposite Muizenberg's East Beach, five minutes from Surfers Corner.",
+        "anchor": "/south-africa-hostel-directory/cape-town#cape-nomads",
+        "googleRating": "4.4 / 5",
+        "bookingRating": "8.0 / 10",
+        "booking": "https://www.booking.com/hotel/za/cape-capsules.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
         "is_solo_women": false,
         "is_digital_nomad": true,
         "is_surfer": true,
@@ -2040,48 +2080,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.69908,
-          -28.31098
-        ]
-      },
-      "properties": {
-        "region": "free-state",
-        "id": "karma-backpackers-fs",
-        "name": "KARMA BACKPACKERS",
-        "address": "2 Piet Retief Street, Kestell, Free State, 9860",
-        "phone": "+27834423973",
-        "whatsapp": "+27834423973",
-        "email": "kestellkarma@gmail.com",
-        "website": "karmalodge.co.za",
-        "info": "A Free State option at roughly the midpoint between Amphitheatre and the trailhead.",
-        "anchor": "/south-africa-hostel-directory/free-state#karma-backpackers",
-        "googleRating": "4.4 / 5",
-        "bookingRating": "8.5 / 10",
-        "hwRating": "10 / 10",
-        "booking": "https://www.booking.com/hotel/za/karma-backpackers.html",
-        "hostelworld": "https://www.hostelworld.com/hostels/p/27273/karma-backpackers/",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.14056,
           -34.18403
         ]
@@ -2302,6 +2300,48 @@
         "is_party": true,
         "is_chill": true,
         "is_solo_women": true,
+        "is_digital_nomad": true,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.57552,
+          -33.99459
+        ]
+      },
+      "properties": {
+        "region": "garden-route",
+        "id": "wilderness-backpackers",
+        "name": "WILDERNESS BACKPACKERS",
+        "address": "196 George Rd, Wilderness, George, 6560",
+        "phone": "+27796310485",
+        "whatsapp": "+27796310485",
+        "email": "wildernessbackpackers7@gmail.com",
+        "website": "wildernessbackpackers.africa",
+        "info": "Central Wilderness village base, five minutes from the beach and close to the area's best hikes and kayaking.",
+        "anchor": "/south-africa-hostel-directory/garden-route#wilderness-backpackers",
+        "googleRating": "4.5 / 5",
+        "bookingRating": "8.4 / 10",
+        "hwRating": "10.0 / 10",
+        "booking": "https://www.booking.com/hotel/za/wilderness-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/333292/wilderness-backpackers/",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
         "is_digital_nomad": true,
         "is_surfer": false,
         "is_safety": true,
@@ -7165,84 +7205,7 @@
         "is_cheapest": true,
         "is_camping": true
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.4132,
-          -28.51579
-        ]
-      },
-      "properties": {
-        "region": "free-state",
-        "id": "clarens-inn-backpackers",
-        "name": "CLARENS INN AND BACKPACKERS",
-        "address": "403 Van Reenen Street, Clarens, 9707, Free State",
-        "phone": "+27582561173",
-        "whatsapp": "+27763699283",
-        "email": "clarensinn@gmail.com",
-        "info": "The only show in town.",
-        "anchor": "/south-africa-hostel-directory/free-state#clarens-inn-backpackers",
-        "googleRating": "4.3 / 5",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": true,
-        "is_solo_women": true,
-        "is_digital_nomad": true,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": true,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.81858,
-          -28.51372
-        ]
-      },
-      "properties": {
-        "region": "free-state",
-        "id": "maluti-backpackers-fs",
-        "name": "MALUTI BACKPACKERS",
-        "address": "3232 Nteo Street, Phuthaditjhaba-A, Phuthaditjhaba, 9866, Free State",
-        "phone": "+27761934444",
-        "whatsapp": "+27761934444",
-        "email": "bookings@malutibackpackers.co.za",
-        "website": "malutibackpackers.co.za",
-        "info": "The closest accommodation to the Sentinel Car Park trailhead.",
-        "anchor": "/south-africa-hostel-directory/free-state#maluti-backpackers",
-        "googleRating": "3.9 / 5",
-        "bookingRating": "5.6 / 10",
-        "booking": "https://www.booking.com/hotel/za/maluti-backpackers-phuthaditjhaba1.html",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": true,
-        "is_adventure": false,
-        "is_nature": true,
-        "is_cultural": true,
-        "is_cheapest": false,
-        "is_camping": false
-      }
-    },
+    },  
     {
       "type": "Feature",
       "geometry": {
