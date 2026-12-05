@@ -2095,25 +2095,25 @@
   },
   {
     "title": "Spain Advice: Preparation",
-    "desc": "Planning and preflight advice for backpacking Spain: safety, money, health and packing \u2014 consejos de preparaci\u00f3n para mochileros",
+    "desc": "Before you arrive in Spain: passports and visas, when to go, insurance, packing, safety, money, medical, embassies, drinking laws, apps \u2014 preparaci\u00f3n del viaje",
     "url": "/spain/en/advice/",
     "category": "page"
   },
   {
     "title": "Spain Advice: In-Country",
-    "desc": "On-the-ground advice for backpacking Spain: getting around, food and drink, language and etiquette \u2014 consejos en Espa\u00f1a",
+    "desc": "Once you are in Spain: emergencies, transport, food and drink, language, etiquette, games, onward travel \u2014 consejos en Espa\u00f1a",
     "url": "/spain/en/advice/in-country",
     "category": "page"
   },
   {
     "title": "Spain Advice: Specific Interests",
-    "desc": "Advice for specific interests when backpacking Spain \u2014 consejos seg\u00fan tus intereses",
+    "desc": "Find your kind of adventure in Spain: fiestas and festivals, digital nomads, the Camino de Santiago, surfing, cycle touring, language schools, accessible travel \u2014 intereses espec\u00edficos",
     "url": "/spain/en/advice/specifics",
     "category": "page"
   },
   {
     "title": "Spain Tours & Itineraries",
-    "desc": "Backpacking Spain itineraries and routes \u2014 itinerarios y rutas para mochileros por Espa\u00f1a",
+    "desc": "15 budget itineraries for backpacking Spain, from 5 days to 3 months: city stays, Camino, party tour, LGBTQ+, accessible, Spanish immersion \u2014 itinerarios y rutas",
     "url": "/spain/en/itineraries/",
     "category": "page"
   },
@@ -2131,25 +2131,25 @@
   },
   {
     "title": "Consejos: Preparaci\u00f3n",
-    "desc": "Consejos de preparaci\u00f3n para mochilear por Espa\u00f1a: seguridad, dinero, salud y equipaje (Spain advice: preparation)",
+    "desc": "Antes de llegar a Espa\u00f1a: pasaportes y visados, cu\u00e1ndo ir, seguro, equipaje, seguridad, dinero, salud, embajadas, leyes sobre alcohol, aplicaciones (Spain advice: preparation)",
     "url": "/spain/es/consejos/",
     "category": "page"
   },
   {
     "title": "Consejos: En Espa\u00f1a",
-    "desc": "Consejos sobre el terreno para mochilear por Espa\u00f1a: transporte, comida y bebida, idioma y etiqueta (Spain advice: in-country)",
+    "desc": "Ya en Espa\u00f1a: emergencias, transporte, comida y bebida, idioma, etiqueta, juegos, seguir viaje (Spain advice: in-country)",
     "url": "/spain/es/consejos/en-espana",
     "category": "page"
   },
   {
     "title": "Consejos: Intereses espec\u00edficos",
-    "desc": "Consejos seg\u00fan tus intereses al mochilear por Espa\u00f1a (Spain advice: specific interests)",
+    "desc": "Elige tu tipo de aventura en Espa\u00f1a: fiestas y festivales, n\u00f3madas digitales, el Camino de Santiago, surf, cicloturismo, escuelas de idiomas, viajes accesibles (Spain advice: specific interests)",
     "url": "/spain/es/consejos/intereses",
     "category": "page"
   },
   {
     "title": "Itinerarios y rutas por Espa\u00f1a",
-    "desc": "Itinerarios y rutas para mochileros por Espa\u00f1a (Spain itineraries and tours)",
+    "desc": "15 itinerarios de bajo presupuesto para mochilear por Espa\u00f1a, de 5 d\u00edas a 3 meses (Spain itineraries and tours)",
     "url": "/spain/es/itinerarios/",
     "category": "page"
   },
@@ -3472,6 +3472,1626 @@
     "desc": "Our pick of the best albergues on the Camino Portugu\u00e9s from Tui \u2014 los mejores albergues del Camino Portugu\u00e9s",
     "url": "/spain/en/hostels/best-hostels/camino-portugues",
     "category": "page"
+  },
+  {
+    "title": "Preflight Checklists",
+    "desc": "Passports, visas, when to go, insurance, booking, packing and connectivity checklists before you travel to Spain",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Listas antes de viajar",
+    "desc": "Pasaporte, visados, cu\u00e1ndo ir, seguro, reservas, equipaje y conectividad antes de viajar a Espa\u00f1a",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Passports, Visas & Entry",
+    "desc": "Passport, visa and entry rules for Spain",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Pasaportes, visados y entrada",
+    "desc": "Pasaporte, visado y requisitos de entrada en Espa\u00f1a",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "When to Go",
+    "desc": "When to Go: Spain backpacking advice \u2014 Cu\u00e1ndo ir",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Cu\u00e1ndo ir",
+    "desc": "Cu\u00e1ndo ir: consejos para mochilear por Espa\u00f1a \u2014 When to Go",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Insurance & Health Cards",
+    "desc": "Insurance & Health Cards: Spain backpacking advice \u2014 Seguro y tarjeta sanitaria",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Seguro y tarjeta sanitaria",
+    "desc": "Seguro y tarjeta sanitaria: consejos para mochilear por Espa\u00f1a \u2014 Insurance & Health Cards",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Accommodation & Booking",
+    "desc": "Accommodation & Booking: Spain backpacking advice \u2014 Alojamiento y reservas",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Alojamiento y reservas",
+    "desc": "Alojamiento y reservas: consejos para mochilear por Espa\u00f1a \u2014 Accommodation & Booking",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Getting to Spain",
+    "desc": "Getting to Spain: Spain backpacking advice \u2014 C\u00f3mo llegar a Espa\u00f1a",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "C\u00f3mo llegar a Espa\u00f1a",
+    "desc": "C\u00f3mo llegar a Espa\u00f1a: consejos para mochilear por Espa\u00f1a \u2014 Getting to Spain",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Phone, Data & Connectivity",
+    "desc": "Phone, Data & Connectivity: Spain backpacking advice \u2014 M\u00f3vil, datos y conexi\u00f3n",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "M\u00f3vil, datos y conexi\u00f3n",
+    "desc": "M\u00f3vil, datos y conexi\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 Phone, Data & Connectivity",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Packing",
+    "desc": "Packing: Spain backpacking advice \u2014 Equipaje",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Equipaje",
+    "desc": "Equipaje: consejos para mochilear por Espa\u00f1a \u2014 Packing",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Driving in Spain (Preparation)",
+    "desc": "Driving in Spain (Preparation): Spain backpacking advice \u2014 Conducir en Espa\u00f1a (preparaci\u00f3n)",
+    "url": "/spain/en/advice/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Conducir en Espa\u00f1a (preparaci\u00f3n)",
+    "desc": "Conducir en Espa\u00f1a (preparaci\u00f3n): consejos para mochilear por Espa\u00f1a \u2014 Driving in Spain (Preparation)",
+    "url": "/spain/es/consejos/#checklists",
+    "category": "advice"
+  },
+  {
+    "title": "Safety",
+    "desc": "Staying safe and travelling well in Spain: pickpockets, scams, nights out, heat, beaches, mountains",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Seguridad",
+    "desc": "C\u00f3mo viajar seguro por Espa\u00f1a: carteristas, estafas, salidas nocturnas, calor, playas, monta\u00f1a",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Pickpockets & Distraction Theft",
+    "desc": "Pickpockets & Distraction Theft: Spain backpacking advice \u2014 Carteristas y robos por distracci\u00f3n",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Carteristas y robos por distracci\u00f3n",
+    "desc": "Carteristas y robos por distracci\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 Pickpockets & Distraction Theft",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Scams",
+    "desc": "Scams: Spain backpacking advice \u2014 Estafas",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Estafas",
+    "desc": "Estafas: consejos para mochilear por Espa\u00f1a \u2014 Scams",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Nights Out",
+    "desc": "Nights Out: Spain backpacking advice \u2014 Salidas nocturnas",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Salidas nocturnas",
+    "desc": "Salidas nocturnas: consejos para mochilear por Espa\u00f1a \u2014 Nights Out",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Women, Solo & LGBTQ+ Travellers",
+    "desc": "Women, Solo & LGBTQ+ Travellers: Spain backpacking advice \u2014 Mujeres, viajeros solos y LGBTQ+",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Mujeres, viajeros solos y LGBTQ+",
+    "desc": "Mujeres, viajeros solos y LGBTQ+: consejos para mochilear por Espa\u00f1a \u2014 Women, Solo & LGBTQ+ Travellers",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Police, ID & Reporting a Crime",
+    "desc": "Police, ID & Reporting a Crime: Spain backpacking advice \u2014 Polic\u00eda, documentaci\u00f3n y denuncias",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Polic\u00eda, documentaci\u00f3n y denuncias",
+    "desc": "Polic\u00eda, documentaci\u00f3n y denuncias: consejos para mochilear por Espa\u00f1a \u2014 Police, ID & Reporting a Crime",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Heat, Fire & Flood",
+    "desc": "Heat, Fire & Flood: Spain backpacking advice \u2014 Calor, incendios e inundaciones",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Calor, incendios e inundaciones",
+    "desc": "Calor, incendios e inundaciones: consejos para mochilear por Espa\u00f1a \u2014 Heat, Fire & Flood",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Beaches & the Sea",
+    "desc": "Beaches & the Sea: Spain backpacking advice \u2014 Playas y mar",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Playas y mar",
+    "desc": "Playas y mar: consejos para mochilear por Espa\u00f1a \u2014 Beaches & the Sea",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Mountains & Hiking Safety",
+    "desc": "Mountains & Hiking Safety: Spain backpacking advice \u2014 Monta\u00f1a y senderismo",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Monta\u00f1a y senderismo",
+    "desc": "Monta\u00f1a y senderismo: consejos para mochilear por Espa\u00f1a \u2014 Mountains & Hiking Safety",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Power Cuts & Disruption",
+    "desc": "Power Cuts & Disruption: Spain backpacking advice \u2014 Apagones e interrupciones",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Apagones e interrupciones",
+    "desc": "Apagones e interrupciones: consejos para mochilear por Espa\u00f1a \u2014 Power Cuts & Disruption",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Terrorism, Protests & Strikes",
+    "desc": "Terrorism, Protests & Strikes: Spain backpacking advice \u2014 Terrorismo, protestas y huelgas",
+    "url": "/spain/en/advice/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Terrorismo, protestas y huelgas",
+    "desc": "Terrorismo, protestas y huelgas: consejos para mochilear por Espa\u00f1a \u2014 Terrorism, Protests & Strikes",
+    "url": "/spain/es/consejos/#safety",
+    "category": "advice"
+  },
+  {
+    "title": "Money & Budgeting",
+    "desc": "Currency, cards, cash, ATMs, costs and tipping in Spain",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Dinero y presupuesto",
+    "desc": "Moneda, tarjetas, efectivo, cajeros, precios y propinas en Espa\u00f1a",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Currency, Cards & Cash (Euro)",
+    "desc": "Currency, Cards & Cash (Euro): Spain backpacking advice \u2014 Moneda, tarjetas y efectivo (euro)",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Moneda, tarjetas y efectivo (euro)",
+    "desc": "Moneda, tarjetas y efectivo (euro): consejos para mochilear por Espa\u00f1a \u2014 Currency, Cards & Cash (Euro)",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "ATMs / Cash Machines",
+    "desc": "ATMs / Cash Machines: Spain backpacking advice \u2014 Cajeros autom\u00e1ticos",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Cajeros autom\u00e1ticos",
+    "desc": "Cajeros autom\u00e1ticos: consejos para mochilear por Espa\u00f1a \u2014 ATMs / Cash Machines",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "What Things Cost",
+    "desc": "What Things Cost: Spain backpacking advice \u2014 Cu\u00e1nto cuestan las cosas",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Cu\u00e1nto cuestan las cosas",
+    "desc": "Cu\u00e1nto cuestan las cosas: consejos para mochilear por Espa\u00f1a \u2014 What Things Cost",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Tipping",
+    "desc": "Tipping: Spain backpacking advice \u2014 Propinas",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Propinas",
+    "desc": "Propinas: consejos para mochilear por Espa\u00f1a \u2014 Tipping",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Money Mistakes to Avoid",
+    "desc": "Money Mistakes to Avoid: Spain backpacking advice \u2014 Errores con el dinero que conviene evitar",
+    "url": "/spain/en/advice/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Errores con el dinero que conviene evitar",
+    "desc": "Errores con el dinero que conviene evitar: consejos para mochilear por Espa\u00f1a \u2014 Money Mistakes to Avoid",
+    "url": "/spain/es/consejos/#money",
+    "category": "advice"
+  },
+  {
+    "title": "Medical",
+    "desc": "Health advice for Spain: insurance, getting help, heat, altitude, sexual and mental health",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Salud y asistencia m\u00e9dica",
+    "desc": "Consejos de salud para Espa\u00f1a: seguro, c\u00f3mo conseguir ayuda, calor, altitud, salud sexual y mental",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Getting Help in Spain",
+    "desc": "Getting Help in Spain: Spain backpacking advice \u2014 C\u00f3mo conseguir ayuda m\u00e9dica en Espa\u00f1a",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "C\u00f3mo conseguir ayuda m\u00e9dica en Espa\u00f1a",
+    "desc": "C\u00f3mo conseguir ayuda m\u00e9dica en Espa\u00f1a: consejos para mochilear por Espa\u00f1a \u2014 Getting Help in Spain",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Insect-Borne Diseases",
+    "desc": "Insect-Borne Diseases: Spain backpacking advice \u2014 Enfermedades transmitidas por insectos",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Enfermedades transmitidas por insectos",
+    "desc": "Enfermedades transmitidas por insectos: consejos para mochilear por Espa\u00f1a \u2014 Insect-Borne Diseases",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Heat, Sun & Dehydration",
+    "desc": "Heat, Sun & Dehydration: Spain backpacking advice \u2014 Calor, sol y deshidrataci\u00f3n",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Calor, sol y deshidrataci\u00f3n",
+    "desc": "Calor, sol y deshidrataci\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 Heat, Sun & Dehydration",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Altitude",
+    "desc": "Altitude: Spain backpacking advice \u2014 Altitud",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Altitud",
+    "desc": "Altitud: consejos para mochilear por Espa\u00f1a \u2014 Altitude",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Sexual Health",
+    "desc": "Sexual Health: Spain backpacking advice \u2014 Salud sexual",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Salud sexual",
+    "desc": "Salud sexual: consejos para mochilear por Espa\u00f1a \u2014 Sexual Health",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Mental Health",
+    "desc": "Mental Health: Spain backpacking advice \u2014 Salud mental",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Salud mental",
+    "desc": "Salud mental: consejos para mochilear por Espa\u00f1a \u2014 Mental Health",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "If You Get Sick or Injured",
+    "desc": "If You Get Sick or Injured: Spain backpacking advice \u2014 Si te pones enfermo o te lesionas",
+    "url": "/spain/en/advice/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Si te pones enfermo o te lesionas",
+    "desc": "Si te pones enfermo o te lesionas: consejos para mochilear por Espa\u00f1a \u2014 If You Get Sick or Injured",
+    "url": "/spain/es/consejos/#medical",
+    "category": "advice"
+  },
+  {
+    "title": "Embassies",
+    "desc": "What your embassy can and cannot do, and diplomatic missions in Spain",
+    "url": "/spain/en/advice/#embassies",
+    "category": "advice"
+  },
+  {
+    "title": "Embajadas",
+    "desc": "Lo que tu embajada puede y no puede hacer, y misiones diplom\u00e1ticas en Espa\u00f1a",
+    "url": "/spain/es/consejos/#embassies",
+    "category": "advice"
+  },
+  {
+    "title": "Drinking & Nightlife Laws",
+    "desc": "Alcohol, nightlife, drugs, cannabis, drink-driving, smoking and vaping rules in Spain",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Leyes sobre alcohol y vida nocturna",
+    "desc": "Normas sobre alcohol, vida nocturna, drogas, cannabis, alcohol al volante, tabaco y vapeo en Espa\u00f1a",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Alcohol Rules",
+    "desc": "Alcohol Rules: Spain backpacking advice \u2014 Normas sobre el alcohol",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Normas sobre el alcohol",
+    "desc": "Normas sobre el alcohol: consejos para mochilear por Espa\u00f1a \u2014 Alcohol Rules",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Balearic \"Excess\" Rules (Ibiza, Mallorca, Magaluf)",
+    "desc": "Balearic \"Excess\" Rules (Ibiza, Mallorca, Magaluf): Spain backpacking advice \u2014 Normas contra el exceso en Baleares (Ibiza, Mallorca, Magaluf)",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Normas contra el exceso en Baleares (Ibiza, Mallorca, Magaluf)",
+    "desc": "Normas contra el exceso en Baleares (Ibiza, Mallorca, Magaluf): consejos para mochilear por Espa\u00f1a \u2014 Balearic \"Excess\" Rules (Ibiza, Mallorca, Magaluf)",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Drugs & Cannabis",
+    "desc": "Drugs & Cannabis: Spain backpacking advice \u2014 Drogas y cannabis",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Drogas y cannabis",
+    "desc": "Drogas y cannabis: consejos para mochilear por Espa\u00f1a \u2014 Drugs & Cannabis",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Drink-Driving",
+    "desc": "Drink-Driving: Spain backpacking advice \u2014 Alcohol al volante",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Alcohol al volante",
+    "desc": "Alcohol al volante: consejos para mochilear por Espa\u00f1a \u2014 Drink-Driving",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Smoking & Vaping",
+    "desc": "Smoking & Vaping: Spain backpacking advice \u2014 Tabaco y vapeo",
+    "url": "/spain/en/advice/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Tabaco y vapeo",
+    "desc": "Tabaco y vapeo: consejos para mochilear por Espa\u00f1a \u2014 Smoking & Vaping",
+    "url": "/spain/es/consejos/#drinking",
+    "category": "advice"
+  },
+  {
+    "title": "Useful Apps & Websites",
+    "desc": "Useful apps and websites for backpacking Spain: safety, transport, language, money, accommodation",
+    "url": "/spain/en/advice/#apps",
+    "category": "advice"
+  },
+  {
+    "title": "Aplicaciones y webs \u00fatiles",
+    "desc": "Aplicaciones y webs \u00fatiles para mochilear por Espa\u00f1a: seguridad, transporte, idioma, dinero, alojamiento",
+    "url": "/spain/es/consejos/#apps",
+    "category": "advice"
+  },
+  {
+    "title": "Emergencies",
+    "desc": "Emergency numbers, what to do if robbed, medical emergencies, mountain and sea rescue in Spain",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Emergencias",
+    "desc": "N\u00fameros de emergencia, qu\u00e9 hacer si te roban, urgencias m\u00e9dicas y rescate en monta\u00f1a y mar en Espa\u00f1a",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Emergency Numbers (112)",
+    "desc": "Emergency Numbers (112): Spain backpacking advice \u2014 N\u00fameros de emergencia (112)",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "N\u00fameros de emergencia (112)",
+    "desc": "N\u00fameros de emergencia (112): consejos para mochilear por Espa\u00f1a \u2014 Emergency Numbers (112)",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Mountain & Sea Rescue",
+    "desc": "Mountain & Sea Rescue: Spain backpacking advice \u2014 Rescate en monta\u00f1a y mar",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Rescate en monta\u00f1a y mar",
+    "desc": "Rescate en monta\u00f1a y mar: consejos para mochilear por Espa\u00f1a \u2014 Mountain & Sea Rescue",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "If You Are Robbed or Assaulted",
+    "desc": "If You Are Robbed or Assaulted: Spain backpacking advice \u2014 Si te roban o te agreden",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Si te roban o te agreden",
+    "desc": "Si te roban o te agreden: consejos para mochilear por Espa\u00f1a \u2014 If You Are Robbed or Assaulted",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Medical Emergencies: Public vs Private",
+    "desc": "Medical Emergencies: Public vs Private: Spain backpacking advice \u2014 Urgencias m\u00e9dicas: sanidad p\u00fablica y privada",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Urgencias m\u00e9dicas: sanidad p\u00fablica y privada",
+    "desc": "Urgencias m\u00e9dicas: sanidad p\u00fablica y privada: consejos para mochilear por Espa\u00f1a \u2014 Medical Emergencies: Public vs Private",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Safety Apps",
+    "desc": "Safety Apps: Spain backpacking advice \u2014 Aplicaciones de seguridad",
+    "url": "/spain/en/advice/in-country#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Aplicaciones de seguridad",
+    "desc": "Aplicaciones de seguridad: consejos para mochilear por Espa\u00f1a \u2014 Safety Apps",
+    "url": "/spain/es/consejos/en-espana#emergencies",
+    "category": "advice"
+  },
+  {
+    "title": "Transport",
+    "desc": "Getting around Spain: trains, coaches, city transport, taxis, flights, hire cars, scooters, hitchhiking",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Transporte",
+    "desc": "C\u00f3mo moverse por Espa\u00f1a: trenes, autobuses, transporte urbano, taxis, vuelos, coche de alquiler, motos, autostop",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Trains",
+    "desc": "Trains: Spain backpacking advice \u2014 Trenes",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Trenes",
+    "desc": "Trenes: consejos para mochilear por Espa\u00f1a \u2014 Trains",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Intercity Coaches",
+    "desc": "Intercity Coaches: Spain backpacking advice \u2014 Autobuses interurbanos",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Autobuses interurbanos",
+    "desc": "Autobuses interurbanos: consejos para mochilear por Espa\u00f1a \u2014 Intercity Coaches",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "City Transport",
+    "desc": "City Transport: Spain backpacking advice \u2014 Transporte urbano",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Transporte urbano",
+    "desc": "Transporte urbano: consejos para mochilear por Espa\u00f1a \u2014 City Transport",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Taxis & Ride-Hailing",
+    "desc": "Taxis & Ride-Hailing: Spain backpacking advice \u2014 Taxis y VTC",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Taxis y VTC",
+    "desc": "Taxis y VTC: consejos para mochilear por Espa\u00f1a \u2014 Taxis & Ride-Hailing",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Domestic Flights & the Islands",
+    "desc": "Domestic Flights & the Islands: Spain backpacking advice \u2014 Vuelos nacionales e islas",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Vuelos nacionales e islas",
+    "desc": "Vuelos nacionales e islas: consejos para mochilear por Espa\u00f1a \u2014 Domestic Flights & the Islands",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Hire Cars & Driving",
+    "desc": "Hire Cars & Driving: Spain backpacking advice \u2014 Coche de alquiler y conducci\u00f3n",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Coche de alquiler y conducci\u00f3n",
+    "desc": "Coche de alquiler y conducci\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 Hire Cars & Driving",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Motorbikes & Scooters",
+    "desc": "Motorbikes & Scooters: Spain backpacking advice \u2014 Motos y scooters",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Motos y scooters",
+    "desc": "Motos y scooters: consejos para mochilear por Espa\u00f1a \u2014 Motorbikes & Scooters",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Hitchhiking",
+    "desc": "Hitchhiking: Spain backpacking advice \u2014 Autostop",
+    "url": "/spain/en/advice/in-country#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Autostop",
+    "desc": "Autostop: consejos para mochilear por Espa\u00f1a \u2014 Hitchhiking",
+    "url": "/spain/es/consejos/en-espana#transport",
+    "category": "advice"
+  },
+  {
+    "title": "Food & Drink",
+    "desc": "Eating and drinking in Spain: men\u00fa del d\u00eda, tapas, pintxos, regional food, vegetarians, supermarkets, coffee",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Comida y bebida",
+    "desc": "Comer y beber en Espa\u00f1a: men\u00fa del d\u00eda, tapas, pintxos, cocina regional, vegetarianos, supermercados, caf\u00e9",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Men\u00fa del D\u00eda",
+    "desc": "Men\u00fa del D\u00eda: Spain backpacking advice \u2014 Men\u00fa del d\u00eda",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Men\u00fa del d\u00eda",
+    "desc": "Men\u00fa del d\u00eda: consejos para mochilear por Espa\u00f1a \u2014 Men\u00fa del D\u00eda",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Tapas, Pintxos & Raciones",
+    "desc": "Tapas, Pintxos & Raciones: Spain backpacking advice \u2014 Tapas, pintxos y raciones",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Tapas, pintxos y raciones",
+    "desc": "Tapas, pintxos y raciones: consejos para mochilear por Espa\u00f1a \u2014 Tapas, Pintxos & Raciones",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "What to Eat, Region by Region",
+    "desc": "What to Eat, Region by Region: Spain backpacking advice \u2014 Qu\u00e9 comer, regi\u00f3n por regi\u00f3n",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Qu\u00e9 comer, regi\u00f3n por regi\u00f3n",
+    "desc": "Qu\u00e9 comer, regi\u00f3n por regi\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 What to Eat, Region by Region",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Vegetarians, Vegans & Allergies",
+    "desc": "Vegetarians, Vegans & Allergies: Spain backpacking advice \u2014 Vegetarianos, veganos y alergias",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Vegetarianos, veganos y alergias",
+    "desc": "Vegetarianos, veganos y alergias: consejos para mochilear por Espa\u00f1a \u2014 Vegetarians, Vegans & Allergies",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Supermarket Survival Guide: Spain",
+    "desc": "Supermarket Survival Guide: Spain: Spain backpacking advice \u2014 Gu\u00eda de supermercados en Espa\u00f1a",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Gu\u00eda de supermercados en Espa\u00f1a",
+    "desc": "Gu\u00eda de supermercados en Espa\u00f1a: consejos para mochilear por Espa\u00f1a \u2014 Supermarket Survival Guide: Spain",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Coffee",
+    "desc": "Coffee: Spain backpacking advice \u2014 Caf\u00e9",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Caf\u00e9",
+    "desc": "Caf\u00e9: consejos para mochilear por Espa\u00f1a \u2014 Coffee",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Eating Out: How It Works",
+    "desc": "Eating Out: How It Works: Spain backpacking advice \u2014 Comer fuera: c\u00f3mo funciona",
+    "url": "/spain/en/advice/in-country#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Comer fuera: c\u00f3mo funciona",
+    "desc": "Comer fuera: c\u00f3mo funciona: consejos para mochilear por Espa\u00f1a \u2014 Eating Out: How It Works",
+    "url": "/spain/es/consejos/en-espana#food-and-drink",
+    "category": "advice"
+  },
+  {
+    "title": "Language",
+    "desc": "The languages of Spain, pronunciation, essential phrases, regional phrases and typing Spanish",
+    "url": "/spain/en/advice/in-country#language",
+    "category": "advice"
+  },
+  {
+    "title": "Idioma",
+    "desc": "Los idiomas de Espa\u00f1a, pronunciaci\u00f3n, frases esenciales, frases regionales y c\u00f3mo escribir en espa\u00f1ol",
+    "url": "/spain/es/consejos/en-espana#language",
+    "category": "advice"
+  },
+  {
+    "title": "The Languages of Spain (Castilian, Catalan, Galician, Basque)",
+    "desc": "The Languages of Spain (Castilian, Catalan, Galician, Basque): Spain backpacking advice \u2014 Los idiomas de Espa\u00f1a (castellano, catal\u00e1n, gallego, euskera)",
+    "url": "/spain/en/advice/in-country#language",
+    "category": "advice"
+  },
+  {
+    "title": "Los idiomas de Espa\u00f1a (castellano, catal\u00e1n, gallego, euskera)",
+    "desc": "Los idiomas de Espa\u00f1a (castellano, catal\u00e1n, gallego, euskera): consejos para mochilear por Espa\u00f1a \u2014 The Languages of Spain (Castilian, Catalan, Galician, Basque)",
+    "url": "/spain/es/consejos/en-espana#language",
+    "category": "advice"
+  },
+  {
+    "title": "Essential Spanish Phrases",
+    "desc": "Essential Spanish Phrases: Spain backpacking advice \u2014 Frases esenciales en espa\u00f1ol",
+    "url": "/spain/en/advice/in-country#language",
+    "category": "advice"
+  },
+  {
+    "title": "Frases esenciales en espa\u00f1ol",
+    "desc": "Frases esenciales en espa\u00f1ol: consejos para mochilear por Espa\u00f1a \u2014 Essential Spanish Phrases",
+    "url": "/spain/es/consejos/en-espana#language",
+    "category": "advice"
+  },
+  {
+    "title": "Regional Phrases",
+    "desc": "Regional Phrases: Spain backpacking advice \u2014 Frases regionales",
+    "url": "/spain/en/advice/in-country#language",
+    "category": "advice"
+  },
+  {
+    "title": "Frases regionales",
+    "desc": "Frases regionales: consejos para mochilear por Espa\u00f1a \u2014 Regional Phrases",
+    "url": "/spain/es/consejos/en-espana#language",
+    "category": "advice"
+  },
+  {
+    "title": "Typing Spanish (Accents & Keyboards)",
+    "desc": "Typing Spanish (Accents & Keyboards): Spain backpacking advice \u2014 Escribir en espa\u00f1ol (acentos y teclados)",
+    "url": "/spain/en/advice/in-country#language",
+    "category": "advice"
+  },
+  {
+    "title": "Escribir en espa\u00f1ol (acentos y teclados)",
+    "desc": "Escribir en espa\u00f1ol (acentos y teclados): consejos para mochilear por Espa\u00f1a \u2014 Typing Spanish (Accents & Keyboards)",
+    "url": "/spain/es/consejos/en-espana#language",
+    "category": "advice"
+  },
+  {
+    "title": "Spanish Etiquette",
+    "desc": "Greetings, daily rhythm, dress, fiestas, regional identity, hostel etiquette in Spain",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Etiqueta espa\u00f1ola",
+    "desc": "Saludos, horarios, vestimenta, fiestas, identidad regional y normas de convivencia en hostels en Espa\u00f1a",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Time & the Daily Rhythm",
+    "desc": "Time & the Daily Rhythm: Spain backpacking advice \u2014 Horarios y ritmo del d\u00eda",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Horarios y ritmo del d\u00eda",
+    "desc": "Horarios y ritmo del d\u00eda: consejos para mochilear por Espa\u00f1a \u2014 Time & the Daily Rhythm",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Fiestas, Processions & Religion",
+    "desc": "Fiestas, Processions & Religion: Spain backpacking advice \u2014 Fiestas, procesiones y religi\u00f3n",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Fiestas, procesiones y religi\u00f3n",
+    "desc": "Fiestas, procesiones y religi\u00f3n: consejos para mochilear por Espa\u00f1a \u2014 Fiestas, Processions & Religion",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Regional Identity & Touchy Subjects",
+    "desc": "Regional Identity & Touchy Subjects: Spain backpacking advice \u2014 Identidad regional y temas delicados",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Identidad regional y temas delicados",
+    "desc": "Identidad regional y temas delicados: consejos para mochilear por Espa\u00f1a \u2014 Regional Identity & Touchy Subjects",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "LGBTQ+ Travellers",
+    "desc": "LGBTQ+ Travellers: Spain backpacking advice \u2014 Viajeros LGBTQ+",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Viajeros LGBTQ+",
+    "desc": "Viajeros LGBTQ+: consejos para mochilear por Espa\u00f1a \u2014 LGBTQ+ Travellers",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Hostel Etiquette",
+    "desc": "Hostel Etiquette: Spain backpacking advice \u2014 Normas de convivencia en el hostel",
+    "url": "/spain/en/advice/in-country#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Normas de convivencia en el hostel",
+    "desc": "Normas de convivencia en el hostel: consejos para mochilear por Espa\u00f1a \u2014 Hostel Etiquette",
+    "url": "/spain/es/consejos/en-espana#etiquette",
+    "category": "advice"
+  },
+  {
+    "title": "Fun & Games",
+    "desc": "Spanish card games and hostel games: Escoba, Brisca, Mus, dominoes, petanca, futbol\u00edn",
+    "url": "/spain/en/advice/in-country#games",
+    "category": "advice"
+  },
+  {
+    "title": "Juegos y pasatiempos",
+    "desc": "Juegos de cartas y de hostel: escoba, brisca, mus, domin\u00f3, petanca, futbol\u00edn",
+    "url": "/spain/es/consejos/en-espana#games",
+    "category": "advice"
+  },
+  {
+    "title": "Spanish Card Games (Baraja Espa\u00f1ola)",
+    "desc": "Spanish Card Games (Baraja Espa\u00f1ola): Spain backpacking advice \u2014 Juegos de cartas (baraja espa\u00f1ola)",
+    "url": "/spain/en/advice/in-country#games",
+    "category": "advice"
+  },
+  {
+    "title": "Juegos de cartas (baraja espa\u00f1ola)",
+    "desc": "Juegos de cartas (baraja espa\u00f1ola): consejos para mochilear por Espa\u00f1a \u2014 Spanish Card Games (Baraja Espa\u00f1ola)",
+    "url": "/spain/es/consejos/en-espana#games",
+    "category": "advice"
+  },
+  {
+    "title": "Escoba, Brisca & Mus",
+    "desc": "Escoba, Brisca & Mus: Spain backpacking advice \u2014 Escoba, brisca y mus",
+    "url": "/spain/en/advice/in-country#games",
+    "category": "advice"
+  },
+  {
+    "title": "Escoba, brisca y mus",
+    "desc": "Escoba, brisca y mus: consejos para mochilear por Espa\u00f1a \u2014 Escoba, Brisca & Mus",
+    "url": "/spain/es/consejos/en-espana#games",
+    "category": "advice"
+  },
+  {
+    "title": "Dominoes & Petanca",
+    "desc": "Dominoes & Petanca: Spain backpacking advice \u2014 Domin\u00f3 y petanca",
+    "url": "/spain/en/advice/in-country#games",
+    "category": "advice"
+  },
+  {
+    "title": "Domin\u00f3 y petanca",
+    "desc": "Domin\u00f3 y petanca: consejos para mochilear por Espa\u00f1a \u2014 Dominoes & Petanca",
+    "url": "/spain/es/consejos/en-espana#games",
+    "category": "advice"
+  },
+  {
+    "title": "Futbol\u00edn (Table Football)",
+    "desc": "Futbol\u00edn (Table Football): Spain backpacking advice \u2014 Futbol\u00edn",
+    "url": "/spain/en/advice/in-country#games",
+    "category": "advice"
+  },
+  {
+    "title": "Futbol\u00edn",
+    "desc": "Futbol\u00edn: consejos para mochilear por Espa\u00f1a \u2014 Futbol\u00edn (Table Football)",
+    "url": "/spain/es/consejos/en-espana#games",
+    "category": "advice"
+  },
+  {
+    "title": "Onward Travel",
+    "desc": "Onward travel from Spain: Schengen clock, Portugal, France, Andorra, Gibraltar, Morocco",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Siguiente destino",
+    "desc": "Seguir viaje desde Espa\u00f1a: reloj Schengen, Portugal, Francia, Andorra, Gibraltar, Marruecos",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Your Schengen Clock",
+    "desc": "Your Schengen Clock: Spain backpacking advice \u2014 Tu reloj Schengen (90/180 d\u00edas)",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Tu reloj Schengen (90/180 d\u00edas)",
+    "desc": "Tu reloj Schengen (90/180 d\u00edas): consejos para mochilear por Espa\u00f1a \u2014 Your Schengen Clock",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Portugal (Onward Travel)",
+    "desc": "Portugal (Onward Travel): Spain backpacking advice \u2014 Portugal (siguiente destino)",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Portugal (siguiente destino)",
+    "desc": "Portugal (siguiente destino): consejos para mochilear por Espa\u00f1a \u2014 Portugal (Onward Travel)",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "France (Onward Travel)",
+    "desc": "France (Onward Travel): Spain backpacking advice \u2014 Francia (siguiente destino)",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Francia (siguiente destino)",
+    "desc": "Francia (siguiente destino): consejos para mochilear por Espa\u00f1a \u2014 France (Onward Travel)",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Andorra",
+    "desc": "Andorra: Spain backpacking advice \u2014 Andorra",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Andorra",
+    "desc": "Andorra: consejos para mochilear por Espa\u00f1a \u2014 Andorra",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Gibraltar (Onward Travel)",
+    "desc": "Gibraltar (Onward Travel): Spain backpacking advice \u2014 Gibraltar (siguiente destino)",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Gibraltar (siguiente destino)",
+    "desc": "Gibraltar (siguiente destino): consejos para mochilear por Espa\u00f1a \u2014 Gibraltar (Onward Travel)",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Morocco (and Ceuta and Melilla)",
+    "desc": "Morocco (and Ceuta and Melilla): Spain backpacking advice \u2014 Marruecos (y Ceuta y Melilla)",
+    "url": "/spain/en/advice/in-country#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Marruecos (y Ceuta y Melilla)",
+    "desc": "Marruecos (y Ceuta y Melilla): consejos para mochilear por Espa\u00f1a \u2014 Morocco (and Ceuta and Melilla)",
+    "url": "/spain/es/consejos/en-espana#onward-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Fiestas & Festivals",
+    "desc": "The big traditional fiestas, music festivals, Ibiza and the club scene, nightlife by city",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Fiestas y festivales",
+    "desc": "Las grandes fiestas tradicionales, festivales de m\u00fasica, Ibiza y la escena de clubs, vida nocturna por ciudades",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "The Big Traditional Fiestas",
+    "desc": "The Big Traditional Fiestas: Spain backpacking advice \u2014 Las grandes fiestas tradicionales",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Las grandes fiestas tradicionales",
+    "desc": "Las grandes fiestas tradicionales: consejos para mochilear por Espa\u00f1a \u2014 The Big Traditional Fiestas",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Music Festivals",
+    "desc": "Music Festivals: Spain backpacking advice \u2014 Festivales de m\u00fasica",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Festivales de m\u00fasica",
+    "desc": "Festivales de m\u00fasica: consejos para mochilear por Espa\u00f1a \u2014 Music Festivals",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Ibiza & the Club Scene",
+    "desc": "Ibiza & the Club Scene: Spain backpacking advice \u2014 Ibiza y la escena de clubs",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Ibiza y la escena de clubs",
+    "desc": "Ibiza y la escena de clubs: consejos para mochilear por Espa\u00f1a \u2014 Ibiza & the Club Scene",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Nightlife by City",
+    "desc": "Nightlife by City: Spain backpacking advice \u2014 Vida nocturna por ciudades",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Vida nocturna por ciudades",
+    "desc": "Vida nocturna por ciudades: consejos para mochilear por Espa\u00f1a \u2014 Nightlife by City",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Festival Survival Guide",
+    "desc": "Festival Survival Guide: Spain backpacking advice \u2014 Gu\u00eda de supervivencia para festivales",
+    "url": "/spain/en/advice/specifics#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Gu\u00eda de supervivencia para festivales",
+    "desc": "Gu\u00eda de supervivencia para festivales: consejos para mochilear por Espa\u00f1a \u2014 Festival Survival Guide",
+    "url": "/spain/es/consejos/intereses#festivals",
+    "category": "advice"
+  },
+  {
+    "title": "Digital Nomads",
+    "desc": "Digital nomad visa, tax, where to base yourself, internet, coworking and housing in Spain",
+    "url": "/spain/en/advice/specifics#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "N\u00f3madas digitales",
+    "desc": "Visado de n\u00f3mada digital, impuestos, d\u00f3nde instalarte, internet, coworking y alojamiento en Espa\u00f1a",
+    "url": "/spain/es/consejos/intereses#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Digital Nomad Visa",
+    "desc": "Digital Nomad Visa: Spain backpacking advice \u2014 Visado de n\u00f3mada digital",
+    "url": "/spain/en/advice/specifics#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Visado de n\u00f3mada digital",
+    "desc": "Visado de n\u00f3mada digital: consejos para mochilear por Espa\u00f1a \u2014 Digital Nomad Visa",
+    "url": "/spain/es/consejos/intereses#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Tourist Status Is Not a Work Permit",
+    "desc": "Tourist Status Is Not a Work Permit: Spain backpacking advice \u2014 Estatus de turista no es permiso de trabajo",
+    "url": "/spain/en/advice/specifics#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Estatus de turista no es permiso de trabajo",
+    "desc": "Estatus de turista no es permiso de trabajo: consejos para mochilear por Espa\u00f1a \u2014 Tourist Status Is Not a Work Permit",
+    "url": "/spain/es/consejos/intereses#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Coworking & Internet",
+    "desc": "Coworking & Internet: Spain backpacking advice \u2014 Coworking e internet",
+    "url": "/spain/en/advice/specifics#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Coworking e internet",
+    "desc": "Coworking e internet: consejos para mochilear por Espa\u00f1a \u2014 Coworking & Internet",
+    "url": "/spain/es/consejos/intereses#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "Where to Base Yourself",
+    "desc": "Where to Base Yourself: Spain backpacking advice \u2014 D\u00f3nde instalarte",
+    "url": "/spain/en/advice/specifics#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "D\u00f3nde instalarte",
+    "desc": "D\u00f3nde instalarte: consejos para mochilear por Espa\u00f1a \u2014 Where to Base Yourself",
+    "url": "/spain/es/consejos/intereses#digital-nomads",
+    "category": "advice"
+  },
+  {
+    "title": "The Camino de Santiago",
+    "desc": "Choosing your Camino, credencial, Compostela, albergues, walking well, cycling the Camino",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "El Camino de Santiago",
+    "desc": "Elegir tu Camino, credencial, Compostela, albergues, caminar bien, el Camino en bici",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Choosing Your Camino",
+    "desc": "Choosing Your Camino: Spain backpacking advice \u2014 Elegir tu Camino",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Elegir tu Camino",
+    "desc": "Elegir tu Camino: consejos para mochilear por Espa\u00f1a \u2014 Choosing Your Camino",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "The Credencial (Pilgrim Passport)",
+    "desc": "The Credencial (Pilgrim Passport): Spain backpacking advice \u2014 La credencial del peregrino",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "La credencial del peregrino",
+    "desc": "La credencial del peregrino: consejos para mochilear por Espa\u00f1a \u2014 The Credencial (Pilgrim Passport)",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "The Compostela",
+    "desc": "The Compostela: Spain backpacking advice \u2014 La Compostela",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "La Compostela",
+    "desc": "La Compostela: consejos para mochilear por Espa\u00f1a \u2014 The Compostela",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Albergues & Sleeping on the Camino",
+    "desc": "Albergues & Sleeping on the Camino: Spain backpacking advice \u2014 Albergues y d\u00f3nde dormir en el Camino",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Albergues y d\u00f3nde dormir en el Camino",
+    "desc": "Albergues y d\u00f3nde dormir en el Camino: consejos para mochilear por Espa\u00f1a \u2014 Albergues & Sleeping on the Camino",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Cycling the Camino",
+    "desc": "Cycling the Camino: Spain backpacking advice \u2014 El Camino en bici",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "El Camino en bici",
+    "desc": "El Camino en bici: consejos para mochilear por Espa\u00f1a \u2014 Cycling the Camino",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Arriving in Santiago",
+    "desc": "Arriving in Santiago: Spain backpacking advice \u2014 Llegada a Santiago",
+    "url": "/spain/en/advice/specifics#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Llegada a Santiago",
+    "desc": "Llegada a Santiago: consejos para mochilear por Espa\u00f1a \u2014 Arriving in Santiago",
+    "url": "/spain/es/consejos/intereses#camino",
+    "category": "advice"
+  },
+  {
+    "title": "Surfing",
+    "desc": "Where to surf in Spain, learning to surf, practical notes and hazards",
+    "url": "/spain/en/advice/specifics#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "Surf",
+    "desc": "D\u00f3nde surfear en Espa\u00f1a, aprender a surfear, notas pr\u00e1cticas y peligros",
+    "url": "/spain/es/consejos/intereses#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "Where to Surf",
+    "desc": "Where to Surf: Spain backpacking advice \u2014 D\u00f3nde surfear",
+    "url": "/spain/en/advice/specifics#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "D\u00f3nde surfear",
+    "desc": "D\u00f3nde surfear: consejos para mochilear por Espa\u00f1a \u2014 Where to Surf",
+    "url": "/spain/es/consejos/intereses#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "Learning to Surf",
+    "desc": "Learning to Surf: Spain backpacking advice \u2014 Aprender a surfear",
+    "url": "/spain/en/advice/specifics#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "Aprender a surfear",
+    "desc": "Aprender a surfear: consejos para mochilear por Espa\u00f1a \u2014 Learning to Surf",
+    "url": "/spain/es/consejos/intereses#surfing",
+    "category": "advice"
+  },
+  {
+    "title": "Cycle Touring",
+    "desc": "Cycle touring in Spain: where to ride, road rules, bikes on trains, camping, repairs",
+    "url": "/spain/en/advice/specifics#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Cicloturismo",
+    "desc": "Cicloturismo en Espa\u00f1a: d\u00f3nde pedalear, normas de circulaci\u00f3n, bicis en tren, acampada, reparaciones",
+    "url": "/spain/es/consejos/intereses#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Where to Ride",
+    "desc": "Where to Ride: Spain backpacking advice \u2014 D\u00f3nde pedalear",
+    "url": "/spain/en/advice/specifics#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "D\u00f3nde pedalear",
+    "desc": "D\u00f3nde pedalear: consejos para mochilear por Espa\u00f1a \u2014 Where to Ride",
+    "url": "/spain/es/consejos/intereses#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Bikes on Trains, Coaches & Planes",
+    "desc": "Bikes on Trains, Coaches & Planes: Spain backpacking advice \u2014 Bicis en trenes, autobuses y aviones",
+    "url": "/spain/en/advice/specifics#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Bicis en trenes, autobuses y aviones",
+    "desc": "Bicis en trenes, autobuses y aviones: consejos para mochilear por Espa\u00f1a \u2014 Bikes on Trains, Coaches & Planes",
+    "url": "/spain/es/consejos/intereses#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Camping & Wild Camping",
+    "desc": "Camping & Wild Camping: Spain backpacking advice \u2014 Camping y acampada libre",
+    "url": "/spain/en/advice/specifics#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Camping y acampada libre",
+    "desc": "Camping y acampada libre: consejos para mochilear por Espa\u00f1a \u2014 Camping & Wild Camping",
+    "url": "/spain/es/consejos/intereses#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Bike Shops, Repairs & Security",
+    "desc": "Bike Shops, Repairs & Security: Spain backpacking advice \u2014 Tiendas de bicis, reparaciones y seguridad",
+    "url": "/spain/en/advice/specifics#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Tiendas de bicis, reparaciones y seguridad",
+    "desc": "Tiendas de bicis, reparaciones y seguridad: consejos para mochilear por Espa\u00f1a \u2014 Bike Shops, Repairs & Security",
+    "url": "/spain/es/consejos/intereses#cycling",
+    "category": "advice"
+  },
+  {
+    "title": "Language Schools",
+    "desc": "Spanish courses, choosing a school, costs, study visas and teaching English in Spain",
+    "url": "/spain/en/advice/specifics#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Escuelas de idiomas",
+    "desc": "Cursos de espa\u00f1ol, c\u00f3mo elegir escuela, precios, visados de estudios y ense\u00f1ar ingl\u00e9s en Espa\u00f1a",
+    "url": "/spain/es/consejos/intereses#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Choosing a Spanish School",
+    "desc": "Choosing a Spanish School: Spain backpacking advice \u2014 Elegir una escuela de espa\u00f1ol",
+    "url": "/spain/en/advice/specifics#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Elegir una escuela de espa\u00f1ol",
+    "desc": "Elegir una escuela de espa\u00f1ol: consejos para mochilear por Espa\u00f1a \u2014 Choosing a Spanish School",
+    "url": "/spain/es/consejos/intereses#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Teaching English (TEFL)",
+    "desc": "Teaching English (TEFL): Spain backpacking advice \u2014 Ense\u00f1ar ingl\u00e9s (TEFL)",
+    "url": "/spain/en/advice/specifics#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Ense\u00f1ar ingl\u00e9s (TEFL)",
+    "desc": "Ense\u00f1ar ingl\u00e9s (TEFL): consejos para mochilear por Espa\u00f1a \u2014 Teaching English (TEFL)",
+    "url": "/spain/es/consejos/intereses#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Regional Languages",
+    "desc": "Regional Languages: Spain backpacking advice \u2014 Lenguas regionales",
+    "url": "/spain/en/advice/specifics#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Lenguas regionales",
+    "desc": "Lenguas regionales: consejos para mochilear por Espa\u00f1a \u2014 Regional Languages",
+    "url": "/spain/es/consejos/intereses#language-schools",
+    "category": "advice"
+  },
+  {
+    "title": "Accessible Travel",
+    "desc": "Accessible travel in Spain: before you go, getting around, where to stay, accessible itineraries",
+    "url": "/spain/en/advice/specifics#accessible-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Viajes accesibles",
+    "desc": "Viajes accesibles por Espa\u00f1a: antes de viajar, c\u00f3mo moverse, d\u00f3nde alojarse, itinerarios accesibles",
+    "url": "/spain/es/consejos/intereses#accessible-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Accessible Itineraries",
+    "desc": "Accessible Itineraries: Spain backpacking advice \u2014 Itinerarios accesibles",
+    "url": "/spain/en/advice/specifics#accessible-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Itinerarios accesibles",
+    "desc": "Itinerarios accesibles: consejos para mochilear por Espa\u00f1a \u2014 Accessible Itineraries",
+    "url": "/spain/es/consejos/intereses#accessible-travel",
+    "category": "advice"
+  },
+  {
+    "title": "Barcelona City Stay \u2014 5 Days",
+    "desc": "Five-day budget city stay from one hostel: Gaud\u00ed, the Gothic Quarter, Picasso, Montserrat and Gr\u00e0cia",
+    "url": "/spain/en/itineraries/#barcelona-5-days",
+    "category": "itinerary"
+  },
+  {
+    "title": "Escapada a Barcelona \u2014 5 d\u00edas",
+    "desc": "Cinco d\u00edas en Barcelona desde un solo hostel: Gaud\u00ed, Barrio G\u00f3tico, Picasso, Montserrat y Gr\u00e0cia",
+    "url": "/spain/es/itinerarios/#barcelona-5-days",
+    "category": "itinerary"
+  },
+  {
+    "title": "Madrid Without the Tourist Tax \u2014 5 Days",
+    "desc": "Five days in Madrid on a budget: art museums, the Retiro, late nights and day trips to Toledo and Segovia",
+    "url": "/spain/en/itineraries/#madrid-5-days",
+    "category": "itinerary"
+  },
+  {
+    "title": "Madrid sin la tasa tur\u00edstica \u2014 5 d\u00edas",
+    "desc": "Cinco d\u00edas en Madrid con poco dinero: museos, el Retiro, vida nocturna y excursiones a Toledo y Segovia",
+    "url": "/spain/es/itinerarios/#madrid-5-days",
+    "category": "itinerary"
+  },
+  {
+    "title": "Camino Franc\u00e9s, Sarria to Santiago \u2014 7 Days",
+    "desc": "Seven-day walk of the last stretch of the Camino Franc\u00e9s from Sarria to Santiago de Compostela, with a cycling option",
+    "url": "/spain/en/itineraries/#camino-frances",
+    "category": "itinerary"
+  },
+  {
+    "title": "Camino Franc\u00e9s, de Sarria a Santiago \u2014 7 d\u00edas",
+    "desc": "Siete d\u00edas caminando el \u00faltimo tramo del Camino Franc\u00e9s, de Sarria a Santiago de Compostela, con opci\u00f3n en bici",
+    "url": "/spain/es/itinerarios/#camino-frances",
+    "category": "itinerary"
+  },
+  {
+    "title": "Accessible Spain \u2014 8 Days",
+    "desc": "Eight-day wheelchair-accessible route: Madrid, Seville and M\u00e1laga by high-speed train",
+    "url": "/spain/en/itineraries/#accessible-spain",
+    "category": "itinerary"
+  },
+  {
+    "title": "Espa\u00f1a accesible \u2014 8 d\u00edas",
+    "desc": "Ruta accesible de ocho d\u00edas para silla de ruedas: Madrid, Sevilla y M\u00e1laga en tren de alta velocidad",
+    "url": "/spain/es/itinerarios/#accessible-spain",
+    "category": "itinerary"
+  },
+  {
+    "title": "The Big Four \u2014 10 Days",
+    "desc": "Ten-day first trip to Spain: Barcelona, Madrid, Seville and Granada by high-speed rail, flying out of M\u00e1laga",
+    "url": "/spain/en/itineraries/#big-four",
+    "category": "itinerary"
+  },
+  {
+    "title": "Las cuatro grandes \u2014 10 d\u00edas",
+    "desc": "Diez d\u00edas: Barcelona, Madrid, Sevilla y Granada en tren de alta velocidad, con salida desde M\u00e1laga",
+    "url": "/spain/es/itinerarios/#big-four",
+    "category": "itinerary"
+  },
+  {
+    "title": "Four Friends and a Fiat \u2014 10 Days",
+    "desc": "Ten-day Andalusia road trip for four with a hire car from M\u00e1laga: Caminito del Rey, Ronda, Setenil, Alpujarras",
+    "url": "/spain/en/itineraries/#four-friends",
+    "category": "itinerary"
+  },
+  {
+    "title": "Cuatro amigos y un Fiat \u2014 10 d\u00edas",
+    "desc": "Diez d\u00edas por Andaluc\u00eda en coche de alquiler para cuatro desde M\u00e1laga: Caminito del Rey, Ronda, Setenil, Alpujarras",
+    "url": "/spain/es/itinerarios/#four-friends",
+    "category": "itinerary"
+  },
+  {
+    "title": "The Slow Train Along the Green Coast \u2014 10 Days",
+    "desc": "Ten days on the narrow-gauge coastal railway from Santander to Ferrol via Llanes, Oviedo, Luarca and Ribadeo",
+    "url": "/spain/en/itineraries/#green-coast-train",
+    "category": "itinerary"
+  },
+  {
+    "title": "El tren lento por la costa verde \u2014 10 d\u00edas",
+    "desc": "Diez d\u00edas en el tren de v\u00eda estrecha de Santander a Ferrol por Llanes, Oviedo, Luarca y Ribadeo",
+    "url": "/spain/es/itinerarios/#green-coast-train",
+    "category": "itinerary"
+  },
+  {
+    "title": "The Party Hostel Tour \u2014 2 Weeks",
+    "desc": "Two-week party hostel tour: Barcelona, Valencia, Madrid, Seville and M\u00e1laga with pub crawls",
+    "url": "/spain/en/itineraries/#party-tour",
+    "category": "itinerary"
+  },
+  {
+    "title": "La ruta de hostels de fiesta \u2014 2 semanas",
+    "desc": "Dos semanas de hostels de fiesta: Barcelona, Valencia, Madrid, Sevilla y M\u00e1laga con pub crawls",
+    "url": "/spain/es/itinerarios/#party-tour",
+    "category": "itinerary"
+  },
+  {
+    "title": "Pride and Beaches (LGBTQ+) \u2014 2 Weeks",
+    "desc": "Two-week LGBTQ+ route: Barcelona, Sitges, Valencia, Madrid (Chueca) and Torremolinos",
+    "url": "/spain/en/itineraries/#pride-and-beaches",
+    "category": "itinerary"
+  },
+  {
+    "title": "Orgullo y playas (LGBTQ+) \u2014 2 semanas",
+    "desc": "Ruta LGBTQ+ de dos semanas: Barcelona, Sitges, Valencia, Madrid (Chueca) y Torremolinos",
+    "url": "/spain/es/itinerarios/#pride-and-beaches",
+    "category": "itinerary"
+  },
+  {
+    "title": "North to South \u2014 3 Weeks",
+    "desc": "Three weeks from the Basque coast to the Costa del Sol via twelve cities: Bilbao to M\u00e1laga",
+    "url": "/spain/en/itineraries/#north-to-south",
+    "category": "itinerary"
+  },
+  {
+    "title": "De norte a sur \u2014 3 semanas",
+    "desc": "Tres semanas desde la costa vasca hasta la Costa del Sol por doce ciudades: de Bilbao a M\u00e1laga",
+    "url": "/spain/es/itinerarios/#north-to-south",
+    "category": "itinerary"
+  },
+  {
+    "title": "Spain Beyond the Guidebook \u2014 3 Weeks",
+    "desc": "Three weeks off the beaten track: Extremadura, C\u00e1diz, Ceuta and Melilla and the Almer\u00eda desert",
+    "url": "/spain/en/itineraries/#beyond-the-guidebook",
+    "category": "itinerary"
+  },
+  {
+    "title": "Espa\u00f1a m\u00e1s all\u00e1 de la gu\u00eda \u2014 3 semanas",
+    "desc": "Tres semanas fuera de las rutas habituales: Extremadura, C\u00e1diz, Ceuta y Melilla y el desierto de Almer\u00eda",
+    "url": "/spain/es/itinerarios/#beyond-the-guidebook",
+    "category": "itinerary"
+  },
+  {
+    "title": "Spanish Immersion \u2014 1 Month",
+    "desc": "One month in Granada learning Spanish: classes, shared flat, intercambios and flamenco lessons",
+    "url": "/spain/en/itineraries/#immersion",
+    "category": "itinerary"
+  },
+  {
+    "title": "Inmersi\u00f3n en espa\u00f1ol \u2014 1 mes",
+    "desc": "Un mes en Granada aprendiendo espa\u00f1ol: clases, piso compartido, intercambios y clases de flamenco",
+    "url": "/spain/es/itinerarios/#immersion",
+    "category": "itinerary"
+  },
+  {
+    "title": "La Vuelta, the Grand Tour \u2014 3 Months",
+    "desc": "Three-month grand tour of Spain including the full 780 km Camino Franc\u00e9s",
+    "url": "/spain/en/itineraries/#la-vuelta",
+    "category": "itinerary"
+  },
+  {
+    "title": "La Vuelta, el gran viaje \u2014 3 meses",
+    "desc": "Gran viaje de tres meses por Espa\u00f1a con el Camino Franc\u00e9s completo (780 km)",
+    "url": "/spain/es/itinerarios/#la-vuelta",
+    "category": "itinerary"
+  },
+  {
+    "title": "The Shoestring Tour \u2014 2 Weeks",
+    "desc": "The cheapest two-week itinerary: Barcelona, Valencia, Granada, Seville, C\u00f3rdoba and Madrid by bus and train",
+    "url": "/spain/en/itineraries/#shoestring",
+    "category": "itinerary"
+  },
+  {
+    "title": "La ruta mochilera de bajo presupuesto \u2014 2 semanas",
+    "desc": "El itinerario m\u00e1s barato de dos semanas: Barcelona, Valencia, Granada, Sevilla, C\u00f3rdoba y Madrid en bus y tren",
+    "url": "/spain/es/itinerarios/#shoestring",
+    "category": "itinerary"
+  },
+  {
+    "title": "The Flashpacker's Spain \u2014 2 Weeks",
+    "desc": "Two-week flashpacker route: high-speed trains, design hostels, flamenco show and cooking class",
+    "url": "/spain/en/itineraries/#flashpacker",
+    "category": "itinerary"
+  },
+  {
+    "title": "Espa\u00f1a flashpacker \u2014 2 semanas",
+    "desc": "Ruta flashpacker de dos semanas: trenes de alta velocidad, hostels de dise\u00f1o, espect\u00e1culo de flamenco y clase de cocina",
+    "url": "/spain/es/itinerarios/#flashpacker",
+    "category": "itinerary"
   },
   {
     "title": "Albergue Inturjoven Granada",
