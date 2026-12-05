@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PWA install check</title>
+<link rel="manifest" href="/manifest.json">
+<style>
+body{font-family:Arial,sans-serif;margin:0;padding:16px;background:#fff;color:#222;line-height:1.45}
+h1{font-size:1.2rem;margin:0 0 8px;color:#670000}
+.row{border-bottom:1px solid #ddd;padding:8px 0;font-size:.95rem;word-break:break-word}
+.ok{color:#0a7a2f;font-weight:bold}.bad{color:#b00020;font-weight:bold}.warn{color:#a15c00;font-weight:bold}
+textarea{width:100%;height:150px;margin-top:12px;font-size:.8rem}
+button{font-size:1rem;padding:10px 16px;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>Install check (wait about 10 seconds)</h1>
+<div id="out"></div>
+<button type="button" id="copy">Copy report</button>
+<textarea id="report" readonly></textarea>
+
+<script>
+(function () {
+  var out = document.getElementById('out');
+  var lines = [];
+  function add(state, label, detail) {
+    var mark = state === 'ok' ? 'OK' : (state === 'bad' ? 'PROBLEM' : 'NOTE');
+    lines.push(mark + ' - ' + label + (detail ? ': ' + detail : ''));
+    var d = document.createElement('div');
+    d.className = 'row';
+    d.innerHTML = '<span class="' + (state === 'ok' ? 'ok' : state === 'bad' ? 'bad' : 'warn') + '">' + mark + '</span> ' + label + (detail ? ': <small>' + String(detail).replace(/</g, '&lt;') + '</small>' : '');
+    out.appendChild(d);
+    document.getElementById('report').value = lines.join('\n');
+  }
+
+  var ua = navigator.userAgent;
+  add('info', 'Browser', ua);
+  var m = ua.match(/(Chrome|CriOS|SamsungBrowser|Firefox|EdgA|OPR)\/([\d.]+)/);
+  add('info', 'Browser version', m ? m[1] + ' ' + m[2] : 'not recognised');
+  add(window.isSecureContext ? 'ok' : 'bad', 'Secure (https) page', location.protocol);
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  add('info', 'Opened as an installed app', standalone ? 'yes' : 'no (normal browser tab)');
+
+  /* beforeinstallprompt */
+  var promptSeen = false;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    promptSeen = true;
+    add('ok', 'Browser says this site CAN be installed', 'install prompt event fired');
+  });
+  setTimeout(function () {
+    if (!promptSeen) add('bad', 'Browser has NOT offered to install this site', 'no install prompt event in 10 seconds');
+  }, 10000);
+
+  /* manifest */
+  fetch('/manifest.json', { cache: 'no-store' }).then(function (r) {
+    add(r.ok ? 'ok' : 'bad', 'manifest.json found', r.status + ' ' + (r.headers.get('content-type') || ''));
+    return r.text();
+  }).then(function (t) {
+    var j;
+    try { j = JSON.parse(t); } catch (e) { add('bad', 'manifest.json is not valid JSON', e.message); return; }
+    add(j.name && /South Africa/.test(j.name) ? 'ok' : 'warn', 'Manifest name', j.name);
+    add('info', 'Manifest id / start_url / scope / display', [j.id, j.start_url, j.scope, j.display].join(' | '));
+    (j.icons || []).forEach(function (ic) {
+      var img = new Image();
+      img.onload = function () {
+        var ok = img.naturalWidth >= 192;
+        add(ok ? 'ok' : 'bad', 'Icon ' + ic.src, 'loads, actual size ' + img.naturalWidth + 'x' + img.naturalHeight + ' (declared ' + ic.sizes + ')');
+      };
+      img.onerror = function () { add('bad', 'Icon ' + ic.src, 'FAILED to load (wrong path?)'); };
+      img.src = ic.src + '?c=' + Date.now();
+    });
+  }).catch(function (e) { add('bad', 'manifest.json could not be fetched', e.message); });
+
+  /* service worker */
+  if (!('serviceWorker' in navigator)) {
+    add('bad', 'Service workers', 'not supported by this browser');
+  } else {
+    fetch('/sw.js', { cache: 'no-store' }).then(function (r) {
+      add(r.ok ? 'ok' : 'bad', 'sw.js found', r.status + ' ' + (r.headers.get('content-type') || '') + (r.redirected ? ' (redirected!)' : ''));
+    }).catch(function (e) { add('bad', 'sw.js could not be fetched', e.message); });
+    navigator.serviceWorker.register('/sw.js').then(function (reg) {
+      add('ok', 'Service worker registered', 'scope ' + reg.scope);
+      return navigator.serviceWorker.ready;
+    }).then(function () {
+      add('ok', 'Service worker active', navigator.serviceWorker.controller ? 'controlling this page' : 'active (will control the page after a reload)');
+    }).catch(function (e) { add('bad', 'Service worker failed', e.message); });
+  }
+
+  /* pack list */
+  fetch('/pwa-packs.json', { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) { add('bad', 'pwa-packs.json found', r.status); return; }
+    return r.json().then(function (j) {
+      add('ok', 'pwa-packs.json found', Object.keys(j.packs).map(function (k) { return k + ' (' + j.packs[k].files.length + ' files)'; }).join(', '));
+    });
+  }).catch(function (e) { add('bad', 'pwa-packs.json could not be read', e.message); });
+
+  document.getElementById('copy').addEventListener('click', function () {
+    var t = document.getElementById('report');
+    t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+  });
+}());
+</script>
+</body>
+</html>
