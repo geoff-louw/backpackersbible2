@@ -1,0 +1,18 @@
+{
+  "id": "/spain/",
+  "name": "The Backpacker's Bible: Spain",
+  "short_name": "Bible: Spain",
+  "description": "The complete offline backpacking guide to Spain: interactive hostel map, regions, advice and itineraries.",
+  "start_url": "/spain/en/?source=pwa",
+  "scope": "/spain/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en-GB",
+  "background_color": "#ffd400",
+  "theme_color": "#bc1d23",
+  "categories": ["travel"],
+  "icons": [
+    { "src": "/assets/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
