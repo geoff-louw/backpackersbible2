@@ -62,7 +62,7 @@
   var MULTI_SELECT = false;
 
   // v2.7: words shown to visitors (tooltips and the status line under the filter bar), chosen by <html lang="...">.
-  // Anything other than "es" gets English. To add a language, copy the "en" block and translate it.
+  // Every page gets English. To add a language, copy the "en" block, translate it and give it its two-letter code.
   var LANG = String(document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
   var STR = {
     en: {
@@ -77,19 +77,6 @@
       noneSoFar: 'No hostels match that filter here yet.',
       shown:     function (n) { return n + (n === 1 ? ' hostel shown.' : ' hostels shown.'); },
       partial:   function (r, t) { return ' Only ' + r + ' of the ' + t + ' hostels here have been rated for these filters so far.'; }
-    },
-    es: {
-      tipMulti:  'Elige uno o m\u00e1s para encontrar tu albergue perfecto.',
-      tipOne:    'Haz clic para encontrar tu albergue perfecto.',
-      clearAll:  'Quita los filtros y muestra todos los albergues.',
-      comboNone: 'Ning\u00fan albergue cumple esto junto con tus otros filtros.',
-      noneHere:  'Ning\u00fan albergue cumple este filtro aqu\u00ed (todav\u00eda).',
-      compiling: 'Todav\u00eda estamos preparando las valoraciones para estos filtros \u2013 vuelve pronto.',
-      noneMulti: 'Ning\u00fan albergue cumple todos esos filtros. Prueba a quitar uno.',
-      noneDone:  'Aqu\u00ed ning\u00fan albergue cumple ese filtro.',
-      noneSoFar: 'Todav\u00eda no hay albergues que cumplan ese filtro aqu\u00ed.',
-      shown:     function (n) { return n === 1 ? '1 albergue mostrado.' : n + ' albergues mostrados.'; },
-      partial:   function (r, t) { return ' Hasta ahora solo se han valorado ' + r + ' de los ' + t + ' albergues de esta zona para estos filtros.'; }
     }
   };
   var S = STR[LANG] || STR.en;
@@ -135,9 +122,10 @@
     if (bar && bar.parentNode) bar.parentNode.insertBefore(status, bar.nextSibling);
     else shell.parentNode.insertBefore(status, shell);
   }
+  var SHOW_STATUS_LINE = false;   // false = the status line is never drawn on the page (screen readers still get it); true = show it again
   function say(text, visible) {
     status.textContent = text;
-    if (visible) {
+    if (visible && SHOW_STATUS_LINE) {
       status.className = '';
       status.style.cssText = 'text-align:center;margin:8px 12px;font-family:"Century Gothic",sans-serif;font-size:14px;font-weight:700;color:#670000;';
     } else {
@@ -217,7 +205,7 @@
       ? S.partial(rated, total) : '';
     var none = MULTI_SELECT ? S.noneMulti : (complete ? S.noneDone : S.noneSoFar);
     if (selected.length && n === 0) say(none + partial, true);
-    else if (partial) say(S.shown(n) + partial, true);
+    else if (partial) say(S.shown(n) + partial, false);   // no longer displayed; still read out to screen readers
     else say(selected.length ? S.shown(n) : '', false);
     dimEmptyCombos();
   }
