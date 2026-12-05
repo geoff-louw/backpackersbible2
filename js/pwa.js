@@ -439,7 +439,10 @@
           actions: [{ label: 'Resume', primary: true, onClick: function () { runDownload(packId); } }, { label: 'Close', onClick: hideSheet }] });
       } else if (r.ok) {
         showSheet({ title: '✓ Ready offline', html: 'The guide is saved on this device' + ((r.failedOther || r.failedCritical) ? ' (' + (r.failedOther + r.failedCritical) + ' small items could not be saved).' : '.') +
-          ' It works with no signal, including the map.' + (isStandalone ? '' : ' Look for the app icon on your home screen.'),
+          ' It works with no signal, including the map.' +
+          (isStandalone ? '' : (store().installed
+            ? ' Look for the app icon on your home screen.'
+            : ' To add an icon, open the browser menu (<b>⋮</b> or <b>≡</b>) and look for <b>Install app</b> or <b>Add to Home screen</b>. If your phone doesn’t offer either, bookmark this page: it still opens offline from your browser.')),
           progress: 1, actions: [{ label: 'Done', primary: true, onClick: function () { hideSheet(); refreshStatus(); } }] });
         refreshStatus();
       } else {
@@ -500,8 +503,8 @@
         title: already ? 'Download the ' + titleFor(packId, data) + ' guide' : 'Install ' + titleFor(packId, data) + ' guide',
         html: already
           ? 'The app is already on this device. Download the guide here (about ' + size + ') and the app will use it offline.'
-          : 'Your browser can’t pop up the install box by itself. Open the browser menu (<b>⋮</b> or <b>≡</b>) and choose <b>Install app</b> or <b>Add to Home screen</b>. ' +
-            'You can also download the guide for offline use right now (about ' + size + ').',
+          : 'Your browser hasn’t offered to add an icon. You can try its menu (<b>⋮</b> or <b>≡</b>) for <b>Install app</b> or <b>Add to Home screen</b>. ' +
+            'If there isn’t one, no problem: download the guide now (about ' + size + ') and it will open offline from your browser. Bookmark the page to find it again.',
         actions: [{ label: 'Download now', primary: true, onClick: function () { runDownload(packId); } }, { label: 'Close', onClick: hideSheet }]
       });
     }).catch(function () { hideSheet(); });
@@ -518,6 +521,7 @@
       dp.prompt();
       dp.userChoice.then(function (choice) {
         if (choice.outcome === 'accepted') {
+          var st = store(); st.installed = Date.now(); saveStore(st);
           if (onWifi()) runDownload(packId); else offerDownload(packId, { installed: true });
         } else {
           loadPacks().then(function (data) {
