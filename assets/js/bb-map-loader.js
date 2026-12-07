@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.9: optional vibe meter overlay on phones (data-vibe-grow); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -304,6 +304,15 @@
         reject(new Error('hostel-map.js failed to load'));
       };
       document.head.appendChild(s);
+
+      // Optional: on phones, a map shell with data-vibe-grow gets the vibe meter that grows out of the pin
+      // when a hostel's sheet opens (bb-vibe-grow.js; scores come from /assets/data/vibe-scores.json).
+      if (ds.vibeGrow !== undefined && isMobile) {
+        var vg = document.createElement('script');
+        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=1';
+        vg.async = true;
+        document.head.appendChild(vg);
+      }
     });
 
     readyPromise.then(afterReady, function (err) { console.warn('BB map:', err.message); });
