@@ -1722,6 +1722,14 @@ function setupMapPopups(map) {
 
     const svg = card.querySelector('svg');
 
+    // No-panel mode: pages with <html data-vm-no-panel> drop the yellow panel
+    // behind the dial and crop the drawing tight around the round rim.
+    if (document.documentElement.hasAttribute('data-vm-no-panel')) {
+      const panel = svg.querySelector(':scope > rect[style*="ffd400"]');
+      if (panel) panel.remove();
+      svg.setAttribute('viewBox', '63.5 67.286 121.2 121.2');
+    }
+
     // VIBE-meter logo — tighter line spacing and raised trademark.
     svg.insertAdjacentHTML('beforeend', `
       <g class="vm-logo">
