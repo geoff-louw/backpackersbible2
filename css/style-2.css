@@ -6346,6 +6346,22 @@ table.centered-table td {
   }
 }
 
+/* No-panel mode: <html data-vm-no-panel> removes the yellow panel behind the dial.
+   The card becomes square (dial only), sized so the dial stays the same size as before. */
+html[data-vm-no-panel] .vm-vibe-meter-card {
+  max-width:376px;
+  aspect-ratio:1 / 1;
+  margin-top:0;
+  margin-bottom:16px;
+}
+
+@media (max-width:600px) {
+  html[data-vm-no-panel] .vm-vibe-meter-card {
+    width:min(76.6vw,491px);
+    max-width:none;
+  }
+}
+
 /* =====================================
    49. FOOTER CHARACTER ANIMATION
    ===================================== */
