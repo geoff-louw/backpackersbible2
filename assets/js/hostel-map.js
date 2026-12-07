@@ -80,6 +80,9 @@
  *     "Tap the map to open it full-screen" but that tap is deliberately ignored in select mode, so it could not be moved at all.
  *     Cooperative gestures come back when select mode ends.
  *
+ * v6.1 change (offline app): when the browser is offline the map now waits up to 10 seconds to load from the saved
+ *   offline copy before swapping in the fallback picture (it used to swap on the first map error).
+ *
  * v6.0 changes (Google Analytics 4 events; nothing visible changes):
  *   - hostel_marker_click      a hostel pin was clicked / tapped (or activated with Enter / Space)
  *   - hostel_detail_open       a hostel's details were opened: source = 'pin' or 'find_on_map'
@@ -658,12 +661,19 @@
       // connection must not replace a working map with the fallback image.
       let mapHasLoaded = false;
       map.on('load', () => { mapHasLoaded = true; });
+      // v6.1: the downloaded offline app can draw this map with no signal, so one early error (for example a tile
+      // that was not saved) must not swap the map for the picture. When the browser is offline, give the map time
+      // to finish loading from the saved copy, and only show the picture if it has still not loaded after that.
+      let offlineTimer = null;
       map.on('error', e => {
         if (!mapHasLoaded && !navigator.onLine) {
           // navigator.onLine is sometimes wrong (VPNs, virtual network adapters, odd laptops report "offline" while connected),
           // so confirm with a real request before giving up. The address is new each time, so the offline cache cannot answer it.
           fetch('/manifest.json?ping=' + Date.now(), { cache: 'no-store' })
-            .then(() => { /* we are online after all: carry on */ }, () => { if (!mapHasLoaded) showOffline('browser offline'); });
+            .then(() => { /* we are online after all: carry on */ }, () => {
+              if (mapHasLoaded || offlineTimer) return;
+              offlineTimer = setTimeout(() => { if (!mapHasLoaded) showOffline('browser offline'); }, 10000);
+            });
         }
         else console.warn('BB map: non-fatal map error', e && e.error);
       });
