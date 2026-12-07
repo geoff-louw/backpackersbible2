@@ -1,0 +1,209 @@
+{
+ "curiocity-kloof-street": {
+  "name": "CURIOCITY Kloof Street",
+  "location": 9.3,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 8.0,
+  "value": 8.2,
+  "friendliness": 9.0
+ },
+ "long-street-backpackers": {
+  "name": "Long Street Backpackers",
+  "location": 9.5,
+  "partyness": 9.3,
+  "cleanliness": 8.7,
+  "activities": 9.5,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "urban-hive-backpackers": {
+  "name": "Urban Hive Backpackers",
+  "location": 9.5,
+  "partyness": 8.8,
+  "cleanliness": 7.8,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 8.8
+ },
+ "villa-viva-cape-town": {
+  "name": "Villa Viva Cape Town",
+  "location": 9.3,
+  "partyness": 7.8,
+  "cleanliness": 9.2,
+  "activities": 9.0,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "ninety-one-loop-boutique-hostel": {
+  "name": "91 Loop Boutique Hostel",
+  "location": 9.5,
+  "partyness": 7.8,
+  "cleanliness": 8.8,
+  "activities": 8.8,
+  "value": 9.0,
+  "friendliness": 9.2
+ },
+ "two-oceans-backpackers": {
+  "name": "Two Oceans Backpackers",
+  "location": 9.5,
+  "partyness": 8.2,
+  "cleanliness": 7.8,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9.0
+ },
+ "zebra-crossing-backpacker-lodge": {
+  "name": "Zebra Crossing Backpacker Lodge",
+  "location": 9.2,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 7.8,
+  "value": 9.0,
+  "friendliness": 9.7
+ },
+ "bokaap-backpackers": {
+  "name": "Bokaap Backpackers",
+  "location": 9.0,
+  "partyness": 6.5,
+  "cleanliness": 8.0,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "curiocity-green-point": {
+  "name": "CURIOCITY Green Point",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 8.8,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "big-backpackers": {
+  "name": "B.I.G. Backpackers",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9.5,
+  "activities": 8.5,
+  "value": 9.2,
+  "friendliness": 9.8
+ },
+ "big-blue-backpackers": {
+  "name": "Big Blue Backpackers",
+  "location": 9.5,
+  "partyness": 8.0,
+  "cleanliness": 7.5,
+  "activities": 8.0,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "house-on-the-hill": {
+  "name": "House on the Hill",
+  "location": 9.6,
+  "partyness": 5.5,
+  "cleanliness": 8.8,
+  "activities": 7.0,
+  "value": 9.0,
+  "friendliness": 9.5
+ },
+ "never-at-home-cape-town": {
+  "name": "never@home Green Point",
+  "location": 9.6,
+  "partyness": 9.3,
+  "cleanliness": 9.5,
+  "activities": 9.7,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "a-sunflower-stop-backpackers": {
+  "name": "A Sunflower Stop",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 9.3,
+  "friendliness": 9.8
+ },
+ "mojo-hotel": {
+  "name": "Mojo Hotel",
+  "location": 9.5,
+  "partyness": 8.8,
+  "cleanliness": 8.0,
+  "activities": 9.2,
+  "value": 8.0,
+  "friendliness": 8.3
+ },
+ "green-elephant-backpackers": {
+  "name": "Green Elephant Backpackers",
+  "location": 8.5,
+  "partyness": 7.0,
+  "cleanliness": 8.2,
+  "activities": 8.0,
+  "value": 9.0,
+  "friendliness": 9.2
+ },
+ "african-heart-backpackers": {
+  "name": "African Heart Backpackers",
+  "location": 8.5,
+  "partyness": 6.8,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9.0
+ },
+ "riverlodge-backpackers": {
+  "name": "Riverlodge Backpackers",
+  "location": 7.5,
+  "partyness": 5.5,
+  "cleanliness": 6.5,
+  "activities": 7.0,
+  "value": 8.5,
+  "friendliness": 7.5
+ },
+ "lighthouse-farm-backpackers": {
+  "name": "Lighthouse Farm Backpackers Lodge",
+  "location": 7.8,
+  "partyness": 5.5,
+  "cleanliness": 7.8,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 8.5
+ },
+ "hout-bay-dune-lodge": {
+  "name": "Dune Lodge Hout Bay",
+  "location": 9.5,
+  "partyness": 6.8,
+  "cleanliness": 9.0,
+  "activities": 8.5,
+  "value": 9.0,
+  "friendliness": 9.5
+ },
+ "saltycrax-backpackers": {
+  "name": "SaltyCrax Backpackers",
+  "location": 9.0,
+  "partyness": 8.2,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 9.0,
+  "friendliness": 9.3
+ },
+ "african-soul-surfer-backpackers": {
+  "name": "African Soul Surfer",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.2,
+  "activities": 9.8,
+  "value": 8.3,
+  "friendliness": 9.2
+ },
+ "cape-nomads": {
+  "name": "Cape Nomads",
+  "location": 9.6,
+  "partyness": 7.0,
+  "cleanliness": 8.3,
+  "activities": 9.0,
+  "value": 8.5,
+  "friendliness": 9.2
+ }
+}
