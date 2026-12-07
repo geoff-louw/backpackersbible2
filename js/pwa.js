@@ -426,7 +426,7 @@
     if (navigator.wakeLock && navigator.wakeLock.request) {
       navigator.wakeLock.request('screen').then(function (w) { wake = w; }).catch(function () {});
     }
-    showSheet({ title: 'Downloading the guide', html: 'Getting ready…', progress: 0,
+    showSheet({ title: 'Downloading the guide', html: 'Getting ready… This is a big download, so Wi-Fi is best. You can cancel at any time.', progress: 0,
       actions: [{ label: 'Cancel', onClick: function () { cancelled = true; } }] });
 
     whenWorkerReady(15000).then(function (ok) {
@@ -438,11 +438,13 @@
         showSheet({ title: 'Download stopped', html: 'What was saved is kept, so the next try carries on from here.',
           actions: [{ label: 'Resume', primary: true, onClick: function () { runDownload(packId); } }, { label: 'Close', onClick: hideSheet }] });
       } else if (r.ok) {
-        showSheet({ title: '✓ Ready offline', html: 'The guide is saved on this device' + ((r.failedOther || r.failedCritical) ? ' (' + (r.failedOther + r.failedCritical) + ' small items could not be saved).' : '.') +
-          ' It works with no signal, including the map.' +
-          (isStandalone ? '' : (store().installed
-            ? ' Look for the app icon on your home screen.'
-            : ' To add an icon, open the browser menu (<b>⋮</b> or <b>≡</b>) and look for <b>Install app</b> or <b>Add to Home screen</b>. If your phone doesn’t offer either, bookmark this page: it still opens offline from your browser.')),
+        var homeIcon = isStandalone || !!store().installed;
+        showSheet({ title: '✓ Ready offline',
+          html: 'The guide is saved on this phone, map included, and works with no signal.' +
+                ((r.failedOther || r.failedCritical) ? ' (' + (r.failedOther + r.failedCritical) + ' small items could not be saved.)' : '') +
+                (homeIcon ? ' Open it any time from the icon on your home screen.'
+                          : ' Open <b>backpackersbible.com</b> in your browser any time, even with no signal.' +
+                            '<br><small style="color:#555">This phone didn’t offer a home-screen icon. Some phones do it from the browser menu (⋮), but not all.</small>'),
           progress: 1, actions: [{ label: 'Done', primary: true, onClick: function () { hideSheet(); refreshStatus(); } }] });
         refreshStatus();
       } else {
@@ -500,42 +502,51 @@
       var size = mb(packBytes(data.packs[packId]));
       var already = !!store().installed;
       showSheet({
-        title: already ? 'Download the ' + titleFor(packId, data) + ' guide' : 'Install ' + titleFor(packId, data) + ' guide',
+        title: 'Save the ' + titleFor(packId, data) + ' guide for offline use',
         html: already
-          ? 'The app is already on this device. Download the guide here (about ' + size + ') and the app will use it offline.'
-          : 'Your browser hasn’t offered to add an icon. You can try its menu (<b>⋮</b> or <b>≡</b>) for <b>Install app</b> or <b>Add to Home screen</b>. ' +
-            'If there isn’t one, no problem: download the guide now (about ' + size + ') and it will open offline from your browser. Bookmark the page to find it again.',
-        actions: [{ label: 'Download now', primary: true, onClick: function () { runDownload(packId); } }, { label: 'Close', onClick: hideSheet }]
+          ? 'The app is already on this phone. Download the guide here (about ' + size + ') and the app will use it offline.'
+          : 'Your browser can’t add an app icon automatically, but it can still save the whole guide, map included (about ' + size + '). ' +
+            'Afterwards it opens from your browser with no signal. Best on Wi-Fi.',
+        actions: [{ label: 'Download (' + size + ')', primary: true, onClick: function () { runDownload(packId); } }, { label: 'Not now', onClick: hideSheet }]
       });
     }).catch(function () { hideSheet(); });
   }
 
-  /* Called synchronously from the click, so prompt() keeps its user gesture. */
+  function promptInstall(packId, dp) {
+    deferredPrompt = null;
+    refreshVisibility();
+    dp.prompt();
+    dp.userChoice.then(function (choice) {
+      if (choice.outcome === 'accepted') {
+        var st = store(); st.installed = Date.now(); saveStore(st);
+        runDownload(packId);          /* straight on: the progress sheet shows the size and a Cancel button */
+      } else {
+        loadPacks().then(function (data) {
+          showSheet({ title: 'No problem', html: 'You can still save the guide for offline use in this browser, without the home-screen icon.',
+            actions: [{ label: 'Download anyway (' + mb(packBytes(data.packs[packId])) + ')', onClick: function () { runDownload(packId); } },
+                      { label: 'Close', onClick: hideSheet }] });
+        });
+      }
+    });
+  }
+
+  /* Called from the click, so prompt() keeps its user gesture. */
   function startFlow(packId) {
     if (isStandalone) { offerDownload(packId); return; }
 
-    if (deferredPrompt) {
-      var dp = deferredPrompt;
-      deferredPrompt = null;
-      refreshVisibility();
-      dp.prompt();
-      dp.userChoice.then(function (choice) {
-        if (choice.outcome === 'accepted') {
-          var st = store(); st.installed = Date.now(); saveStore(st);
-          if (onWifi()) runDownload(packId); else offerDownload(packId, { installed: true });
-        } else {
-          loadPacks().then(function (data) {
-            showSheet({ title: 'No problem', html: 'You can still save the guide for offline use in this browser, without the home-screen icon.',
-              actions: [{ label: 'Download anyway (' + mb(packBytes(data.packs[packId])) + ')', onClick: function () { runDownload(packId); } },
-                        { label: 'Close', onClick: hideSheet }] });
-          });
-        }
-      });
-      return;
-    }
+    if (deferredPrompt) { promptInstall(packId, deferredPrompt); return; }
 
     if (isIos) { iosSheet(); return; }
-    manualSheet(packId);
+
+    /* Chrome can take a second or two after the page loads to offer the install box.
+       A tap keeps its permission for several seconds, so wait briefly before giving up. */
+    showSheet({ title: 'One moment…', html: 'Checking whether your phone can add the app…' });
+    var waited = 0;
+    var timer = setInterval(function () {
+      waited += 150;
+      if (deferredPrompt) { clearInterval(timer); hideSheet(); promptInstall(packId, deferredPrompt); }
+      else if (waited >= 2500) { clearInterval(timer); manualSheet(packId); }
+    }, 150);
   }
 
   document.addEventListener('click', function (e) {
