@@ -1744,6 +1744,13 @@ function setupMapPopups(map) {
       if (card.dataset.vmAnimationsStarted === 'true') return;
       card.dataset.vmAnimationsStarted = 'true';
 
+      // Remember every needle's stop function so the map overlay can end the idle wiggle when it closes.
+      const stops = [];
+      card.vmStopAnimations = function () {
+        stops.forEach(function (stop) { stop(); });
+        stops.length = 0;
+      };
+
       const miniScaleAngles = [
         90.02, 120.53, 149.92, 180.93, 212.76,
         241.42, 269.88, 303.53, 336.15, 368.03, 399.90
@@ -1767,12 +1774,12 @@ function setupMapPopups(map) {
 
         const rotation = targetPointerAngle - baseAngle;
 
-        animateSvgNeedle(
+        stops.push(animateSvgNeedle(
           needle, 0, rotation,
           settings.settle, settings.wiggle,
           settings.delay, settings.idleDuration,
           123.89387, 153.76831
-        );
+        ));
       });
 
       const mainNeedle = card.querySelector('[data-vm-needle="partyness"]');
@@ -1781,11 +1788,11 @@ function setupMapPopups(map) {
         const startAngle = 141.280309;
         const targetAngle = startAngle + partyScore * 27;
 
-        animateSvgNeedle(
+        stops.push(animateSvgNeedle(
           mainNeedle, startAngle, targetAngle,
           5500, 0, 0, 0,
           123.77471, 127.88613
-        );
+        ));
       }
     };
 
@@ -1886,6 +1893,9 @@ function setupMapPopups(map) {
 
     cards.forEach(card => observer.observe(card));
   }
+
+  // Used by the map's vibe meter overlay (bb-vibe-grow.js): builds one meter on a card it creates.
+  window.BB_VibeMeter = { build: buildMeter };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initialise);
