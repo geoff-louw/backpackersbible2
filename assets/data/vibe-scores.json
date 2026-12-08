@@ -1,84 +1,165 @@
 {
- "curiocity-kloof-street": {
-  "name": "CURIOCITY Kloof Street",
-  "location": 9.3,
-  "partyness": 7.5,
-  "cleanliness": 8.5,
-  "activities": 8.0,
-  "value": 8.2,
-  "friendliness": 9.0
- },
- "long-street-backpackers": {
-  "name": "Long Street Backpackers",
+ "1322-backpackers-international": {
+  "name": "1322 BACKPACKERS INTERNATIONAL",
   "location": 9.5,
-  "partyness": 9.3,
-  "cleanliness": 8.7,
-  "activities": 9.5,
-  "value": 8.8,
-  "friendliness": 9.3
- },
- "urban-hive-backpackers": {
-  "name": "Urban Hive Backpackers",
-  "location": 9.5,
-  "partyness": 8.8,
-  "cleanliness": 7.8,
-  "activities": 8.5,
-  "value": 8.8,
-  "friendliness": 8.8
- },
- "villa-viva-cape-town": {
-  "name": "Villa Viva Cape Town",
-  "location": 9.3,
-  "partyness": 7.8,
-  "cleanliness": 9.2,
-  "activities": 9.0,
-  "value": 9.2,
-  "friendliness": 9.5
- },
- "ninety-one-loop-boutique-hostel": {
-  "name": "91 Loop Boutique Hostel",
-  "location": 9.5,
-  "partyness": 7.8,
+  "partyness": 8,
   "cleanliness": 8.8,
-  "activities": 8.8,
-  "value": 9.0,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.8
+ },
+ "a-sunflower-stop-backpackers": {
+  "name": "A Sunflower Stop",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 9.3,
+  "friendliness": 9.8
+ },
+ "accoustix-lodge-backpacker": {
+  "name": "ACCOUSTIX LODGE & BACKPACKER",
+  "location": 7.5,
+  "partyness": 8.5,
+  "cleanliness": 7.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "african-heart-backpackers": {
+  "name": "African Heart Backpackers",
+  "location": 8.5,
+  "partyness": 6.8,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "african-soul-surfer-backpackers": {
+  "name": "African Soul Surfer",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.2,
+  "activities": 9.8,
+  "value": 8.3,
   "friendliness": 9.2
  },
- "two-oceans-backpackers": {
-  "name": "Two Oceans Backpackers",
-  "location": 9.5,
-  "partyness": 8.2,
-  "cleanliness": 7.8,
-  "activities": 7.5,
-  "value": 8.5,
-  "friendliness": 9.0
- },
- "zebra-crossing-backpacker-lodge": {
-  "name": "Zebra Crossing Backpacker Lodge",
-  "location": 9.2,
-  "partyness": 6.5,
-  "cleanliness": 8.2,
-  "activities": 7.8,
-  "value": 9.0,
-  "friendliness": 9.7
- },
- "bokaap-backpackers": {
-  "name": "Bokaap Backpackers",
-  "location": 9.0,
-  "partyness": 6.5,
-  "cleanliness": 8.0,
-  "activities": 7.5,
-  "value": 8.5,
-  "friendliness": 8.8
- },
- "curiocity-green-point": {
-  "name": "CURIOCITY Green Point",
-  "location": 9.5,
+ "african-ubuntu-backpackers": {
+  "name": "AFRICAN UBUNTU BACKPACKERS",
+  "location": 10,
   "partyness": 7.5,
   "cleanliness": 8.5,
-  "activities": 8.8,
-  "value": 8.8,
-  "friendliness": 9.3
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "aliwal-dive-centre": {
+  "name": "ALIWAL DIVE CENTRE",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "amakaya-backpackers": {
+  "name": "Amakaya Backpackers & Apartments",
+  "location": 8.8,
+  "partyness": 4.5,
+  "cleanliness": 8.2,
+  "activities": 8,
+  "value": 8,
+  "friendliness": 9
+ },
+ "amapondo-backpackers": {
+  "name": "AMAPONDO BACKPACKERS",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 8.5,
+  "activities": 7,
+  "value": 7,
+  "friendliness": 5
+ },
+ "amphitheatre-backpackers": {
+  "name": "AMPHITHEATRE BACKPACKERS LODGE",
+  "location": 9.2,
+  "partyness": 8,
+  "cleanliness": 7.8,
+  "activities": 9.5,
+  "value": 3,
+  "friendliness": 6
+ },
+ "ansteys-beach-backpackers": {
+  "name": "ANSTEYS BEACH BACKPACKERS",
+  "location": 8.8,
+  "partyness": 6.5,
+  "cleanliness": 9.5,
+  "activities": 8.5,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "augrabies-backpackers": {
+  "name": "AUGRABIES BACKPACKERS",
+  "location": 9.5,
+  "partyness": 6,
+  "cleanliness": 8,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "away-with-the-fairies": {
+  "name": "AWAY WITH THE FAIRIES BACKPACKERS",
+  "location": 9.8,
+  "partyness": 7,
+  "cleanliness": 7.8,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 7
+ },
+ "aweh-africa-backpackers": {
+  "name": "AWEH AFRICA BACKPACKERS",
+  "location": 7,
+  "partyness": 7.5,
+  "cleanliness": 6.5,
+  "activities": 7.5,
+  "value": 8,
+  "friendliness": 9
+ },
+ "ballito-backpackers": {
+  "name": "BALLITO BACKPACKERS",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 7,
+  "activities": 8.5,
+  "value": 7,
+  "friendliness": 7
+ },
+ "barrydale-backpackers": {
+  "name": "BARRYDALE BACKPACKERS",
+  "location": 9,
+  "partyness": 8.5,
+  "cleanliness": 6.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "berg-backpackers": {
+  "name": "BERG BACKPACKERS",
+  "location": 8.5,
+  "partyness": 4.5,
+  "cleanliness": 8.8,
+  "activities": 7.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "bibs-backpackers": {
+  "name": "BIBS INTERNATIONAL BACKPACKERS",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 7,
+  "activities": 10,
+  "value": 7,
+  "friendliness": 9
  },
  "big-backpackers": {
   "name": "B.I.G. Backpackers",
@@ -92,74 +173,497 @@
  "big-blue-backpackers": {
   "name": "Big Blue Backpackers",
   "location": 9.5,
-  "partyness": 8.0,
+  "partyness": 8,
   "cleanliness": 7.5,
-  "activities": 8.0,
+  "activities": 8,
   "value": 8.5,
   "friendliness": 9.2
  },
- "house-on-the-hill": {
-  "name": "House on the Hill",
-  "location": 9.6,
-  "partyness": 5.5,
-  "cleanliness": 8.8,
-  "activities": 7.0,
-  "value": 9.0,
+ "blue-skies-backpackers": {
+  "name": "BLUE SKIES BACKPACKERS",
+  "location": 8,
+  "partyness": 7.5,
+  "cleanliness": 8.4,
+  "activities": 8.5,
+  "value": 9.5,
+  "friendliness": 9.6
+ },
+ "bokaap-backpackers": {
+  "name": "Bokaap Backpackers",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "brown-sugar-backpackers": {
+  "name": "BROWN SUGAR BACKPACKERS",
+  "location": 9,
+  "partyness": 8,
+  "cleanliness": 9.4,
+  "activities": 8.5,
+  "value": 9.6,
+  "friendliness": 10
+ },
+ "buccaneers-chintsa-ss": {
+  "name": "BUCCANEERS LODGE & BACKPACKERS",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 8.5,
+  "activities": 10,
+  "value": 9,
   "friendliness": 9.5
  },
- "never-at-home-cape-town": {
-  "name": "never@home Green Point",
-  "location": 9.6,
-  "partyness": 9.3,
-  "cleanliness": 9.5,
-  "activities": 9.7,
-  "value": 8.8,
-  "friendliness": 9.3
+ "buffalo-backpackers": {
+  "name": "BUFFALO BACKPACKERS",
+  "location": 5,
+  "partyness": 6,
+  "cleanliness": 6,
+  "activities": 5,
+  "value": 8.5,
+  "friendliness": 5.5
  },
- "a-sunflower-stop-backpackers": {
-  "name": "A Sunflower Stop",
+ "bulungula-lodge": {
+  "name": "BULUNGULA LODGE",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "cape-agulhas-backpackers": {
+  "name": "CAPE AGULHAS BACKPACKERS",
   "location": 9.5,
   "partyness": 8.5,
   "cleanliness": 9.2,
+  "activities": 9.5,
+  "value": 9.4,
+  "friendliness": 5
+ },
+ "cape-nomads": {
+  "name": "Cape Nomads",
+  "location": 9.6,
+  "partyness": 7,
+  "cleanliness": 8.3,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "cederberg-oasis": {
+  "name": "CEDERBERG OASIS BACKPACKERS",
+  "location": 8.5,
+  "partyness": 7,
+  "cleanliness": 8.8,
+  "activities": 9.5,
+  "value": 9.4,
+  "friendliness": 9.2
+ },
+ "clarens-inn-backpackers": {
+  "name": "CLARENS INN AND BACKPACKERS",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 6.5,
   "activities": 8.5,
-  "value": 9.3,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "coffee-shack-backpackers": {
+  "name": "COFFEE SHACK BACKPACKERS",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 8.5,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "coral-divers": {
+  "name": "CORAL DIVERS",
+  "location": 9,
+  "partyness": 8,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "curiocity-backpackers": {
+  "name": "CURIOCITY BACKPACKERS",
+  "location": 5,
+  "partyness": 8.5,
+  "cleanliness": 8.4,
+  "activities": 9,
+  "value": 8,
+  "friendliness": 9.2
+ },
+ "curiocity-green-point": {
+  "name": "CURIOCITY Green Point",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 8.8,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "curiocity-kloof-street": {
+  "name": "CURIOCITY Kloof Street",
+  "location": 9.3,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 8,
+  "value": 8.2,
+  "friendliness": 9
+ },
+ "de-bos-backpackers": {
+  "name": "DE BOS GUEST FARM & BACKPACKERS",
+  "location": 9.2,
+  "partyness": 5.5,
+  "cleanliness": 9.5,
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "dijembe-backpackers": {
+  "name": "Dijembe Backpackers",
+  "location": 8.5,
+  "partyness": 7,
+  "cleanliness": 7,
+  "activities": 9,
+  "value": 8,
+  "friendliness": 8.2
+ },
+ "driftwood-backpacking-lodge": {
+  "name": "DRIFTWOOD BACKPACKING LODGE",
+  "location": 8.5,
+  "partyness": 4.5,
+  "cleanliness": 7.5,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "durban-backpackers-on-the-beach": {
+  "name": "DURBAN BACKPACKERS — ON THE BEACH",
+  "location": 7.5,
+  "partyness": 3,
+  "cleanliness": 5.5,
+  "activities": 6.5,
+  "value": 5.5,
+  "friendliness": 8
+ },
+ "earthworm-margate-backpackers": {
+  "name": "THE EARTHWORM MARGATE BACKPACKERS",
+  "location": 8,
+  "partyness": 4,
+  "cleanliness": 7.5,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "elands-bay-offshore": {
+  "name": "ELANDS BAY OFFSHORE SURF BACKPACKERS",
+  "location": 10,
+  "partyness": 6,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "elephant-walk-backpackers": {
+  "name": "ELEPHANT WALK GUESTHOUSE & BACKPACKERS",
+  "location": 9.5,
+  "partyness": 5.5,
+  "cleanliness": 6,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 7.5
+ },
+ "elundini-backpackers": {
+  "name": "ELUNDINI BACKPACKERS",
+  "location": 8.8,
+  "partyness": 6.5,
+  "cleanliness": 9.6,
+  "activities": 9.8,
+  "value": 9.8,
   "friendliness": 9.8
  },
- "mojo-hotel": {
-  "name": "Mojo Hotel",
+ "entsabeni-backpackers": {
+  "name": "ENTSABENI BACKPACKERS",
+  "location": 7.5,
+  "partyness": 3.5,
+  "cleanliness": 8,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 8
+ },
+ "ermelo-backpackers": {
+  "name": "ERMELO BACKPACKERS",
+  "location": 7,
+  "partyness": 6,
+  "cleanliness": 8,
+  "activities": 6,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "explorer-backpackers": {
+  "name": "EXPLORER BACKPACKERS",
   "location": 9.5,
-  "partyness": 8.8,
-  "cleanliness": 8.0,
-  "activities": 9.2,
-  "value": 8.0,
-  "friendliness": 8.3
+  "partyness": 9.5,
+  "cleanliness": 9.5,
+  "activities": 9,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "fairy-knowe-backpackers": {
+  "name": "Fairy Knowe Backpackers",
+  "location": 10,
+  "partyness": 10,
+  "cleanliness": 8.5,
+  "activities": 9.8,
+  "value": 9.5,
+  "friendliness": 10
+ },
+ "freedom-o-clock": {
+  "name": "FREEDOM O'CLOCK BACKPACKERS RETREAT",
+  "location": 10,
+  "partyness": 5.5,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "gecko-creek": {
+  "name": "GECKO CREEK WILDERNESS LODGE",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 9.2,
+  "friendliness": 9
+ },
+ "george-backpackers": {
+  "name": "George Backpackers",
+  "location": 8.2,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "gibela-travellers-lodge": {
+  "name": "GIBELA TRAVELLERS LODGE",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 9.2,
+  "activities": 7,
+  "value": 8.5,
+  "friendliness": 9.5
  },
  "green-elephant-backpackers": {
   "name": "Green Elephant Backpackers",
   "location": 8.5,
-  "partyness": 7.0,
+  "partyness": 7,
   "cleanliness": 8.2,
-  "activities": 8.0,
-  "value": 9.0,
+  "activities": 8,
+  "value": 9,
   "friendliness": 9.2
  },
- "african-heart-backpackers": {
-  "name": "African Heart Backpackers",
+ "hamburg-backpackers": {
+  "name": "HAMBURG BACKPACKERS",
+  "location": 9,
+  "partyness": 2.5,
+  "cleanliness": 8,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 8.5
+ },
+ "hazyview-adventure-backpackers-kruger": {
+  "name": "HAZYVIEW ADVENTURE BACKPACKERS",
   "location": 8.5,
-  "partyness": 6.8,
+  "partyness": 7.5,
+  "cleanliness": 6,
+  "activities": 9.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "hermanus-backpackers": {
+  "name": "HERMANUS BACKPACKERS",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 9.3,
+  "activities": 9.5,
+  "value": 9.4,
+  "friendliness": 9.6
+ },
+ "heuningvlei": {
+  "name": "HEUNINGVLEI BACKPACKERS LODGE",
+  "location": 9,
+  "partyness": 3.5,
   "cleanliness": 8.5,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "hout-bay-dune-lodge": {
+  "name": "Dune Lodge Hout Bay",
+  "location": 9.5,
+  "partyness": 6.8,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "ikhayalam-lodge": {
+  "name": "IKHAYALAM LODGE AND TOURS",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 5.5,
+  "activities": 9.5,
+  "value": 6,
+  "friendliness": 7
+ },
+ "isinkwe": {
+  "name": "ISINKWE SAFARIS BUSH CAMP",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "island-vibe-backpackers-jbay": {
+  "name": "ISLAND VIBE BACKPACKERS",
+  "location": 10,
+  "partyness": 10,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.5,
+  "friendliness": 9.5
+ },
+ "island-vibe-knysna": {
+  "name": "Island Vibe Knysna",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "jacobs-bay-backpackers": {
+  "name": "JACOBS BAY BACKPACKERS — THE PLOT",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 6,
+  "activities": 7.5,
+  "value": 7,
+  "friendliness": 8.5
+ },
+ "jikeleza-lodge": {
+  "name": "JIKELEZA LODGE BACKPACKERS HOSTEL",
+  "location": 7.5,
+  "partyness": 7.5,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "joburg-backpackers": {
+  "name": "JOBURG BACKPACKERS",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "jungle-monkey-backpackers": {
+  "name": "JUNGLE MONKEY BACKPACKERS",
+  "location": 8,
+  "partyness": 9,
+  "cleanliness": 7,
+  "activities": 5,
+  "value": 7.5,
+  "friendliness": 2
+ },
+ "keedols-backpackers": {
+  "name": "Keedols Inn & Backpackers",
+  "location": 9.3,
+  "partyness": 4.5,
+  "cleanliness": 8.2,
+  "activities": 6,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "khotso-lodge": {
+  "name": "KHOTSO LODGE & HORSE TRAILS",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 9.2,
+  "friendliness": 9.2
+ },
+ "knysna-backpackers": {
+  "name": "Knysna Backpackers",
+  "location": 8,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "kruger-inn-backpackers": {
+  "name": "KRUGER INN BACKPACKERS",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.7,
+  "activities": 9.8,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "kruger-view-backpackers": {
+  "name": "KRUGER VIEW BACKPACKERS",
+  "location": 9.8,
+  "partyness": 6,
+  "cleanliness": 7.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "lakeview-backpackers": {
+  "name": "LAKEVIEW BACKPACKERS",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 8,
   "activities": 7.5,
   "value": 8.5,
-  "friendliness": 9.0
+  "friendliness": 9
  },
- "riverlodge-backpackers": {
-  "name": "Riverlodge Backpackers",
-  "location": 7.5,
-  "partyness": 5.5,
-  "cleanliness": 6.5,
-  "activities": 7.0,
-  "value": 8.5,
-  "friendliness": 7.5
+ "lebos-soweto-backpackers": {
+  "name": "LEBO'S SOWETO BACKPACKERS",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "legends-backpackers": {
+  "name": "LEGENDS BACKPACKERS LODGE",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 7,
+  "activities": 9,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "lidwala-backpacker-lodge": {
+  "name": "LIDWALA BACKPACKER LODGE",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8.8,
+  "activities": 9.5,
+  "value": 8.6,
+  "friendliness": 9.6
  },
  "lighthouse-farm-backpackers": {
   "name": "Lighthouse Farm Backpackers Lodge",
@@ -170,40 +674,769 @@
   "value": 8.8,
   "friendliness": 8.5
  },
- "hout-bay-dune-lodge": {
-  "name": "Dune Lodge Hout Bay",
-  "location": 9.5,
-  "partyness": 6.8,
-  "cleanliness": 9.0,
-  "activities": 8.5,
-  "value": 9.0,
+ "little-house-on-supers": {
+  "name": "THE LITTLE HOUSE ON SUPERS AT SUPERTUBES",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8,
+  "activities": 7.5,
+  "value": 8,
   "friendliness": 9.5
+ },
+ "long-street-backpackers": {
+  "name": "Long Street Backpackers",
+  "location": 9.5,
+  "partyness": 9.3,
+  "cleanliness": 8.7,
+  "activities": 9.5,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "louis-at-magwa": {
+  "name": "LOUIS AT MAGWA",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "lungile-backpackers": {
+  "name": "LUNGILE BACKPACKERS",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 10,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 9
+ },
+ "malealea-lodge": {
+  "name": "MALEALEA LODGE",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "maluti-backpackers": {
+  "name": "MALUTI BACKPACKERS",
+  "location": 8.5,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 8.5,
+  "value": 7,
+  "friendliness": 7.8
+ },
+ "mantis-and-moon-backpackers": {
+  "name": "MANTIS AND MOON BACKPACKERS LODGE",
+  "location": 9,
+  "partyness": 9,
+  "cleanliness": 7,
+  "activities": 10,
+  "value": 7.5,
+  "friendliness": 6
+ },
+ "mcgregor-backpackers": {
+  "name": "MCGREGOR BACKPACKERS",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 9.8,
+  "activities": 9,
+  "value": 9.6,
+  "friendliness": 9.6
+ },
+ "mdumbi-backpackers": {
+  "name": "MDUMBI BACKPACKERS",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "mikasa-sukasa-backpackers": {
+  "name": "MIKASA SUKASA BACKPACKERS",
+  "location": 4,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "mile-crunchers-backpackers": {
+  "name": "Mile Crunchers Backpackers",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 7,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "mojo-hotel": {
+  "name": "Mojo Hotel",
+  "location": 9.5,
+  "partyness": 8.8,
+  "cleanliness": 8,
+  "activities": 9.2,
+  "value": 8,
+  "friendliness": 8.3
+ },
+ "monzi-safaris": {
+  "name": "MONZI SAFARIS BACKPACKERS",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 8,
+  "friendliness": 9
+ },
+ "mountain-base-backpackers": {
+  "name": "MOUNTAIN BASE BACKPACKERS",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 8.5
+ },
+ "msunduzi-river-view-backpackers": {
+  "name": "MSUNDUZI RIVER VIEW BACKPACKERS",
+  "location": 6.5,
+  "partyness": 3.5,
+  "cleanliness": 5.5,
+  "activities": 4.5,
+  "value": 5.5,
+  "friendliness": 7.5
+ },
+ "mthatha-backpackers": {
+  "name": "MTHATHA BACKPACKERS & TOURS",
+  "location": 7,
+  "partyness": 5,
+  "cleanliness": 7,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "natural-moments": {
+  "name": "NATURAL MOMENTS BUSH CAMP & DIVING",
+  "location": 8,
+  "partyness": 8,
+  "cleanliness": 7,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "never-at-home-cape-town": {
+  "name": "never@home Green Point",
+  "location": 9.6,
+  "partyness": 9.3,
+  "cleanliness": 9.5,
+  "activities": 9.7,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "ninety-one-loop-boutique-hostel": {
+  "name": "91 Loop Boutique Hostel",
+  "location": 9.5,
+  "partyness": 7.8,
+  "cleanliness": 8.8,
+  "activities": 8.8,
+  "value": 9,
+  "friendliness": 9.2
+ },
+ "nothando-backpackers": {
+  "name": "Nothando Backpackers",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 9.5,
+  "activities": 8,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "old-vic-travellers-inn-kruger": {
+  "name": "OLD VIC TRAVELLERS INN",
+  "location": 8.5,
+  "partyness": 8,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "orange-elephant-backpackers": {
+  "name": "ORANGE ELEPHANT BACKPACKERS",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 7.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "orange-elephant-backpackers-ss": {
+  "name": "ORANGE ELEPHANT BACKPACKERS",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 7.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "otters-bend": {
+  "name": "OTTER'S BEND LODGE",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 8.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "owlhouse-backpackers": {
+  "name": "OWLHOUSE BACKPACKERS",
+  "location": 9.2,
+  "partyness": 4.5,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.2
+ },
+ "paarl-backpackers": {
+  "name": "PAARL BACKPACKERS",
+  "location": 6,
+  "partyness": 4,
+  "cleanliness": 3.5,
+  "activities": 6,
+  "value": 4,
+  "friendliness": 5
+ },
+ "park-house-lodge": {
+  "name": "Park House Lodge",
+  "location": 8.8,
+  "partyness": 6.5,
+  "cleanliness": 7,
+  "activities": 7.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "peacevale-backpackers": {
+  "name": "PEACEVALE BACKPACKERS",
+  "location": 7.5,
+  "partyness": 3,
+  "cleanliness": 7.5,
+  "activities": 8,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "pilipili-beach-cabanas": {
+  "name": "PiliPili Beach Cabanas",
+  "location": 10,
+  "partyness": 8,
+  "cleanliness": 8,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "plett-beachfront": {
+  "name": "Plett Beachfront Accommodation",
+  "location": 10,
+  "partyness": 7,
+  "cleanliness": 8.8,
+  "activities": 8.5,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "pmb-backpackers-lodge": {
+  "name": "PMB BACKPACKERS LODGE",
+  "location": 8,
+  "partyness": 4.5,
+  "cleanliness": 7.5,
+  "activities": 5.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "pretoria-backpackers": {
+  "name": "PRETORIA BACKPACKERS",
+  "location": 9,
+  "partyness": 5,
+  "cleanliness": 8,
+  "activities": 7.5,
+  "value": 8,
+  "friendliness": 9
+ },
+ "pumula-surf-camp": {
+  "name": "PUMULA SURF CAMP",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.5,
+  "friendliness": 10
+ },
+ "ramabanta-trading-post": {
+  "name": "RAMABANTA TRADING POST ADVENTURES & LODGE",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "riverfront-backpackers": {
+  "name": "RIVERFRONT BACKPACKERS",
+  "location": 7,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "riverlodge-backpackers": {
+  "name": "Riverlodge Backpackers",
+  "location": 7.5,
+  "partyness": 5.5,
+  "cleanliness": 6.5,
+  "activities": 7,
+  "value": 8.5,
+  "friendliness": 7.5
+ },
+ "riverside-manor": {
+  "name": "RIVERSIDE MANOR",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 9.2,
+  "activities": 7.5,
+  "value": 8.8,
+  "friendliness": 9.2
+ },
+ "robertson-boutique-backpackers": {
+  "name": "ROBERTSON BOUTIQUE BACKPACKERS",
+  "location": 9,
+  "partyness": 3.5,
+  "cleanliness": 9,
+  "activities": 9,
+  "value": 9,
+  "friendliness": 9
+ },
+ "rosebank-backpackers-central": {
+  "name": "ROSEBANK BACKPACKERS CENTRAL",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 5.5,
+  "activities": 6.5,
+  "value": 7.5,
+  "friendliness": 7
+ },
+ "sabie-backpackers": {
+  "name": "SABIE BACKPACKERS",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 7,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 7.5
  },
  "saltycrax-backpackers": {
   "name": "SaltyCrax Backpackers",
-  "location": 9.0,
+  "location": 9,
   "partyness": 8.2,
   "cleanliness": 8.5,
   "activities": 9.5,
-  "value": 9.0,
+  "value": 9,
   "friendliness": 9.3
  },
- "african-soul-surfer-backpackers": {
-  "name": "African Soul Surfer",
-  "location": 9.8,
-  "partyness": 8.5,
-  "cleanliness": 8.2,
+ "sani-lodge-backpackers": {
+  "name": "SANI LODGE BACKPACKERS",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8.8,
   "activities": 9.8,
-  "value": 8.3,
-  "friendliness": 9.2
+  "value": 8.4,
+  "friendliness": 8.6
  },
- "cape-nomads": {
-  "name": "Cape Nomads",
-  "location": 9.6,
-  "partyness": 7.0,
-  "cleanliness": 8.3,
-  "activities": 9.0,
+ "santos-express-train-lodge": {
+  "name": "Santos Express Train Lodge",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 8,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 8.8
+ },
+ "satvik-backpackers": {
+  "name": "SATVIK BACKPACKERS",
+  "location": 8.5,
+  "partyness": 4,
+  "cleanliness": 6.5,
+  "activities": 7.5,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "sea-shack": {
+  "name": "SEA SHACK",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 9.5
+ },
+ "seals-backpackers": {
+  "name": "SEALS BACKPACKERS",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 8.5,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 9
+ },
+ "sedgefield-backpacker": {
+  "name": "Sedgefield Backpacker",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 6.5,
+  "activities": 6.5,
+  "value": 7.5,
+  "friendliness": 7.5
+ },
+ "shark-shack-backpackers": {
+  "name": "Shark Shack Backpackers",
+  "location": 8.7,
+  "partyness": 5.8,
+  "cleanliness": 6.5,
+  "activities": 6.5,
+  "value": 7.5,
+  "friendliness": 8
+ },
+ "shik-shack-backpackers-kruger": {
+  "name": "SHIK SHACK TOURS & BACKPACKERS",
+  "location": 8,
+  "partyness": 6.5,
+  "cleanliness": 8.5,
+  "activities": 9.5,
   "value": 8.5,
-  "friendliness": 9.2
+  "friendliness": 9.5
+ },
+ "sondzela-backpackers": {
+  "name": "SONDZELA BACKPACKERS",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 9.8,
+  "activities": 10,
+  "value": 9.6,
+  "friendliness": 9.6
+ },
+ "sugar-shack-backpackers": {
+  "name": "SUGAR SHACK BACKPACKERS",
+  "location": 7,
+  "partyness": 8.5,
+  "cleanliness": 6,
+  "activities": 5.5,
+  "value": 6,
+  "friendliness": 5.5
+ },
+ "summer-place-backpackers-lodge": {
+  "name": "SUMMER PLACE BACKPACKERS LODGE",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 9
+ },
+ "tekweni-backpackers": {
+  "name": "TEKWENI BACKPACKERS HOSTEL",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 6.5,
+  "activities": 7,
+  "value": 7.5,
+  "friendliness": 9
+ },
+ "terra-khaya": {
+  "name": "TERRA KHAYA ECO BACKPACKERS",
+  "location": 9.2,
+  "partyness": 5.5,
+  "cleanliness": 8.6,
+  "activities": 9.8,
+  "value": 8,
+  "friendliness": 7
+ },
+ "terrylinn-backpackers": {
+  "name": "TERRYLINN BACKPACKERS HOSTEL",
+  "location": 9.5,
+  "partyness": 3.5,
+  "cleanliness": 8.5,
+  "activities": 6.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "the-growcery-camp": {
+  "name": "THE GROWCERY CAMP",
+  "location": 9.5,
+  "partyness": 6,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "the-kraal-backpackers": {
+  "name": "THE KRAAL BACKPACKERS",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "the-riverdeck-lodge": {
+  "name": "The Riverdeck Lodge and Backpackers",
+  "location": 9.2,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 8,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "the-smokey-moon": {
+  "name": "THE SMOKEY MOON",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 5.5,
+  "activities": 5.5,
+  "value": 7,
+  "friendliness": 7.5
+ },
+ "the-spot-backpackers": {
+  "name": "THE SPOT BACKPACKERS",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8.5,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "the-wild-farm-backpackers": {
+  "name": "The Wild Farm Backpackers",
+  "location": 9.2,
+  "partyness": 7,
+  "cleanliness": 7,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "thobeka": {
+  "name": "THOBEKA BACKPACKERS LODGE",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "tolbos-backpackers": {
+  "name": "TOLBOS BACKPACKERS",
+  "location": 8.5,
+  "partyness": 2.5,
+  "cleanliness": 7,
+  "activities": 6,
+  "value": 7.5,
+  "friendliness": 8
+ },
+ "toms-backpackers": {
+  "name": "TOM'S BACKPACKERS",
+  "location": 8.5,
+  "partyness": 7,
+  "cleanliness": 7.5,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "tube-n-axe": {
+  "name": "Tube 'n Axe Budget Accommodation",
+  "location": 9.2,
+  "partyness": 8,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "twana-backpackers-lodge": {
+  "name": "TWANA BACKPACKERS LODGE",
+  "location": 7.5,
+  "partyness": 8,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "two-oceans-backpackers": {
+  "name": "Two Oceans Backpackers",
+  "location": 9.5,
+  "partyness": 8.2,
+  "cleanliness": 7.8,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "umzumbe-surf-house": {
+  "name": "UMZUMBE SURF HOUSE & SURF CAMP",
+  "location": 10,
+  "partyness": 7.5,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.5,
+  "friendliness": 9.5
+ },
+ "urban-hive-backpackers": {
+  "name": "Urban Hive Backpackers",
+  "location": 9.5,
+  "partyness": 8.8,
+  "cleanliness": 7.8,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 8.8
+ },
+ "valley-view-backpackers-graskop": {
+  "name": "VALLEY VIEW BACKPACKERS",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 7,
+  "friendliness": 8.5
+ },
+ "villa-viva-cape-town": {
+  "name": "Villa Viva Cape Town",
+  "location": 9.3,
+  "partyness": 7.8,
+  "cleanliness": 9.2,
+  "activities": 9,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "vukani-backpackers": {
+  "name": "VUKANI BACKPACKERS",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "west-coast-backpackers": {
+  "name": "WEST COAST BACKPACKERS - COZY CORNER KITEHOUSE",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "wild-lubanzi-backpackers": {
+  "name": "WILD LUBANZI BACKPACKERS LODGE",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 9
+ },
+ "wild-spirit-backpackers": {
+  "name": "Wild Spirit Lodge and Backpackers",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "wild-woody-cape": {
+  "name": "WILD WOODY CAPE BACKPACKERS",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 8,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "wilderness-backpackers": {
+  "name": "Wilderness Backpackers",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 8.5,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "wilderness-beach-house": {
+  "name": "Wilderness Beach House Backpackers",
+  "location": 9.8,
+  "partyness": 7.8,
+  "cleanliness": 8,
+  "activities": 8,
+  "value": 8,
+  "friendliness": 8
+ },
+ "windstone-backpackers": {
+  "name": "WINDSTONE BACKPACKERS",
+  "location": 7.5,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "witsand-poshpackers": {
+  "name": "WITSAND POSHPACKERS",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 9.5,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 9.5
+ },
+ "woodlands-cottages-backpackers": {
+  "name": "WOODLANDS COTTAGES & BACKPACKERS",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 8,
+  "activities": 10,
+  "value": 9,
+  "friendliness": 9
+ },
+ "zebra-crossing-backpacker-lodge": {
+  "name": "Zebra Crossing Backpacker Lodge",
+  "location": 9.2,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 7.8,
+  "value": 9,
+  "friendliness": 9.7
+ },
+ "zoete-inval": {
+  "name": "ZOETE INVAL TRAVELLERS LODGE",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "zululand-backpackers": {
+  "name": "ZULULAND BACKPACKERS / SUGAR HILL MANOR",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 7,
+  "activities": 10,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "zzzone-backpackers": {
+  "name": "ZZZONE BOUTIQUE HOSTEL & BACKPACKERS",
+  "location": 10,
+  "partyness": 4.5,
+  "cleanliness": 9.8,
+  "activities": 9.5,
+  "value": 9,
+  "friendliness": 9
  }
 }
