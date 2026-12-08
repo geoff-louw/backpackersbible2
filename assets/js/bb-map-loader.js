@@ -61,6 +61,10 @@
   // false = one filter at a time (clicking another button switches to it)
   var MULTI_SELECT = false;
 
+  // true  = a filter button that matches no hostel in this region is greyed out and cannot be clicked
+  // false = every button stays live; choosing one that matches nothing here simply shows no pins (as on the South African guide)
+  var GREY_EMPTY_BUTTONS = false;
+
   // v2.7: words shown to visitors (tooltips and the status line under the filter bar), chosen by <html lang="...">.
   // Every page gets English. To add a language, copy the "en" block, translate it and give it its two-letter code.
   var LANG = String(document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
@@ -311,7 +315,7 @@
       // data-vibe-grow="off" on the map shell.
       if (ds.vibeGrow !== 'off' && ds.vibeGrow !== 'false') {
         var vg = document.createElement('script');
-        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=6';
+        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=5';
         vg.async = true;
         document.head.appendChild(vg);
       }
@@ -330,7 +334,7 @@
       filtersReady = buttons.some(function (b) { return keyOf(b) !== 'all' && api.count(keyOf(b)) > 0; });
     }
     var dropped = false;       // v2.8: true when the visitor's chosen filter turned out to match nothing here
-    if (api && filtersReady) {
+    if (api && filtersReady && GREY_EMPTY_BUTTONS) {
       // Grey out (and disable) filter buttons that match nothing in this view at all
       buttons.forEach(function (b) {
         var k = keyOf(b);
