@@ -1,0 +1,290 @@
+{
+ "airhostel-bcn": {
+  "name": "AirHostel BCN",
+  "location": 8.8,
+  "partyness": 2.5,
+  "cleanliness": 8.8,
+  "activities": 1,
+  "value": 7.8,
+  "friendliness": 8.3
+ },
+ "alberg-cabrera-de-mar-xanascat": {
+  "name": "Alberg Cabrera de Mar Xanascat",
+  "location": 7.5,
+  "partyness": 3,
+  "cleanliness": 8.3,
+  "activities": 7.5,
+  "value": 8.1,
+  "friendliness": 8.9
+ },
+ "alberg-centre-esplai": {
+  "name": "Alberg Centre Esplai",
+  "location": 6,
+  "partyness": 3,
+  "cleanliness": 6.5,
+  "activities": 7,
+  "value": 7,
+  "friendliness": 7
+ },
+ "alberg-coma-ruga-xanascat": {
+  "name": "Alberg Coma-Ruga Xanascat",
+  "location": 9,
+  "partyness": 3.5,
+  "cleanliness": 7.8,
+  "activities": 7,
+  "value": 7.6,
+  "friendliness": 9.5
+ },
+ "alberg-costa-brava": {
+  "name": "Alberg Costa Brava",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 8.9,
+  "activities": 5.5,
+  "value": 8.9,
+  "friendliness": 9.2
+ },
+ "alberg-deltebre-xanascat": {
+  "name": "Alberg Deltebre Xanascat",
+  "location": 8,
+  "partyness": 4,
+  "cleanliness": 9.1,
+  "activities": 8,
+  "value": 9.3,
+  "friendliness": 9.4
+ },
+ "alberg-l-espluga-de-francoli-xanascat": {
+  "name": "Alberg L'Espluga de Francolí Xanascat",
+  "location": 8.5,
+  "partyness": 3.5,
+  "cleanliness": 7.9,
+  "activities": 8,
+  "value": 7.5,
+  "friendliness": 9.2
+ },
+ "alberg-la-molina-xanascat": {
+  "name": "Alberg La Molina Xanascat",
+  "location": 8.9,
+  "partyness": 3.5,
+  "cleanliness": 8.6,
+  "activities": 6.5,
+  "value": 8.3,
+  "friendliness": 9.1
+ },
+ "alberg-les-daines": {
+  "name": "Alberg Les Daines",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 9,
+  "value": 8.3,
+  "friendliness": 9.5
+ },
+ "alberg-planoles-xanascat": {
+  "name": "Alberg Planoles Xanascat",
+  "location": 8.5,
+  "partyness": 3.5,
+  "cleanliness": 8.1,
+  "activities": 7.5,
+  "value": 8.3,
+  "friendliness": 9
+ },
+ "alberg-xerta": {
+  "name": "Alberg Xerta",
+  "location": 8,
+  "partyness": 3.5,
+  "cleanliness": 7.5,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 7.5
+ },
+ "bed-in-girona": {
+  "name": "Bed in Girona",
+  "location": 9.8,
+  "partyness": 3,
+  "cleanliness": 5.5,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 6.5
+ },
+ "camping-alberg-tivissa": {
+  "name": "Càmping Alberg Tivissa",
+  "location": 7.8,
+  "partyness": 3,
+  "cleanliness": 8.1,
+  "activities": 8,
+  "value": 8.3,
+  "friendliness": 8.3
+ },
+ "can-cocollona": {
+  "name": "Can Cocollona",
+  "location": 8.8,
+  "partyness": 1,
+  "cleanliness": 9.1,
+  "activities": 1,
+  "value": 9.1,
+  "friendliness": 8.8
+ },
+ "casa-barcelo-camp-nou-hostel": {
+  "name": "Casa Barceló Camp Nou Hostel",
+  "location": 7.9,
+  "partyness": 1.5,
+  "cleanliness": 6.9,
+  "activities": 1,
+  "value": 7.3,
+  "friendliness": 7.9
+ },
+ "casa-roma-hostel-boutique": {
+  "name": "CASA ROMA Hostel Boutique",
+  "location": 8,
+  "partyness": 2.5,
+  "cleanliness": 9.3,
+  "activities": 5.5,
+  "value": 8.9,
+  "friendliness": 9.4
+ },
+ "cubez-hostel-viladrau": {
+  "name": "Cubez Hostel Viladrau",
+  "location": 8.5,
+  "partyness": 3.5,
+  "cleanliness": 8.1,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 8.3
+ },
+ "hola-hostal": {
+  "name": "Hola Hostal",
+  "location": 8,
+  "partyness": 1.5,
+  "cleanliness": 6.5,
+  "activities": 1,
+  "value": 6.8,
+  "friendliness": 7.7
+ },
+ "hostal-ancora": {
+  "name": "Hostal Ancora Lloret de Mar",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 7.5,
+  "activities": 2,
+  "value": 7.5,
+  "friendliness": 7.8
+ },
+ "hostal-forum-tarragona": {
+  "name": "Hostal Forum Tarragona",
+  "location": 9.5,
+  "partyness": 2.5,
+  "cleanliness": 8.5,
+  "activities": 1,
+  "value": 7.9,
+  "friendliness": 6.6
+ },
+ "hostal-gloria": {
+  "name": "Hostal Gloria Roses",
+  "location": 9.2,
+  "partyness": 2.5,
+  "cleanliness": 7.5,
+  "activities": 2,
+  "value": 7,
+  "friendliness": 6.8
+ },
+ "hostal-vehi": {
+  "name": "Hostal Vehí",
+  "location": 9.8,
+  "partyness": 1.5,
+  "cleanliness": 9.5,
+  "activities": 2.5,
+  "value": 8.8,
+  "friendliness": 9.7
+ },
+ "hostel-alhambra": {
+  "name": "Hostel Alhambra",
+  "location": 5.5,
+  "partyness": 3,
+  "cleanliness": 4,
+  "activities": 2,
+  "value": 4.5,
+  "friendliness": 5.5
+ },
+ "hostelfly-fira-barcelona": {
+  "name": "Hostelfly Fira Barcelona",
+  "location": 8.3,
+  "partyness": 2.5,
+  "cleanliness": 9.4,
+  "activities": 1,
+  "value": 8.9,
+  "friendliness": 9
+ },
+ "hotel-bon-lloc": {
+  "name": "Hotel Bon Lloc",
+  "location": 7,
+  "partyness": 2,
+  "cleanliness": 8.9,
+  "activities": 6.5,
+  "value": 8.5,
+  "friendliness": 9.4
+ },
+ "hotel-salles-aeroport-girona": {
+  "name": "Sallés Hotel Aeroport Girona",
+  "location": 5,
+  "partyness": 3,
+  "cleanliness": 8.8,
+  "activities": 7.5,
+  "value": 8.3,
+  "friendliness": 8.6
+ },
+ "mana-mana-hostel": {
+  "name": "Manà Manà Hostel",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 9.1,
+  "activities": 6.5,
+  "value": 9.3,
+  "friendliness": 9.6
+ },
+ "mucha-masia-hostel-rural-urba": {
+  "name": "Mucha Masia Hostel Rural-Urbà",
+  "location": 9.3,
+  "partyness": 1.5,
+  "cleanliness": 8.7,
+  "activities": 2,
+  "value": 8.9,
+  "friendliness": 9.4
+ },
+ "residencia-universitaria-resa-campus-de-montilivi": {
+  "name": "Residència Universitària Resa Campus de Montilivi",
+  "location": 6.5,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 7,
+  "value": 8.4,
+  "friendliness": 8.9
+ },
+ "residencia-universitaria-sant-jordi": {
+  "name": "Residència Universitària Sant Jordi",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 7.2,
+  "activities": 7,
+  "value": 7.4,
+  "friendliness": 8.3
+ },
+ "tarragona-hostel": {
+  "name": "Tarragona Hostel",
+  "location": 9.3,
+  "partyness": 6,
+  "cleanliness": 8.7,
+  "activities": 4.5,
+  "value": 9.2,
+  "friendliness": 9
+ },
+ "xanascat-alberg-empuries": {
+  "name": "Xanascat - Alberg Empúries",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 8.9,
+  "activities": 8,
+  "value": 7.9,
+  "friendliness": 9
+ }
+}
