@@ -416,11 +416,11 @@
  "fairy-knowe-backpackers": {
   "name": "Fairy Knowe Backpackers",
   "location": 10,
-  "partyness": 10,
+  "partyness": 7,
   "cleanliness": 8.5,
-  "activities": 9.8,
-  "value": 9.5,
-  "friendliness": 10
+  "activities": 9,
+  "value": 8,
+  "friendliness": 8
  },
  "freedom-o-clock": {
   "name": "FREEDOM O'CLOCK BACKPACKERS RETREAT",
