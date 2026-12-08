@@ -14,7 +14,7 @@
  * marked .bb-marker--active. The meter itself is drawn by the site's own vibe meter engine in
  * script-2.js (window.BB_VibeMeter), so it is exactly the same artwork and animation as on the page.
  *
- * Scores: /assets/data/vibe-scores.json  { "<hostel id>": { name, location, partyness, cleanliness,
+ * Scores: vibe-scores.json in the same folder as the page's hostels.json (data-hostels-url); default /assets/data/vibe-scores.json  { "<hostel id>": { name, location, partyness, cleanliness,
  * activities, value, friendliness } }  (ids must match hostels.json exactly). A hostel with no entry
  * simply gets no meter.
  *
@@ -27,7 +27,13 @@
   window.BB_VIBE_GROW = true;
 
   var shell      = document.getElementById('hostel-map');
-  var SCORES_URL = (shell && shell.dataset.vibeScores) || '/assets/data/vibe-scores.json';
+  // The scores file lives beside the page's hostels.json (Spain: /spain/assets/data/, South Africa: /assets/data/).
+  function defaultScoresUrl() {
+    var h = shell && shell.dataset.hostelsUrl;
+    if (h && /hostels\.json(\?.*)?$/.test(h)) return h.replace(/hostels\.json(\?.*)?$/, 'vibe-scores.json');
+    return '/assets/data/vibe-scores.json';
+  }
+  var SCORES_URL = (shell && shell.dataset.vibeScores) || defaultScoresUrl();
   var KEYS       = ['location', 'partyness', 'cleanliness', 'activities', 'value', 'friendliness'];
   var GROW_MS    = 460;
   var LEAVE_MS   = 340;

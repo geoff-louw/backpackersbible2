@@ -311,7 +311,7 @@
       // data-vibe-grow="off" on the map shell.
       if (ds.vibeGrow !== 'off' && ds.vibeGrow !== 'false') {
         var vg = document.createElement('script');
-        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=4';
+        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=5';
         vg.async = true;
         document.head.appendChild(vg);
       }
