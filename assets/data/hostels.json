@@ -2268,6 +2268,48 @@
         "is_camping": false
       }
     },
+{
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.59997,
+          -33.99263
+        ]
+      },
+      "properties": {
+        "region": "garden-route",
+        "id": "fairy-knowe-backpackers",
+        "name": "FAIRY KNOWE BACKPACKERS",
+        "address": "1 Dumbleton Road, Wilderness, 6560",
+        "phone": "+27813550137",
+        "whatsapp": "+27834438384",
+        "email": "info@wildernessbackpackers.com",
+        "website": "wildernessbackpackers.com",
+        "info": "Fairy Knowe Backpackers is a large, leafy property in Wilderness, set beside the Touw River and surrounded by extensive indigenous forest. The grounds give the place a spacious, natural feel, with plenty of room to explore and relax among the trees. Accommodation includes dormitory beds, private rooms and camping, catering for travellers with different budgets. Some private rooms have en-suite bathrooms, while others share facilities. Guests have access to a communal self-catering kitchen, lounge, bar and pool table, as well as outdoor braai areas. The river is close by, and kayaks can be hired for exploring the water. The surrounding Wilderness area offers hiking, birdwatching, canoeing and access to the trails and natural attractions of Wilderness National Park. With its extensive grounds, forest setting and riverside location, Fairy Knowe offers a different experience from a small, town-centre hostel. It is a place to settle in and enjoy the natural surroundings. ",
+        "anchor": "/south-africa-hostel-directory/garden-route#fairy-knowe-backpackers",
+        "googleRating": "4.4 / 5",
+        "bookingRating": "7.9 / 10",
+        "hwRating": "6.9 / 10",
+        "booking": "https://www.booking.com/hotel/za/fairy-knowe-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/59083/fairy-knowe-backpackers/",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": true,
+        "is_adventure": true,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": true
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -2350,48 +2392,6 @@
         "is_cultural": false,
         "is_cheapest": false,
         "is_camping": false
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.59997,
-          -33.99263
-        ]
-      },
-      "properties": {
-        "region": "garden-route",
-        "id": "fairy-knowe-backpackers",
-        "name": "FAIRY KNOWE BACKPACKERS",
-        "address": "1 Dumbleton Road, Wilderness, 6560",
-        "phone": "+27813550137",
-        "whatsapp": "+27834438384",
-        "email": "info@wildernessbackpackers.com",
-        "website": "wildernessbackpackers.com",
-        "info": "Fairy Knowe Backpackers is a large, leafy property in Wilderness, set beside the Touw River and surrounded by extensive indigenous forest. The grounds give the place a spacious, natural feel, with plenty of room to explore and relax among the trees. Accommodation includes dormitory beds, private rooms and camping, catering for travellers with different budgets. Some private rooms have en-suite bathrooms, while others share facilities. Guests have access to a communal self-catering kitchen, lounge, bar and pool table, as well as outdoor braai areas. The river is close by, and kayaks can be hired for exploring the water. The surrounding Wilderness area offers hiking, birdwatching, canoeing and access to the trails and natural attractions of Wilderness National Park. With its extensive grounds, forest setting and riverside location, Fairy Knowe offers a different experience from a small, town-centre hostel. It is a place to settle in and enjoy the natural surroundings. ",
-        "anchor": "/south-africa-hostel-directory/garden-route#fairy-knowe-backpackers",
-        "googleRating": "4.4 / 5",
-        "bookingRating": "7.9 / 10",
-        "hwRating": "6.9 / 10",
-        "booking": "https://www.booking.com/hotel/za/fairy-knowe-backpackers.html",
-        "hostelworld": "https://www.hostelworld.com/hostels/p/59083/fairy-knowe-backpackers/",
-        "is_best_overall": true,
-        "is_value": true,
-        "is_party": true,
-        "is_chill": true,
-        "is_solo_women": true,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": true,
-        "is_amenities": false,
-        "is_ethical": true,
-        "is_adventure": true,
-        "is_nature": true,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": true
       }
     },
     {
