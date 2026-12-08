@@ -6208,9 +6208,9 @@ table.centered-table td {
 
 .vm-vibe-meter-card {
   width:100%;
-  max-width:520px;
-  aspect-ratio:167.72946 / 158.74797;
-  margin:0 auto;
+  max-width:376px;
+  aspect-ratio:1 / 1;
+  margin:0 auto 16px;
   display:block;
   position:relative;
   line-height:0;
@@ -6336,29 +6336,13 @@ table.centered-table td {
   font-weight:700;
 }
 
-/* On phones, use the full available screen width rather than the smaller desktop cap. */
+/* On phones the dial gets most of the screen width (the card is square: the dial only, no panel behind it). */
 @media (max-width:600px) {
   .vm-vibe-meter-card {
-    width:min(106vw,680px);
+    width:min(76.6vw,491px);
     max-width:none;
     margin-left:50%;
     transform:translateX(-50%);
-  }
-}
-
-/* No-panel mode: <html data-vm-no-panel> removes the yellow panel behind the dial.
-   The card becomes square (dial only), sized so the dial stays the same size as before. */
-html[data-vm-no-panel] .vm-vibe-meter-card {
-  max-width:376px;
-  aspect-ratio:1 / 1;
-  margin-top:0;
-  margin-bottom:16px;
-}
-
-@media (max-width:600px) {
-  html[data-vm-no-panel] .vm-vibe-meter-card {
-    width:min(76.6vw,491px);
-    max-width:none;
   }
 }
 
