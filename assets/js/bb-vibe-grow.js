@@ -2,8 +2,10 @@
  * bb-vibe-grow.js  —  BackpackersBible.com   (v1)
  *
  * PHONES: when a hostel's bottom sheet comes to the front on the map, that hostel's vibe meter
- * grows out of its pin and fills the free space above the sheet. It has an x to close it; closing (or
- * moving to another hostel) shrinks it back into the pin. Tap the same pin again to bring it back.
+ * grows out of its pin and fills the free space above the sheet. A tap on the meter, or anywhere else in the
+ * part of the map showing above the sheets, closes it (so does the x, or Esc); closing, or moving to another
+ * hostel, shrinks it back into the pin. While it is open the map's own close button is switched off, so a tap
+ * meant for the meter can never close the map. Tap the same pin again to bring the meter back.
  *
  * DESKTOP: the meter fades in beside the hostel's popup (on whichever side has more room, level with the
  * top of the popup, kept inside the map). It is a child of the popup, so it moves with it and fades out
@@ -62,6 +64,9 @@
     '.bb-vibe-dial.is-leaving{opacity:0;' +
       'transition:transform ' + LEAVE_MS + 'ms cubic-bezier(.5,0,.75,.4),opacity ' + (LEAVE_MS - 60) + 'ms ease-in .06s;}' +
     '.bb-vibe-dial .vm-vibe-meter-card{pointer-events:auto;border-radius:50%;box-shadow:0 8px 26px rgba(0,0,0,.38);}' +
+    '.bb-vibe-dial .vm-vibe-meter-card{cursor:pointer;}' +
+    '.bb-vibe-catch{position:fixed;pointer-events:auto;background:transparent;-webkit-tap-highlight-color:transparent;}' +
+    'html.bb-vibe-open #bb-map-close{pointer-events:none;opacity:.4;}' +
     '.bb-vibe-x{position:absolute;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:#fff;' +
       'box-shadow:0 0 0 2px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.3);cursor:pointer;pointer-events:auto;}' +
     '.bb-vibe-x::before,.bb-vibe-x::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;' +
@@ -150,6 +155,12 @@
     if (d < MIN_DIAL) return false;
     var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
     m.cx = cx; m.cy = cy; m.d = d;
+    if (m.catcher) {                      // the tap-to-close layer covers exactly the part of the map showing above the sheets
+      m.catcher.style.left = r.left + 'px';
+      m.catcher.style.top = r.top + 'px';
+      m.catcher.style.width = r.width + 'px';
+      m.catcher.style.height = r.height + 'px';
+    }
     m.dial.style.left = (cx - d / 2) + 'px';
     m.dial.style.top = (cy - d / 2) + 'px';
     m.dial.style.width = d + 'px';
@@ -199,11 +210,26 @@
   }
 
   /* ── open / close ───────────────────────────────────────────────────── */
+  // While a meter is open the map's own close button is inert. It stays inert for a moment after the meter
+  // closes, so the tap that closed the meter (or a quick second one) cannot reach it.
+  var unlockTimer = null;
+  function setMapCloseLock(on) {
+    clearTimeout(unlockTimer);
+    var apply = function (locked) {
+      document.documentElement.classList.toggle('bb-vibe-open', locked);
+      var b = document.getElementById('bb-map-close');
+      if (b) { if (locked) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled'); }
+    };
+    if (on) { apply(true); return; }
+    unlockTimer = setTimeout(function () { if (!current) apply(false); }, 450);
+  }
+
   function removeNow(m) {
     if (!m) return;
     stopCard(m);
     if (m.root && m.root.parentNode) m.root.parentNode.removeChild(m.root);
     if (current === m) current = null;
+    setMapCloseLock(false);
   }
 
   function closeNow() { token++; removeNow(current); }
@@ -212,6 +238,8 @@
     if (!m || m.leaving) return;
     m.leaving = true;
     if (current === m) current = null;
+    if (m.catcher && m.catcher.parentNode) m.catcher.parentNode.removeChild(m.catcher);   // taps pass through from now on
+    setMapCloseLock(false);
     stopCard(m);
     if (reduced) { removeNow(m); return; }
     setFromPin(m);
@@ -240,23 +268,32 @@
     x.className = 'bb-vibe-x';
     x.setAttribute('aria-label', 'Close vibe meter');
 
+    var catcher = document.createElement('div');
+    catcher.className = 'bb-vibe-catch';
+
     dial.appendChild(card);
     dial.appendChild(x);
+    root.appendChild(catcher);
     root.appendChild(dial);
 
-    var m = { id: id, root: root, dial: dial, card: card, x: x, grown: false, leaving: false, cx: 0, cy: 0, d: 0 };
+    var m = { id: id, root: root, dial: dial, card: card, x: x, catcher: catcher, grown: false, leaving: false, cx: 0, cy: 0, d: 0 };
     if (!place(m)) return;                       // not enough room on this screen
     document.body.appendChild(root);
 
     if (!buildCard(card)) { removeNow(m); return; }
 
-    x.addEventListener('click', function (e) {
+    // a tap on the x, on the meter, or anywhere else above the sheets puts the meter away
+    function dismiss(e) {
       e.stopPropagation();
       dismissedId = m.id;
       closeAnimated(m);
-    });
+    }
+    x.addEventListener('click', dismiss);
+    card.addEventListener('click', dismiss);
+    catcher.addEventListener('click', dismiss);
 
     current = m;
+    setMapCloseLock(true);
     setFromPin(m);
 
     var started = false;
@@ -336,6 +373,14 @@
     if (mk && isPhone() && dismissedId && !current && mk.classList.contains('bb-marker--active')) {
       dismissedId = null;
       schedule();
+    }
+  }, true);
+
+  // The map's close button does nothing while a meter is open (a tap on it falls through to the catcher).
+  document.addEventListener('click', function (e) {
+    if (document.documentElement.classList.contains('bb-vibe-open') && e.target && e.target.closest && e.target.closest('#bb-map-close')) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
     }
   }, true);
 
