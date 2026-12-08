@@ -1,4 +1,94 @@
 {
+ "2060-the-newton-hostel": {
+  "name": "2060 THE NEWTON HOSTEL",
+  "location": 9.6,
+  "partyness": 9,
+  "cleanliness": 9,
+  "activities": 9,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "360-hostel-borne": {
+  "name": "360 Hostel Borne",
+  "location": 9.2,
+  "partyness": 8.2,
+  "cleanliness": 8.5,
+  "activities": 8.8,
+  "value": 7.7,
+  "friendliness": 8.5
+ },
+ "360-hostel-centro": {
+  "name": "360 Hostel Centro",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 8,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 9.1
+ },
+ "4u-miranda-hotel": {
+  "name": "4U MIRANDA HOTEL",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 8.5,
+  "activities": 6,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "a-nuestra-senora-de-la-paloma": {
+  "name": "A NUESTRA SEÑORA DE LA PALOMA",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.5,
+  "activities": 3,
+  "value": 8,
+  "friendliness": 9
+ },
+ "a-room-in-the-city-hostel-san-sebastian": {
+  "name": "A ROOM IN THE CITY - HOSTEL SAN SEBASTIAN",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 8.9,
+  "activities": 5.5,
+  "value": 8,
+  "friendliness": 9.1
+ },
+ "a-troita-hostel": {
+  "name": "O Lagar de Jesus",
+  "location": 8,
+  "partyness": 5.5,
+  "cleanliness": 9,
+  "activities": 7,
+  "value": 8.8,
+  "friendliness": 9.2
+ },
+ "abel-victoriano": {
+  "name": "ABEL VICTORIANO",
+  "location": 9.6,
+  "partyness": 4,
+  "cleanliness": 8.5,
+  "activities": 3,
+  "value": 8.3,
+  "friendliness": 9
+ },
+ "adventure-hostel-madrid": {
+  "name": "ADVENTURE HOSTEL MADRID",
+  "location": 9.8,
+  "partyness": 8,
+  "cleanliness": 7.5,
+  "activities": 8,
+  "value": 7.8,
+  "friendliness": 8.3
+ },
+ "aiora-hostel": {
+  "name": "AIORA HOSTEL",
+  "location": 8.7,
+  "partyness": 7,
+  "cleanliness": 7.7,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 8.2
+ },
  "airhostel-bcn": {
   "name": "AirHostel BCN",
   "location": 8.8,
@@ -7,6 +97,15 @@
   "activities": 1,
   "value": 7.8,
   "friendliness": 8.3
+ },
+ "alberg-barcelona-xanascat": {
+  "name": "Alberg Barcelona Xanascat",
+  "location": 8,
+  "partyness": 3,
+  "cleanliness": 7.7,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 8.6
  },
  "alberg-cabrera-de-mar-xanascat": {
   "name": "Alberg Cabrera de Mar Xanascat",
@@ -89,6 +188,15 @@
   "value": 8.3,
   "friendliness": 9
  },
+ "alberg-sa-vinyeta": {
+  "name": "ALBERG SA VINYETA",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 8,
+  "value": 9.5,
+  "friendliness": 9.5
+ },
  "alberg-xerta": {
   "name": "Alberg Xerta",
   "location": 8,
@@ -97,6 +205,591 @@
   "activities": 8.5,
   "value": 7.5,
   "friendliness": 7.5
+ },
+ "albergue-albarracin": {
+  "name": "ALBERGUE ALBARRACÍN",
+  "location": 9.8,
+  "partyness": 6,
+  "cleanliness": 8.6,
+  "activities": 9,
+  "value": 8.6,
+  "friendliness": 9
+ },
+ "albergue-augas-quentes": {
+  "name": "ALBERGUE AUGAS QUENTES",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 8.7,
+  "activities": 3.5,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "albergue-aurora-boreal": {
+  "name": "ALBERGUE AURORA BOREAL",
+  "location": 8.8,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 9,
+  "value": 8.8,
+  "friendliness": 8.5
+ },
+ "albergue-bela-muxia": {
+  "name": "ALBERGUE BELA MUXÍA",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9.3,
+  "activities": 4.5,
+  "value": 9.1,
+  "friendliness": 9.6
+ },
+ "albergue-de-alcuescar-via-de-la-plata": {
+  "name": "ALBERGUE DE ALCUÉSCAR (VÍA DE LA PLATA)",
+  "location": 8,
+  "partyness": 5.5,
+  "cleanliness": 8.1,
+  "activities": 5,
+  "value": 7.5,
+  "friendliness": 8.4
+ },
+ "albergue-el-rio": {
+  "name": "ALBERGUE EL RIO",
+  "location": 8,
+  "partyness": 4,
+  "cleanliness": 9.5,
+  "activities": 8,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "albergue-francisco-giner-de-los-rios": {
+  "name": "ALBERGUE FRANCISCO GINER DE LOS RÍOS",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 9.7,
+  "activities": 9,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "albergue-guiana-hostel": {
+  "name": "ALBERGUE GUIANA-HOSTEL",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9.7,
+  "activities": 7.5,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "albergue-hostel-las-escuelas": {
+  "name": "ALBERGUE-HOSTEL &quot;LAS ESCUELAS&quot;",
+  "location": 7,
+  "partyness": 2,
+  "cleanliness": 9.8,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 9.8
+ },
+ "albergue-hostel-las-salinas": {
+  "name": "ALBERGUE HOSTEL LAS SALINAS",
+  "location": 8.5,
+  "partyness": 7,
+  "cleanliness": 8.3,
+  "activities": 9,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "albergue-inturjoven-almeria": {
+  "name": "ALBERGUE INTURJOVEN ALMERÍA",
+  "location": 8,
+  "partyness": 3.5,
+  "cleanliness": 7.9,
+  "activities": 4.5,
+  "value": 7.3,
+  "friendliness": 8.7
+ },
+ "albergue-inturjoven-cazorla": {
+  "name": "ALBERGUE INTURJOVEN CAZORLA",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 8.6,
+  "friendliness": 9.2
+ },
+ "albergue-inturjoven-cortes-de-la-frontera": {
+  "name": "ALBERGUE INTURJOVEN CORTES DE LA FRONTERA",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 9.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "albergue-inturjoven-granada": {
+  "name": "ALBERGUE INTURJOVEN GRANADA",
+  "location": 7.8,
+  "partyness": 3,
+  "cleanliness": 8.5,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 8.8
+ },
+ "albergue-inturjoven-jaen": {
+  "name": "ALBERGUE INTURJOVEN JAÉN",
+  "location": 8.7,
+  "partyness": 3,
+  "cleanliness": 8.4,
+  "activities": 6,
+  "value": 7.5,
+  "friendliness": 9.1
+ },
+ "albergue-inturjoven-jerez-de-la-frontera": {
+  "name": "ALBERGUE INTURJOVEN JEREZ DE LA FRONTERA",
+  "location": 6.5,
+  "partyness": 3.5,
+  "cleanliness": 7.8,
+  "activities": 7,
+  "value": 7.5,
+  "friendliness": 8.8
+ },
+ "albergue-inturjoven-malaga": {
+  "name": "ALBERGUE INTURJOVEN MALAGA",
+  "location": 7.5,
+  "partyness": 3.5,
+  "cleanliness": 8,
+  "activities": 4.5,
+  "value": 7.7,
+  "friendliness": 8.6
+ },
+ "albergue-inturjoven-punta-umbria": {
+  "name": "ALBERGUE INTURJOVEN PUNTA UMBRÍA",
+  "location": 9.8,
+  "partyness": 3,
+  "cleanliness": 8.1,
+  "activities": 8,
+  "value": 7.7,
+  "friendliness": 8.7
+ },
+ "albergue-inturjoven-sevilla": {
+  "name": "ALBERGUE INTURJOVEN SEVILLA",
+  "location": 8.1,
+  "partyness": 6,
+  "cleanliness": 8.3,
+  "activities": 5.5,
+  "value": 7.8,
+  "friendliness": 8.2
+ },
+ "albergue-inturjoven-viznar": {
+  "name": "ALBERGUE INTURJOVEN VÍZNAR",
+  "location": 7,
+  "partyness": 3.5,
+  "cleanliness": 7.8,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "albergue-juvenil-marbella": {
+  "name": "ALBERGUE JUVENIL MARBELLA",
+  "location": 9,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 8,
+  "value": 8,
+  "friendliness": 8.7
+ },
+ "albergue-la-estacion": {
+  "name": "ALBERGUE LA ESTACIÓN",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 9,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "albergue-la-laguna": {
+  "name": "ALBERGUE LA LAGUNA",
+  "location": 7.5,
+  "partyness": 4,
+  "cleanliness": 5.5,
+  "activities": 2.5,
+  "value": 6.5,
+  "friendliness": 6.5
+ },
+ "albergue-puente": {
+  "name": "ALBERGUE PUENTE",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 8.2,
+  "activities": 4,
+  "value": 8.4,
+  "friendliness": 8.5
+ },
+ "albergue-salesiano": {
+  "name": "ALBERGUE SALESIANO",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "albergue-san-nicolas": {
+  "name": "ALBERGUE SAN NICOLAS",
+  "location": 8.9,
+  "partyness": 7.5,
+  "cleanliness": 9.2,
+  "activities": 5.5,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "albergue-san-saturnino": {
+  "name": "ALBERGUE SAN SATURNINO",
+  "location": 8.8,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 4,
+  "value": 8.9,
+  "friendliness": 9.1
+ },
+ "albergue-sierra-de-gredos": {
+  "name": "ALBERGUE SIERRA DE GREDOS",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "albergue-zaragoza-hostel": {
+  "name": "ALBERGUE ZARAGOZA HOSTEL",
+  "location": 9.7,
+  "partyness": 6.5,
+  "cleanliness": 5.5,
+  "activities": 6,
+  "value": 7,
+  "friendliness": 7.4
+ },
+ "alberguinn": {
+  "name": "Alberguinn",
+  "location": 7.4,
+  "partyness": 3.5,
+  "cleanliness": 7,
+  "activities": 3.5,
+  "value": 6.3,
+  "friendliness": 7.3
+ },
+ "alberjerte": {
+  "name": "ALBERJERTE",
+  "location": 8.5,
+  "partyness": 8,
+  "cleanliness": 9.4,
+  "activities": 9,
+  "value": 9.4,
+  "friendliness": 9.3
+ },
+ "alicante-beach-hostel": {
+  "name": "ALICANTE BEACH HOSTEL",
+  "location": 8.5,
+  "partyness": 2,
+  "cleanliness": 7.2,
+  "activities": 1.5,
+  "value": 7.4,
+  "friendliness": 7.3
+ },
+ "all-iron-hostel": {
+  "name": "ALL IRON HOSTEL",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 7.8,
+  "activities": 4.5,
+  "value": 8.4,
+  "friendliness": 8.5
+ },
+ "almorada-cabins": {
+  "name": "ALMORADA CABINS",
+  "location": 8.1,
+  "partyness": 3,
+  "cleanliness": 8.6,
+  "activities": 2.5,
+  "value": 8.1,
+  "friendliness": 9
+ },
+ "aloha-hostel": {
+  "name": "ALOHA HOSTEL",
+  "location": 9.5,
+  "partyness": 9.5,
+  "cleanliness": 9.2,
+  "activities": 6.5,
+  "value": 9.8,
+  "friendliness": 9.9
+ },
+ "alternative-creative-youth-hostel-barcelona": {
+  "name": "Alternative Creative Youth Hostel Barcelona",
+  "location": 9.9,
+  "partyness": 3,
+  "cleanliness": 7.3,
+  "activities": 3,
+  "value": 7.4,
+  "friendliness": 8
+ },
+ "amaka-house": {
+  "name": "AMAKA HOUSE",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9.8,
+  "activities": 6.5,
+  "value": 9.5,
+  "friendliness": 9.7
+ },
+ "amistat-city-hostel-barcelona": {
+  "name": "Amistat City Hostel Barcelona",
+  "location": 8.3,
+  "partyness": 8.4,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 8.6,
+  "friendliness": 9.3
+ },
+ "amistat-island-hostel-ibiza": {
+  "name": "AMISTAT ISLAND HOSTEL IBIZA",
+  "location": 9.5,
+  "partyness": 9.5,
+  "cleanliness": 8.5,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "ant-hostel-barcelona": {
+  "name": "Ant Hostel Barcelona",
+  "location": 2,
+  "partyness": 2,
+  "cleanliness": 4,
+  "activities": 2,
+  "value": 2,
+  "friendliness": 6
+ },
+ "aptc-etxea": {
+  "name": "APTC ETXEA",
+  "location": 9.7,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 3,
+  "value": 8.2,
+  "friendliness": 8.5
+ },
+ "arc-house-barcelona": {
+  "name": "Arc House Barcelona",
+  "location": 8.2,
+  "partyness": 7,
+  "cleanliness": 7.2,
+  "activities": 6.6,
+  "value": 6.9,
+  "friendliness": 7.3
+ },
+ "arc-house-cordoba": {
+  "name": "ARC HOUSE CÓRDOBA",
+  "location": 9.9,
+  "partyness": 6.5,
+  "cleanliness": 6.7,
+  "activities": 4.5,
+  "value": 6.9,
+  "friendliness": 7.3
+ },
+ "arc-house-granada": {
+  "name": "ARC HOUSE GRANADA",
+  "location": 8.5,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "arc-house-madrid": {
+  "name": "ARC HOUSE MADRID",
+  "location": 10,
+  "partyness": 5,
+  "cleanliness": 7.5,
+  "activities": 3.5,
+  "value": 6.5,
+  "friendliness": 6
+ },
+ "arc-house-mezquita": {
+  "name": "ARC HOUSE MEZQUITA",
+  "location": 9.9,
+  "partyness": 3.5,
+  "cleanliness": 7.2,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 7.5
+ },
+ "arc-house-ribera-only-adults": {
+  "name": "ARC HOUSE RIBERA",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 6.2,
+  "activities": 3,
+  "value": 6.2,
+  "friendliness": 6.5
+ },
+ "area-surf-house": {
+  "name": "AREA SURF HOUSE",
+  "location": 9,
+  "partyness": 8.5,
+  "cleanliness": 8.8,
+  "activities": 8.5,
+  "value": 8.3,
+  "friendliness": 9.7
+ },
+ "ava-rooms": {
+  "name": "AVA ROOMS",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 9,
+  "activities": 2.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "b-b-hi-valencia-boutique": {
+  "name": "B&B HI VALENCIA BOUTIQUE",
+  "location": 9.8,
+  "partyness": 2,
+  "cleanliness": 8.3,
+  "activities": 1.5,
+  "value": 7.8,
+  "friendliness": 7.4
+ },
+ "b-b-hi-valencia-canovas": {
+  "name": "B&B HI VALÈNCIA CÁNOVAS",
+  "location": 9.4,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 2,
+  "value": 7,
+  "friendliness": 8
+ },
+ "backpacker-al-katre": {
+  "name": "BACKPACKER AL-KATRE",
+  "location": 9.9,
+  "partyness": 8,
+  "cleanliness": 9.5,
+  "activities": 6.5,
+  "value": 9.2,
+  "friendliness": 9.6
+ },
+ "balea-hostel": {
+  "name": "BALEA HOSTEL",
+  "location": 6.3,
+  "partyness": 6.5,
+  "cleanliness": 7.7,
+  "activities": 4,
+  "value": 7,
+  "friendliness": 8.8
+ },
+ "bar-albergue-la-escuela": {
+  "name": "BAR ALBERGUE LA ESCUELA",
+  "location": 7.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 4.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "barbatuke-eco-homestel": {
+  "name": "BARBATUKE ECO-HOMESTEL",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 5,
+  "activities": 6,
+  "value": 5.5,
+  "friendliness": 6
+ },
+ "barbieri-granada-pension": {
+  "name": "BARBIERI GRANADA PENSIÓN",
+  "location": 9.6,
+  "partyness": 3.5,
+  "cleanliness": 8.7,
+  "activities": 3,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "barbieri-sol-hostel": {
+  "name": "BARBIERI SOL HOSTEL",
+  "location": 10,
+  "partyness": 9,
+  "cleanliness": 9.5,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 10
+ },
+ "barcelona-bed-and-bike-hostel": {
+  "name": "Barcelona Bed and Bike Hostel",
+  "location": 9.8,
+  "partyness": 8.9,
+  "cleanliness": 8.9,
+  "activities": 9.1,
+  "value": 8.8,
+  "friendliness": 9.5
+ },
+ "barcelona-central-garden": {
+  "name": "Barcelona Central Garden",
+  "location": 9.4,
+  "partyness": 6.7,
+  "cleanliness": 9.4,
+  "activities": 9,
+  "value": 9.3,
+  "friendliness": 9.7
+ },
+ "barcelona-you-hostel": {
+  "name": "Barcelona & You Hostel",
+  "location": 10,
+  "partyness": 9,
+  "cleanliness": 9.5,
+  "activities": 8.6,
+  "value": 9.5,
+  "friendliness": 10
+ },
+ "bastardo-hostel": {
+  "name": "BASTARDO HOSTEL",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 9.3,
+  "activities": 9,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "bcn-home": {
+  "name": "BCN Home",
+  "location": 9,
+  "partyness": 3,
+  "cleanliness": 8.6,
+  "activities": 2.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "bcn-urbaness-hotels-bonavista": {
+  "name": "BCN Urbaness Hotels Bonavista",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 8.2,
+  "activities": 3.5,
+  "value": 7.8,
+  "friendliness": 8.6
+ },
+ "bea-beach-hostel": {
+  "name": "BEA BEACH HOSTEL",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 7.6,
+  "activities": 8.5,
+  "value": 7.5,
+  "friendliness": 8
+ },
+ "beach-arts-hostel-valencia": {
+  "name": "BEACH & ARTS HOSTEL",
+  "location": 8.6,
+  "partyness": 7,
+  "cleanliness": 7.5,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 8.9
  },
  "bed-in-girona": {
   "name": "Bed in Girona",
@@ -107,6 +800,168 @@
   "value": 7,
   "friendliness": 6.5
  },
+ "bed-madrid-rooms": {
+  "name": "BED MADRID ROOMS",
+  "location": 9.8,
+  "partyness": 5.5,
+  "cleanliness": 8,
+  "activities": 3,
+  "value": 8,
+  "friendliness": 7
+ },
+ "beddy-hostel": {
+  "name": "BEDDY HOSTEL",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 4,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "belle-epoque": {
+  "name": "BELLE ÉPOQUE",
+  "location": 10,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 1.5,
+  "value": 6.5,
+  "friendliness": 6.5
+ },
+ "bilbao-akelarre-hostel": {
+  "name": "BILBAO AKELARRE HOSTEL",
+  "location": 8,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 3.5,
+  "value": 8.5,
+  "friendliness": 8.7
+ },
+ "bilbao-hostel": {
+  "name": "BILBAO HOSTEL",
+  "location": 7,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 9
+ },
+ "bilbao-metropolitan-hostel-by-bossh-hotels": {
+  "name": "BILBAO METROPOLITAN HOSTEL BY BOSSH! HOTELS",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 7,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "bird-house": {
+  "name": "BIRD HOUSE",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 7.4,
+  "activities": 3.5,
+  "value": 7.6,
+  "friendliness": 7.6
+ },
+ "black-swan-hostel-barcelona": {
+  "name": "Black Swan Hostel Barcelona",
+  "location": 9.5,
+  "partyness": 9.2,
+  "cleanliness": 9,
+  "activities": 9.5,
+  "value": 9.1,
+  "friendliness": 9.6
+ },
+ "black-swan-hostel-granada": {
+  "name": "Black Swan Hostel Granada",
+  "location": 9.5,
+  "partyness": 8.7,
+  "cleanliness": 9.2,
+  "activities": 9.3,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "black-swan-hostel-sevilla": {
+  "name": "BLACK SWAN HOSTEL SEVILLA",
+  "location": 9.5,
+  "partyness": 9.2,
+  "cleanliness": 8.6,
+  "activities": 9,
+  "value": 8.7,
+  "friendliness": 9.2
+ },
+ "blai-blai-hostel": {
+  "name": "BLAI BLAI HOSTEL",
+  "location": 9.2,
+  "partyness": 6,
+  "cleanliness": 9.2,
+  "activities": 5.5,
+  "value": 8.7,
+  "friendliness": 9.5
+ },
+ "boogalow-hostel": {
+  "name": "BOOGALOW HOSTEL",
+  "location": 9.9,
+  "partyness": 5.5,
+  "cleanliness": 9.8,
+  "activities": 6.5,
+  "value": 9.5,
+  "friendliness": 9.9
+ },
+ "born-barcelona-hostel": {
+  "name": "Born Barcelona Hostel",
+  "location": 9.6,
+  "partyness": 4.5,
+  "cleanliness": 9.3,
+  "activities": 3,
+  "value": 8.9,
+  "friendliness": 9.3
+ },
+ "bretxa-pentsioa": {
+  "name": "BRETXA PENTSIOA",
+  "location": 10,
+  "partyness": 4.5,
+  "cleanliness": 9.9,
+  "activities": 2.5,
+  "value": 9.5,
+  "friendliness": 9.9
+ },
+ "broz-hostel": {
+  "name": "BROZ HOSTEL",
+  "location": 9,
+  "partyness": 7.5,
+  "cleanliness": 8.8,
+  "activities": 6.5,
+  "value": 9,
+  "friendliness": 8.8
+ },
+ "bruc-bruc": {
+  "name": "Bruc & Bruc",
+  "location": 9.7,
+  "partyness": 2,
+  "cleanliness": 8.8,
+  "activities": 1.5,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "buba-house": {
+  "name": "Buba House",
+  "location": 9.4,
+  "partyness": 6,
+  "cleanliness": 8.1,
+  "activities": 2.5,
+  "value": 8.3,
+  "friendliness": 8.7
+ },
+ "bypillow-san-mames": {
+  "name": "BYPILLOW SAN MAMÉS",
+  "location": 9.2,
+  "partyness": 2.5,
+  "cleanliness": 8.9,
+  "activities": 1.5,
+  "value": 8.4,
+  "friendliness": 9.1
+ },
  "camping-alberg-tivissa": {
   "name": "Càmping Alberg Tivissa",
   "location": 7.8,
@@ -115,6 +970,15 @@
   "activities": 8,
   "value": 8.3,
   "friendliness": 8.3
+ },
+ "campus-del-mar-residence-hall": {
+  "name": "Campus del Mar Residence Hall",
+  "location": 9.6,
+  "partyness": 5.5,
+  "cleanliness": 7.8,
+  "activities": 5.5,
+  "value": 7.3,
+  "friendliness": 9
  },
  "can-cocollona": {
   "name": "Can Cocollona",
@@ -125,6 +989,24 @@
   "value": 9.1,
   "friendliness": 8.8
  },
+ "cantagua-hostel": {
+  "name": "Cantagua Hostel",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 8.9,
+  "activities": 8.2,
+  "value": 8.7,
+  "friendliness": 9.3
+ },
+ "capsule-inn-valencia-hostel": {
+  "name": "CAPSULE INN VALENCIA HOSTEL",
+  "location": 8.6,
+  "partyness": 5,
+  "cleanliness": 7.7,
+  "activities": 2,
+  "value": 7.6,
+  "friendliness": 8.2
+ },
  "casa-barcelo-camp-nou-hostel": {
   "name": "Casa Barceló Camp Nou Hostel",
   "location": 7.9,
@@ -133,6 +1015,87 @@
   "activities": 1,
   "value": 7.3,
   "friendliness": 7.9
+ },
+ "casa-barcelo-hostel-barcelona": {
+  "name": "Casa Barceló Hostel Barcelona",
+  "location": 9.1,
+  "partyness": 7,
+  "cleanliness": 8,
+  "activities": 4,
+  "value": 7.9,
+  "friendliness": 9.2
+ },
+ "casa-caracol": {
+  "name": "CASA CARACOL",
+  "location": 9.8,
+  "partyness": 9.5,
+  "cleanliness": 9.6,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 9.9
+ },
+ "casa-castelo-stays": {
+  "name": "CASA CASTELO STAYS",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 9.2,
+  "activities": 3.5,
+  "value": 8.8,
+  "friendliness": 7.5
+ },
+ "casa-de-la-abuela-albergue": {
+  "name": "CASA DE LA ABUELA - ALBERGUE",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 8.7,
+  "activities": 4.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "casa-del-capitel-nazari": {
+  "name": "CASA DEL CAPITEL NAZARÍ",
+  "location": 9.8,
+  "partyness": 2,
+  "cleanliness": 8.9,
+  "activities": 3,
+  "value": 8.9,
+  "friendliness": 9.5
+ },
+ "casa-gracia": {
+  "name": "Casa Gràcia",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 8.1,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8.4
+ },
+ "casa-jam-barcelona": {
+  "name": "Casa Jam Barcelona",
+  "location": 9.3,
+  "partyness": 3.5,
+  "cleanliness": 9.2,
+  "activities": 5,
+  "value": 8.9,
+  "friendliness": 9.6
+ },
+ "casa-lolita-guesthouse": {
+  "name": "Casa Lolita Guesthouse",
+  "location": 9.4,
+  "partyness": 2.5,
+  "cleanliness": 8.9,
+  "activities": 2.5,
+  "value": 8.2,
+  "friendliness": 9.3
+ },
+ "casa-nautilus-cadiz": {
+  "name": "CASA NAUTILUS",
+  "location": 9.8,
+  "partyness": 3,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 8.7,
+  "friendliness": 9
  },
  "casa-roma-hostel-boutique": {
   "name": "CASA ROMA Hostel Boutique",
@@ -143,6 +1106,141 @@
   "value": 8.9,
   "friendliness": 9.4
  },
+ "casa-rural-la-palmera-landetxea": {
+  "name": "CASA RURAL LA PALMERA - LANDETXEA",
+  "location": 7.5,
+  "partyness": 2,
+  "cleanliness": 9.7,
+  "activities": 3,
+  "value": 8.9,
+  "friendliness": 9.8
+ },
+ "caserio-areitz-soroa": {
+  "name": "CASERÍO AREITZ SOROA",
+  "location": 5.5,
+  "partyness": 2,
+  "cleanliness": 9.6,
+  "activities": 8,
+  "value": 9.7,
+  "friendliness": 9.9
+ },
+ "cats-hostel-cordoba": {
+  "name": "CATS HOSTEL CORDOBA",
+  "location": 9,
+  "partyness": 8,
+  "cleanliness": 9.2,
+  "activities": 7,
+  "value": 8.9,
+  "friendliness": 9.2
+ },
+ "cats-hostel-madrid-sol": {
+  "name": "Cats Party Hostel",
+  "location": 9.7,
+  "partyness": 9.8,
+  "cleanliness": 8.9,
+  "activities": 9.7,
+  "value": 8.8,
+  "friendliness": 9.2
+ },
+ "cats-hostel-san-sebastian": {
+  "name": "CATS HOSTEL SAN SEBASTIAN",
+  "location": 8,
+  "partyness": 7,
+  "cleanliness": 8.9,
+  "activities": 6,
+  "value": 8.3,
+  "friendliness": 9.2
+ },
+ "cisne-by-nest-hostel-ibiza": {
+  "name": "CISNE BY NEST HOSTEL IBIZA",
+  "location": 9.5,
+  "partyness": 5.5,
+  "cleanliness": 6.5,
+  "activities": 3,
+  "value": 6.5,
+  "friendliness": 7
+ },
+ "club-nautico-de-aguilas": {
+  "name": "CLUB NÁUTICO DE ÁGUILAS",
+  "location": 9.7,
+  "partyness": 7.5,
+  "cleanliness": 7.5,
+  "activities": 9,
+  "value": 8.6,
+  "friendliness": 8
+ },
+ "coeo-hernan-ruiz-rooftop-pool-hostel": {
+  "name": "Literal Hostel",
+  "location": 9,
+  "partyness": 6.4,
+  "cleanliness": 9,
+  "activities": 7,
+  "value": 8.8,
+  "friendliness": 9
+ },
+ "coeo-pod-hostel": {
+  "name": "Coeo Private Pod Hostel Beatas",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 8.8,
+  "value": 8.4,
+  "friendliness": 9.5
+ },
+ "colegio-mayor-la-concepcion": {
+  "name": "COLEGIO MAYOR LA CONCEPCIÓN",
+  "location": 8.9,
+  "partyness": 4,
+  "cleanliness": 8.5,
+  "activities": 6.5,
+  "value": 8.5,
+  "friendliness": 8.9
+ },
+ "colo-colo-hostel-san-sebastian": {
+  "name": "COLO COLO HOSTEL SAN SEBASTIÁN",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 9,
+  "activities": 3,
+  "value": 8.7,
+  "friendliness": 9.1
+ },
+ "colo-colo-hostel-valencia": {
+  "name": "COLO COLO HOSTEL",
+  "location": 9.1,
+  "partyness": 8,
+  "cleanliness": 8.5,
+  "activities": 4.5,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "coroleu-house-bcn": {
+  "name": "Coroleu House BCN",
+  "location": 8,
+  "partyness": 6,
+  "cleanliness": 9.7,
+  "activities": 4,
+  "value": 9.7,
+  "friendliness": 9.6
+ },
+ "covent-garden-hostel-by-gaiarooms": {
+  "name": "COVENT GARDEN HOSTEL BY GAIAROOMS",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8,
+  "activities": 3,
+  "value": 7.8,
+  "friendliness": 6.8
+ },
+ "cozy-nook": {
+  "name": "COZY NOOK",
+  "location": 8,
+  "partyness": 7.4,
+  "cleanliness": 5.9,
+  "activities": 2,
+  "value": 5.9,
+  "friendliness": 6.5
+ },
  "cubez-hostel-viladrau": {
   "name": "Cubez Hostel Viladrau",
   "location": 8.5,
@@ -151,6 +1249,402 @@
   "activities": 6.5,
   "value": 8,
   "friendliness": 8.3
+ },
+ "cubik-rooms": {
+  "name": "CUBIK ROOMS",
+  "location": 9,
+  "partyness": 5,
+  "cleanliness": 7.5,
+  "activities": 3.5,
+  "value": 7,
+  "friendliness": 7
+ },
+ "downtown-river-hostel": {
+  "name": "DOWNTOWN RIVER HOSTEL",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 8.4,
+  "activities": 5.5,
+  "value": 7.9,
+  "friendliness": 8.9
+ },
+ "dream-cube-hostel": {
+  "name": "Dream Cube Hostel",
+  "location": 7.8,
+  "partyness": 4.5,
+  "cleanliness": 6.8,
+  "activities": 2.5,
+  "value": 7.3,
+  "friendliness": 8.7
+ },
+ "easy-sants-by-bossh": {
+  "name": "Easy Sants by Bossh!",
+  "location": 8.8,
+  "partyness": 2,
+  "cleanliness": 7.6,
+  "activities": 1.5,
+  "value": 6.8,
+  "friendliness": 8.6
+ },
+ "ekoos-hostel-bilbao": {
+  "name": "EKOOS HOSTEL BILBAO",
+  "location": 6,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 3,
+  "value": 7,
+  "friendliness": 8
+ },
+ "el-granado-hostel": {
+  "name": "EL GRANADO HOSTEL",
+  "location": 9.8,
+  "partyness": 9.5,
+  "cleanliness": 9.5,
+  "activities": 9.5,
+  "value": 9.7,
+  "friendliness": 9.6
+ },
+ "el-josemari-hostel": {
+  "name": "EL JOSEMARI HOSTEL",
+  "location": 9.9,
+  "partyness": 7.5,
+  "cleanliness": 8.9,
+  "activities": 8,
+  "value": 8.7,
+  "friendliness": 9.5
+ },
+ "el-patio-de-chueca-hostel": {
+  "name": "EL PATIO DE CHUECA HOSTEL",
+  "location": 9.8,
+  "partyness": 5.5,
+  "cleanliness": 5.5,
+  "activities": 5,
+  "value": 6,
+  "friendliness": 5.5
+ },
+ "embat-hostel": {
+  "name": "EMBAT HOSTEL",
+  "location": 6,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 7.5
+ },
+ "enjoy-santander": {
+  "name": "ENJOY SANTANDER",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 9.2,
+  "activities": 3,
+  "value": 9,
+  "friendliness": 9.3
+ },
+ "erasmo-university-residence": {
+  "name": "ERASMO UNIVERSITY RESIDENCE",
+  "location": 5.5,
+  "partyness": 5.5,
+  "cleanliness": 8.8,
+  "activities": 7,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "europa-house": {
+  "name": "EUROPA HOUSE",
+  "location": 7,
+  "partyness": 4,
+  "cleanliness": 7,
+  "activities": 7.5,
+  "value": 7.5,
+  "friendliness": 7
+ },
+ "europa-house-village": {
+  "name": "EUROPA HOUSE VILLAGE",
+  "location": 8.6,
+  "partyness": 2,
+  "cleanliness": 8.4,
+  "activities": 1.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "fabrizzio-s-petit": {
+  "name": "Fabrizzio's Petit",
+  "location": 9.6,
+  "partyness": 7,
+  "cleanliness": 9.1,
+  "activities": 7.5,
+  "value": 8.9,
+  "friendliness": 9.6
+ },
+ "fabrizzios-terrace": {
+  "name": "Fabrizzios Terrace Hostel",
+  "location": 9.7,
+  "partyness": 6.5,
+  "cleanliness": 9.1,
+  "activities": 5.5,
+  "value": 9.1,
+  "friendliness": 9.6
+ },
+ "factory-hostels-barcelona": {
+  "name": "Factory Hostels Barcelona",
+  "location": 7.8,
+  "partyness": 6.5,
+  "cleanliness": 8.4,
+  "activities": 4.5,
+  "value": 8.4,
+  "friendliness": 9.2
+ },
+ "far-home-atocha": {
+  "name": "FAR HOME ATOCHA",
+  "location": 9.8,
+  "partyness": 8,
+  "cleanliness": 9,
+  "activities": 7,
+  "value": 8.8,
+  "friendliness": 9
+ },
+ "far-home-bernabeu": {
+  "name": "FAR HOME BERNABEU",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 9.5,
+  "activities": 5.5,
+  "value": 9,
+  "friendliness": 9
+ },
+ "far-home-gran-via": {
+  "name": "FAR HOME GRAN VIA",
+  "location": 10,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 9
+ },
+ "feel-hostels-city-center": {
+  "name": "FEEL HOSTELS CITY CENTER",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8,
+  "activities": 7,
+  "value": 8,
+  "friendliness": 8.7
+ },
+ "feel-hostels-soho-malaga": {
+  "name": "FEEL HOSTELS SOHO MALAGA",
+  "location": 8.8,
+  "partyness": 6,
+  "cleanliness": 6.2,
+  "activities": 6.5,
+  "value": 6.2,
+  "friendliness": 7.5
+ },
+ "forenna-hostel": {
+  "name": "FORENNA HOSTEL",
+  "location": 9.5,
+  "partyness": 4,
+  "cleanliness": 8.4,
+  "activities": 3,
+  "value": 8.3,
+  "friendliness": 7.8
+ },
+ "free-hostels-barcelona": {
+  "name": "Free Hostels Barcelona",
+  "location": 8.4,
+  "partyness": 5.5,
+  "cleanliness": 7.6,
+  "activities": 2.5,
+  "value": 7.9,
+  "friendliness": 8.6
+ },
+ "fundalucia-guesthouse": {
+  "name": "FUNDALUCIA GUESTHOUSE",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 9.6,
+  "activities": 8.5,
+  "value": 10,
+  "friendliness": 9.6
+ },
+ "funker-hostel": {
+  "name": "Funker Hostel",
+  "location": 8.4,
+  "partyness": 8.2,
+  "cleanliness": 9.2,
+  "activities": 8.7,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "funway-academic-resort": {
+  "name": "FUNWAY ACADEMIC RESORT",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 8.2,
+  "activities": 6,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "generator-barcelona": {
+  "name": "Generator Barcelona",
+  "location": 9,
+  "partyness": 8,
+  "cleanliness": 7.7,
+  "activities": 7,
+  "value": 7.6,
+  "friendliness": 8.5
+ },
+ "generator-madrid": {
+  "name": "GENERATOR MADRID",
+  "location": 10,
+  "partyness": 9.5,
+  "cleanliness": 8.8,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "gg-hostel": {
+  "name": "GG Hostel",
+  "location": 9.4,
+  "partyness": 4.5,
+  "cleanliness": 9,
+  "activities": 3,
+  "value": 8.6,
+  "friendliness": 9.4
+ },
+ "gijon-surf-hostel": {
+  "name": "GIJÓN SURF HOSTEL",
+  "location": 9,
+  "partyness": 9,
+  "cleanliness": 8.5,
+  "activities": 9.8,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "globetrotter-urban-hostel": {
+  "name": "GLOBETROTTER URBAN HOSTEL",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8,
+  "activities": 3.5,
+  "value": 9,
+  "friendliness": 8
+ },
+ "gracia-city-by-roquerol-hostels": {
+  "name": "Gracia City by Roquerol Hostels",
+  "location": 9.1,
+  "partyness": 4.5,
+  "cleanliness": 7.3,
+  "activities": 2.5,
+  "value": 7.4,
+  "friendliness": 8.9
+ },
+ "grampy-boutique-hostal": {
+  "name": "GRAMPY BOUTIQUE HOSTAL",
+  "location": 9.7,
+  "partyness": 2,
+  "cleanliness": 9.4,
+  "activities": 2,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "granada-old-town-hostel": {
+  "name": "GRANADA OLD TOWN HOSTEL",
+  "location": 9.6,
+  "partyness": 5.5,
+  "cleanliness": 9.2,
+  "activities": 4.5,
+  "value": 9.3,
+  "friendliness": 9.6
+ },
+ "green-hostel": {
+  "name": "GREEN HOSTEL",
+  "location": 9.9,
+  "partyness": 6.5,
+  "cleanliness": 8.3,
+  "activities": 7.5,
+  "value": 8.1,
+  "friendliness": 9
+ },
+ "guest-house-exito-en-madrid": {
+  "name": "GUEST HOUSE ÉXITO EN MADRID",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.2,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 9.5
+ },
+ "gurtxu-rooms-by-sun-sebastian": {
+  "name": "GURTXU ROOMS BY SUN SEBASTIÁN",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.8,
+  "activities": 2,
+  "value": 8.2,
+  "friendliness": 8.8
+ },
+ "habitaciones-barra-89": {
+  "name": "HABITACIONES BARRA 89",
+  "location": 8.1,
+  "partyness": 2,
+  "cleanliness": 8.4,
+  "activities": 2,
+  "value": 8.3,
+  "friendliness": 8.8
+ },
+ "hacienda-olontigi": {
+  "name": "HACIENDA OLONTIGI",
+  "location": 7.5,
+  "partyness": 2,
+  "cleanliness": 8.3,
+  "activities": 7,
+  "value": 8.5,
+  "friendliness": 8.9
+ },
+ "hellobcn-hostel-barcelona": {
+  "name": "HelloBCN Hostel Barcelona",
+  "location": 8.8,
+  "partyness": 8.8,
+  "cleanliness": 8.6,
+  "activities": 9,
+  "value": 8.7,
+  "friendliness": 9.3
+ },
+ "hey-lola-hostel": {
+  "name": "HeyLola! Hostel",
+  "location": 8.6,
+  "partyness": 7,
+  "cleanliness": 7.5,
+  "activities": 7,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "hihome-hostel": {
+  "name": "HIHOME HOSTEL",
+  "location": 9.9,
+  "partyness": 6,
+  "cleanliness": 7.8,
+  "activities": 5,
+  "value": 7.5,
+  "friendliness": 7.2
+ },
+ "hihome-hostel-catedral": {
+  "name": "HIHOME HOSTEL CATEDRAL",
+  "location": 9.9,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 4,
+  "value": 7.2,
+  "friendliness": 7.5
+ },
+ "hip-karma-hostel": {
+  "name": "Hip Karma Hostel",
+  "location": 9,
+  "partyness": 5,
+  "cleanliness": 8.4,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 9.3
  },
  "hola-hostal": {
   "name": "Hola Hostal",
@@ -161,6 +1655,114 @@
   "value": 6.8,
   "friendliness": 7.7
  },
+ "hola-hostal-eixample": {
+  "name": "Hola Hostal Eixample",
+  "location": 9.1,
+  "partyness": 7.8,
+  "cleanliness": 7.8,
+  "activities": 8,
+  "value": 8.2,
+  "friendliness": 8.8
+ },
+ "hola-hostel-alicante": {
+  "name": "HOLA HOSTEL ALICANTE",
+  "location": 9.4,
+  "partyness": 2,
+  "cleanliness": 8.9,
+  "activities": 1.5,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "home-youth-hostel-valencia": {
+  "name": "Hôme Youth Hostel",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.8,
+  "activities": 9.5,
+  "value": 8.8,
+  "friendliness": 9.7
+ },
+ "hoomy-hostel": {
+  "name": "HOOMY HOSTEL",
+  "location": 8.5,
+  "partyness": 4.5,
+  "cleanliness": 5.3,
+  "activities": 2.5,
+  "value": 5.7,
+  "friendliness": 6
+ },
+ "hospederia-luis-de-gongora": {
+  "name": "HOSPEDERIA LUIS DE GÓNGORA",
+  "location": 9.5,
+  "partyness": 2.5,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 8.5,
+  "friendliness": 8.8
+ },
+ "host-53": {
+  "name": "Granada Old Town Hostel",
+  "location": 9.6,
+  "partyness": 6.8,
+  "cleanliness": 9.2,
+  "activities": 7,
+  "value": 9.3,
+  "friendliness": 9.6
+ },
+ "hostal-abaaly": {
+  "name": "HOSTAL ABAALY",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.2,
+  "activities": 2,
+  "value": 8.2,
+  "friendliness": 8.5
+ },
+ "hostal-alcantara": {
+  "name": "HOSTAL ALCÁNTARA",
+  "location": 10,
+  "partyness": 5,
+  "cleanliness": 8.1,
+  "activities": 2.5,
+  "value": 8.3,
+  "friendliness": 7.8
+ },
+ "hostal-alcobia": {
+  "name": "HOSTAL ALCOBIA",
+  "location": 8.2,
+  "partyness": 2,
+  "cleanliness": 6.5,
+  "activities": 1.5,
+  "value": 6.5,
+  "friendliness": 6.4
+ },
+ "hostal-almanzor": {
+  "name": "HOSTAL ALMANZOR",
+  "location": 9.9,
+  "partyness": 3,
+  "cleanliness": 8.7,
+  "activities": 2.5,
+  "value": 8.8,
+  "friendliness": 8.8
+ },
+ "hostal-alonso": {
+  "name": "HOSTAL ALONSO",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 7.8,
+  "activities": 2.5,
+  "value": 7.5,
+  "friendliness": 8.8
+ },
+ "hostal-anas": {
+  "name": "HOSTAL ANAS",
+  "location": 9,
+  "partyness": 3,
+  "cleanliness": 8.5,
+  "activities": 3.5,
+  "value": 8.6,
+  "friendliness": 9.4
+ },
  "hostal-ancora": {
   "name": "Hostal Ancora Lloret de Mar",
   "location": 9.8,
@@ -169,6 +1771,150 @@
   "activities": 2,
   "value": 7.5,
   "friendliness": 7.8
+ },
+ "hostal-apartamentos-bedmates": {
+  "name": "Hostal & Apartamentos Bedmates",
+  "location": 8.8,
+  "partyness": 3,
+  "cleanliness": 8.7,
+  "activities": 2.5,
+  "value": 8.2,
+  "friendliness": 9.2
+ },
+ "hostal-atlanta": {
+  "name": "HOSTAL ATLANTA",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "hostal-atocha-almudena-martin": {
+  "name": "HOSTAL ATOCHA ALMUDENA MARTÍN",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 8.2,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 8.5
+ },
+ "hostal-barcelona": {
+  "name": "Hostal Barcelona",
+  "location": 8.6,
+  "partyness": 2.5,
+  "cleanliness": 7.8,
+  "activities": 2,
+  "value": 7.4,
+  "friendliness": 8.8
+ },
+ "hostal-barcelona-ramblas": {
+  "name": "Hostal Barcelona Ramblas",
+  "location": 8.8,
+  "partyness": 5.8,
+  "cleanliness": 6.8,
+  "activities": 7,
+  "value": 6.8,
+  "friendliness": 7.8
+ },
+ "hostal-bruna-paseo-del-prado": {
+  "name": "HOSTAL BRUÑA PASEO DEL PRADO",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 8.9,
+  "activities": 3,
+  "value": 8.4,
+  "friendliness": 9.2
+ },
+ "hostal-bruselas": {
+  "name": "HOSTAL BRUSELAS",
+  "location": 9,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 2.5,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "hostal-castilla-i-atocha": {
+  "name": "HOSTAL CASTILLA I - ATOCHA",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 8.1,
+  "activities": 2.5,
+  "value": 7.7,
+  "friendliness": 8.6
+ },
+ "hostal-castilla-ii": {
+  "name": "HOSTAL CASTILLA II",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.5,
+  "activities": 2.5,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "hostal-chueca": {
+  "name": "HOSTAL CHUECA",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8,
+  "activities": 7.5,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "hostal-don-joaquin-alora": {
+  "name": "HOSTAL DON JOAQUÍN ALORA",
+  "location": 7.5,
+  "partyness": 3.5,
+  "cleanliness": 8.4,
+  "activities": 6.5,
+  "value": 8.5,
+  "friendliness": 8.6
+ },
+ "hostal-edreira": {
+  "name": "HOSTAL EDREIRA",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 9.1,
+  "activities": 3,
+  "value": 8.7,
+  "friendliness": 9.3
+ },
+ "hostal-el-cascabel": {
+  "name": "HOSTAL EL CASCABEL",
+  "location": 9.4,
+  "partyness": 7,
+  "cleanliness": 8.6,
+  "activities": 5.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "hostal-el-olivo": {
+  "name": "HOSTAL EL OLIVO",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 3.5,
+  "value": 8.6,
+  "friendliness": 9.2
+ },
+ "hostal-flamingo-by-nest": {
+  "name": "HOSTAL FLAMINGO BY NEST",
+  "location": 7.5,
+  "partyness": 6,
+  "cleanliness": 6.8,
+  "activities": 5.5,
+  "value": 6.5,
+  "friendliness": 8
+ },
+ "hostal-florencio": {
+  "name": "HOSTAL FLORENCIO",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 8.3,
+  "activities": 7.5,
+  "value": 8.5,
+  "friendliness": 8
  },
  "hostal-forum-tarragona": {
   "name": "Hostal Forum Tarragona",
@@ -179,6 +1925,15 @@
   "value": 7.9,
   "friendliness": 6.6
  },
+ "hostal-giramundo-ibiza": {
+  "name": "HOSTAL GIRAMUNDO IBIZA",
+  "location": 9.7,
+  "partyness": 7,
+  "cleanliness": 8.6,
+  "activities": 6.5,
+  "value": 8.3,
+  "friendliness": 9.5
+ },
  "hostal-gloria": {
   "name": "Hostal Gloria Roses",
   "location": 9.2,
@@ -187,6 +1942,285 @@
   "activities": 2,
   "value": 7,
   "friendliness": 6.8
+ },
+ "hostal-hermanos-gutierrez": {
+  "name": "HOSTAL HERMANOS GUTIÉRREZ",
+  "location": 5.5,
+  "partyness": 5,
+  "cleanliness": 8.7,
+  "activities": 2.5,
+  "value": 8.2,
+  "friendliness": 9.2
+ },
+ "hostal-hernan-cortes": {
+  "name": "HOSTAL HERNÁN CORTÉS",
+  "location": 9.4,
+  "partyness": 3,
+  "cleanliness": 9.3,
+  "activities": 3,
+  "value": 9.2,
+  "friendliness": 9.4
+ },
+ "hostal-hispano-argentino": {
+  "name": "HOSTAL HISPANO ARGENTINO",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 8.7,
+  "activities": 3,
+  "value": 7.9,
+  "friendliness": 8.7
+ },
+ "hostal-ibiza": {
+  "name": "HOSTAL IBIZA",
+  "location": 9.8,
+  "partyness": 6,
+  "cleanliness": 8,
+  "activities": 3.5,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "hostal-la-bartola": {
+  "name": "HOSTAL LA BARTOLA",
+  "location": 9.8,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 2.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "hostal-la-casa-de-la-plaza": {
+  "name": "HOSTAL LA CASA DE LA PLAZA",
+  "location": 10,
+  "partyness": 3.5,
+  "cleanliness": 7.9,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 8.4
+ },
+ "hostal-la-frontera-ferrol": {
+  "name": "Albergue Segue o Camiño",
+  "location": 9.6,
+  "partyness": 5.5,
+  "cleanliness": 9.6,
+  "activities": 6.5,
+  "value": 9.4,
+  "friendliness": 9.7
+ },
+ "hostal-la-fuente": {
+  "name": "HOSTAL LA FUENTE",
+  "location": 9.7,
+  "partyness": 5,
+  "cleanliness": 8.6,
+  "activities": 3.5,
+  "value": 8.8,
+  "friendliness": 8.9
+ },
+ "hostal-leonardo-da-vinci": {
+  "name": "HOSTAL LEONARDO DA VINCI",
+  "location": 9.8,
+  "partyness": 2,
+  "cleanliness": 8.4,
+  "activities": 2,
+  "value": 8.3,
+  "friendliness": 8.3
+ },
+ "hostal-los-geranios-del-pinar": {
+  "name": "HOSTAL LOS GERANIOS DEL PINAR",
+  "location": 7.5,
+  "partyness": 3,
+  "cleanliness": 8.6,
+  "activities": 3.5,
+  "value": 8.7,
+  "friendliness": 9.3
+ },
+ "hostal-mare-nostrum": {
+  "name": "Hostal Mare Nostrum",
+  "location": 9.8,
+  "partyness": 3,
+  "cleanliness": 8.8,
+  "activities": 2.5,
+  "value": 8.2,
+  "friendliness": 9.4
+ },
+ "hostal-marlasca": {
+  "name": "HOSTAL MARLASCA",
+  "location": 9.8,
+  "partyness": 4,
+  "cleanliness": 8.7,
+  "activities": 3,
+  "value": 8.4,
+  "friendliness": 8.8
+ },
+ "hostal-medea-barcelona": {
+  "name": "Hostal Medea",
+  "location": 9.4,
+  "partyness": 4,
+  "cleanliness": 8.8,
+  "activities": 3.5,
+  "value": 8.5,
+  "friendliness": 9.3
+ },
+ "hostal-meson-del-barro": {
+  "name": "HOSTAL MESÓN DEL BARRO",
+  "location": 8,
+  "partyness": 2,
+  "cleanliness": 8.3,
+  "activities": 2,
+  "value": 7.7,
+  "friendliness": 8.1
+ },
+ "hostal-mesones": {
+  "name": "HOSTAL MESONES",
+  "location": 9.5,
+  "partyness": 3.5,
+  "cleanliness": 8,
+  "activities": 2.5,
+  "value": 8.4,
+  "friendliness": 9.2
+ },
+ "hostal-miralva": {
+  "name": "HOSTAL MIRALVA",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 9.5,
+  "activities": 5.5,
+  "value": 9.5,
+  "friendliness": 9.5
+ },
+ "hostal-nevot": {
+  "name": "HOSTAL NEVOT",
+  "location": 9,
+  "partyness": 3.5,
+  "cleanliness": 8.3,
+  "activities": 2.5,
+  "value": 8.4,
+  "friendliness": 8.8
+ },
+ "hostal-nitzs-bcn": {
+  "name": "Hostal Nitzs BCN",
+  "location": 9.6,
+  "partyness": 3,
+  "cleanliness": 7.8,
+  "activities": 2,
+  "value": 7.5,
+  "friendliness": 8.7
+ },
+ "hostal-numancia": {
+  "name": "HOSTAL NUMANCIA",
+  "location": 9.5,
+  "partyness": 3.5,
+  "cleanliness": 7.5,
+  "activities": 3.5,
+  "value": 7,
+  "friendliness": 5
+ },
+ "hostal-numero-trece": {
+  "name": "HOSTAL NUMERO TRECE",
+  "location": 9.2,
+  "partyness": 6.5,
+  "cleanliness": 9.4,
+  "activities": 4,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "hostal-orleans": {
+  "name": "Hostal Orleans",
+  "location": 9.7,
+  "partyness": 3.5,
+  "cleanliness": 9,
+  "activities": 2.5,
+  "value": 8.6,
+  "friendliness": 9.2
+ },
+ "hostal-palermo": {
+  "name": "Hostal Palermo",
+  "location": 9.8,
+  "partyness": 4,
+  "cleanliness": 7.2,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "hostal-puerta-del-valle": {
+  "name": "HOSTAL PUERTA DEL VALLE",
+  "location": 6.5,
+  "partyness": 5.5,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 9,
+  "friendliness": 9.3
+ },
+ "hostal-radio": {
+  "name": "Hostal Ràdio",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 8.4,
+  "activities": 3.5,
+  "value": 8.1,
+  "friendliness": 9.3
+ },
+ "hostal-restaurante-el-parador": {
+  "name": "HOSTAL RESTAURANTE EL PARADOR",
+  "location": 5.5,
+  "partyness": 3,
+  "cleanliness": 7.5,
+  "activities": 5.5,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "hostal-ruano": {
+  "name": "HOSTAL RUANO",
+  "location": 10,
+  "partyness": 4.5,
+  "cleanliness": 8,
+  "activities": 4,
+  "value": 8.2,
+  "friendliness": 8
+ },
+ "hostal-sa-roqueta": {
+  "name": "HOSTAL SA ROQUETA",
+  "location": 9.4,
+  "partyness": 6.5,
+  "cleanliness": 9.3,
+  "activities": 5.5,
+  "value": 8.8,
+  "friendliness": 9
+ },
+ "hostal-san-martin": {
+  "name": "HOSTAL SAN MARTIN",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 9.1,
+  "activities": 2.5,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "hostal-santa-barbara": {
+  "name": "HOSTAL SANTA BARBARA",
+  "location": 9.2,
+  "partyness": 3,
+  "cleanliness": 7,
+  "activities": 2,
+  "value": 7,
+  "friendliness": 7
+ },
+ "hostal-santo-tome": {
+  "name": "HOSTAL SANTO TOMÉ",
+  "location": 9.9,
+  "partyness": 2,
+  "cleanliness": 9.7,
+  "activities": 1.5,
+  "value": 9.3,
+  "friendliness": 9.9
+ },
+ "hostal-toledo": {
+  "name": "HOSTAL TOLEDO",
+  "location": 8.2,
+  "partyness": 2,
+  "cleanliness": 9.1,
+  "activities": 2,
+  "value": 8.7,
+  "friendliness": 9.4
  },
  "hostal-vehi": {
   "name": "Hostal Vehí",
@@ -197,6 +2231,24 @@
   "value": 8.8,
   "friendliness": 9.7
  },
+ "hostal-yomo-bcn-port": {
+  "name": "Yomo Hostal BCN Port",
+  "location": 9.3,
+  "partyness": 4,
+  "cleanliness": 8.3,
+  "activities": 3,
+  "value": 7.8,
+  "friendliness": 9.2
+ },
+ "hostel-a2c": {
+  "name": "HOSTEL A2C",
+  "location": 8.7,
+  "partyness": 7,
+  "cleanliness": 7.9,
+  "activities": 4.5,
+  "value": 8,
+  "friendliness": 8.7
+ },
  "hostel-alhambra": {
   "name": "Hostel Alhambra",
   "location": 5.5,
@@ -205,6 +2257,294 @@
   "activities": 2,
   "value": 4.5,
   "friendliness": 5.5
+ },
+ "hostel-anguita": {
+  "name": "HOSTEL ANGUITA",
+  "location": 9,
+  "partyness": 7,
+  "cleanliness": 9,
+  "activities": 5.5,
+  "value": 8.8,
+  "friendliness": 8.5
+ },
+ "hostel-arc-house-pop-art": {
+  "name": "HOSTEL ARC HOUSE POP ART",
+  "location": 8.5,
+  "partyness": 5,
+  "cleanliness": 6.5,
+  "activities": 4.5,
+  "value": 6.8,
+  "friendliness": 7
+ },
+ "hostel-catedral-burgos": {
+  "name": "HOSTEL CATEDRAL BURGOS",
+  "location": 10,
+  "partyness": 7,
+  "cleanliness": 7.8,
+  "activities": 4,
+  "value": 7.8,
+  "friendliness": 8.1
+ },
+ "hostel-center-madrid": {
+  "name": "HOSTEL CENTER MADRID",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 5.5,
+  "value": 8,
+  "friendliness": 7.5
+ },
+ "hostel-cross": {
+  "name": "HOSTEL CROSS",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 7.8,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 7.5
+ },
+ "hostel-dos-estaciones-alicante": {
+  "name": "HOSTEL DOS ESTACIONES",
+  "location": 9.6,
+  "partyness": 6.5,
+  "cleanliness": 9.3,
+  "activities": 3.5,
+  "value": 9.3,
+  "friendliness": 9.2
+ },
+ "hostel-el-lago-caceres": {
+  "name": "HOSTEL EL LAGO, CACERES",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 7.7,
+  "activities": 8.5,
+  "value": 8.1,
+  "friendliness": 8.8
+ },
+ "hostel-estrella-20": {
+  "name": "HOSTEL ESTRELLA 20",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 5.5,
+  "activities": 3.5,
+  "value": 6.5,
+  "friendliness": 7.5
+ },
+ "hostel-hoces-del-cabriel": {
+  "name": "HOSTEL HOCES DEL CABRIEL",
+  "location": 8.5,
+  "partyness": 6,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "hostel-in-barcelona-central-basic-drassanes": {
+  "name": "Central & Basic Drassanes",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 7.8,
+  "activities": 2.5,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "hostel-in-barcelona-central-basic-universitat": {
+  "name": "Central & Basic Universitat",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 7.8,
+  "activities": 2,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "hostel-inturjoven-cordoba": {
+  "name": "HOSTEL INTURJOVEN CÓRDOBA",
+  "location": 9.8,
+  "partyness": 5.5,
+  "cleanliness": 8.2,
+  "activities": 6.5,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "hostel-inturjoven-huelva": {
+  "name": "HOSTEL INTURJOVEN HUELVA",
+  "location": 8.5,
+  "partyness": 3.5,
+  "cleanliness": 8.6,
+  "activities": 5,
+  "value": 8.3,
+  "friendliness": 8.9
+ },
+ "hostel-inturjoven-torremolinos": {
+  "name": "HOSTEL INTURJOVEN TORREMOLINOS",
+  "location": 8.8,
+  "partyness": 4,
+  "cleanliness": 8.3,
+  "activities": 8.5,
+  "value": 8.2,
+  "friendliness": 8.7
+ },
+ "hostel-meeting-point-madrid": {
+  "name": "HOSTEL MEETING POINT",
+  "location": 10,
+  "partyness": 5.5,
+  "cleanliness": 6.8,
+  "activities": 4.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "hostel-new-york": {
+  "name": "Hostel New York",
+  "location": 9.2,
+  "partyness": 6.2,
+  "cleanliness": 7,
+  "activities": 3.5,
+  "value": 7.2,
+  "friendliness": 8.5
+ },
+ "hostel-ole": {
+  "name": "HOSTEL OLÉ",
+  "location": 8.9,
+  "partyness": 8.5,
+  "cleanliness": 7.8,
+  "activities": 8.5,
+  "value": 7.9,
+  "friendliness": 8.4
+ },
+ "hostel-plaza-catedral": {
+  "name": "HOSTEL PLAZA CATEDRAL",
+  "location": 9.5,
+  "partyness": 6,
+  "cleanliness": 8.4,
+  "activities": 3.5,
+  "value": 8.5,
+  "friendliness": 7.5
+ },
+ "hostel-quartier-bilbao": {
+  "name": "HOSTEL QUARTIER BILBAO",
+  "location": 10,
+  "partyness": 8,
+  "cleanliness": 6.5,
+  "activities": 8,
+  "value": 8,
+  "friendliness": 8.8
+ },
+ "hostel-quartier-leon-jabalquinto": {
+  "name": "HOSTEL QUARTIER LEÓN JABALQUINTO",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.8,
+  "activities": 8.5,
+  "value": 9,
+  "friendliness": 9.2
+ },
+ "hostel-rosa-de-los-vientos": {
+  "name": "HOSTEL ROSA DE LOS VIENTOS",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 6.8,
+  "activities": 7,
+  "value": 7.2,
+  "friendliness": 8.8
+ },
+ "hostel-sa-fita-backpackers": {
+  "name": "HOSTEL SA FITA BACKPACKERS",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 9.5
+ },
+ "hostel-san-fermin": {
+  "name": "HOSTEL SAN FERMÍN",
+  "location": 10,
+  "partyness": 7.5,
+  "cleanliness": 5.5,
+  "activities": 3,
+  "value": 5.5,
+  "friendliness": 5
+ },
+ "hostel-santander": {
+  "name": "HOSTEL SANTANDER",
+  "location": 10,
+  "partyness": 6,
+  "cleanliness": 7.7,
+  "activities": 3,
+  "value": 7.9,
+  "friendliness": 8.2
+ },
+ "hostel-soller": {
+  "name": "HOSTEL SÓLLER",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9.5,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 8.5
+ },
+ "hostel-studio-albergue": {
+  "name": "Albergue Studio Hostel",
+  "location": 7.8,
+  "partyness": 4.5,
+  "cleanliness": 9.5,
+  "activities": 4.5,
+  "value": 8.2,
+  "friendliness": 9.7
+ },
+ "hostel-superlativo-trinidad": {
+  "name": "HOSTEL SUPERLATIVO TRINIDAD",
+  "location": 8.2,
+  "partyness": 5.5,
+  "cleanliness": 8.1,
+  "activities": 4,
+  "value": 7.8,
+  "friendliness": 8.4
+ },
+ "hostel-superlativo-vialia-i": {
+  "name": "HOSTEL SUPERLATIVO VIALIA I",
+  "location": 8.7,
+  "partyness": 4,
+  "cleanliness": 7.9,
+  "activities": 4.5,
+  "value": 7.1,
+  "friendliness": 8.2
+ },
+ "hostel-the-lazy-monkey": {
+  "name": "HOSTEL THE LAZY MONKEY",
+  "location": 7.5,
+  "partyness": 8,
+  "cleanliness": 9.3,
+  "activities": 7,
+  "value": 9.3,
+  "friendliness": 9.8
+ },
+ "hostel-trotamundos": {
+  "name": "HOSTEL TROTAMUNDOS",
+  "location": 7.6,
+  "partyness": 2.8,
+  "cleanliness": 5,
+  "activities": 2,
+  "value": 5,
+  "friendliness": 6.6
+ },
+ "hostel-villa-miguela": {
+  "name": "HOSTEL VILLA MIGUELA",
+  "location": 8.8,
+  "partyness": 7.5,
+  "cleanliness": 9.5,
+  "activities": 4.5,
+  "value": 8.8,
+  "friendliness": 8.8
+ },
+ "hostelfly": {
+  "name": "HOSTELFLY",
+  "location": 7,
+  "partyness": 7.5,
+  "cleanliness": 9.4,
+  "activities": 6.5,
+  "value": 9,
+  "friendliness": 9.5
  },
  "hostelfly-fira-barcelona": {
   "name": "Hostelfly Fira Barcelona",
@@ -215,6 +2555,51 @@
   "value": 8.9,
   "friendliness": 9
  },
+ "hostelle-barcelona": {
+  "name": "Hostelle Barcelona",
+  "location": 7,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 6,
+  "value": 8.8,
+  "friendliness": 9.2
+ },
+ "hostelscat-bcn": {
+  "name": "Hostelscat BCN",
+  "location": 7.8,
+  "partyness": 4.5,
+  "cleanliness": 6.2,
+  "activities": 3.5,
+  "value": 6.5,
+  "friendliness": 7
+ },
+ "hotel-abanico-casa-palacio": {
+  "name": "HOTEL ABANICO CASA PALACIO",
+  "location": 9.6,
+  "partyness": 2,
+  "cleanliness": 8.9,
+  "activities": 2,
+  "value": 8.6,
+  "friendliness": 9.5
+ },
+ "hotel-anaco": {
+  "name": "HOTEL ANACO",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 7,
+  "activities": 3,
+  "value": 6.5,
+  "friendliness": 7.8
+ },
+ "hotel-balear": {
+  "name": "HOTEL BALEAR",
+  "location": 9.5,
+  "partyness": 3.5,
+  "cleanliness": 8.1,
+  "activities": 3,
+  "value": 7.7,
+  "friendliness": 8.8
+ },
  "hotel-bon-lloc": {
   "name": "Hotel Bon Lloc",
   "location": 7,
@@ -223,6 +2608,87 @@
   "activities": 6.5,
   "value": 8.5,
   "friendliness": 9.4
+ },
+ "hotel-con-encanto-granada-arabeluj": {
+  "name": "HOTEL CON ENCANTO GRANADA | ARABELUJ",
+  "location": 7.5,
+  "partyness": 4,
+  "cleanliness": 7,
+  "activities": 4,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "hotel-copacabana-tarifa-beach-valdevaqueros": {
+  "name": "HOTEL COPACABANA TARIFA BEACH VALDEVAQUEROS",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 9,
+  "value": 7.5,
+  "friendliness": 8
+ },
+ "hotel-corona-de-atarfe": {
+  "name": "HOTEL CORONA DE ATARFE",
+  "location": 6.5,
+  "partyness": 3.5,
+  "cleanliness": 8.3,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 8.7
+ },
+ "hotel-dato": {
+  "name": "HOTEL DATO",
+  "location": 10,
+  "partyness": 2.5,
+  "cleanliness": 8.6,
+  "activities": 1.5,
+  "value": 8.3,
+  "friendliness": 9.3
+ },
+ "hotel-galera": {
+  "name": "HOTEL GALERA",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8,
+  "activities": 6,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "hotel-goya": {
+  "name": "HOTEL GOYA",
+  "location": 9.7,
+  "partyness": 2,
+  "cleanliness": 8.5,
+  "activities": 2,
+  "value": 8.3,
+  "friendliness": 8.8
+ },
+ "hotel-lis-mallorca": {
+  "name": "HOTEL LIS MALLORCA",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 8,
+  "activities": 5,
+  "value": 8.5,
+  "friendliness": 9.3
+ },
+ "hotel-nautico": {
+  "name": "HOTEL NAUTICO",
+  "location": 9.8,
+  "partyness": 5,
+  "cleanliness": 7.9,
+  "activities": 3,
+  "value": 7.6,
+  "friendliness": 9
+ },
+ "hotel-rosa-d-oro": {
+  "name": "HOTEL ROSA D&#x27;ORO",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 8.7,
+  "activities": 4,
+  "value": 8.4,
+  "friendliness": 9.2
  },
  "hotel-salles-aeroport-girona": {
   "name": "Sallés Hotel Aeroport Girona",
@@ -233,6 +2699,375 @@
   "value": 8.3,
   "friendliness": 8.6
  },
+ "hotel-solplaya": {
+  "name": "HOTEL SOLPLAYA",
+  "location": 9.5,
+  "partyness": 3,
+  "cleanliness": 8.2,
+  "activities": 1.5,
+  "value": 8,
+  "friendliness": 8.6
+ },
+ "hotel-via-augusta": {
+  "name": "Hotel Via Augusta",
+  "location": 9,
+  "partyness": 3,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 8,
+  "friendliness": 9.3
+ },
+ "hotel-y-apartamentos-dona-lola": {
+  "name": "HOTEL Y APARTAMENTOS DOÑA LOLA",
+  "location": 9.2,
+  "partyness": 6.5,
+  "cleanliness": 8.1,
+  "activities": 5,
+  "value": 7.6,
+  "friendliness": 8.2
+ },
+ "hub-hostel-seville": {
+  "name": "HUB HOSTEL SEVILLE",
+  "location": 8.3,
+  "partyness": 5,
+  "cleanliness": 7.1,
+  "activities": 5.5,
+  "value": 7.6,
+  "friendliness": 8.2
+ },
+ "ikigai-hostel-s-l": {
+  "name": "IKIGAI HOSTEL S.L.",
+  "location": 9.1,
+  "partyness": 5,
+  "cleanliness": 8.8,
+  "activities": 4,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "ilanapartment": {
+  "name": "ILÁNAPARTMENT",
+  "location": 9.8,
+  "partyness": 4.5,
+  "cleanliness": 5,
+  "activities": 3,
+  "value": 5.5,
+  "friendliness": 7.5
+ },
+ "inout-hostel": {
+  "name": "INOUT Hostel",
+  "location": 6.5,
+  "partyness": 7,
+  "cleanliness": 8,
+  "activities": 8,
+  "value": 8.2,
+  "friendliness": 8.5
+ },
+ "isla-del-fraile-by-selecta": {
+  "name": "ISLA DEL FRAILE BY SELECTA",
+  "location": 7.5,
+  "partyness": 6.5,
+  "cleanliness": 8.5,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "itaca-hostel": {
+  "name": "Ítaca Hostel",
+  "location": 9.9,
+  "partyness": 7.5,
+  "cleanliness": 9.7,
+  "activities": 8,
+  "value": 9.2,
+  "friendliness": 9.6
+ },
+ "joy-plaza-de-armas-hostel-sevilla": {
+  "name": "JOY PLAZA DE ARMAS HOSTEL SEVILLA",
+  "location": 9.3,
+  "partyness": 9,
+  "cleanliness": 8.5,
+  "activities": 8.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "joy-setas-coworking-hostel-sevilla": {
+  "name": "JOY SETAS COWORKING HOSTEL SEVILLA",
+  "location": 9.7,
+  "partyness": 8.7,
+  "cleanliness": 9.2,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "just-hostel-capsules": {
+  "name": "JUST HOSTEL CAPSULES",
+  "location": 7.9,
+  "partyness": 3,
+  "cleanliness": 6.7,
+  "activities": 1.5,
+  "value": 7,
+  "friendliness": 7.4
+ },
+ "koba-hostel": {
+  "name": "KOBA HOSTEL",
+  "location": 9.6,
+  "partyness": 8,
+  "cleanliness": 9.2,
+  "activities": 7.5,
+  "value": 9,
+  "friendliness": 9.7
+ },
+ "konk-hostel": {
+  "name": "KONK HOSTEL",
+  "location": 9.2,
+  "partyness": 5,
+  "cleanliness": 8.9,
+  "activities": 6.5,
+  "value": 8.7,
+  "friendliness": 8.3
+ },
+ "la-banda-living-hostel": {
+  "name": "LA BANDA LIVING HOSTEL",
+  "location": 9.7,
+  "partyness": 9.6,
+  "cleanliness": 9.8,
+  "activities": 9,
+  "value": 9.7,
+  "friendliness": 9.9
+ },
+ "la-banda-rooftop-hostel": {
+  "name": "La Banda Rooftop Hostel",
+  "location": 9.9,
+  "partyness": 9.3,
+  "cleanliness": 9.5,
+  "activities": 9.7,
+  "value": 9.4,
+  "friendliness": 9.8
+ },
+ "la-banda-suites": {
+  "name": "LA BANDA SUITES",
+  "location": 9.2,
+  "partyness": 2,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "la-candela-hostel-madrid": {
+  "name": "LA CANDELA HOSTEL",
+  "location": 9.5,
+  "partyness": 6,
+  "cleanliness": 9.2,
+  "activities": 5.5,
+  "value": 8.8,
+  "friendliness": 9
+ },
+ "la-casa-verde": {
+  "name": "LA CASA VERDE",
+  "location": 7.3,
+  "partyness": 6,
+  "cleanliness": 7.1,
+  "activities": 6.5,
+  "value": 7.6,
+  "friendliness": 7.8
+ },
+ "la-flamenka-hostel": {
+  "name": "LA FLAMENKA HOSTEL",
+  "location": 9.6,
+  "partyness": 8,
+  "cleanliness": 8.4,
+  "activities": 7.5,
+  "value": 8.3,
+  "friendliness": 8.9
+ },
+ "la-hospederia-oviedo": {
+  "name": "LA HOSPEDERÍA OVIEDO",
+  "location": 10,
+  "partyness": 4.5,
+  "cleanliness": 9.8,
+  "activities": 5,
+  "value": 9,
+  "friendliness": 10
+ },
+ "la-marina-youth-hostel": {
+  "name": "LA MARINA YOUTH HOSTEL",
+  "location": 8,
+  "partyness": 5.5,
+  "cleanliness": 7,
+  "activities": 9,
+  "value": 8.5,
+  "friendliness": 8
+ },
+ "la-moraga-de-poniente-malaga-hostel": {
+  "name": "LA MORAGA DE PONIENTE MALAGA HOSTEL",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 8.6,
+  "activities": 6.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "lamia-bbk-women-hostel": {
+  "name": "Lamia BBK Women Hostel",
+  "location": 7.9,
+  "partyness": 5,
+  "cleanliness": 9.4,
+  "activities": 8,
+  "value": 9.6,
+  "friendliness": 9.6
+ },
+ "latroupe-la-granja": {
+  "name": "Lamia BBK Women Hostel",
+  "location": 7.9,
+  "partyness": 5,
+  "cleanliness": 9.4,
+  "activities": 8,
+  "value": 9.6,
+  "friendliness": 9.6
+ },
+ "latroupe-poblenou-beach-hostel-barcelona": {
+  "name": "Latroupe Poblenou Beach",
+  "location": 8.9,
+  "partyness": 8,
+  "cleanliness": 8.2,
+  "activities": 7.5,
+  "value": 8.3,
+  "friendliness": 9.2
+ },
+ "latroupe-prado-hostel-madrid": {
+  "name": "LATROUPE PRADO HOSTEL",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 9.2
+ },
+ "le-petit-paris": {
+  "name": "LE PETIT PARÍS",
+  "location": 9.2,
+  "partyness": 2,
+  "cleanliness": 8.3,
+  "activities": 2,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "leevin-stay-barcelona": {
+  "name": "Leevin Stay Hostel",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 8.8,
+  "activities": 5,
+  "value": 8.6,
+  "friendliness": 9
+ },
+ "lemon-tree-hostel": {
+  "name": "LEMON TREE HOSTEL",
+  "location": 8,
+  "partyness": 6.5,
+  "cleanliness": 9.5,
+  "activities": 4.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "literal-hostel": {
+  "name": "Literal Hostel",
+  "location": 9,
+  "partyness": 6.4,
+  "cleanliness": 9,
+  "activities": 7,
+  "value": 8.8,
+  "friendliness": 9
+ },
+ "literal-madrid-hostel": {
+  "name": "LITERAL HOSTEL MADRID",
+  "location": 10,
+  "partyness": 6.5,
+  "cleanliness": 9,
+  "activities": 4.5,
+  "value": 8.5,
+  "friendliness": 9.3
+ },
+ "livensa-living-salamanca": {
+  "name": "LIVENSA LIVING SALAMANCA",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 8.9,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 9.2
+ },
+ "loop-inn-hostel-cartagena": {
+  "name": "LOOP INN HOSTEL CARTAGENA",
+  "location": 9,
+  "partyness": 8,
+  "cleanliness": 9.1,
+  "activities": 7.5,
+  "value": 9.2,
+  "friendliness": 9.3
+ },
+ "m-pods-malaga": {
+  "name": "M PODS MALAGA",
+  "location": 8.5,
+  "partyness": 4,
+  "cleanliness": 7,
+  "activities": 3.5,
+  "value": 7.5,
+  "friendliness": 8.5
+ },
+ "madrid-downtown-hostel": {
+  "name": "MADRID DOWNTOWN HOSTEL",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 5,
+  "activities": 3.5,
+  "value": 5,
+  "friendliness": 6.5
+ },
+ "madvibes-hostel": {
+  "name": "MADVIBES HOSTEL",
+  "location": 10,
+  "partyness": 6.5,
+  "cleanliness": 7.3,
+  "activities": 5.5,
+  "value": 7.8,
+  "friendliness": 8
+ },
+ "malacuna-barcelona": {
+  "name": "Malacuna Barcelona",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 7.8,
+  "activities": 5.5,
+  "value": 8,
+  "friendliness": 9.1
+ },
+ "malaga-stop-hostel-ab": {
+  "name": "MALAGA STOP HOSTEL AB",
+  "location": 8.3,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 5,
+  "value": 8.1,
+  "friendliness": 9
+ },
+ "malvarrosa-beach-rooms": {
+  "name": "MALVARROSA BEACH ROOMS",
+  "location": 9.5,
+  "partyness": 4,
+  "cleanliness": 5.9,
+  "activities": 1.5,
+  "value": 5.9,
+  "friendliness": 7.8
+ },
+ "mambo-tango": {
+  "name": "Mambo Tango",
+  "location": 8.8,
+  "partyness": 8,
+  "cleanliness": 8.5,
+  "activities": 8.8,
+  "value": 8.2,
+  "friendliness": 9.2
+ },
  "mana-mana-hostel": {
   "name": "Manà Manà Hostel",
   "location": 10,
@@ -240,6 +3075,114 @@
   "cleanliness": 9.1,
   "activities": 6.5,
   "value": 9.3,
+  "friendliness": 9.6
+ },
+ "manuel-agud-querol-egoitza": {
+  "name": "MANUEL AGUD QUEROL EGOITZA",
+  "location": 7.5,
+  "partyness": 4,
+  "cleanliness": 7,
+  "activities": 6.5,
+  "value": 7,
+  "friendliness": 7
+ },
+ "marevita-hostel-suites": {
+  "name": "MAREVITA HOSTEL SUITES",
+  "location": 8.8,
+  "partyness": 8.5,
+  "cleanliness": 9.3,
+  "activities": 8.5,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "mediterranean-hostel-barcelona": {
+  "name": "Mediterranean Hostel Barcelona",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 8.5,
+  "activities": 8,
+  "value": 8.7,
+  "friendliness": 9.4
+ },
+ "meeting-point-hostels": {
+  "name": "Meeting Point Hostels",
+  "location": 9.3,
+  "partyness": 5,
+  "cleanliness": 8.7,
+  "activities": 3.5,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "meiga-backpackers": {
+  "name": "Dream in Santiago",
+  "location": 7.5,
+  "partyness": 7.5,
+  "cleanliness": 9,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 9
+ },
+ "meininger-hotel-barcelona-fira-gran-via": {
+  "name": "MEININGER Hotel Barcelona Fira Gran Via",
+  "location": 6.5,
+  "partyness": 5.5,
+  "cleanliness": 8.7,
+  "activities": 3,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "mellow-hostel-barcelona": {
+  "name": "Mellow Hostel Barcelona",
+  "location": 5.5,
+  "partyness": 4.5,
+  "cleanliness": 6.5,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 7.5
+ },
+ "mihlton-barcelona-boutique-b-b": {
+  "name": "Mihlton Barcelona Boutique B&B",
+  "location": 9.7,
+  "partyness": 2,
+  "cleanliness": 8.8,
+  "activities": 2.5,
+  "value": 8.1,
+  "friendliness": 9.2
+ },
+ "moana-eco-surf-house": {
+  "name": "MOANA ECO SURF HOUSE",
+  "location": 9.2,
+  "partyness": 8.5,
+  "cleanliness": 9,
+  "activities": 10,
+  "value": 8.8,
+  "friendliness": 9.5
+ },
+ "modular-rooms-hotels": {
+  "name": "MODULAR ROOMS HOTELS",
+  "location": 9.5,
+  "partyness": 5.5,
+  "cleanliness": 8.3,
+  "activities": 4,
+  "value": 8.5,
+  "friendliness": 8.3
+ },
+ "mola-hostel": {
+  "name": "MOLA! HOSTEL",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8.2,
+  "activities": 7.5,
+  "value": 8.2,
+  "friendliness": 8.3
+ },
+ "mola-hostel-burgos": {
+  "name": "MOLA! HOSTEL BURGOS",
+  "location": 9.8,
+  "partyness": 7.2,
+  "cleanliness": 8.4,
+  "activities": 5,
+  "value": 8.2,
   "friendliness": 9.6
  },
  "mucha-masia-hostel-rural-urba": {
@@ -251,6 +3194,672 @@
   "value": 8.9,
   "friendliness": 9.4
  },
+ "muchomadrid": {
+  "name": "MUCHOMADRID",
+  "location": 10,
+  "partyness": 5.5,
+  "cleanliness": 8.9,
+  "activities": 3.5,
+  "value": 8.7,
+  "friendliness": 8.6
+ },
+ "multi-hostel-bm71": {
+  "name": "MULTI HOSTEL BM71",
+  "location": 7.5,
+  "partyness": 2.5,
+  "cleanliness": 9,
+  "activities": 2,
+  "value": 8.7,
+  "friendliness": 8
+ },
+ "multi-hostel-calvario": {
+  "name": "MULTI HOSTEL CALVARIO",
+  "location": 9,
+  "partyness": 4.5,
+  "cleanliness": 5.5,
+  "activities": 2.5,
+  "value": 6,
+  "friendliness": 6
+ },
+ "multi-hostel-lavapies": {
+  "name": "MULTI HOSTEL LAVAPIES",
+  "location": 8.5,
+  "partyness": 4,
+  "cleanliness": 6,
+  "activities": 2.5,
+  "value": 6,
+  "friendliness": 6
+ },
+ "nautico-de-razo": {
+  "name": "NÁUTICO DE RAZO",
+  "location": 10,
+  "partyness": 5.5,
+  "cleanliness": 9.4,
+  "activities": 7.5,
+  "value": 9.1,
+  "friendliness": 9.5
+ },
+ "no-limit-hostel-central": {
+  "name": "No Limit Hostel Central",
+  "location": 9.8,
+  "partyness": 4.5,
+  "cleanliness": 7.3,
+  "activities": 2.5,
+  "value": 7.2,
+  "friendliness": 8
+ },
+ "no-limit-hostel-graffiti": {
+  "name": "No Limit Hostel Graffiti",
+  "location": 8.5,
+  "partyness": 6.5,
+  "cleanliness": 7,
+  "activities": 3.5,
+  "value": 7,
+  "friendliness": 7.8
+ },
+ "numa-barcelona-brio": {
+  "name": "NUMA Barcelona Brio",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 9,
+  "activities": 2.5,
+  "value": 7.9,
+  "friendliness": 8.1
+ },
+ "numa-barcelona-lustre": {
+  "name": "Numa Barcelona Lustre",
+  "location": 9.7,
+  "partyness": 3,
+  "cleanliness": 8.4,
+  "activities": 2.5,
+  "value": 7.7,
+  "friendliness": 7.8
+ },
+ "numa-barcelona-roca": {
+  "name": "Numa Barcelona Roca",
+  "location": 9.5,
+  "partyness": 3.5,
+  "cleanliness": 8.2,
+  "activities": 3,
+  "value": 7.2,
+  "friendliness": 7.5
+ },
+ "nut-hostel": {
+  "name": "NUT HOSTEL",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 9.6,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "oasis-backpackers-hostel-toledo": {
+  "name": "OASIS BACKPACKERS HOSTEL TOLEDO",
+  "location": 9.8,
+  "partyness": 9.1,
+  "cleanliness": 8.2,
+  "activities": 8.5,
+  "value": 8.6,
+  "friendliness": 9.4
+ },
+ "off-beat-guesthouse": {
+  "name": "OFF BEAT GUESTHOUSE",
+  "location": 10,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 1.5,
+  "value": 6.5,
+  "friendliness": 6.5
+ },
+ "oh-my-hostel": {
+  "name": "OH! MY HOSTEL",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 9.1,
+  "activities": 6.5,
+  "value": 9.4,
+  "friendliness": 9.3
+ },
+ "ok-hostel-madrid": {
+  "name": "OK Hostel Madrid",
+  "location": 9.9,
+  "partyness": 9.2,
+  "cleanliness": 9.5,
+  "activities": 9.3,
+  "value": 9.5,
+  "friendliness": 9.7
+ },
+ "olivia-barcelona-boutique-hostel": {
+  "name": "Olivia Barcelona Boutique Hostel",
+  "location": 8,
+  "partyness": 5,
+  "cleanliness": 9.7,
+  "activities": 4.5,
+  "value": 9.1,
+  "friendliness": 9.5
+ },
+ "onefam-batllo": {
+  "name": "Onefam Batlló",
+  "location": 9.6,
+  "partyness": 9.5,
+  "cleanliness": 9.6,
+  "activities": 9.9,
+  "value": 9.5,
+  "friendliness": 9.9
+ },
+ "onefam-catedral": {
+  "name": "ONEFAM CATEDRAL",
+  "location": 9.9,
+  "partyness": 9.5,
+  "cleanliness": 8.5,
+  "activities": 9.5,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "onefam-centro": {
+  "name": "ONEFAM CENTRO",
+  "location": 9.8,
+  "partyness": 8.7,
+  "cleanliness": 8,
+  "activities": 9.5,
+  "value": 8.7,
+  "friendliness": 9.4
+ },
+ "onefam-les-corts": {
+  "name": "Onefam Les Corts",
+  "location": 8.5,
+  "partyness": 9.5,
+  "cleanliness": 9.5,
+  "activities": 9.8,
+  "value": 9.5,
+  "friendliness": 9.8
+ },
+ "onefam-madrid-hostel": {
+  "name": "ONEFAM MADRID HOSTEL",
+  "location": 9.5,
+  "partyness": 9.8,
+  "cleanliness": 9.6,
+  "activities": 9.8,
+  "value": 9.6,
+  "friendliness": 9.9
+ },
+ "onefam-paralelo": {
+  "name": "Onefam Paralelo",
+  "location": 9.5,
+  "partyness": 8.8,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.5,
+  "friendliness": 10
+ },
+ "onefam-ramblas-hostel-barcelona": {
+  "name": "Onefam Ramblas",
+  "location": 9.5,
+  "partyness": 9.7,
+  "cleanliness": 9.5,
+  "activities": 9.9,
+  "value": 9.6,
+  "friendliness": 9.9
+ },
+ "onefam-sants-hostel-barcelona": {
+  "name": "Onefam Sants",
+  "location": 8.5,
+  "partyness": 9.5,
+  "cleanliness": 9.6,
+  "activities": 9.8,
+  "value": 9.6,
+  "friendliness": 9.9
+ },
+ "onefam-sungate-hostal-madrid": {
+  "name": "Onefam Sungate",
+  "location": 10,
+  "partyness": 9,
+  "cleanliness": 9.8,
+  "activities": 10,
+  "value": 9.8,
+  "friendliness": 9.9
+ },
+ "only-for-women-hostel-madrid": {
+  "name": "ONLY FOR WOMEN HOSTEL MADRID",
+  "location": 10,
+  "partyness": 5.5,
+  "cleanliness": 9.2,
+  "activities": 3.5,
+  "value": 8.7,
+  "friendliness": 8.8
+ },
+ "optimi-rooms-bilbao": {
+  "name": "OPTIMI ROOMS BILBAO",
+  "location": 8.8,
+  "partyness": 5.5,
+  "cleanliness": 7,
+  "activities": 2.5,
+  "value": 7.5,
+  "friendliness": 9.5
+ },
+ "original-domino-house": {
+  "name": "ORIGINAL DOMINO HOUSE",
+  "location": 8.7,
+  "partyness": 3,
+  "cleanliness": 9.1,
+  "activities": 2,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "oripando-hostel": {
+  "name": "Oripandó Hostel",
+  "location": 9.4,
+  "partyness": 7.4,
+  "cleanliness": 9.3,
+  "activities": 8.4,
+  "value": 9.7,
+  "friendliness": 9.8
+ },
+ "oxygen-hostel": {
+  "name": "OXYGEN HOSTEL",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 8.5,
+  "activities": 2.5,
+  "value": 7,
+  "friendliness": 8.7
+ },
+ "palacio-real-hostel": {
+  "name": "PALACIO REAL HOSTEL",
+  "location": 9.6,
+  "partyness": 7,
+  "cleanliness": 8.8,
+  "activities": 3.5,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "palma-port-hostel": {
+  "name": "PALMA PORT HOSTEL",
+  "location": 8.5,
+  "partyness": 8,
+  "cleanliness": 7.5,
+  "activities": 6.5,
+  "value": 7.8,
+  "friendliness": 8.8
+ },
+ "paraiso-hostel": {
+  "name": "Paraiso Hostel",
+  "location": 8.5,
+  "partyness": 5,
+  "cleanliness": 6.8,
+  "activities": 3,
+  "value": 7,
+  "friendliness": 8.3
+ },
+ "pars-tailor-s-hostel": {
+  "name": "Pars Tailor Hostel",
+  "location": 9.1,
+  "partyness": 8.2,
+  "cleanliness": 8.5,
+  "activities": 8.8,
+  "value": 8.7,
+  "friendliness": 9.2
+ },
+ "pars-teatro-hostel": {
+  "name": "Pars Teatro Hostel",
+  "location": 8.7,
+  "partyness": 8,
+  "cleanliness": 8.5,
+  "activities": 8,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "party-hostel-kabul": {
+  "name": "Lamia BBK Women Hostel",
+  "location": 7.9,
+  "partyness": 5,
+  "cleanliness": 9.4,
+  "activities": 8,
+  "value": 9.6,
+  "friendliness": 9.6
+ },
+ "patios-del-orfebre": {
+  "name": "PATIOS DEL ORFEBRE",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 9.5,
+  "activities": 2,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "pension-45": {
+  "name": "Pensión 45",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 7,
+  "activities": 1.5,
+  "value": 6.5,
+  "friendliness": 7.8
+ },
+ "pension-aia": {
+  "name": "PENSION AIA",
+  "location": 9.8,
+  "partyness": 4.5,
+  "cleanliness": 9.8,
+  "activities": 3.5,
+  "value": 9.3,
+  "friendliness": 9.9
+ },
+ "pension-albergue-casa-barbadelo": {
+  "name": "Albergue Espíritu Xacobeo",
+  "location": 8,
+  "partyness": 6.5,
+  "cleanliness": 9.5,
+  "activities": 8,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "pension-azahar": {
+  "name": "PENSIÓN AZAHAR",
+  "location": 9.1,
+  "partyness": 2,
+  "cleanliness": 8.1,
+  "activities": 2,
+  "value": 7.8,
+  "friendliness": 7
+ },
+ "pension-catedral": {
+  "name": "PENSIÓN CATEDRAL",
+  "location": 9,
+  "partyness": 2,
+  "cleanliness": 7.5,
+  "activities": 2,
+  "value": 7.5,
+  "friendliness": 7.5
+ },
+ "pension-dulces-suenos": {
+  "name": "PENSION DULCES SUEÑOS",
+  "location": 9.6,
+  "partyness": 2,
+  "cleanliness": 8.9,
+  "activities": 2,
+  "value": 8.5,
+  "friendliness": 9.1
+ },
+ "pension-duquesa-bed-and-breakfast": {
+  "name": "PENSIÓN DUQUESA BED AND BREAKFAST",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 7.2,
+  "activities": 3.5,
+  "value": 7.3,
+  "friendliness": 8.5
+ },
+ "pension-larrea": {
+  "name": "PENSION LARREA",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 9.2,
+  "activities": 1.5,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "pension-las-matillas": {
+  "name": "PENSIÓN LAS MATILLAS",
+  "location": 7,
+  "partyness": 2,
+  "cleanliness": 8.5,
+  "activities": 1,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "pension-las-tres-golondrinas": {
+  "name": "PENSIÓN LAS TRES GOLONDRINAS",
+  "location": 7.5,
+  "partyness": 3,
+  "cleanliness": 9,
+  "activities": 6,
+  "value": 9,
+  "friendliness": 9
+ },
+ "pension-miramar": {
+  "name": "PENSIÓN MIRAMAR",
+  "location": 10,
+  "partyness": 4,
+  "cleanliness": 9.5,
+  "activities": 2,
+  "value": 8.5,
+  "friendliness": 9.5
+ },
+ "pension-montorena": {
+  "name": "PENSIÓN MONTOREÑA",
+  "location": 9.1,
+  "partyness": 3,
+  "cleanliness": 7.9,
+  "activities": 3,
+  "value": 7.8,
+  "friendliness": 8.5
+ },
+ "pension-nuevo-suizo": {
+  "name": "PENSION NUEVO SUIZO",
+  "location": 9.2,
+  "partyness": 5.5,
+  "cleanliness": 7.6,
+  "activities": 5,
+  "value": 7.6,
+  "friendliness": 8.6
+ },
+ "pension-pena": {
+  "name": "PENSIÓN PEŇA",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 8.7,
+  "activities": 1.5,
+  "value": 8.9,
+  "friendliness": 8.9
+ },
+ "pension-perez-montilla": {
+  "name": "PENSION PÉREZ MONTILLA",
+  "location": 9.3,
+  "partyness": 3,
+  "cleanliness": 8.2,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 9
+ },
+ "pension-recogidas": {
+  "name": "PENSIÓN RECOGIDAS",
+  "location": 9.7,
+  "partyness": 4,
+  "cleanliness": 8.9,
+  "activities": 3,
+  "value": 8.9,
+  "friendliness": 9.4
+ },
+ "pension-san-lorenzo": {
+  "name": "PENSIÓN SAN LORENZO",
+  "location": 9.7,
+  "partyness": 3,
+  "cleanliness": 9.7,
+  "activities": 3.5,
+  "value": 9.4,
+  "friendliness": 9.7
+ },
+ "pension-terminal": {
+  "name": "PENSION TERMINAL",
+  "location": 9,
+  "partyness": 2.5,
+  "cleanliness": 8.7,
+  "activities": 2,
+  "value": 8,
+  "friendliness": 9.3
+ },
+ "pension-zacatin": {
+  "name": "PENSIÓN ZACATÍN",
+  "location": 9.5,
+  "partyness": 4,
+  "cleanliness": 7.2,
+  "activities": 3,
+  "value": 7.2,
+  "friendliness": 8.1
+ },
+ "petit-hostel-la-latina": {
+  "name": "PETIT HOSTEL LA LATINA",
+  "location": 8.5,
+  "partyness": 4.5,
+  "cleanliness": 8.5,
+  "activities": 3,
+  "value": 7.8,
+  "friendliness": 8.3
+ },
+ "petit-hostel-palacio-real": {
+  "name": "PETIT HOSTEL PALACIO REAL",
+  "location": 9.2,
+  "partyness": 6.5,
+  "cleanliness": 8,
+  "activities": 6.5,
+  "value": 8.2,
+  "friendliness": 8.2
+ },
+ "piulet-hostel": {
+  "name": "Piulet Hostel",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 9.6,
+  "activities": 5,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "planeta-cadiz-hostel": {
+  "name": "PLANETA CADIZ HOSTEL",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 7.8,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 8.7
+ },
+ "posada-san-gines": {
+  "name": "POSADA SAN GINÉS",
+  "location": 9.8,
+  "partyness": 2,
+  "cleanliness": 9.5,
+  "activities": 1.5,
+  "value": 9,
+  "friendliness": 8.5
+ },
+ "poshtel-bilbao": {
+  "name": "POSHTEL BILBAO",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 7.8,
+  "activities": 4.5,
+  "value": 7.5,
+  "friendliness": 8.3
+ },
+ "primavera-hostel": {
+  "name": "Primavera Hostel",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 9,
+  "activities": 5,
+  "value": 9,
+  "friendliness": 9.4
+ },
+ "public-pilgrims-hostel-of-a-guarda": {
+  "name": "PUBLIC PILGRIMS HOSTEL OF A GUARDA",
+  "location": 9,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 2,
+  "value": 9,
+  "friendliness": 8
+ },
+ "purple-nest-hostel-valencia": {
+  "name": "PURPLE NEST HOSTEL VALENCIA",
+  "location": 9.4,
+  "partyness": 8.1,
+  "cleanliness": 8.4,
+  "activities": 8,
+  "value": 8.4,
+  "friendliness": 8.8
+ },
+ "quart-youth-hostel": {
+  "name": "QUART YOUTH HOSTEL",
+  "location": 8.8,
+  "partyness": 5,
+  "cleanliness": 7,
+  "activities": 5,
+  "value": 7.5,
+  "friendliness": 7.7
+ },
+ "red-nest-hostel-valencia": {
+  "name": "RED NEST HOSTEL VALENCIA",
+  "location": 9.4,
+  "partyness": 7,
+  "cleanliness": 7.2,
+  "activities": 8,
+  "value": 7.6,
+  "friendliness": 8.7
+ },
+ "resa-claudio-coello-student-residence": {
+  "name": "RESA CLAUDIO COELLO STUDENT RESIDENCE",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 8.8,
+  "activities": 8,
+  "value": 8.5,
+  "friendliness": 9
+ },
+ "resa-patacona": {
+  "name": "RESA PATACONA",
+  "location": 8.6,
+  "partyness": 4.5,
+  "cleanliness": 7.9,
+  "activities": 6.5,
+  "value": 7.6,
+  "friendliness": 8.4
+ },
+ "residencia-universitaria-lesseps": {
+  "name": "Residència Universitària Lesseps",
+  "location": 8.8,
+  "partyness": 3.5,
+  "cleanliness": 7.4,
+  "activities": 5.5,
+  "value": 7.1,
+  "friendliness": 8.7
+ },
+ "residencia-universitaria-micampus-bilbao-san-mames": {
+  "name": "RESIDENCIA UNIVERSITARIA MICAMPUS BILBAO SAN MAMÉS",
+  "location": 9,
+  "partyness": 4,
+  "cleanliness": 8.5,
+  "activities": 5.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "residencia-universitaria-micampus-galileo-galilei": {
+  "name": "RESIDENCIA UNIVERSITARIA MICAMPUS GALILEO GALILEI",
+  "location": 7.5,
+  "partyness": 6.5,
+  "cleanliness": 7.4,
+  "activities": 9,
+  "value": 7,
+  "friendliness": 7.6
+ },
+ "residencia-universitaria-resa-barcelona-diagonal": {
+  "name": "Residència Universitària Resa Barcelona Diagonal",
+  "location": 8,
+  "partyness": 4,
+  "cleanliness": 8.4,
+  "activities": 6.5,
+  "value": 8.1,
+  "friendliness": 9
+ },
+ "residencia-universitaria-resa-blas-de-otero": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA BLAS DE OTERO",
+  "location": 6,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 6,
+  "value": 7,
+  "friendliness": 8.5
+ },
  "residencia-universitaria-resa-campus-de-montilivi": {
   "name": "Residència Universitària Resa Campus de Montilivi",
   "location": 6.5,
@@ -259,6 +3868,51 @@
   "activities": 7,
   "value": 8.4,
   "friendliness": 8.9
+ },
+ "residencia-universitaria-resa-campus-malaga": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA CAMPUS MÁLAGA",
+  "location": 7,
+  "partyness": 6,
+  "cleanliness": 8.1,
+  "activities": 8.5,
+  "value": 8.1,
+  "friendliness": 8.8
+ },
+ "residencia-universitaria-resa-damia-bonet": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA DAMIÀ BONET",
+  "location": 9.3,
+  "partyness": 9.3,
+  "cleanliness": 9.3,
+  "activities": 5.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "residencia-universitaria-resa-malaga-centro": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA MÁLAGA CENTRO",
+  "location": 9.7,
+  "partyness": 6,
+  "cleanliness": 8.4,
+  "activities": 7,
+  "value": 8.4,
+  "friendliness": 8.9
+ },
+ "residencia-universitaria-resa-o-castro": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA O CASTRO",
+  "location": 6,
+  "partyness": 6.5,
+  "cleanliness": 8.2,
+  "activities": 8,
+  "value": 8.2,
+  "friendliness": 9
+ },
+ "residencia-universitaria-resa-san-mames": {
+  "name": "RESIDENCIA UNIVERSITARIA RESA SAN MAMÉS",
+  "location": 9.5,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 7,
+  "value": 8.3,
+  "friendliness": 8.7
  },
  "residencia-universitaria-sant-jordi": {
   "name": "Residència Universitària Sant Jordi",
@@ -269,6 +3923,330 @@
   "value": 7.4,
   "friendliness": 8.3
  },
+ "rio-hostel": {
+  "name": "RIO HOSTEL",
+  "location": 9.7,
+  "partyness": 6,
+  "cleanliness": 6.3,
+  "activities": 4,
+  "value": 8,
+  "friendliness": 7.7
+ },
+ "river-hostel": {
+  "name": "RIVER HOSTEL",
+  "location": 9.2,
+  "partyness": 8,
+  "cleanliness": 8.6,
+  "activities": 8.5,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "rocket-hostels-gracia": {
+  "name": "Rocket Hostels Gràcia",
+  "location": 7.8,
+  "partyness": 5.5,
+  "cleanliness": 8.5,
+  "activities": 3.5,
+  "value": 8.5,
+  "friendliness": 9.1
+ },
+ "room-gran-via": {
+  "name": "ROOM GRAN VÍA",
+  "location": 10,
+  "partyness": 5,
+  "cleanliness": 8.5,
+  "activities": 3.5,
+  "value": 8.7,
+  "friendliness": 9
+ },
+ "room-valencia": {
+  "name": "ROOM VALENCIA",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 6.5,
+  "activities": 5.5,
+  "value": 7.2,
+  "friendliness": 8.6
+ },
+ "room007-ventura-hostel": {
+  "name": "Room007 Ventura",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.6,
+  "friendliness": 9
+ },
+ "room018bcn": {
+  "name": "Room018BCN",
+  "location": 8.5,
+  "partyness": 5.5,
+  "cleanliness": 8,
+  "activities": 3.5,
+  "value": 8,
+  "friendliness": 8.8
+ },
+ "roomin-hostel": {
+  "name": "ROOMIN HOSTEL",
+  "location": 9.5,
+  "partyness": 5,
+  "cleanliness": 8.2,
+  "activities": 2,
+  "value": 7.5,
+  "friendliness": 9
+ },
+ "rooms-vita": {
+  "name": "ROOMS VITA",
+  "location": 9.5,
+  "partyness": 5.5,
+  "cleanliness": 9.2,
+  "activities": 5.5,
+  "value": 9,
+  "friendliness": 9.7
+ },
+ "rox-madrid": {
+  "name": "ROX MADRID",
+  "location": 9.8,
+  "partyness": 3.5,
+  "cleanliness": 6.5,
+  "activities": 2,
+  "value": 6.5,
+  "friendliness": 7.3
+ },
+ "safestay": {
+  "name": "SAFESTAY",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.2,
+  "activities": 6,
+  "value": 8.2,
+  "friendliness": 8.9
+ },
+ "safestay-barcelona-gothic": {
+  "name": "Safestay Barcelona Gothic",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 7.5,
+  "activities": 7,
+  "value": 7.5,
+  "friendliness": 7.5
+ },
+ "safestay-barcelona-passeig-de-gracia": {
+  "name": "Safestay Barcelona Passeig de Gràcia",
+  "location": 9.9,
+  "partyness": 7.5,
+  "cleanliness": 6.8,
+  "activities": 7.8,
+  "value": 7,
+  "friendliness": 7.5
+ },
+ "safestay-madrid-central": {
+  "name": "Safestay Madrid",
+  "location": 8.8,
+  "partyness": 7.5,
+  "cleanliness": 8,
+  "activities": 8,
+  "value": 8,
+  "friendliness": 8.2
+ },
+ "salvador-hostel": {
+  "name": "SALVADOR HOSTEL",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9.2,
+  "activities": 6.5,
+  "value": 8.8,
+  "friendliness": 9.4
+ },
+ "samay-hostel-seville": {
+  "name": "SAMAY HOSTEL SEVILLE",
+  "location": 9.3,
+  "partyness": 6.5,
+  "cleanliness": 9.5,
+  "activities": 5,
+  "value": 9.2,
+  "friendliness": 9.9
+ },
+ "san-sebastian-surf-camp": {
+  "name": "SAN SEBASTIAN SURF CAMP",
+  "location": 8.5,
+  "partyness": 9.8,
+  "cleanliness": 7.5,
+  "activities": 10,
+  "value": 8.8,
+  "friendliness": 9.6
+ },
+ "sant-jordi-apartments-sagrada-familia": {
+  "name": "Sant Jordi Apartments Sagrada Familia",
+  "location": 8.8,
+  "partyness": 2.5,
+  "cleanliness": 8.6,
+  "activities": 3.5,
+  "value": 8.4,
+  "friendliness": 8.8
+ },
+ "sant-jordi-hostels-gracia": {
+  "name": "Sant Jordi Hostels Gracia",
+  "location": 9.2,
+  "partyness": 8.5,
+  "cleanliness": 8.9,
+  "activities": 8.8,
+  "value": 9,
+  "friendliness": 9.7
+ },
+ "sant-jordi-hostels-rock-palace": {
+  "name": "Sant Jordi Hostels Rock Palace",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 8.6,
+  "activities": 9.2,
+  "value": 8.5,
+  "friendliness": 9.2
+ },
+ "sant-jordi-hostels-sagrada-familia": {
+  "name": "Sant Jordi Hostels Sagrada Familia",
+  "location": 9,
+  "partyness": 7.5,
+  "cleanliness": 8.5,
+  "activities": 7.5,
+  "value": 8.6,
+  "friendliness": 9.1
+ },
+ "sb-arenal": {
+  "name": "SB ARENAL",
+  "location": 9.7,
+  "partyness": 4,
+  "cleanliness": 7.2,
+  "activities": 3,
+  "value": 8,
+  "friendliness": 9
+ },
+ "sea-hostel": {
+  "name": "Sea Hostel Barcelona",
+  "location": 9.9,
+  "partyness": 3.5,
+  "cleanliness": 6.5,
+  "activities": 2.5,
+  "value": 6.8,
+  "friendliness": 7
+ },
+ "seville-your-way": {
+  "name": "SEVILLE YOUR WAY",
+  "location": 8.3,
+  "partyness": 5.9,
+  "cleanliness": 5.4,
+  "activities": 3,
+  "value": 7.3,
+  "friendliness": 7
+ },
+ "sleep-green-certified-eco-youth-hostel-barcelona": {
+  "name": "Sleep Green - Certified Eco Youth Hostel",
+  "location": 9.8,
+  "partyness": 2.5,
+  "cleanliness": 6,
+  "activities": 3,
+  "value": 6,
+  "friendliness": 6.5
+ },
+ "solana-de-granada-outdoor-climbing-hostel": {
+  "name": "SOLANA DE GRANADA - OUTDOOR &amp; CLIMBING HOSTEL",
+  "location": 8,
+  "partyness": 8.5,
+  "cleanliness": 9.5,
+  "activities": 10,
+  "value": 9.3,
+  "friendliness": 9.5
+ },
+ "som-hostel-boutique": {
+  "name": "SOM HOSTEL BOUTIQUE",
+  "location": 8.5,
+  "partyness": 7.3,
+  "cleanliness": 7.6,
+  "activities": 6,
+  "value": 7.7,
+  "friendliness": 8.5
+ },
+ "soul-backpackers-sl": {
+  "name": "Soul Backpackers Barcelona",
+  "location": 9.5,
+  "partyness": 7.5,
+  "cleanliness": 8.8,
+  "activities": 5.5,
+  "value": 8.3,
+  "friendliness": 9.1
+ },
+ "spanish-galleon-lodge": {
+  "name": "SPANISH GALLEON LODGE",
+  "location": 9.8,
+  "partyness": 5,
+  "cleanliness": 8,
+  "activities": 5,
+  "value": 8,
+  "friendliness": 8.5
+ },
+ "sport-hostels": {
+  "name": "Sport Hostels",
+  "location": 8.2,
+  "partyness": 5.5,
+  "cleanliness": 6.5,
+  "activities": 6.5,
+  "value": 6.8,
+  "friendliness": 7.8
+ },
+ "st-christopher-s-barcelona": {
+  "name": "St Christopher's Inn Barcelona",
+  "location": 9.7,
+  "partyness": 8.5,
+  "cleanliness": 8.2,
+  "activities": 8.8,
+  "value": 8.3,
+  "friendliness": 8.7
+ },
+ "sub-up-hostel": {
+  "name": "SUB UP HOSTEL",
+  "location": 9.7,
+  "partyness": 5.5,
+  "cleanliness": 8.8,
+  "activities": 9,
+  "value": 8.2,
+  "friendliness": 8.8
+ },
+ "summer-hostel": {
+  "name": "SUMMER HOSTEL",
+  "location": 9.8,
+  "partyness": 7,
+  "cleanliness": 8.2,
+  "activities": 6.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "sun-moon-hostel": {
+  "name": "Sun & Moon Hostel",
+  "location": 9.9,
+  "partyness": 7.5,
+  "cleanliness": 7.2,
+  "activities": 6.5,
+  "value": 7.8,
+  "friendliness": 8.9
+ },
+ "super-balmes-guesthouse": {
+  "name": "Super Balmes Guest House",
+  "location": 9.8,
+  "partyness": 2,
+  "cleanliness": 8.7,
+  "activities": 2,
+  "value": 8.1,
+  "friendliness": 8.6
+ },
+ "sweet-sevilla-hostel": {
+  "name": "SWEET SEVILLA HOSTEL",
+  "location": 9.8,
+  "partyness": 6,
+  "cleanliness": 9.5,
+  "activities": 4,
+  "value": 9,
+  "friendliness": 8.5
+ },
  "tarragona-hostel": {
   "name": "Tarragona Hostel",
   "location": 9.3,
@@ -276,6 +4254,393 @@
   "cleanliness": 8.7,
   "activities": 4.5,
   "value": 9.2,
+  "friendliness": 9
+ },
+ "terraza-del-limonar-albergue": {
+  "name": "TERRAZA DEL LIMONAR ALBERGUE",
+  "location": 8.5,
+  "partyness": 8,
+  "cleanliness": 7.9,
+  "activities": 6.5,
+  "value": 8.2,
+  "friendliness": 8.9
+ },
+ "the-boc-hostels-beach": {
+  "name": "THE BOC HOSTELS - BEACH",
+  "location": 9.5,
+  "partyness": 8,
+  "cleanliness": 9.4,
+  "activities": 8.5,
+  "value": 8.8,
+  "friendliness": 9.3
+ },
+ "the-boc-hostels-city": {
+  "name": "THE BOC HOSTELS - CITY",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 9.4,
+  "activities": 8.5,
+  "value": 8.7,
+  "friendliness": 8.9
+ },
+ "the-boc-hostels-palma": {
+  "name": "THE BOC HOSTELS - PALMA",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8.3,
+  "activities": 6.5,
+  "value": 7.2,
+  "friendliness": 8.3
+ },
+ "the-cathedral-hostel": {
+  "name": "THE CATHEDRAL HOSTEL",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 8.4,
+  "activities": 4,
+  "value": 8.5,
+  "friendliness": 8.9
+ },
+ "the-central-house-barcelona-gracia": {
+  "name": "The Central House Barcelona Gracia",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8.9,
+  "activities": 6.5,
+  "value": 8.7,
+  "friendliness": 9.4
+ },
+ "the-central-house-elvira-opens-january-2027": {
+  "name": "THE CENTRAL HOUSE ELVIRA",
+  "location": 9.7,
+  "partyness": 8,
+  "cleanliness": 9.2,
+  "activities": 6.5,
+  "value": 9.3,
+  "friendliness": 9.4
+ },
+ "the-central-house-lavapies": {
+  "name": "The Central House Lavapiés",
+  "location": 9.4,
+  "partyness": 8.2,
+  "cleanliness": 9.2,
+  "activities": 8.8,
+  "value": 9.1,
+  "friendliness": 9.5
+ },
+ "the-central-house-valencia-mercado-central": {
+  "name": "THE CENTRAL HOUSE VALENCIA MERCADO CENTRAL",
+  "location": 9.8,
+  "partyness": 8.4,
+  "cleanliness": 8.9,
+  "activities": 6.5,
+  "value": 8.9,
+  "friendliness": 9.6
+ },
+ "the-corner-house": {
+  "name": "THE CORNER HOUSE",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 9.2,
+  "activities": 3,
+  "value": 8.7,
+  "friendliness": 9.5
+ },
+ "the-hat-madrid": {
+  "name": "The Hat Madrid",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 9.4,
+  "activities": 9.2,
+  "value": 9.3,
+  "friendliness": 9.6
+ },
+ "the-lights-hostel-rooms": {
+  "name": "The Lights Hostel",
+  "location": 9.7,
+  "partyness": 9.2,
+  "cleanliness": 8.6,
+  "activities": 9.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "the-loft-hostel-barcelona": {
+  "name": "The Central House Barcelona Gracia",
+  "location": 9.5,
+  "partyness": 6.5,
+  "cleanliness": 8.9,
+  "activities": 6.5,
+  "value": 8.7,
+  "friendliness": 9.4
+ },
+ "the-loft-house-sevilla": {
+  "name": "The Loft House Sevilla",
+  "location": 9.9,
+  "partyness": 8.5,
+  "cleanliness": 9.5,
+  "activities": 9.2,
+  "value": 9.2,
+  "friendliness": 9.3
+ },
+ "the-market-hostel-alicante": {
+  "name": "THE MARKET HOSTEL ALICANTE",
+  "location": 9.8,
+  "partyness": 6,
+  "cleanliness": 9.4,
+  "activities": 3.5,
+  "value": 9.2,
+  "friendliness": 8.7
+ },
+ "the-nomad-hostel": {
+  "name": "THE NOMAD HOSTEL",
+  "location": 9.8,
+  "partyness": 7.5,
+  "cleanliness": 8.8,
+  "activities": 7.5,
+  "value": 8.8,
+  "friendliness": 9.5
+ },
+ "the-spot-central-hostel": {
+  "name": "THE SPOT CENTRAL HOSTEL",
+  "location": 10,
+  "partyness": 8,
+  "cleanliness": 9,
+  "activities": 7,
+  "value": 9,
+  "friendliness": 9.7
+ },
+ "the-urban-jungle-hostel": {
+  "name": "The Urban Jungle Rooftop Hostel",
+  "location": 9.7,
+  "partyness": 9.1,
+  "cleanliness": 9.4,
+  "activities": 9.6,
+  "value": 8.3,
+  "friendliness": 9.4
+ },
+ "the-venue-hostel-boutique": {
+  "name": "THE VENUE HOSTEL BOUTIQUE",
+  "location": 7.2,
+  "partyness": 7.6,
+  "cleanliness": 8.8,
+  "activities": 8.5,
+  "value": 8.3,
+  "friendliness": 9.1
+ },
+ "toc-barcelona": {
+  "name": "TOC Barcelona",
+  "location": 9.6,
+  "partyness": 6.5,
+  "cleanliness": 8.5,
+  "activities": 6.5,
+  "value": 8.3,
+  "friendliness": 8.9
+ },
+ "toc-hostel-granada": {
+  "name": "TOC Hostel Granada",
+  "location": 9.8,
+  "partyness": 7,
+  "cleanliness": 9,
+  "activities": 7.8,
+  "value": 9,
+  "friendliness": 9
+ },
+ "toc-hostel-malaga": {
+  "name": "TOC HOSTEL MÁLAGA",
+  "location": 9.8,
+  "partyness": 6.5,
+  "cleanliness": 8.6,
+  "activities": 6.5,
+  "value": 8.4,
+  "friendliness": 9.2
+ },
+ "toc-hostel-sevilla": {
+  "name": "TOC HOSTEL SEVILLA",
+  "location": 10,
+  "partyness": 7.5,
+  "cleanliness": 9.3,
+  "activities": 6,
+  "value": 8.4,
+  "friendliness": 9.4
+ },
+ "triana-backpackers-hostel": {
+  "name": "Triana Backpackers",
+  "location": 9.6,
+  "partyness": 8.2,
+  "cleanliness": 9.4,
+  "activities": 8.5,
+  "value": 9.7,
+  "friendliness": 9.8
+ },
+ "twentytu-hi-tech-hostel-barcelona": {
+  "name": "TwentyTú Hi-Tech Hostel Barcelona",
+  "location": 8,
+  "partyness": 4,
+  "cleanliness": 7.5,
+  "activities": 5,
+  "value": 7.5,
+  "friendliness": 8.8
+ },
+ "u-nit-central-park-hostel": {
+  "name": "U-NIT CENTRAL PARK HOSTEL",
+  "location": 8.3,
+  "partyness": 7,
+  "cleanliness": 8.5,
+  "activities": 3.5,
+  "value": 8.4,
+  "friendliness": 9
+ },
+ "u-sense-for-you-hostel-sevilla": {
+  "name": "U-SENSE FOR YOU HOSTEL SEVILLA",
+  "location": 9.3,
+  "partyness": 7,
+  "cleanliness": 9.2,
+  "activities": 6,
+  "value": 8.7,
+  "friendliness": 9.1
+ },
+ "uba-hostel": {
+  "name": "UBA HOSTEL",
+  "location": 6,
+  "partyness": 5.5,
+  "cleanliness": 7.5,
+  "activities": 5.5,
+  "value": 7,
+  "friendliness": 8
+ },
+ "ulia-youth-hostel": {
+  "name": "ULIA YOUTH HOSTEL",
+  "location": 7,
+  "partyness": 3.5,
+  "cleanliness": 8,
+  "activities": 7,
+  "value": 8.3,
+  "friendliness": 9.3
+ },
+ "unite-hostel-barcelona": {
+  "name": "Unite Hostel Barcelona",
+  "location": 9.2,
+  "partyness": 7.8,
+  "cleanliness": 8,
+  "activities": 8.5,
+  "value": 7.8,
+  "friendliness": 8.5
+ },
+ "up-hostel": {
+  "name": "UP! HOSTEL",
+  "location": 9.5,
+  "partyness": 6.2,
+  "cleanliness": 5.1,
+  "activities": 6.5,
+  "value": 6,
+  "friendliness": 7.7
+ },
+ "urban-cube-hostel-granada": {
+  "name": "URBAN CUBE HOSTEL",
+  "location": 9.5,
+  "partyness": 4.5,
+  "cleanliness": 8.9,
+  "activities": 3.5,
+  "value": 8.9,
+  "friendliness": 9.5
+ },
+ "urban-cube-hostel-sevilla": {
+  "name": "URBAN CUBE HOSTEL SEVILLA",
+  "location": 9,
+  "partyness": 3.5,
+  "cleanliness": 8.4,
+  "activities": 2,
+  "value": 8.2,
+  "friendliness": 9.8
+ },
+ "urban-hostel-palma": {
+  "name": "URBAN HOSTEL PALMA",
+  "location": 9.7,
+  "partyness": 8.5,
+  "cleanliness": 7,
+  "activities": 6.5,
+  "value": 8.3,
+  "friendliness": 8.5
+ },
+ "urban-youth-hostel": {
+  "name": "URBAN YOUTH HOSTEL",
+  "location": 8.6,
+  "partyness": 7,
+  "cleanliness": 8.2,
+  "activities": 5.5,
+  "value": 8.4,
+  "friendliness": 8.6
+ },
+ "urbany-hostel-bcn-go": {
+  "name": "Urbany Hostel BCN GO!",
+  "location": 9.3,
+  "partyness": 6.5,
+  "cleanliness": 7.2,
+  "activities": 6.5,
+  "value": 7.3,
+  "friendliness": 8.4
+ },
+ "vad-hostel": {
+  "name": "VAD HOSTEL",
+  "location": 8.6,
+  "partyness": 8.5,
+  "cleanliness": 9.2,
+  "activities": 8.5,
+  "value": 9.2,
+  "friendliness": 9.5
+ },
+ "valencia-hostel-room-00": {
+  "name": "ROOM VALENCIA",
+  "location": 9.5,
+  "partyness": 7,
+  "cleanliness": 6.5,
+  "activities": 5.5,
+  "value": 7.2,
+  "friendliness": 8.6
+ },
+ "we-hostel-palma": {
+  "name": "WE HOSTEL PALMA",
+  "location": 8.5,
+  "partyness": 7.5,
+  "cleanliness": 7.8,
+  "activities": 6.5,
+  "value": 7.8,
+  "friendliness": 8.5
+ },
+ "we-street-hostel": {
+  "name": "WE STREET HOSTEL",
+  "location": 9.5,
+  "partyness": 8.5,
+  "cleanliness": 8.2,
+  "activities": 6.5,
+  "value": 8,
+  "friendliness": 9
+ },
+ "wonder-hostel": {
+  "name": "WONDER HOSTEL",
+  "location": 9.6,
+  "partyness": 9.3,
+  "cleanliness": 10,
+  "activities": 6,
+  "value": 9.9,
+  "friendliness": 10
+ },
+ "wostel-malaga": {
+  "name": "Wostel Málaga",
+  "location": 8.2,
+  "partyness": 6.8,
+  "cleanliness": 9.4,
+  "activities": 8,
+  "value": 8.2,
+  "friendliness": 9.7
+ },
+ "wow-hostel-barcelona": {
+  "name": "WOW! Hostel Barcelona",
+  "location": 9,
+  "partyness": 6,
+  "cleanliness": 7.3,
+  "activities": 3.5,
+  "value": 7.5,
   "friendliness": 9
  },
  "xanascat-alberg-empuries": {
@@ -286,5 +4651,50 @@
   "activities": 8,
   "value": 7.9,
   "friendliness": 9
+ },
+ "y-hostel-mallorca": {
+  "name": "Y HOSTEL MALLORCA",
+  "location": 8.5,
+  "partyness": 9,
+  "cleanliness": 9,
+  "activities": 7.5,
+  "value": 9,
+  "friendliness": 9.5
+ },
+ "yeah-hostel": {
+  "name": "Yeah Barcelona Hostel",
+  "location": 9.5,
+  "partyness": 9,
+  "cleanliness": 9.5,
+  "activities": 9.5,
+  "value": 9.2,
+  "friendliness": 9.4
+ },
+ "youth-hostel-sierra-nevada": {
+  "name": "YOUTH HOSTEL SIERRA NEVADA",
+  "location": 7.5,
+  "partyness": 4.5,
+  "cleanliness": 7.5,
+  "activities": 8.5,
+  "value": 8,
+  "friendliness": 8
+ },
+ "zarautz-surf-house": {
+  "name": "ZARAUTZ SURF HOUSE",
+  "location": 9.8,
+  "partyness": 8.5,
+  "cleanliness": 8.5,
+  "activities": 9,
+  "value": 8,
+  "friendliness": 9.5
+ },
+ "zoo-rooms-barcelona": {
+  "name": "ZOOROOMS Boutique Guesthouse",
+  "location": 9.6,
+  "partyness": 3,
+  "cleanliness": 9.2,
+  "activities": 2.5,
+  "value": 9,
+  "friendliness": 9.8
  }
 }
