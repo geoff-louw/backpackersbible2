@@ -1,9 +1,13 @@
 /**
  * bb-vibe-grow.js  —  BackpackersBible.com   (v1)
  *
- * Phones only. When a hostel's bottom sheet comes to the front on the map, that hostel's vibe meter
+ * PHONES: when a hostel's bottom sheet comes to the front on the map, that hostel's vibe meter
  * grows out of its pin and fills the free space above the sheet. It has an x to close it; closing (or
  * moving to another hostel) shrinks it back into the pin. Tap the same pin again to bring it back.
+ *
+ * DESKTOP: the meter fades in beside the hostel's popup (on whichever side has more room, level with the
+ * top of the popup, kept inside the map). It is a child of the popup, so it moves with it and fades out
+ * with it; nothing to close.
  *
  * Nothing in hostel-map.js is changed. This file only watches the sheets that hostel-map.js already
  * creates (.bb-sheet.is-front.is-open, with .bb-popup[data-bb-hostel-id] inside) and the pin that is
@@ -14,7 +18,7 @@
  * activities, value, friendliness } }  (ids must match hostels.json exactly). A hostel with no entry
  * simply gets no meter.
  *
- * Loaded by bb-map-loader.js only when the map shell has data-vibe-grow and the screen is <= 768px.
+ * Loaded by bb-map-loader.js only when the map shell has data-vibe-grow.
  * Optional shell attribute: data-vibe-scores="/path/to/scores.json".
  */
 (function () {
@@ -59,7 +63,11 @@
     '.bb-vibe-x::before{transform:rotate(45deg);}' +
     '.bb-vibe-x::after{transform:rotate(-45deg);}' +
     '.bb-vibe-x:focus-visible{outline:3px solid #ffd400;outline-offset:2px;}' +
-    '@media (prefers-reduced-motion:reduce){.bb-vibe-dial,.bb-vibe-dial.is-leaving{transform:none !important;' +
+    '.bb-vibe-desk{position:absolute;pointer-events:none;opacity:0;transform:scale(.85);' +
+      'transition:opacity .35s ease-in-out .1s,transform .35s cubic-bezier(.2,.8,.25,1) .1s;}' +
+    '.bb-vibe-desk.is-on{opacity:1;transform:none;}' +
+    '.bb-vibe-desk .vm-vibe-meter-card{pointer-events:auto;border-radius:50%;box-shadow:0 8px 26px rgba(0,0,0,.38);}' +
+    '@media (prefers-reduced-motion:reduce){.bb-vibe-dial,.bb-vibe-dial.is-leaving,.bb-vibe-desk{transform:none !important;' +
       'transition:opacity .2s linear !important;}}';
   document.head.appendChild(style);
 
@@ -160,6 +168,30 @@
     try { if (m.card && m.card.vmStopAnimations) m.card.vmStopAnimations(); } catch (e) { /* ignore */ }
   }
 
+  /* ── the meter card itself (shared by phone and desktop) ────────────── */
+  function newCard(entry) {
+    var card = document.createElement('div');
+    card.className = 'vm-vibe-meter-card';
+    card.setAttribute('data-name', entry.name || 'Hostel');
+    KEYS.forEach(function (k) { card.setAttribute('data-' + k, String(entry[k])); });
+    // the page's own card rules (width caps, centring, spacing) must not apply inside the overlay
+    card.style.cssText = 'width:100%;height:100%;max-width:none;margin:0;transform:none;aspect-ratio:1/1;';
+    return card;
+  }
+
+  // Call once the card is in the page. Draws the meter with the site's engine, then drops the yellow panel.
+  function buildCard(card) {
+    var api = window.BB_VibeMeter;
+    if (!api || typeof api.build !== 'function') return false;
+    try { api.build(card, 9000 + (++cardSeq)); } catch (e) { return false; }
+    var svg = card.querySelector('svg');
+    if (svg) {
+      var panel = svg.querySelector(':scope > rect[style*="ffd400"]');
+      if (panel) { panel.remove(); svg.setAttribute('viewBox', '63.5 67.286 121.2 121.2'); }
+    }
+    return true;
+  }
+
   /* ── open / close ───────────────────────────────────────────────────── */
   function removeNow(m) {
     if (!m) return;
@@ -185,8 +217,7 @@
   }
 
   function open(id, entry) {
-    var api = window.BB_VibeMeter;
-    if (!api || typeof api.build !== 'function') { return; }
+    if (!window.BB_VibeMeter) return;
 
     var root = document.createElement('div');
     root.className = 'bb-vibe-grow';
@@ -196,12 +227,7 @@
     var dial = document.createElement('div');
     dial.className = 'bb-vibe-dial';
 
-    var card = document.createElement('div');
-    card.className = 'vm-vibe-meter-card';
-    card.setAttribute('data-name', entry.name || 'Hostel');
-    KEYS.forEach(function (k) { card.setAttribute('data-' + k, String(entry[k])); });
-    // the page's own card rules (width caps, centring, spacing) must not apply inside the overlay
-    card.style.cssText = 'width:100%;height:100%;max-width:none;margin:0;transform:none;aspect-ratio:1/1;';
+    var card = newCard(entry);
 
     var x = document.createElement('button');
     x.type = 'button';
@@ -216,14 +242,7 @@
     if (!place(m)) return;                       // not enough room on this screen
     document.body.appendChild(root);
 
-    try { api.build(card, 9000 + (++cardSeq)); } catch (e) { removeNow(m); return; }
-
-    // The engine's drawing normally carries a yellow panel; the overlay wants the round dial only.
-    var svg = card.querySelector('svg');
-    if (svg) {
-      var panel = svg.querySelector(':scope > rect[style*="ffd400"]');
-      if (panel) { panel.remove(); svg.setAttribute('viewBox', '63.5 67.286 121.2 121.2'); }
-    }
+    if (!buildCard(card)) { removeNow(m); return; }
 
     x.addEventListener('click', function (e) {
       e.stopPropagation();
@@ -335,6 +354,146 @@
   }
   window.addEventListener('resize', refit);
   window.addEventListener('orientationchange', refit);
+
+
+  /* ── desktop: the meter beside the popup ────────────────────────────── */
+  var DESK_DIAL = 260;      // preferred size
+  var MIN_DESK  = 170;      // smaller than this and the meter is left out
+  var GAP       = 14;       // between popup and dial
+  var EDGE      = 8;        // kept clear of the map's edges
+  var desk = [];            // { popup, id, dial, card, side, shown, hidden, last }
+
+  function deskItem(popup) {
+    for (var i = 0; i < desk.length; i++) if (desk[i].popup === popup) return desk[i];
+    return null;
+  }
+
+  function deskDrop(m) {
+    stopCard(m);
+    if (m.dial && m.dial.parentNode) m.dial.parentNode.removeChild(m.dial);
+    var i = desk.indexOf(m);
+    if (i > -1) desk.splice(i, 1);
+  }
+
+  // Place the dial beside the popup, inside the map. Cheap enough to run on every popup move.
+  function deskFit(m) {
+    var wrap = document.getElementById('bb-map-wrap');
+    var content = m.popup.querySelector('.maplibregl-popup-content');
+    if (!wrap || !content || !m.dial) return;
+    var wr = wrap.getBoundingClientRect(), pr = content.getBoundingClientRect(), po = m.popup.getBoundingClientRect();
+    var roomR = wr.right - pr.right - GAP - EDGE;
+    var roomL = pr.left - wr.left - GAP - EDGE;
+    var side = m.side || (roomR >= roomL ? 'right' : 'left');
+    var room = function (s) { return s === 'right' ? roomR : roomL; };
+    var other = side === 'right' ? 'left' : 'right';
+    if (room(side) < MIN_DESK && room(other) > room(side)) side = other;     // flip only when this side no longer fits
+    var d = Math.floor(Math.min(DESK_DIAL, room(side), wr.height - 2 * EDGE));
+    if (d < MIN_DESK) {
+      if (!m.hidden) { m.hidden = true; m.dial.style.visibility = 'hidden'; }
+      return;
+    }
+    var top = Math.max(wr.top + EDGE, Math.min(pr.top, wr.bottom - EDGE - d));
+    var left = side === 'right' ? pr.right + GAP : pr.left - GAP - d;
+    var css = [d, Math.round(left - po.left), Math.round(top - po.top), side].join('|');
+    if (m.hidden) { m.hidden = false; m.dial.style.visibility = ''; }
+    if (css === m.last) return;
+    m.last = css; m.side = side;
+    m.dial.style.width = d + 'px';
+    m.dial.style.height = d + 'px';
+    m.dial.style.left = Math.round(left - po.left) + 'px';
+    m.dial.style.top = Math.round(top - po.top) + 'px';
+    m.dial.style.transformOrigin = side === 'right' ? 'left center' : 'right center';
+  }
+
+  function deskRequest(popup, id) {
+    loadScores().then(function (scores) {
+      var entry = scores && scores[id];
+      if (!entry || KEYS.some(function (k) { return typeof entry[k] !== 'number'; })) return;
+      if (!window.BB_VibeMeter || !popup.isConnected) return;
+
+      // wait until the popup has stopped moving (the map may be easing it into view)
+      var last = '', same = 0, t0 = performance.now();
+      (function tick() {
+        if (!popup.isConnected) return;
+        var c = popup.querySelector('.maplibregl-popup-content');
+        var b = c ? c.getBoundingClientRect() : null;
+        var sig = (b && popup.classList.contains('bb-fade-in')) ? Math.round(b.left) + '|' + Math.round(b.top) + '|' + Math.round(b.height) : '';
+        if (sig === last && sig) same++; else { same = 0; last = sig; }
+        if (same >= 4 || performance.now() - t0 > 1500) { show(); return; }
+        requestAnimationFrame(tick);
+      })();
+
+      function show() {
+        if (!popup.isConnected || deskItem(popup) || !popup.classList.contains('bb-fade-in')) return;
+        var dial = document.createElement('div');
+        dial.className = 'bb-vibe-desk';
+        dial.setAttribute('role', 'group');
+        dial.setAttribute('aria-label', 'Vibe meter for ' + (entry.name || 'this hostel'));
+        var card = newCard(entry);
+        dial.appendChild(card);
+        var m = { popup: popup, id: id, dial: dial, card: card, side: null, shown: false, hidden: false, last: '' };
+        popup.appendChild(dial);
+        if (!buildCard(card)) { popup.removeChild(dial); return; }
+        desk.push(m);
+        deskFit(m);
+        m.shown = true;
+        dial.getBoundingClientRect();                  // commit the faded-out state, then fade in
+        requestAnimationFrame(function () {
+          dial.classList.add('is-on');
+          setTimeout(function () {
+            if (!popup.isConnected || !popup.classList.contains('bb-fade-in') || deskItem(popup) !== m) return;
+            if (card.vmStartAnimations) card.vmStartAnimations();
+            if (card.vmStartOdometer) card.vmStartOdometer();
+          }, reduced ? 0 : 450);
+        });
+        // follow the popup as the map moves; end the needle loops as soon as the popup starts to close
+        new MutationObserver(function () {
+          if (!popup.classList.contains('bb-fade-in') && m.shown) { stopCard(m); return; }
+          if (!deskFitQueued) { deskFitQueued = true; requestAnimationFrame(function () { deskFitQueued = false; if (deskItem(popup) === m) deskFit(m); }); }
+        }).observe(popup, { attributes: true, attributeFilter: ['style', 'class'] });
+      }
+    });
+  }
+  var deskFitQueued = false;
+
+  function deskScan() {
+    // forget meters whose popup has gone
+    desk.slice().forEach(function (m) { if (!m.popup.isConnected) deskDrop(m); });
+    if (isPhone()) return;
+    document.querySelectorAll('.maplibregl-popup').forEach(function (popup) {
+      if (popup.__bbVibeSeen) return;
+      var p = popup.querySelector('.bb-popup[data-bb-hostel-id]');
+      if (!p) return;                                  // region and coast popups have no meter
+      popup.__bbVibeSeen = true;
+      deskRequest(popup, p.getAttribute('data-bb-hostel-id'));
+    });
+  }
+
+  var deskScanQueued = false;
+  function deskSchedule() {
+    if (deskScanQueued) return;
+    deskScanQueued = true;
+    requestAnimationFrame(function () { deskScanQueued = false; deskScan(); });
+  }
+
+  function startDesktop(wrap) {
+    new MutationObserver(deskSchedule).observe(wrap, { childList: true, subtree: true });
+    deskSchedule();
+  }
+  (function attachDesktop() {
+    var wrap = document.getElementById('bb-map-wrap');
+    if (wrap) { startDesktop(wrap); return; }
+    var boot = new MutationObserver(function () {
+      var w = document.getElementById('bb-map-wrap');
+      if (w) { boot.disconnect(); startDesktop(w); }
+    });
+    boot.observe(shell || document.body, { childList: true, subtree: true });
+  })();
+  window.addEventListener('resize', function () {
+    clearTimeout(deskResize);
+    deskResize = setTimeout(function () { desk.forEach(deskFit); }, 150);
+  });
+  var deskResize = null;
 
   // Fetch the (small) scores file when the browser is idle, so the first tap is not waiting on it.
   if (window.requestIdleCallback) requestIdleCallback(loadScores, { timeout: 4000 });
