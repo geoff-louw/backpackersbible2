@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.9: optional vibe meter overlay (data-vibe-grow); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.9: optional vibe meter overlay (data-vibe-grow); optional popup fit (data-popup-fit); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -272,6 +272,7 @@
       ariaLabel: ds.ariaLabel,
       coastOnly: (ds.coastOnly !== undefined && ds.coastOnly !== 'false') ? true : undefined,
       neighbours: (ds.neighbours === 'off' || ds.neighbours === 'false') ? false : undefined,
+      popupFit: (ds.popupFit !== undefined && ds.popupFit !== 'false') ? true : undefined,
       cssSized: true                      // the site CSS sizes #bb-map-wrap, like it did the iframe
     };
     Object.keys(cfg).forEach(function (k) { if (cfg[k] === undefined) delete cfg[k]; });
@@ -293,7 +294,7 @@
       window.addEventListener('message', onMsg);
 
       var s = document.createElement('script');
-      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.1';
+      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.2';
       s.onerror = function () {
         window.removeEventListener('message', onMsg);
         // Put the poster back so the visitor still sees a map image
@@ -309,7 +310,7 @@
       // /assets/data/vibe-scores.json): on phones it grows out of the pin, on desktop it fades in beside the popup.
       if (ds.vibeGrow !== undefined) {
         var vg = document.createElement('script');
-        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=2';
+        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=3';
         vg.async = true;
         document.head.appendChild(vg);
       }

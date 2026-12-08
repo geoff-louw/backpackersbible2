@@ -1680,18 +1680,63 @@
           window.addEventListener('orientationchange', () => { if (fsActive) setTimeout(fsLayout, 250); });
         }
 
+        // ── POPUP FIT (shell attribute data-popup-fit) ───────────────────────
+        // Keeps a desktop popup fully on the screen. What you can really see of the map is its box cut down to
+        // the browser window and below the fixed site header. If the popup runs outside that, the map is panned
+        // by exactly the missing amount (a second look follows in case the popup flipped sides), and a long
+        // write-up is capped so that it scrolls inside the popup instead of running off the screen.
+        const POPUP_FIT = !!cfg.popupFit;
+        const POP_MARGIN = 12;      // breathing space kept between the popup and the edge of what is visible
+        const POP_CHROME = 40;      // popup padding, tip and pin offset around the scrolling text
+
+        function visibleArea() {
+          const wr = wrap.getBoundingClientRect();
+          const vv = window.visualViewport;
+          let top = wr.top;
+          const hd = document.getElementById('site-header');
+          if (hd) { const hb = hd.getBoundingClientRect().bottom; if (hb > top) top = hb; }
+          return {
+            left: Math.max(wr.left, 0), right: Math.min(wr.right, vv ? vv.width : window.innerWidth),
+            top: top, bottom: Math.min(wr.bottom, vv ? vv.height : window.innerHeight)
+          };
+        }
+
+        function popupMaxHeight() {
+          const base = Math.max(220, wrap.clientHeight - 130);
+          if (!POPUP_FIT) return base;
+          const a = visibleArea();
+          return Math.max(160, Math.min(base, Math.floor(a.bottom - a.top - 2 * POP_MARGIN - POP_CHROME)));
+        }
+
+        function fitPopup(p, pass) {
+          const el = p.getElement();
+          if (!el || !el.isConnected || p !== activePopup) return;
+          const c = el.querySelector('.maplibregl-popup-content');
+          if (!c) return;
+          const r = c.getBoundingClientRect(), a = visibleArea(), m = POP_MARGIN;
+          let dx = 0, dy = 0;
+          if (r.bottom > a.bottom - m) dy = r.bottom - (a.bottom - m);
+          if (r.top - dy < a.top + m)  dy = r.top - (a.top + m);        // the top of the popup always wins
+          if (r.right > a.right - m)   dx = r.right - (a.right - m);
+          if (r.left - dx < a.left + m) dx = r.left - (a.left + m);
+          if (Math.abs(dx) < 2 && Math.abs(dy) < 2) return;
+          map.panBy([dx, dy], { duration: 350 });
+          if (pass < 2) map.once('moveend', () => setTimeout(() => fitPopup(p, pass + 1), 60));
+        }
+
         function showPopup(coords, html, markerEl, key) {
           if (markerEl && key) markViewed(key, markerEl);
           if (useSheet()) { openSheet(key || 'misc', coords, html, markerEl); return; }
           if (stack.length) closeAllSheets();
           // long write-ups scroll inside the popup instead of running off the map
-          wrap.style.setProperty('--bb-popup-max', Math.max(220, wrap.clientHeight - 130) + 'px');
+          wrap.style.setProperty('--bb-popup-max', popupMaxHeight() + 'px');
           setActiveMarker(markerEl);
           const open = () => {
             const p = new maplibregl.Popup({ offset:15, closeButton:false, maxWidth:'none' })
               .setHTML(html).setLngLat(coords).addTo(map);
             activePopup = p;
             setTimeout(() => { const el=p.getElement(); if(el) el.classList.add('bb-fade-in'); }, 50);
+            if (POPUP_FIT) requestAnimationFrame(() => fitPopup(p, 0));
           };
           if (activePopup) {
             const el = activePopup.getElement();

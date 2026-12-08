@@ -381,18 +381,22 @@
     var content = m.popup.querySelector('.maplibregl-popup-content');
     if (!wrap || !content || !m.dial) return;
     var wr = wrap.getBoundingClientRect(), pr = content.getBoundingClientRect(), po = m.popup.getBoundingClientRect();
+    // the part of the map that is really on screen: below the fixed site header, above the bottom of the window
+    var hd = document.getElementById('site-header');
+    var vt = Math.max(wr.top, hd ? hd.getBoundingClientRect().bottom : 0);
+    var vb = Math.min(wr.bottom, window.innerHeight);
     var roomR = wr.right - pr.right - GAP - EDGE;
     var roomL = pr.left - wr.left - GAP - EDGE;
     var side = m.side || (roomR >= roomL ? 'right' : 'left');
     var room = function (s) { return s === 'right' ? roomR : roomL; };
     var other = side === 'right' ? 'left' : 'right';
     if (room(side) < MIN_DESK && room(other) > room(side)) side = other;     // flip only when this side no longer fits
-    var d = Math.floor(Math.min(DESK_DIAL, room(side), wr.height - 2 * EDGE));
+    var d = Math.floor(Math.min(DESK_DIAL, room(side), vb - vt - 2 * EDGE));
     if (d < MIN_DESK) {
       if (!m.hidden) { m.hidden = true; m.dial.style.visibility = 'hidden'; }
       return;
     }
-    var top = Math.max(wr.top + EDGE, Math.min(pr.top, wr.bottom - EDGE - d));
+    var top = Math.max(vt + EDGE, Math.min(pr.top, vb - EDGE - d));
     var left = side === 'right' ? pr.right + GAP : pr.left - GAP - d;
     var css = [d, Math.round(left - po.left), Math.round(top - po.top), side].join('|');
     if (m.hidden) { m.hidden = false; m.dial.style.visibility = ''; }
