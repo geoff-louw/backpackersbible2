@@ -18,7 +18,7 @@
  * activities, value, friendliness } }  (ids must match hostels.json exactly). A hostel with no entry
  * simply gets no meter.
  *
- * Loaded by bb-map-loader.js only when the map shell has data-vibe-grow.
+ * Loaded by bb-map-loader.js on every page with the map (opt out with data-vibe-grow="off" on the map shell).
  * Optional shell attribute: data-vibe-scores="/path/to/scores.json".
  */
 (function () {
