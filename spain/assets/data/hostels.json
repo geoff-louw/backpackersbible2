@@ -55,7 +55,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -87,7 +89,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -119,7 +124,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -151,7 +158,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -184,7 +194,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "solo_women"
         ],
         "scores": {
           "party": 3.5,
@@ -218,7 +229,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -248,7 +261,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -280,7 +296,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -312,7 +330,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 3.5
@@ -344,7 +364,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -377,7 +399,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget"
         ],
         "scores": {
           "party": 3.0,
@@ -412,7 +435,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -481,7 +505,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -545,7 +571,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -577,7 +606,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -641,7 +672,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -709,7 +742,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.5
@@ -870,7 +905,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -968,7 +1005,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -1002,7 +1040,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1033,7 +1073,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1064,7 +1106,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1095,7 +1139,12 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples",
+          "groups",
+          "accessible"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1126,7 +1175,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1157,7 +1208,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "eco"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1191,7 +1244,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker"
         ],
         "scores": {
           "party": 4.0,
@@ -1225,7 +1279,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -1258,7 +1314,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -1291,7 +1349,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1415,7 +1475,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1447,7 +1509,11 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "digital_nomads",
+          "accessible"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1479,7 +1545,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1509,7 +1578,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1541,7 +1613,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1605,7 +1679,11 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "couples",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1637,7 +1715,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1669,7 +1750,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1731,7 +1814,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1763,7 +1848,11 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1860,7 +1949,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 3.0,
@@ -1894,7 +1984,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -1927,7 +2019,9 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "flashpacker"
         ],
         "scores": {
           "party": 1.5,
@@ -2158,7 +2252,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2222,7 +2319,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -2287,7 +2385,10 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2389,7 +2490,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "surf"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2455,7 +2558,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -2488,7 +2593,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2522,7 +2629,8 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -2555,7 +2663,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2586,7 +2696,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "accessible"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2648,7 +2760,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "accessible"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2679,7 +2793,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2742,7 +2858,9 @@
           "andalusia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker",
+          "solo_women"
         ],
         "scores": {
           "party": 4.0,
@@ -2776,7 +2894,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2809,7 +2929,9 @@
         "regions": [
           "andalusia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2841,7 +2963,9 @@
         "regions": [
           "aragon"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 3.0
@@ -2874,7 +2998,10 @@
         "regions": [
           "aragon"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2906,7 +3033,9 @@
         "regions": [
           "aragon"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -2939,7 +3068,9 @@
         "regions": [
           "aragon"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.0
@@ -2976,7 +3107,8 @@
         "tags": [
           "accessible",
           "cyclists",
-          "groups"
+          "groups",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -3164,7 +3296,8 @@
           "asturias"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -3271,7 +3404,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -3339,7 +3475,11 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -3371,7 +3511,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -3407,7 +3550,8 @@
         "tags": [
           "best_overall",
           "best_value",
-          "social"
+          "social",
+          "budget"
         ],
         "scores": {
           "party": 4.0,
@@ -3441,7 +3585,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -3474,7 +3621,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -3507,7 +3657,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -3539,7 +3692,8 @@
           "balearic-islands"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {
           "solo_women": 4.0,
@@ -3574,7 +3728,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -3608,7 +3765,8 @@
           "balearic-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 5.5,
@@ -3645,7 +3803,9 @@
         "tags": [
           "best_overall",
           "cyclists",
-          "eco"
+          "eco",
+          "flashpacker",
+          "digital_nomads"
         ],
         "scores": {
           "party": 4.0,
@@ -3717,7 +3877,9 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "solo_women": 5.0,
           "party": 2.5,
@@ -3755,7 +3917,8 @@
           "best_overall",
           "best_value",
           "social",
-          "cyclists"
+          "cyclists",
+          "groups"
         ],
         "scores": {
           "party": 3.0,
@@ -3824,7 +3987,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -3857,7 +4023,9 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -3890,7 +4058,10 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -3959,7 +4130,9 @@
           "balearic-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -3994,7 +4167,9 @@
           "balearic-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -4027,7 +4202,9 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -4060,7 +4237,8 @@
           "balearic-islands"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -4095,7 +4273,8 @@
           "balearic-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 2.0,
@@ -4129,7 +4308,9 @@
         "regions": [
           "balearic-islands"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.0
@@ -4200,7 +4381,8 @@
         ],
         "tags": [
           "cyclists",
-          "groups"
+          "groups",
+          "budget"
         ],
         "scores": {
           "party": 4.0,
@@ -4268,7 +4450,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "accessible"
         ],
         "scores": {
           "party": 6.5,
@@ -4304,7 +4487,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "accessible"
         ],
         "scores": {
           "party": 6.5,
@@ -4374,7 +4558,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 2.0
@@ -4407,7 +4593,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.5
@@ -4440,7 +4628,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "solo_women"
+        ],
         "scores": {
           "party": 3.5,
           "activities": 3.5
@@ -4475,7 +4666,10 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "budget",
+          "groups",
+          "solo_women"
         ],
         "scores": {
           "party": 2.5,
@@ -4508,7 +4702,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -4540,7 +4736,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -4575,7 +4773,8 @@
         ],
         "tags": [
           "best_overall",
-          "cyclists"
+          "cyclists",
+          "solo_women"
         ],
         "scores": {
           "party": 3.0,
@@ -4644,7 +4843,9 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "budget",
+          "couples"
         ],
         "scores": {
           "party": 2.5,
@@ -4678,7 +4879,11 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -4715,7 +4920,8 @@
         "tags": [
           "best_overall",
           "best_value",
-          "social"
+          "social",
+          "solo_women"
         ],
         "scores": {
           "party": 6.0,
@@ -4782,7 +4988,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -4816,7 +5024,8 @@
           "barcelona"
         ],
         "tags": [
-          "solo_women"
+          "solo_women",
+          "budget"
         ],
         "scores": {
           "party": 2.5,
@@ -4850,7 +5059,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -4883,7 +5094,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -4916,7 +5130,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "solo_women"
+        ],
         "scores": {
           "party": 3.5,
           "activities": 3.0
@@ -4953,7 +5170,11 @@
           "best_overall",
           "best_value",
           "cyclists",
-          "peaceful"
+          "peaceful",
+          "couples",
+          "eco",
+          "digital_nomads",
+          "solo_women"
         ],
         "scores": {
           "party": 1.0,
@@ -4987,7 +5208,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -5055,7 +5278,9 @@
         ],
         "tags": [
           "accessible",
-          "peaceful"
+          "peaceful",
+          "budget",
+          "flashpacker"
         ],
         "scores": {
           "party": 1.0,
@@ -5089,7 +5314,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -5125,7 +5353,8 @@
         ],
         "tags": [
           "best_overall",
-          "peaceful"
+          "peaceful",
+          "cyclists"
         ],
         "scores": {
           "party": 2.0,
@@ -5198,7 +5427,9 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "flashpacker",
+          "couples"
         ],
         "scores": {
           "party": 2.5,
@@ -5232,7 +5463,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -5266,7 +5499,9 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "flashpacker",
+          "couples"
         ],
         "scores": {
           "party": 6.0,
@@ -5300,7 +5535,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -5333,7 +5570,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -5368,7 +5607,10 @@
           "barcelona"
         ],
         "tags": [
-          "eco"
+          "eco",
+          "couples",
+          "digital_nomads",
+          "solo_women"
         ],
         "scores": {
           "party": 6.0,
@@ -5402,7 +5644,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 5.0,
           "activities": 3.5
@@ -5649,7 +5893,10 @@
         ],
         "tags": [
           "best_overall",
-          "best_value"
+          "best_value",
+          "budget",
+          "couples",
+          "cyclists"
         ],
         "scores": {
           "party": 2.5,
@@ -5685,7 +5932,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -5720,7 +5968,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -5755,7 +6005,8 @@
           "barcelona"
         ],
         "tags": [
-          "groups"
+          "groups",
+          "budget"
         ],
         "scores": {
           "party": 2.5,
@@ -5791,7 +6042,9 @@
           "barcelona"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "couples"
         ],
         "scores": {
           "party": 2.5,
@@ -5826,7 +6079,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -5860,7 +6115,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -5894,7 +6152,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -5928,7 +6189,8 @@
           "barcelona"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -5998,7 +6260,8 @@
           "barcelona"
         ],
         "tags": [
-          "solo_women"
+          "solo_women",
+          "accessible"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -6028,7 +6291,8 @@
           "barcelona"
         ],
         "tags": [
-          "eco"
+          "eco",
+          "budget"
         ],
         "scores": {
           "party": 1.0,
@@ -6171,7 +6435,9 @@
           "barcelona"
         ],
         "tags": [
-          "groups"
+          "groups",
+          "digital_nomads",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -6205,7 +6471,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -6239,7 +6507,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "solo_women"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 3.5
@@ -6309,7 +6580,8 @@
         ],
         "tags": [
           "best_overall",
-          "best_value"
+          "best_value",
+          "solo_women"
         ],
         "scores": {
           "party": 6.0,
@@ -6344,7 +6616,8 @@
           "barcelona"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "solo_women"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -6376,7 +6649,8 @@
         ],
         "tags": [
           "accessible",
-          "groups"
+          "groups",
+          "budget"
         ],
         "scores": {
           "party": 3.0,
@@ -6413,7 +6687,9 @@
         ],
         "tags": [
           "eco",
-          "peaceful"
+          "peaceful",
+          "budget",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -6484,7 +6760,8 @@
           "barcelona"
         ],
         "tags": [
-          "peaceful"
+          "peaceful",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -6518,7 +6795,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -6550,7 +6829,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -6649,7 +6930,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -6903,7 +7186,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 6.5,
           "activities": 7.0
@@ -6936,7 +7221,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 6.0,
           "activities": 3.5
@@ -7041,7 +7328,8 @@
           "barcelona"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16",
@@ -7077,7 +7365,8 @@
           "best_overall",
           "best_value",
           "peaceful",
-          "social"
+          "social",
+          "flashpacker"
         ],
         "scores": {
           "party": 1.5,
@@ -7112,7 +7401,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-26",
@@ -7145,7 +7435,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-26",
@@ -7178,7 +7469,8 @@
           "barcelona"
         ],
         "tags": [
-          "peaceful"
+          "peaceful",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -7213,7 +7505,8 @@
           "barcelona"
         ],
         "tags": [
-          "peaceful"
+          "peaceful",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -7248,7 +7541,8 @@
           "barcelona"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "solo_women"
         ],
         "scores": {
           "party": 4.5,
@@ -7354,7 +7648,9 @@
         ],
         "tags": [
           "best_overall",
-          "cyclists"
+          "cyclists",
+          "flashpacker",
+          "solo_women"
         ],
         "scores": {
           "party": 4.5,
@@ -7498,7 +7794,8 @@
           "barcelona"
         ],
         "tags": [
-          "eco"
+          "eco",
+          "cyclists"
         ],
         "scores": {},
         "filtersChecked": "2026-11-18"
@@ -7531,7 +7828,8 @@
         ],
         "tags": [
           "peaceful",
-          "cyclists"
+          "cyclists",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -7632,7 +7930,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 5.0,
           "activities": 2.5
@@ -7664,7 +7964,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -7699,7 +8002,8 @@
         ],
         "tags": [
           "accessible",
-          "cyclists"
+          "cyclists",
+          "flashpacker"
         ],
         "scores": {
           "party": 1.5,
@@ -7770,7 +8074,10 @@
           "barcelona"
         ],
         "tags": [
-          "eco"
+          "eco",
+          "flashpacker",
+          "digital_nomads",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -7804,7 +8111,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 1.0
@@ -7841,7 +8150,8 @@
           "accessible",
           "cyclists",
           "eco",
-          "groups"
+          "groups",
+          "couples"
         ],
         "scores": {
           "party": 3.5,
@@ -7877,7 +8187,8 @@
           "barcelona"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "digital_nomads"
         ],
         "scores": {
           "party": 6.0,
@@ -7913,7 +8224,9 @@
           "barcelona"
         ],
         "tags": [
-          "eco"
+          "eco",
+          "budget",
+          "groups"
         ],
         "scores": {
           "party": 6.5,
@@ -7984,7 +8297,10 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 2.5
@@ -8229,8 +8545,7 @@
           "basque-country"
         ],
         "tags": [
-          "best_overall",
-          "accessible"
+          "best_overall"
         ],
         "scores": {
           "party": 1.5,
@@ -8942,8 +9257,7 @@
           "basque-country"
         ],
         "tags": [
-          "couples",
-          "accessible"
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -21005,7 +21319,10 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -21039,7 +21356,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "eco"
         ],
         "scores": {
           "party": 1.5,
@@ -21074,7 +21392,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -21108,7 +21427,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "surf"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -21141,7 +21462,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21240,7 +21563,9 @@
           "canary-islands"
         ],
         "tags": [
-          "surf"
+          "surf",
+          "couples",
+          "solo_women"
         ],
         "scores": {
           "party": 4.0,
@@ -21304,7 +21629,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21335,7 +21662,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21439,7 +21768,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21472,7 +21803,10 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "surf",
+          "solo_women"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -21506,7 +21840,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -21640,7 +21975,8 @@
           "canary-islands"
         ],
         "tags": [
-          "surf"
+          "surf",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -21738,7 +22074,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21770,7 +22108,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21802,7 +22142,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -21834,7 +22176,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -21866,7 +22210,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 1.0
@@ -21934,7 +22280,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22004,7 +22352,8 @@
         ],
         "tags": [
           "best_overall",
-          "eco"
+          "eco",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -22072,7 +22421,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -22107,7 +22457,9 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -22176,7 +22528,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "eco"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22209,7 +22563,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22240,7 +22596,10 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22273,7 +22632,8 @@
           "canary-islands"
         ],
         "tags": [
-          "digital_nomads"
+          "digital_nomads",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -22341,7 +22701,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22442,7 +22804,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22508,7 +22872,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22540,7 +22906,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22572,7 +22940,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22604,7 +22974,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -22638,7 +23010,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -22673,7 +23046,8 @@
         ],
         "tags": [
           "surf",
-          "digital_nomads"
+          "digital_nomads",
+          "couples"
         ],
         "scores": {
           "party": 3.0,
@@ -22769,7 +23143,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22864,7 +23240,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22896,7 +23274,10 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -22999,7 +23380,8 @@
           "canary-islands"
         ],
         "tags": [
-          "surf"
+          "surf",
+          "couples"
         ],
         "scores": {
           "party": 1.0,
@@ -23033,7 +23415,11 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "digital_nomads",
+          "solo_women"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 2.0
@@ -23068,7 +23454,8 @@
         ],
         "tags": [
           "best_overall",
-          "surf"
+          "surf",
+          "digital_nomads"
         ],
         "scores": {
           "party": 3.0,
@@ -23167,7 +23554,11 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "eco",
+          "digital_nomads",
+          "surf"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -23232,7 +23623,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -23266,7 +23659,8 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "surf"
         ],
         "scores": {
           "party": 1.0,
@@ -23335,7 +23729,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -23368,7 +23764,8 @@
           "canary-islands"
         ],
         "tags": [
-          "digital_nomads"
+          "digital_nomads",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -23402,7 +23799,10 @@
           "canary-islands"
         ],
         "tags": [
-          "surf"
+          "surf",
+          "couples",
+          "groups",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -23469,7 +23869,8 @@
         "tags": [
           "best_overall",
           "surf",
-          "digital_nomads"
+          "digital_nomads",
+          "cyclists"
         ],
         "scores": {
           "party": 3.0,
@@ -23604,7 +24005,8 @@
           "canary-islands"
         ],
         "tags": [
-          "digital_nomads"
+          "digital_nomads",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -23636,7 +24038,9 @@
         "regions": [
           "canary-islands"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -23669,7 +24073,9 @@
           "canary-islands"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "cyclists",
+          "surf"
         ],
         "scores": {
           "party": 1.5,
@@ -23742,7 +24148,9 @@
         ],
         "tags": [
           "best_overall",
-          "surf"
+          "surf",
+          "flashpacker",
+          "couples"
         ],
         "scores": {
           "party": 3.0,
@@ -23808,7 +24216,8 @@
           "canary-islands"
         ],
         "tags": [
-          "surf"
+          "surf",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -23915,7 +24324,8 @@
           "cantabria"
         ],
         "tags": [
-          "peaceful"
+          "peaceful",
+          "budget"
         ],
         "scores": {
           "party": 1.5,
@@ -23985,7 +24395,8 @@
           "castile-and-leon"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -24020,7 +24431,8 @@
         ],
         "tags": [
           "accessible",
-          "cyclists"
+          "cyclists",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -24053,7 +24465,8 @@
           "castile-and-leon"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "cyclists"
         ],
         "scores": {
           "party": 1.0,
@@ -24086,7 +24499,9 @@
           "galicia",
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -24119,7 +24534,9 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -24217,7 +24634,10 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -24316,7 +24736,11 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -24347,7 +24771,11 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.0
@@ -24379,7 +24807,10 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -24444,7 +24875,9 @@
         "regions": [
           "castile-and-leon"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 2.0
@@ -24542,7 +24975,8 @@
           "castile-and-leon"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -24608,7 +25042,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.0
@@ -24672,7 +25108,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -24704,7 +25142,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -24735,7 +25175,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 2.0
@@ -24764,7 +25206,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -24827,7 +25271,9 @@
         "regions": [
           "castilla-la-mancha"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -24861,7 +25307,9 @@
           "catalonia"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples",
+          "eco"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -24952,7 +25400,9 @@
         "regions": [
           "catalonia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "solo_women": 3.0,
           "party": 2.5,
@@ -25087,7 +25537,9 @@
         "regions": [
           "catalonia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -25154,7 +25606,8 @@
           "catalonia"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "budget"
         ],
         "scores": {
           "party": 3.0,
@@ -25296,7 +25749,8 @@
           "catalonia"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "groups"
         ],
         "scores": {},
         "filtersChecked": "2026-11-26"
@@ -25453,7 +25907,9 @@
           "catalonia"
         ],
         "tags": [
-          "camping"
+          "camping",
+          "couples",
+          "groups"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -25487,7 +25943,8 @@
         ],
         "tags": [
           "cyclists",
-          "groups"
+          "groups",
+          "flashpacker"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -25519,7 +25976,9 @@
         "regions": [
           "catalonia"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -25660,7 +26119,8 @@
         ],
         "tags": [
           "near_airport",
-          "groups"
+          "groups",
+          "flashpacker"
         ],
         "scores": {
           "solo_women": 7.0,
@@ -25762,7 +26222,9 @@
           "catalonia",
           "barcelona"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "solo_women": 3.0,
           "party": 1.5,
@@ -25909,7 +26371,8 @@
           "catalonia"
         ],
         "tags": [
-          "near_airport"
+          "near_airport",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -25940,7 +26403,8 @@
           "catalonia"
         ],
         "tags": [
-          "groups"
+          "groups",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-16"
@@ -26005,7 +26469,9 @@
         ],
         "tags": [
           "accessible",
-          "cyclists"
+          "cyclists",
+          "budget",
+          "couples"
         ],
         "scores": {},
         "filtersChecked": "2026-11-26",
@@ -26067,7 +26533,10 @@
         "regions": [
           "extremadura"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26099,7 +26568,9 @@
           "extremadura"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "couples",
+          "cyclists"
         ],
         "scores": {
           "party": 3.0,
@@ -26166,6 +26637,9 @@
         "booking": "https://www.booking.com/hotel/es/hostel-bela-muxia.html",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "cyclists"
         ]
       }
     },
@@ -26193,6 +26667,9 @@
         "booking": "https://www.booking.com/hotel/es/area-surf-house.html",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "surf"
         ]
       }
     },
@@ -26219,6 +26696,9 @@
         "booking": "https://www.booking.com/hotel/es/nautico-de-razo.es.html",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "surf"
         ]
       }
     },
@@ -26298,6 +26778,9 @@
         "booking": "https://www.booking.com/hotel/es/albergue-hostel-das-termas.html",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "accessible"
         ]
       }
     },
@@ -26326,6 +26809,9 @@
         "hostelworld": "https://www.hostelworld.com/hostels/p/282421/hostel-cross/",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "flashpacker"
         ]
       }
     },
@@ -26378,6 +26864,10 @@
         "booking": "https://www.booking.com/hotel/es/albergue-seminario-menor.en-gb.html",
         "regions": [
           "galicia"
+        ],
+        "tags": [
+          "groups",
+          "accessible"
         ]
       }
     },
@@ -26434,7 +26924,10 @@
         "regions": [
           "la-rioja"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 2.0
@@ -26465,7 +26958,9 @@
         "regions": [
           "la-rioja"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.0,
           "activities": 1.0
@@ -26499,7 +26994,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "solo_women"
         ],
         "scores": {
           "party": 4.0,
@@ -26533,7 +27029,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26565,7 +27063,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26597,7 +27097,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 2.0
@@ -26630,7 +27132,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26663,7 +27167,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26732,7 +27238,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker"
         ],
         "scores": {
           "party": 3.0,
@@ -26766,7 +27273,9 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -26800,7 +27309,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26833,7 +27344,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26866,7 +27379,9 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples",
+          "groups"
         ],
         "scores": {
           "party": 4.0,
@@ -26899,7 +27414,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26931,7 +27449,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -26964,7 +27484,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -26997,7 +27520,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27030,7 +27555,9 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -27097,7 +27624,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27129,7 +27658,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 4.0,
           "activities": 2.0
@@ -27162,7 +27693,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27194,7 +27728,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27495,7 +28031,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27564,7 +28102,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget"
         ],
         "scores": {
           "party": 3.0,
@@ -27598,7 +28137,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27630,7 +28171,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27663,7 +28206,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27696,7 +28241,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27761,7 +28308,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27794,7 +28343,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27827,7 +28378,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -27860,7 +28413,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28029,7 +28585,9 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker",
+          "digital_nomads"
         ],
         "scores": {
           "party": 6.0,
@@ -28095,7 +28653,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28128,7 +28688,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads",
+          "solo_women"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -28161,7 +28724,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28226,7 +28791,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28258,7 +28826,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28289,7 +28859,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28322,7 +28894,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28426,7 +29000,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 3.0,
@@ -28461,7 +29036,8 @@
           "madrid"
         ],
         "tags": [
-          "solo_women"
+          "solo_women",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -28495,7 +29071,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28561,7 +29139,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28594,7 +29175,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -28628,7 +29210,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28694,7 +29278,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28726,7 +29312,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28792,7 +29381,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28823,7 +29414,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -28892,7 +29485,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -28962,7 +29556,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker"
         ],
         "scores": {
           "party": 3.0,
@@ -28997,7 +29592,8 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker"
         ],
         "scores": {
           "party": 4.0,
@@ -29032,7 +29628,9 @@
           "madrid"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker",
+          "digital_nomads"
         ],
         "scores": {
           "party": 3.0,
@@ -29064,7 +29662,10 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29097,7 +29698,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29162,7 +29765,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29225,7 +29830,9 @@
         "regions": [
           "madrid"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29333,7 +29940,9 @@
         "regions": [
           "navarre"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29439,7 +30048,8 @@
           "navarre"
         ],
         "tags": [
-          "cyclists"
+          "cyclists",
+          "couples"
         ],
         "scores": {
           "party": 1.0,
@@ -29472,7 +30082,10 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29506,7 +30119,9 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples",
+          "solo_women"
         ],
         "scores": {
           "party": 3.0,
@@ -29541,7 +30156,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29607,7 +30224,10 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29640,7 +30260,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29778,7 +30400,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.5
@@ -29812,7 +30436,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -29920,7 +30546,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 6.0,
@@ -29955,7 +30582,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -30024,7 +30653,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 3.5,
@@ -30229,7 +30859,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 2.5
@@ -30264,7 +30896,9 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "budget",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -30333,7 +30967,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -30369,7 +31004,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 3.0,
@@ -30404,7 +31040,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -30439,7 +31077,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -30474,7 +31113,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -30508,7 +31149,9 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "flashpacker",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -30544,7 +31187,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -30580,7 +31224,8 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 3.0,
@@ -30616,7 +31261,9 @@
           "seville"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples",
+          "solo_women"
         ],
         "scores": {
           "party": 1.5,
@@ -30687,7 +31334,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 2.0
@@ -30721,7 +31370,9 @@
           "andalusia",
           "seville"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -30928,7 +31579,9 @@
           "castilla-la-mancha",
           "toledo"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -31031,7 +31684,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31063,7 +31718,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31095,7 +31752,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31128,7 +31787,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31231,7 +31892,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31264,7 +31928,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 2.0
@@ -31297,7 +31963,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31364,7 +32032,9 @@
           "valencia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples",
+          "cyclists"
         ],
         "scores": {
           "party": 3.5,
@@ -31429,7 +32099,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31495,7 +32168,9 @@
           "valencia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "cyclists",
+          "accessible"
         ],
         "scores": {
           "party": 1.5,
@@ -31529,7 +32204,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 7.0,
           "activities": 2.0
@@ -31562,7 +32239,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31595,7 +32274,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "digital_nomads"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -31628,7 +32309,11 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31695,7 +32380,8 @@
           "valencia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "digital_nomads"
         ],
         "scores": {
           "party": 1.5,
@@ -31764,7 +32450,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 2.0
@@ -31796,7 +32485,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -31829,7 +32520,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31862,7 +32555,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "cyclists"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -31924,7 +32620,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32055,7 +32753,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "budget",
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32086,7 +32787,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32153,7 +32857,8 @@
           "valencia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "cyclists"
         ],
         "scores": {
           "party": 1.5,
@@ -32222,7 +32927,8 @@
           "valencia"
         ],
         "tags": [
-          "best_overall"
+          "best_overall",
+          "couples"
         ],
         "scores": {
           "party": 1.5,
@@ -32256,7 +32962,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32288,7 +32996,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32321,7 +33031,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32381,7 +33094,10 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "groups"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32412,7 +33128,9 @@
         "regions": [
           "valencia"
         ],
-        "tags": [],
+        "tags": [
+          "couples"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32444,7 +33162,8 @@
           "murcia"
         ],
         "tags": [
-          "accessible"
+          "accessible",
+          "groups"
         ],
         "scores": {
           "party": 3.0,
@@ -32473,7 +33192,10 @@
         "regions": [
           "aragon"
         ],
-        "tags": [],
+        "tags": [
+          "flashpacker",
+          "solo_women"
+        ],
         "scores": {
           "party": 1.5,
           "activities": 1.0
@@ -32571,7 +33293,9 @@
         "regions": [
           "murcia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
@@ -32603,7 +33327,9 @@
         "regions": [
           "murcia"
         ],
-        "tags": [],
+        "tags": [
+          "budget"
+        ],
         "scores": {
           "party": 2.5,
           "activities": 1.0
@@ -32669,7 +33395,10 @@
         "regions": [
           "murcia"
         ],
-        "tags": [],
+        "tags": [
+          "couples",
+          "digital_nomads"
+        ],
         "scores": {
           "party": 3.0,
           "activities": 1.0
