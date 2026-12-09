@@ -1771,15 +1771,20 @@
         //   yes/no tag       properties.tags includes 'camping'
         //   price band       properties.priceBand === 'budget'
         const FILTER_THRESHOLD = cfg.filterThreshold !== undefined ? cfg.filterThreshold : 7;
+        // Button names that differ from the names used in hostels.json: 'surfers' button = 'surf' tag, and so on.
+        const FILTER_ALIASES = { surfers: ['surf'], digital_nomad: ['digital_nomads'], digital_nomads: ['digital_nomad'], flashpackers: ['flashpacker'] };
         function featureMatches(p, key) {
           if (!key || key === 'all') return true;
           if (p[key] === true) return true;
           const base = String(key).replace(/^is_/, '');
-          if (p['is_' + base] === true) return true;
-          if (p.priceBand === base) return true;
-          if (Array.isArray(p.tags) && p.tags.indexOf(base) !== -1) return true;
-          const s = p.scores && p.scores[base];
-          return typeof s === 'number' && s >= FILTER_THRESHOLD;
+          const names = [base].concat(FILTER_ALIASES[base] || []);
+          return names.some(function (n) {
+            if (p['is_' + n] === true) return true;
+            if (p.priceBand === n) return true;
+            if (Array.isArray(p.tags) && p.tags.indexOf(n) !== -1) return true;
+            const s = p.scores && p.scores[n];
+            return typeof s === 'number' && s >= FILTER_THRESHOLD;
+          });
         }
 
         // Several filters can be active at once and a hostel must match ALL of them
