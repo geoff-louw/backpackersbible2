@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -315,7 +315,7 @@
       // data-vibe-grow="off" on the map shell.
       if (ds.vibeGrow !== 'off' && ds.vibeGrow !== 'false') {
         var vg = document.createElement('script');
-        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=5';
+        vg.src = ds.vibeScript || '/assets/js/bb-vibe-grow.js?v=6';
         vg.async = true;
         document.head.appendChild(vg);
       }
