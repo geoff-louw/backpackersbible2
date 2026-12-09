@@ -1772,6 +1772,10 @@
         //   price band       properties.priceBand === 'budget'
         const FILTER_THRESHOLD = cfg.filterThreshold !== undefined ? cfg.filterThreshold : 7;
         // Button names that differ from the names used in hostels.json: 'surfers' button = 'surf' tag, and so on.
+        // The earlier guest-review ratings use a 1-10 scale on which 5 or more is already a genuine party hostel
+        // (the 8.5s are the big Barcelona party hostels) and only a handful of hostels in Spain reach 7. So these
+        // three filters have their own cut-offs; every other score-based filter still uses the threshold above.
+        const FILTER_THRESHOLDS = { party: 5, activities: 4, solo_women: 5 };
         const FILTER_ALIASES = { surfers: ['surf'], digital_nomad: ['digital_nomads'], digital_nomads: ['digital_nomad'], flashpackers: ['flashpacker'] };
         function featureMatches(p, key) {
           if (!key || key === 'all') return true;
@@ -1783,7 +1787,8 @@
             if (p.priceBand === n) return true;
             if (Array.isArray(p.tags) && p.tags.indexOf(n) !== -1) return true;
             const s = p.scores && p.scores[n];
-            return typeof s === 'number' && s >= FILTER_THRESHOLD;
+            const cut = FILTER_THRESHOLDS[n] !== undefined ? FILTER_THRESHOLDS[n] : FILTER_THRESHOLD;
+            return typeof s === 'number' && s >= cut;
           });
         }
 
