@@ -1,5 +1,5 @@
 /**
- * bb-vibe-grow.js  —  BackpackersBible.com   (v2: Camino hostels get the Camino dial face; v1: phone and desktop overlay)
+ * bb-vibe-grow.js  —  BackpackersBible.com   (v2.1: on phones, while a meter is showing the map's own close button is switched off and a tap on the meter or on the map closes the meter; v2: Camino hostels get the Camino dial face; v1: phone and desktop overlay)
  *
  * PHONES: when a hostel's bottom sheet comes to the front on the map, that hostel's vibe meter
  * grows out of its pin and fills the free space above the sheet. It has an x to close it; closing (or
@@ -47,6 +47,10 @@
   var MIN_DIAL   = 150;     // smaller than this and the mini-dials cannot be read: no meter
   var MAX_DIAL   = 420;
 
+  // Phones: while a meter is showing, the map's own close button does nothing, and tapping the meter or the map closes the meter
+  // (the x and Esc still work too). false = only the x and Esc close it.
+  var TAP_TO_CLOSE = true;
+
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var scoresPromise = null;
@@ -59,6 +63,7 @@
   /* ── styles ─────────────────────────────────────────────────────────── */
   var style = document.createElement('style');
   style.textContent =
+    'body.bb-vibe-open #bb-map-close{opacity:.35;}' +
     '.bb-vibe-grow{position:fixed;left:0;top:0;width:0;height:0;z-index:10000;pointer-events:none;}' +
     '.bb-vibe-dial{position:fixed;pointer-events:none;opacity:0;' +
       'transform:translate3d(var(--bb-dx,0px),var(--bb-dy,0px),0) scale(var(--bb-s0,.1));' +
@@ -227,11 +232,20 @@
   }
 
   /* ── open / close ───────────────────────────────────────────────────── */
+  // While a meter is up on a phone, the map's close button is switched off (greyed, and its taps are swallowed below).
+  function updateGate() {
+    var on = !!(TAP_TO_CLOSE && current && isPhone());
+    document.body.classList.toggle('bb-vibe-open', on);
+    var b = document.getElementById('bb-map-close');
+    if (b) { if (on) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled'); }
+  }
+
   function removeNow(m) {
     if (!m) return;
     stopCard(m);
     if (m.root && m.root.parentNode) m.root.parentNode.removeChild(m.root);
     if (current === m) current = null;
+    updateGate();
   }
 
   function closeNow() { token++; removeNow(current); }
@@ -240,6 +254,7 @@
     if (!m || m.leaving) return;
     m.leaving = true;
     if (current === m) current = null;
+    updateGate();
     stopCard(m);
     if (reduced) { removeNow(m); return; }
     setFromPin(m);
@@ -285,6 +300,7 @@
     });
 
     current = m;
+    updateGate();
     setFromPin(m);
 
     var started = false;
@@ -364,6 +380,27 @@
     if (mk && isPhone() && dismissedId && !current && mk.classList.contains('bb-marker--active')) {
       dismissedId = null;
       schedule();
+    }
+  }, true);
+
+  // Phones: a tap on the meter or on the map closes the meter, and the map's own close button is dead until it has gone.
+  // Taps on a pin, on the bottom sheet and on the map's own buttons are left alone.
+  document.addEventListener('click', function (e) {
+    if (!TAP_TO_CLOSE || !current || !isPhone()) return;
+    var t = e.target;
+    if (!t || !t.closest || t.closest('.bb-vibe-x')) return;          // the x has its own handler
+    if (t.closest('#bb-map-close')) {                                 // inactive while the meter is showing
+      e.preventDefault();
+      e.stopPropagation();
+      return;
+    }
+    var onMeter = t.closest('.bb-vibe-grow');
+    var onMap = t.closest('#bb-map') && !t.closest('.bb-marker') && !t.closest('.bb-sheet') && !t.closest('.maplibregl-ctrl');
+    if (onMeter || onMap) {
+      e.preventDefault();
+      e.stopPropagation();
+      dismissedId = current.id;
+      closeAnimated(current);
     }
   }, true);
 
