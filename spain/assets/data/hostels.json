@@ -3141,10 +3141,7 @@
         "booking": "https://www.booking.com/hotel/es/albergue-la-estacia3n.es.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/50348/albergue-la-estacion/",
         "regions": [
-          "asturias",
-          "camino-de-santiago",
-          "camino-frances",
-          "camino-portugues"
+          "asturias"
         ],
         "tags": [
           "bookable_online",
@@ -10481,14 +10478,15 @@
         "phone": "+34600089495",
         "website": "www.gescahoteles.com",
         "info": "Facing Santiago de Compostela’s leafy Parque da Alameda, Alameda Rooms is a modern, straightforward guesthouse in an excellent position for exploring the city or recovering after completing the Camino de Santiago. The accommodation consists of private single, double or twin, triple and family rooms for up to four people, all with private bathrooms. Rooms are air-conditioned and heated, with televisions and free Wi-Fi. A buffet breakfast is available, and practical services include luggage and bicycle storage, tourist information and online check-in. The Cathedral and Praza do Obradoiro are a short walk away, while the park opposite offers a pleasant place to relax. Convenient for pilgrims and city visitors, but there are no shared dormitories. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#alameda-rooms",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#alameda-rooms",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/alameda-rooms-santiago.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10514,14 +10512,15 @@
         "phone": "+34604019115",
         "website": "alberguesafonte.com",
         "info": "Albergue A Fonte de Compostela is a privately run, pilgrim-oriented hostel on the outskirts of Santiago de Compostela, offering 30 places in a shared dormitory alongside a separate private double room. The communal kitchen is well equipped with a hob, microwave, fridge, dishwasher and cooking utensils, while practical facilities include industrial washing machines and dryers, shared bathrooms, free Wi-Fi and vending machines for snacks and drinks. The property is adapted for guests with reduced mobility and has space for pilgrims to rest after their journey. Advance booking is required, with arrival time arranged in advance. It is a seasonal option, generally open from March to October. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-a-fonte-de-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-a-fonte-de-compostela",
         "googleRating": "3.7 / 5",
         "booking": "https://www.booking.com/hotel/es/a-fonte-de-compostela.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10547,13 +10546,14 @@
         "name": "ALBERGUE DE LA XUNTA DEL MONTE DO GOZO",
         "address": "Municipality of Santiago de Compostela, 15820, A Coruña",
         "info": "Albergue de la Xunta del Monte do Gozo is a large public pilgrim hostel situated on the Camino Francés, approximately 4 km from Santiago de Compostela Cathedral. Accommodation is arranged in shared eight-person dormitories with bunk beds, spread across three separate pavilions. Facilities include communal kitchens and dining areas, showers, heating, Wi-Fi in common areas, paid laundry facilities and outdoor bicycle parking. This is a straightforward, budget stop for walkers approaching the end of the Camino rather than a conventional social backpacker hostel. Beds are allocated on arrival, advance reservations are not accepted, and a valid pilgrim credential is required. Stays are normally limited to one night. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-de-la-xunta-del-monte-do-gozo",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-de-la-xunta-del-monte-do-gozo",
         "googleRating": "4.5 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "municipal",
@@ -10580,14 +10580,15 @@
         "phone": "+34981943208",
         "website": "dreaminsantiago.com",
         "info": "Dream in Santiago is a modern hostel in the San Lázaro neighbourhood, near the entrance to Santiago on the Camino Francés. It offers 68 bunk beds in shared dormitories, each equipped with privacy curtains, individual reading lights, power sockets, USB connections and personal lockers. The communal facilities include a well-equipped kitchen and dining lounge, a garden terrace, free high-speed Wi-Fi, bicycle parking and luggage storage. Groups can also reserve entire dormitories for private use. The hostel is approximately 2.8 km from Santiago Cathedral, with local buses providing access to the historic centre. Its practical facilities and international atmosphere make it suitable for both pilgrims and independent budget travellers. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-dream-in-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-dream-in-santiago",
         "googleRating": "4.6 / 5",
         "booking": "https://www.booking.com/hotel/es/dream-in-santiago.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10613,13 +10614,14 @@
         "phone": "+34981587324",
         "website": "alberguefindelcamino.com",
         "info": "Albergue Fin del Camino is a large, pilgrim-only hostel in the Fontiñas neighbourhood of Santiago de Compostela, around 2.5 km from the cathedral. It has eight spacious dormitories, each with seven bunk beds, providing individually bookable places for 56 guests according to the current official room layout. Beds come with single-use sheets, blankets and individual lockers with keys. Communal facilities include a kitchen with microwaves, laundry service, coffee machine, free Wi-Fi, a lounge with sofas, and a dining room seating 45. Outside, an 800-square-metre garden provides space to relax and eat. Advance reservations are accepted, but a Camino pilgrim credential is required. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-fin-del-camino",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-fin-del-camino",
         "googleRating": "4.0 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "guest_kitchen",
@@ -10644,13 +10646,14 @@
         "phone": "+34617882529",
         "website": "www.laestrelladesantiago.es",
         "info": "Albergue La Estrella de Santiago is a small, privately run pilgrim hostel on Rúa dos Concheiros, around 1 km from Santiago Cathedral and directly on the Camino Francés approach into the city. Its 24 bunk beds are arranged in a single shared room, with individual sleeping spaces separated by partitions for added privacy. The ground-floor premises have natural light and ventilation, a communal dining and lounge area, microwave, fridge, laundry facilities, lockers and secure bicycle storage. Each bed has an electrical socket, and Wi-Fi is available throughout. The hostel also provides luggage storage, free tea and biscuits, and accessible communal facilities. Advance booking is accepted. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-la-estrella-de-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-la-estrella-de-santiago",
         "googleRating": "3.9 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "laundry",
@@ -10675,13 +10678,14 @@
         "phone": "+34626925625",
         "website": "www.alberguescaminosantiago.com",
         "info": "Albergue de Peregrinos San Lázaro is a public Xunta de Galicia hostel in the San Lázaro district, on the eastern approach to Santiago de Compostela. It provides 80 beds in shared dormitories and is intended exclusively for Camino pilgrims carrying a valid pilgrim credential. Practical facilities include a communal kitchen with cooking equipment, refrigerator and microwave, a dining room, terrace, lockers, bicycle storage and accessible facilities. Laundry facilities include washing machines and dryers, available for an additional charge. The albergue operates throughout the year and accepts reservations, making it a useful option for pilgrims completing their journey into Santiago. Check-in is generally from 13:00, with the premises closing at 22:00. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-peregrinos-san-lazaro",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-peregrinos-san-lazaro",
         "googleRating": "4.2 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "municipal",
@@ -10709,14 +10713,15 @@
         "phone": "+34633610114",
         "website": "alberguesdocamino.com",
         "info": "Albergue Porta Real is a compact, privately run hostel on Rúa dos Concheiros, along the Camino Francés approach into Santiago de Compostela. It offers 20 individually bookable beds in shared dormitory accommodation, with bunk spaces separated by partitions and fitted with privacy curtains, reading lights and power sockets. Personal lockers provide secure storage, while communal facilities include shared bathrooms, a microwave, refrigerator, kitchen utensils and a terrace. Laundry facilities with washing machine and dryer are available, and free Wi-Fi and heating add to the practical comforts. The hostel also has private rooms, making it suitable for pilgrims and independent budget travellers exploring Santiago. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-porta-real",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-porta-real",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-porta-real.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10741,13 +10746,14 @@
         "name": "ALBERGUE SANTIAGO KM0",
         "address": "Rúa das Carretas, 11, 15705 Santiago de Compostela, A Coruña",
         "info": "Albergue Santiago KM0 occupies a historic building in the heart of Santiago de Compostela, just 50 metres from the cathedral and the Pilgrims’ Office. It has approximately 50 individually bookable beds across ten shared rooms accommodating between four and thirteen guests. Each sleeping space has an individual locker, reading light and power socket, while communal facilities include a fully equipped kitchen, dining and lounge areas, laundry, bicycle storage and a garden. The hostel also offers a cafeteria and organises group excursions to Finisterre. Its exceptionally central position makes it particularly convenient for Camino pilgrims, although independent travellers can stay too. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-santiago-km0",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-santiago-km0",
         "booking": "https://www.booking.com/hotel/es/santiago-km0.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10774,14 +10780,15 @@
         "phone": "+34881169386",
         "website": "pilgrim8.com",
         "info": "Albergue Santos is a privately run hostel on Rúa dos Concheiros, directly along the Camino Francés as it enters Santiago de Compostela. It offers 24 individually bookable beds across three shared dormitories, as well as a separate private double room. Bunks have individual power sockets and reading lights, while personal lockers provide secure storage. Communal facilities include a dining area, small lounge, refrigerator, microwave, kitchen utensils, shared bathrooms and a terrace. There is also a washing machine and dryer, free Wi-Fi and secure bicycle storage. Although popular with Camino pilgrims, the hostel welcomes independent travellers too, and advance reservations are accepted. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-santos",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-santos",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-santos.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10809,14 +10816,15 @@
         "phone": "+34657402403",
         "website": "www.elsantosantiago.com",
         "info": "Albergue Santo Santiago is a modern, budget-friendly hostel in the Valiño neighbourhood, next to Praza de Sofía and approximately 3 km from Santiago Cathedral. It offers 41 bunk beds in shared dormitories, with rooms accommodating up to four guests. The sleeping areas have shared bathrooms, free Wi-Fi, air conditioning, televisions and individual reading lights beside the bunks. Communal facilities include an informal café, a shared lounge, laundry facilities and bicycle parking. The hostel is a practical option for pilgrims and independent travellers looking for affordable accommodation away from the busy historic centre, although the location means a walk or bus ride into town. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-santo-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-santo-santiago",
         "googleRating": "3.2 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-santo-santiago.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10842,14 +10850,15 @@
         "phone": "+34622037300",
         "website": "www.alberguescq.com",
         "info": "Albergue SCQ is a well-regarded, privately operated hostel on Rúa da Fonte dos Concheiros, approximately 1 km from Santiago Cathedral. It offers mixed and female-only shared dormitories with bunk beds, fresh linen and towels. Guests have access to a communal kitchen, terrace, shared bathrooms and individual lockers, while practical extras include laundry facilities, bicycle storage, free Wi-Fi and breakfast. Air conditioning and a comfortable communal environment make it a convenient place to recover after the Camino, although the hostel also welcomes ordinary budget travellers. Its position on the approach to the historic centre provides a quieter base without being far from Santiago’s main attractions. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-scq",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-scq",
         "googleRating": "4.8 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-scq.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10876,14 +10885,15 @@
         "phone": "+34881067936",
         "website": "www.sixtosalbergue.com",
         "info": "Albergue SIXTOS no Caminho is a privately operated hostel on Rúa da Fonte dos Concheiros, along the Camino Francés approach to Santiago de Compostela. It provides 40 individually bookable bunk beds in shared dormitory accommodation, alongside a separate private double room. The bunks have privacy curtains, individual reading lights, power sockets and USB charging points, while large lockers provide secure storage for backpacks. Communal facilities include a dining room, refrigerator, microwave, toaster, coffee machine and a comfortable lounge with computers and a printer. There is no full cooking kitchen, but laundry facilities, free high-speed Wi-Fi and bicycle storage are available. A small prayer room offers pilgrims a quiet place for reflection. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-sixtos-no-caminho",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-sixtos-no-caminho",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-sixtos-no-caminho-santiago-de-compostela.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10909,14 +10919,15 @@
         "phone": "+34881092981",
         "website": "www.aldahotels.es",
         "info": "Alda O Fogar de Teodomiro occupies a restored 18th-century building in Santiago de Compostela’s historic centre, just a short walk from the cathedral. This compact albergue has 24 beds across shared dormitories accommodating four or eight guests, with individually bookable bunks and shared bathrooms. The sleeping areas have individual lockers, while communal facilities include a fully equipped kitchen, dining and lounge areas, free Wi-Fi and laundry facilities with washing machine and dryer. Private accommodation is also available for guests who prefer their own room. Its central position, close to the old town’s bars, cafés and restaurants, makes it particularly convenient for Camino pilgrims and independent budget travellers. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#alda-o-fogar-de-teodomiro",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#alda-o-fogar-de-teodomiro",
         "googleRating": "3.6 / 5",
         "booking": "https://www.booking.com/hotel/es/o-fogar-de-teodomiro.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10942,14 +10953,15 @@
         "address": "R. Travesa, 21, 15704 Santiago de Compostela, A Coruña",
         "website": "apartamentoruatravesa.top",
         "info": "Apartamento Rúa Travesa is a small collection of self-catering tourist apartments in Santiago de Compostela’s historic centre, close to the Mercado de Abastos and approximately five minutes’ walk from the cathedral. The accommodation consists of private studio-style units, with kitchenettes equipped with cooking hobs, refrigerators, microwaves and coffee machines. Each apartment has its own bathroom, Wi-Fi and television, providing a convenient base for couples or small groups who prefer independent accommodation. The central location makes it easy to explore the old town on foot, although the surrounding historic streets can be lively and some guests have reported noise from neighbouring properties. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#apartamento-rua-travesa",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#apartamento-rua-travesa",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/apartamentos-duerming-rua-travesa.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -10975,14 +10987,15 @@
         "phone": "+34600427296",
         "website": "www.apartamentoscancelas.com",
         "info": "Apartamentos Turísticos Cancelas is a complex of self-catering studio apartments in the northern part of Santiago de Compostela, in the Salgueiriños neighbourhood. The accommodation is designed for couples, families and independent travellers who prefer their own space, with studios sleeping two people and accommodating up to four using additional beds. Each apartment has a private bathroom, kitchenette, refrigerator, microwave, television and free Wi-Fi. The property also provides laundry facilities, a lift and luggage storage. The surrounding area is relatively quiet, with the As Cancelas shopping centre and supermarket about ten minutes away on foot. The historic centre is accessible by public transport or a walk of approximately 15–20 minutes. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#apartamentos-turisticos-cancelas",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#apartamentos-turisticos-cancelas",
         "googleRating": "2.8 / 5",
         "booking": "https://www.booking.com/hotel/es/apartamentos-cancelas.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11009,14 +11022,15 @@
         "phone": "+34636221942",
         "website": "apartamentosconcheiros5.es",
         "info": "Apartamentos Turísticos Concheiros 5 is a modern collection of ten self-catering apartments on Rúa dos Concheiros, along the Camino Francés approach into Santiago de Compostela. Eight apartments accommodate up to four guests, while two are designed for couples. Each has a separate bedroom, private bathroom and living area with a sofa bed, together with a fully equipped kitchen featuring a hob, microwave, refrigerator, dishwasher and coffee machine. Other amenities include air conditioning, a washing machine, television and free Wi-Fi. The building has a lift, and one apartment is adapted for guests with reduced mobility. Santiago Cathedral is approximately a 13-minute walk away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#apartamentos-turisticos-concheiros-5",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#apartamentos-turisticos-concheiros-5",
         "googleRating": "5.0 / 5",
         "booking": "https://www.booking.com/hotel/es/concheiros-5-apartamentos-turisticos.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11043,13 +11057,14 @@
         "address": "Calle tránsito de Entrerruas nº 1,(Plaza 8 de Marzo) 15703, 15703 Santiago de Compostela, La Coruña",
         "phone": "+34670572973",
         "info": "Apartamento Tránsito de Entrerruas is a self-catering holiday apartment in Santiago de Compostela’s historic old town, close to Plaza 8 de Marzo and approximately 500 metres from the cathedral. The accommodation has two double bedrooms and can sleep up to six guests using a sofa bed in the living-dining room. Its facilities include a modern kitchen with hob, refrigerator, cooking utensils and washing machine, along with a private bathroom, television and free Wi-Fi. Bed linen and towels are provided. The surrounding streets have plenty of traditional bars and restaurants, making this a convenient base for families or groups exploring the city on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#apartamento-transito-de-entrerruas",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#apartamento-transito-de-entrerruas",
         "googleRating": "4.0 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "guest_kitchen",
@@ -11075,14 +11090,15 @@
         "phone": "+34981568923",
         "website": "www.atafonadoperegrino.com",
         "info": "A Tafona do Peregrino is a small, two-star hotel housed in a restored historic building in the heart of Santiago de Compostela. It has 14 guest rooms, including standard doubles, triple rooms and a spacious suite with two separate bedrooms, private bathrooms and a living area. All rooms have private bathrooms, air conditioning, flat-screen televisions and work desks; some also have terraces. A buffet breakfast is available, and the building houses A Tafona by Lucía Freitas, a Michelin-starred restaurant specialising in contemporary Galician cuisine. The hotel is approximately 500 metres from the cathedral and close to the Mercado de Abastos. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#a-tafona-do-peregrino",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#a-tafona-do-peregrino",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/a-tafona-do-peregrino.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11107,14 +11123,15 @@
         "phone": "+34695963723",
         "website": "www.atalaiabnb.com",
         "info": "Atalaia B&B is a small, boutique-style bed and breakfast housed in a restored stone building in Santiago de Compostela’s historic centre, approximately 400 metres from the cathedral. The property has ten individually decorated rooms, including single and double rooms, superior rooms with balconies and a family attic suite accommodating up to four guests. All rooms have private bathrooms, individual air conditioning, LED televisions and free Wi-Fi. A buffet breakfast features Galician produce and homemade specialities, while guests can also make use of luggage storage and bicycle storage. Its central position, close to the traditional streets and attractions of the old town, makes it a convenient base for exploring Santiago on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#atalaia-b-b",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#atalaia-b-b",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/atalaia-b-amp-b.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11140,13 +11157,14 @@
         "phone": "+34628604383",
         "website": "autocampercompostela.com",
         "info": "Autocamper Compostela is a dedicated motorhome and campervan stopover area on the outskirts of Santiago de Compostela, approximately 4–5 km from the historic centre. The site has around 70 pitches on level ground, with space for campervans, caravans and larger motorhomes. Facilities include toilets, hot showers, drinking water, chemical toilet disposal, wastewater drainage and free Wi-Fi. Electrical connections are available at an additional charge, while dogs are welcome. A bus stop nearby provides regular connections to the city centre, allowing visitors to explore Santiago without driving into its narrow historic streets. The site is particularly suited to touring travellers needing a practical overnight base. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#autocamper-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#autocamper-compostela",
         "googleRating": "4.5 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "pets"
@@ -11169,13 +11187,14 @@
         "address": "Rua Mallou de Abaixo, 23, 15703 Santiago de Compostela, A Coruña",
         "phone": "+34604023439",
         "info": "Camper Park Amencer is a privately operated motorhome and campervan stopover area in the northern outskirts of Santiago de Compostela, offering 36 marked pitches for caravans and motorhomes. The site provides drinking water, electricity connections, grey and black water disposal, public toilets, showers, Wi-Fi and communal leisure areas. A small bakery service is also available, and dogs are welcome. The park has 24-hour video surveillance and operates throughout the year. Located approximately 3 km from Santiago Cathedral, it is about 300 metres from a bus stop and 500 metres from the As Cancelas shopping centre, making it a convenient base for visiting the city. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#camper-park-amencer-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#camper-park-amencer-santiago",
         "googleRating": "4.7 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "pets"
@@ -11199,14 +11218,15 @@
         "phone": "+34613837865",
         "website": "campingperegrinosanmarcos.com",
         "info": "Camping Peregrino San Marcos is a campsite on the Camino de Santiago route, in the San Marcos area on the outskirts of Santiago de Compostela. It caters for pilgrims, tent campers and motorhome travellers, with shaded pitches and alternative accommodation including bungalows and sleeping pods. Facilities include showers and toilets, a restaurant and bar, swimming pool, laundry facilities and Wi-Fi. The site is approximately seven kilometres from Santiago’s historic centre, with transport connections and a shuttle service for visitors heading into the city. Its position makes it particularly convenient for Camino walkers approaching the end of their journey, although the campsite is better suited to travellers carrying camping equipment or seeking simple outdoor accommodation than those looking for a conventional backpacker hostel. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#camping-peregrino-san-marcos",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#camping-peregrino-san-marcos",
         "googleRating": "3.7 / 5",
         "booking": "https://www.booking.com/hotel/es/camping-peregrino-san-marcos-santiago-de-compostela.hu.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11233,14 +11253,15 @@
         "phone": "+34625892742",
         "website": "casadabalconada.com",
         "info": "Casa da Balconada is a small, recently restored guesthouse in a historic stone building in the heart of Santiago de Compostela, less than 50 metres from Praza do Obradoiro and the cathedral. It has six double rooms, three with balconies overlooking the surrounding old-town streets and three quieter interior rooms with twin beds. All rooms have private bathrooms, air conditioning, heating, Smart TVs and free Wi-Fi. Downstairs, guests can relax in a small sitting room or inner courtyard. The property also offers daily housekeeping, luggage storage and laundry by arrangement. Its exceptionally central position makes it particularly convenient for Camino pilgrims and visitors exploring Santiago on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#casa-da-balconada",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#casa-da-balconada",
         "googleRating": "4.8 / 5",
         "booking": "https://www.booking.com/hotel/es/casa-da-balconada.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11266,14 +11287,15 @@
         "phone": "+34659914967",
         "website": "www.casadomedio.com",
         "info": "Casa do Medio is a collection of three self-catering holiday apartments in a restored historic building in Santiago de Compostela’s San Pedro neighbourhood, close to the traditional Camino Francés entrance to the old town. Each apartment accommodates up to four guests, with two single beds and a sofa bed that converts into a double. The units have fully equipped kitchens, private bathrooms, washing machines, televisions and free Wi-Fi. One apartment retains a traditional Galician granite fireplace, known as a lareira, as part of its original character. The property is approximately 700 metres from the cathedral and offers a peaceful base within easy walking distance of the historic centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#casa-do-medio",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#casa-do-medio",
         "googleRating": "4.8 / 5",
         "booking": "https://www.booking.com/hotel/es/casa-do-medio.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11299,14 +11321,15 @@
         "phone": "+34629659908",
         "website": "caveexplorationlodge.eu",
         "info": "Casa Rocha Velha is a self-contained holiday apartment in the residential area of A Rocha Vella, on the outskirts of Santiago de Compostela. The accommodation has one bedroom, a living room with additional sleeping space, a private bathroom and a fully equipped kitchen. Outside, guests have access to a terrace, garden and seasonal saltwater swimming pool, with barbecue facilities and outdoor seating. Free Wi-Fi and private parking are provided, and the apartment is listed as wheelchair accessible. The property is approximately 4–5 kilometres from Santiago Cathedral, making it more suitable for visitors with a car or those happy to travel into the city. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#casa-rocha-velha",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#casa-rocha-velha",
         "googleRating": "5.0 / 5",
         "booking": "https://www.booking.com/hotel/es/casa-rocha-velha.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11334,14 +11357,15 @@
         "phone": "+34981509304",
         "website": "www.castrohotel.com",
         "info": "Castro Hotel is a three-star property in Formarís, on the northern outskirts of Santiago de Compostela, offering conventional hotel accommodation rather than hostel-style shared rooms. Its guest rooms have private marble bathrooms, air conditioning, free Wi-Fi, satellite television and mini-fridges, while upgraded rooms provide additional seating space and suites have separate living rooms. The hotel serves a buffet breakfast for an additional charge and has a restaurant and bar in a separate building. Free parking and bicycle storage are available, making it a practical option for motorists and cyclists, although its position around six kilometres from the cathedral is less convenient for exploring the city on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#castro-hotel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#castro-hotel",
         "googleRating": "4.0 / 5",
         "booking": "https://www.booking.com/hotel/es/castro-s-l.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11365,12 +11389,13 @@
         "name": "CHRIS HOTEL",
         "address": "Rúa de Entremuros, 27, 1, 15704 Santiago de Compostela, A Coruña",
         "info": "Chris Hotel is listed at Rúa de Entremuros 27, in the historic centre of Santiago de Compostela, but reliable information about the property is remarkably scarce. The address places it within the old town, among the narrow streets and historic buildings a short walk from the cathedral and the city’s main attractions. It appears in at least one Camino accommodation directory, although I could not independently verify its current room inventory, facilities, services or operating status. There is also no reliable evidence that it offers shared dormitories or individually bookable beds. Travellers should contact the property directly before relying on the listing. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#chris-hotel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#chris-hotel",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ]
       }
     },
@@ -11391,14 +11416,15 @@
         "phone": "+34644268888",
         "website": "colivingcompostela.com",
         "info": "Coliving Compostela is an adults-only accommodation and coworking property on Avenida de Rosalía de Castro, close to Santiago de Compostela’s university campus and within walking distance of the historic centre. Rather than dormitories, it offers furnished private rooms, including single, double, twin and terrace-equipped options. Residents share communal kitchen and lounge facilities, with dedicated coworking areas for studying and remote work. The wider service offering includes laundry, cleaning, bicycle rental, a gym and shared outdoor spaces. Its combination of private accommodation and work facilities is aimed primarily at students, professionals and longer-stay residents, although short stays are also accepted. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#coliving-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#coliving-compostela",
         "googleRating": "4.8 / 5",
         "booking": "https://www.booking.com/hotel/es/coliving-compostela.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11426,14 +11452,15 @@
         "phone": "+34981566287",
         "website": "www.denike.es",
         "info": "Deniké is a small, renovated guesthouse in Santiago de Compostela’s historic centre, occupying a building on the pedestrian street of Rúa da Porta da Pena. The property has 12 individually furnished rooms, each with a private bathroom, television and heating; air conditioning and free Wi-Fi are also available. A lift serves the upper floors, while the building retains traditional features including attractive wooden staircases. Guests can make use of luggage and bicycle storage, laundry facilities and a café where a daily breakfast buffet is served. Just a few minutes’ walk from the cathedral, it is particularly convenient for Camino pilgrims finishing their journey, as well as visitors exploring the old town. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#denike",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#denike",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/pensia3n-girasol.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11460,14 +11487,15 @@
         "phone": "+34646665677",
         "website": "www.hospedajejoserey.es",
         "info": "Hospedaje José Rey is a family-run guesthouse in a quiet residential area in the north of Santiago de Compostela, offering 12 private rooms rather than shared dormitory accommodation. Rooms are available as singles, doubles and triples, each with a private bathroom, television, heating and free Wi-Fi. One of its more unusual features is a saltwater swimming pool, set within a garden and available to guests throughout the year according to the property’s website. There is also a café nearby serving breakfast, along with free private parking. The cathedral is approximately 2.5 kilometres away, but regular city buses stop close to the property, making the historic centre accessible without a car. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hospedaje-jose-rey",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hospedaje-jose-rey",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/hospedaje-joserey.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11493,14 +11521,15 @@
         "phone": "+34981067688",
         "website": "www.hostalasmargaritas.com",
         "info": "Hostal As Margaritas is a small, two-star guesthouse in a restored historic building on Rúa do Pombal, between Santiago de Compostela’s Alameda Park and the old town. Its seven spacious rooms are individually furnished and all have private bathrooms, televisions, hairdryers and free Wi-Fi. The property has a ground-floor bar and café serving breakfast, which is charged separately, while guests can make use of complimentary luggage and bicycle storage. The owners have adopted an environmentally conscious approach to the renovation, reusing materials in the interior decoration. With the cathedral around a seven-minute walk away, it is a convenient stop for Camino pilgrims and city visitors. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hostal-as-margaritas",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hostal-as-margaritas",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/es/hostal-as-margaritas.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11526,14 +11555,15 @@
         "phone": "+34618027171",
         "website": "hostalforestruaares.com.es",
         "info": "Hostal Forest is a modest, budget-oriented guesthouse in the heart of Santiago de Compostela’s historic centre, just a few minutes’ walk from the cathedral. The property occupies an older building and offers private single, double and twin rooms, some with balconies and views over the surrounding streets. Rooms have private bathrooms, televisions, desks and free Wi-Fi, while the guesthouse also has a bar area and can arrange an airport shuttle for an additional charge. Its central position makes it convenient for Camino pilgrims and independent visitors, although the accommodation itself is fairly basic and guest feedback suggests that standards of comfort and maintenance can be inconsistent. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hostal-forest",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hostal-forest",
         "googleRating": "2.9 / 5",
         "booking": "https://www.booking.com/hotel/es/hostal-forest.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11558,14 +11588,15 @@
         "phone": "+34981587071",
         "website": "www.hostalgiadas.com",
         "info": "Hostal Giadás is a traditional, family-run guesthouse on Praza do Matadoiro, in Santiago de Compostela’s historic centre, around 300 metres from the cathedral. The property has eight rooms, including single, double and twin options, with private bathrooms available in most rooms; a small number of single rooms share bathroom facilities. Rooms have heating and free Wi-Fi, while the building has a lift and provides complimentary luggage and bicycle storage. Restaurants, cafés and bars are close by, and the popular Mercado de Abastos food market is just around the corner. It is a particularly convenient base for Camino pilgrims and visitors wanting to explore the old town on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hostal-giadas",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hostal-giadas",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/hostal-giada-s-pr.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11591,14 +11622,15 @@
         "phone": "+34682234567",
         "website": "www.akelarrehotel.com",
         "info": "Hotel Akelarre is a modest one-star hotel in the rural San Marcos area, on the Camino Francés shortly before pilgrims reach Santiago de Compostela. The traditional granite-fronted building has simply furnished private rooms with free Wi-Fi, flat-screen televisions and desks. Guests can make use of a café with an outdoor terrace, complimentary private parking and a 24-hour reception offering tourist information. A bus stop directly outside provides connections to the city centre and airport, making the hotel a practical alternative to staying in the busy historic quarter. Monte do Gozo, where arriving pilgrims catch their first distant glimpse of the cathedral, is approximately a ten-minute walk away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-akelarre",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-akelarre",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/akelarre.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11623,14 +11655,15 @@
         "phone": "+34981552737",
         "website": "www.campanasdesanjuan.es",
         "info": "Hotel Campanas de San Juan is a small, characterful guesthouse in a restored late-19th-century building less than 50 metres from Santiago de Compostela Cathedral. Its seven individually decorated rooms include single, double and twin options, with en-suite bathrooms, wooden floors, heating, televisions and free Wi-Fi. Some rooms offer views towards the cathedral, while a separate duplex suite provides additional space for families or small groups. A stone-walled café-bar serves breakfast, which can be arranged when booking. The property also offers luggage storage and a backpack collection service for Camino pilgrims. Access is by entry code, with no conventional 24-hour staffed reception. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-campanas-de-san-juan",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-campanas-de-san-juan",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/pr-campanas-de-san-juan.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11655,14 +11688,15 @@
         "phone": "+34981577437",
         "website": "www.hotelcapitaldegalicia.com",
         "info": "Hotel Capital de Galicia is a practical, family-run budget hotel in the Fontiñas district of Santiago de Compostela, opposite the As Cancelas shopping centre. Its spacious private rooms are available as singles, doubles and triples, each with heating, a private bathroom, toiletries, a hairdryer and free Wi-Fi. The hotel provides free, secure parking for cars, motorcycles and bicycles, making it particularly convenient for Camino pilgrims travelling by bike or visitors arriving by road. Breakfast is served at the nearby Hotel San Lázaro rather than on the premises. The historic centre and cathedral are approximately a 20-minute walk away, while a nearby bus stop connects guests with the city centre and airport. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-capital-de-galicia",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-capital-de-galicia",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/capital-de-galicia.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11687,14 +11721,15 @@
         "phone": "+34981555879",
         "website": "www.carrishoteles.com",
         "info": "Hotel Carrís Casa de la Troya is an elegant three-star boutique hotel occupying a renovated historic building in the heart of Santiago de Compostela’s old town, just metres from the cathedral. The property has 23 individually designed rooms, combining contemporary furnishings with traditional Galician stonework. Accommodation ranges from compact single rooms to double, superior and triple rooms, all with private bathrooms, air conditioning, heating, flat-screen televisions, minibars and safes. Some rooms offer views of the cathedral towers. Hotel facilities include a 24-hour reception, lift, café-bar, breakfast service, laundry and luggage storage. Its position on the final stretch of the Camino makes it particularly convenient for pilgrims completing the route. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-carris-casa-de-la-troya",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-carris-casa-de-la-troya",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/carris-casa-da-troya.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11720,14 +11755,15 @@
         "phone": "+34981588613",
         "website": "www.hotelconcheiros.com",
         "info": "Hotel Concheiros is a modern, two-star hotel on Rúa dos Concheiros, one of the main approach streets used by pilgrims entering Santiago de Compostela along the Camino Francés. The property offers individually furnished private rooms in single, double and family configurations, with air conditioning, private bathrooms, flat-screen televisions and free Wi-Fi. Communal facilities include a breakfast room, lounge, terrace and workspace, while additional services include luggage storage, laundry and bicycle storage. Breakfast is available at an extra charge. The hotel is approximately a 15-minute walk from the cathedral and is surrounded by local cafés, restaurants and shops, making it a convenient base for Camino walkers and city visitors. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-concheiros",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-concheiros",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/concheiros.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11754,13 +11790,14 @@
         "phone": "+34981569530",
         "website": "www.costavella.com",
         "info": "Hotel Costa Vella is a charming two-star hotel occupying a restored historic building beside one of the former entrances to Santiago de Compostela’s medieval city. Its 14 rooms combine traditional Galician stonework and architectural details with modern comforts, including private bathrooms, heating, telephones and free Wi-Fi. The hotel’s most distinctive feature is its secluded garden courtyard, where old apple trees, lemon trees and magnolias surround a fountain and traditional vine-covered arbour. Guests can enjoy breakfast in the garden when the weather permits, or relax in the glass-enclosed lounge overlooking the historic rooftops. A café-bar, 24-hour reception and laundry service complete the offering, while the cathedral is just a three-minute walk away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-costa-vella",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-costa-vella",
         "googleRating": "4.7 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "laundry",
@@ -11785,14 +11822,15 @@
         "phone": "+34981554447",
         "website": "hotelfontedesanroque.com",
         "info": "Hotel Fonte de San Roque is a small, traditional hotel occupying a restored 19th-century building in the upper part of Santiago de Compostela’s historic centre. Named after the fountain in the square directly outside, it combines period architecture, including the characteristic glazed galleries of Santiago, with straightforward modern accommodation. Its 15 private rooms include single and double options, all with private bathrooms, televisions and heating; some overlook the surrounding historic streets. Facilities include a lift, café serving daily breakfast, free Wi-Fi and laundry service. The hotel also has an arrangement with a public car park nearby. Santiago Cathedral and Praza do Obradoiro are approximately five minutes away on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-fonte-de-san-roque",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-fonte-de-san-roque",
         "googleRating": "4.0 / 5",
         "booking": "https://www.booking.com/hotel/es/fonte-de-san-roque.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11818,14 +11856,15 @@
         "phone": "+34981572542",
         "website": "www.htmontenegro.com",
         "info": "Hotel Montenegro Compostela is a characterful two-star boutique hotel housed in a restored 16th-century manor house in the heart of Santiago de Compostela’s historic centre. Its rooms combine original Galician stone walls and exposed wooden beams with contemporary furnishings, offering a choice of single, double, superior and family accommodation. All rooms have private bathrooms, free Wi-Fi, flat-screen televisions and desks, while selected rooms feature air conditioning, balconies or views across the city rooftops. Guests can relax in the hotel’s café and comfortable lounge, where complimentary tea and coffee are available. The cathedral is approximately a three-minute walk away, making this a particularly convenient address for Camino pilgrims finishing their journey. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-montenegro-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-montenegro-compostela",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/montenegro.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11850,14 +11889,15 @@
         "phone": "+34645312119",
         "website": "www.pazosalbahotel.com",
         "info": "Hotel Pazos Alba is a small, family-run hotel housed in a traditional Galician stone building overlooking the Paseo de la Herradura, beside Santiago de Compostela’s Alameda Park. Three generations of the same family have welcomed visitors and Camino pilgrims here for more than 50 years. Its 13 rooms include single, double, twin, triple and quadruple options, all with private bathrooms, televisions, heating and free Wi-Fi. Some rooms have exposed stone walls and views towards the cathedral. Guests can enjoy a breakfast buffet with local produce, while a garden and comfortable lounge provide places to relax. The cathedral is approximately 450 metres away, making this a convenient base for exploring the historic centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-pazos-alba",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-pazos-alba",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/es/pazos-alba.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11882,14 +11922,15 @@
         "phone": "+34617662910",
         "website": "www.hotelprazaquintana.com",
         "info": "Hotel Praza Quintana is a modern three-star hotel occupying a historic building in the heart of Santiago de Compostela’s old town, just steps from the cathedral and the famous Praza da Quintana. Its 26 rooms include standard, superior and family options, with private bathrooms, air conditioning, free Wi-Fi, smart televisions and minibars. Many rooms have balconies or terraces, while selected accommodation offers views of the cathedral. A particularly useful feature for travellers is the complimentary breakfast buffet, served throughout the day in a dining room that retains exposed stone walls. The hotel also provides a 24-hour reception, lift, luggage storage and bicycle rental, making it a convenient finishing point for Camino pilgrims. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-praza-quintana",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-praza-quintana",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/factoria-compostela.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11915,14 +11956,15 @@
         "phone": "+34981580361",
         "website": "www.hotelsanjacobo.com",
         "info": "Hotel San Jacobo is a straightforward one-star hotel in the San Lázaro district of Santiago de Compostela, opposite the San Lázaro Stadium and Galicia Convention and Exhibition Centre. Its 14 rooms are described as double rooms, with private bathrooms, television, heating and free Wi-Fi; some can accommodate an extra bed. A bar-cafeteria serves breakfast, tapas and drinks, and the hotel also offers free parking, a lift and 24-hour reception. The property is situated on the Camino de Santiago route, making it convenient for pilgrims approaching the city, although the historic centre and cathedral are around 3 km away. A bus stop directly outside provides a connection to the centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-san-jacobo",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-san-jacobo",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/san-jacobo.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11947,14 +11989,15 @@
         "phone": "+34981584344",
         "website": "hotelsanlazaro.es",
         "info": "Hotel San Lázaro is a one-star hotel in the Fontiñas district of Santiago de Compostela, on the eastern side of the city and close to the route followed by pilgrims entering Santiago. It offers straightforward private accommodation, with rooms featuring en-suite bathrooms, free Wi-Fi, flat-screen televisions and desks. Guests also have access to a Galician restaurant and café-bar serving breakfast and daily meals, while other facilities include room service, a lift, luggage storage and parking. The hotel is approximately 2 km from the cathedral, making it a practical option for visitors who do not mind staying outside the historic centre. A bus stop nearby provides connections to the city centre and airport. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-san-lazaro",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-san-lazaro",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/san-la-zaro-s-l.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -11979,14 +12022,15 @@
         "address": "Praza de San Miguel dos Agros, 9, 15704 Santiago de Compostela, A Coruña",
         "website": "sanmiguelsantiago.com",
         "info": "Hotel San Miguel is a small, 17-room boutique hotel occupying a restored historic building on a quiet square in the heart of Santiago de Compostela. Its location is a major attraction: the cathedral is approximately 200 metres away, while the hotel faces the monumental San Martiño Pinario monastery. Rooms are individually presented in a clean, contemporary style, with hardwood furnishings and views of the surrounding historic buildings. All have free Wi-Fi, a minibar, a 55-inch Smart TV, safe, desk and private bathroom; some also feature a traditional enclosed Galician gallery or balcony. The hotel has an attractive Feng Shui courtyard garden, a lift and nearby public parking. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-san-miguel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-san-miguel",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/san-miguel-santiago-de-compostela.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online"
@@ -12010,14 +12054,15 @@
         "phone": "+34981557155",
         "website": "www.santiagoapostolhotel.com",
         "info": "Hotel Santiago Apóstol is a three-star hotel on the outskirts of Santiago de Compostela, close to the end of the French Camino route and the point where arriving pilgrims get their first views of the cathedral towers. Its spacious private rooms have air conditioning, free Wi-Fi, flat-screen televisions, minibars and en-suite bathrooms. The hotel has a Galician restaurant, the Roi Xordo, as well as a café, terrace and room service. Cyclists can use the indoor bicycle parking, while motorists have access to free outdoor parking and a paid covered garage. Although around 4 km from the cathedral, the hotel has a bus stop outside with regular services into the city centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-santiago-apostol",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-santiago-apostol",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/husa-santiago-apostol.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12044,14 +12089,15 @@
         "phone": "+34981569350",
         "website": "pousadasdecompostela.com",
         "info": "Set in two connected buildings, one dating from the 18th century, Hotel Virxe da Cerca is a four-star hotel in the historic centre of Santiago de Compostela. Its position opposite the Mercado de Abastos food market and around 300–400 metres from the cathedral makes it particularly convenient for exploring the old town on foot. The hotel has 42 rooms, including standard and superior categories, all with private bathrooms, air conditioning or heating, free Wi-Fi, television, minibar and safe. A peaceful private garden with a terrace provides a welcome retreat from the busy streets, while other facilities include a breakfast buffet, café-bar, luggage storage, lift and 24-hour reception. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#hotel-virxe-da-cerca-by-pousadas-de-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#hotel-virxe-da-cerca-by-pousadas-de-compostela",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/hotelvirxedacerca.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12075,13 +12121,14 @@
         "address": "Costa de San Marcos, 76, 15820 Santiago de Compostela, A Coruña",
         "phone": "+34628935760",
         "info": "Lavacolla Camper Park is a privately operated overnight stop for motorhomes, campervans and caravans in the San Marcos area, on the outskirts of Santiago de Compostela. Rather than conventional camping pitches or hostel accommodation, it provides around 40 grassy spaces for vehicles, with electrical hook-ups, fresh water and facilities for emptying waste tanks. The site also has toilets, hot showers, a washing machine and tumble dryer, free Wi-Fi, a bar, a small shop and a seasonal swimming pool. Dogs are welcome, and there are picnic and barbecue areas, a children’s play area and a pétanque court. A bus service connects the site with the city centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#lavacolla-camper-park-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#lavacolla-camper-park-santiago",
         "googleRating": "4.7 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "laundry",
@@ -12107,14 +12154,15 @@
         "phone": "+34981554340",
         "website": "www.miradordebelvis.es",
         "info": "Miradoiro de Belvís is a small, family-run two-star hotel on the eastern edge of Santiago de Compostela’s historic centre, within easy walking distance of the old town and cathedral. Its bright, simply furnished rooms have wooden floors, heating, flat-screen televisions and private bathrooms, with Wi-Fi available throughout the property. The hotel’s terrace is a particular feature, offering views across the city and its historic surroundings. There is a 24-hour reception, luggage storage and private parking, with discounted rates available at the nearby car park subject to availability. Breakfast is served as a buffet between 8am and 11am, by prior reservation. It is a practical base for exploring Santiago, but offers private hotel rooms rather than dormitory accommodation. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#miradoiro-de-belvis",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#miradoiro-de-belvis",
         "googleRating": "4.5 / 5",
         "booking": "https://www.booking.com/hotel/es/miradoiro-de-belvis.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12139,14 +12187,15 @@
         "phone": "+34981583637",
         "website": "www.mourehotel.com",
         "info": "Moure Hotel is a contemporary two-star boutique hotel in Santiago de Compostela’s historic centre, combining minimalist design with a quiet, understated atmosphere. Its location on Rúa dos Loureiros puts the cathedral and the old town’s main sights within an easy five-minute walk. The stylish, air-conditioned rooms feature private bathrooms, flat-screen televisions, minibars and free Wi-Fi. A continental buffet breakfast includes homemade bread and cakes, fresh orange juice and local Galician cheese, while guests can help themselves to complimentary tea and coffee throughout the day. There is also a relaxed lounge area, a 24-hour reception, lift access and luggage storage. The hotel has received recognition for its architecture and interior design. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#moure-hotel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#moure-hotel",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/moure.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12171,14 +12220,15 @@
         "phone": "+34674415600",
         "website": "www.mundoalbergue.es",
         "info": "Mundoalbergue is a small, independently run hostel in a renovated three-storey house, just a three-minute walk from Santiago Cathedral and close to the end of the Camino de Santiago. It offers individually bookable bunk beds in shared dormitory accommodation, with individual reading lights and USB charging points. The communal facilities give it a more homely feel than a conventional budget hotel: there is a fully equipped self-catering kitchen, dining room, lounge with a wood-burning stove, and a garden terrace. Free Wi-Fi, hot showers, heating and laundry facilities are also available. Breakfast can be arranged seasonally at an additional cost. It welcomes pilgrims as well as independent travellers. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#mundoalbergue",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#mundoalbergue",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/mundoalbergue.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12204,14 +12254,15 @@
         "phone": "+34981573931",
         "website": "www.acasadoperegrino.com",
         "info": "Pensión A Casa do Peregrino occupies a restored building more than 400 years old, just 50 metres from Santiago de Compostela Cathedral. Situated on Rúa da Acibechería, between Praza de Cervantes and Praza da Quintana, it is particularly well placed for pilgrims completing the Camino and visitors exploring the historic centre. The guesthouse has nine exterior-facing rooms, all with private bathrooms, air conditioning, heating, flat-screen televisions and free Wi-Fi. Some superior rooms have balconies overlooking Praza de Cervantes. The traditional stone walls and impressive wooden staircase preserve much of the building’s historic character, while nearby public parking is available for guests arriving by car. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-a-casa-do-peregrino",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-a-casa-do-peregrino",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/es/a-casa-do-peregrino.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12236,14 +12287,15 @@
         "phone": "+34649666329",
         "website": "www.pensiondaestrela.com",
         "info": "Pensión da Estrela is a small, family-run guesthouse in the historic centre of Santiago de Compostela, occupying an old building on the attractive Plaza de San Martiño Pinario. Just 200 metres from the cathedral, it is particularly convenient for pilgrims completing the Camino and visitors wanting to explore the old town on foot. The property has six rooms, all with private bathrooms, heating, televisions and hairdryers. A shared kitchen allows guests to prepare breakfast, with free Wi-Fi, daily housekeeping and luggage storage also available. Some rooms overlook the square and the impressive San Martiño Pinario monastery, while others offer views towards the lower city and Monte Pedroso. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-da-estrela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-da-estrela",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/pension-da-estrela.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12268,14 +12320,15 @@
         "address": "Av. de Romero Donallo, 47, 3º D y 3º I, 15706 Santiago de Compostela, La Coruña",
         "phone": "+34641422248",
         "info": "Pensión La Intermodal is a budget guesthouse in Santiago de Compostela’s Ensanche district, conveniently situated close to the city’s main bus and railway stations. The property occupies two floors of a residential building and offers simple private rooms, including single and double options. Some rooms have private bathrooms, while others share bathroom facilities; selected rooms also have balconies and kitchenettes. Guests can make use of a shared kitchen, and other practical features include free Wi-Fi, a lift, daily housekeeping and laundry facilities. The cathedral is around a 17-minute walk away, while the nearby transport hub makes this a useful stop for travellers arriving or departing by train or bus. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-la-intermodal",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-la-intermodal",
         "googleRating": "3.1 / 5",
         "booking": "https://www.booking.com/hotel/es/pension-intermodal.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12302,14 +12355,15 @@
         "phone": "+34981558542",
         "website": "www.oxardindejulia.com",
         "info": "Pensión O Xardín de Julia is a characterful guesthouse in a renovated traditional stone building in the historic centre of Santiago de Compostela. Its name means Julia’s Garden, an appropriate choice for a property with a garden offering a peaceful retreat just a short walk from the city’s main sights. The guesthouse has individually furnished private rooms, all with en-suite bathrooms, heating, flat-screen televisions and free Wi-Fi; some overlook the garden or the city. A lift makes access easier, while luggage storage and bicycle hire are also available. The Mercado de Abastos is nearby, and the cathedral is approximately 400 metres away. It is a convenient, comfortable base for Camino pilgrims and city visitors. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-o-xardin-de-julia",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-o-xardin-de-julia",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/o-xardin-de-julia.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12335,14 +12389,15 @@
         "phone": "+34981958009",
         "website": "www.pensionruanova.com",
         "info": "Pensión Rúa Nova occupies a beautifully restored stone building on one of the oldest streets in Santiago de Compostela, just a few steps from the cathedral. The property has 11 modernised rooms, including single, double and twin options, all with private bathrooms, air conditioning, heating, Wi-Fi and televisions. Exposed stone walls preserve some of the building’s historic character, while the interiors are contemporary and functional. There is no lift, so guests must use the stairs to reach the upper floors. Check-in, key collection and luggage storage are handled at the nearby Hotel Rúa Villar, which provides a 24-hour reception. Its exceptionally central position makes it particularly convenient for pilgrims completing the Camino. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-rua-nova",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-rua-nova",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/pension-rua-nova.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12367,14 +12422,15 @@
         "phone": "+34981576765",
         "website": "www.pensionconencanto.com",
         "info": "Pensión San Martiño Pinario, also marketed as Pensión con Encanto San Martiño Pinario, is a small guesthouse in Santiago de Compostela’s historic centre, housed in a traditional building on Rúa de Abril Ares. The property offers individually furnished private rooms with en-suite bathrooms, televisions and free Wi-Fi. Some rooms have views towards the surrounding historic streets. Its location is particularly convenient for pilgrims completing the Camino de Santiago, with the cathedral approximately four minutes away on foot and the monastery of San Martiño Pinario close by. The guesthouse has a traditional character and a straightforward range of services, prioritising comfortable private accommodation and an excellent central location over extensive communal facilities. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-san-martino-pinario",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-san-martino-pinario",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/pension-con-encanto-san-martino-pinario.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12399,14 +12455,15 @@
         "phone": "+34608363658",
         "website": "www.pensionxacobeolavacolla.es",
         "info": "Pensión Xacobeo Lavacolla is a well-equipped guesthouse in the village of Lavacolla, on the final stretch of the Camino Francés and approximately 2 km from Santiago Airport. Accommodation consists of double and triple rooms, all with private bathrooms, Wi-Fi and television; some rooms can accommodate up to four people using an additional sofa bed. Guests have access to a shared, fully equipped kitchen, indoor and outdoor dining areas, a garden and laundry facilities, while free private parking is also available. The property is a practical stop for Camino walkers and travellers catching flights, but its accommodation is based entirely on private rooms rather than individually bookable dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pension-xacobeo-lavacolla",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pension-xacobeo-lavacolla",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/apartamento-xacobeo-santiago-de-compostela.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12433,14 +12490,15 @@
         "phone": "+34655951345",
         "website": "www.gescahoteles.com",
         "info": "Pombal Rooms is a centrally located hotel opposite Alameda Park, with views towards the Cathedral of Santiago de Compostela. Just 300 metres from Praza do Obradoiro, it is particularly convenient for Camino walkers finishing their journey and visitors exploring the old town on foot. Accommodation consists of private single-use, double and family rooms, with options including twin beds and rooms accommodating up to three people. All rooms have private bathrooms, and the hotel provides free Wi-Fi, air conditioning and a daily breakfast buffet. There is also a bar with Cathedral views and a terrace. Its excellent location makes it a useful city-centre base, but it does not offer individually bookable dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pombal-rooms-santiago",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pombal-rooms-santiago",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/pombal.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12465,14 +12523,15 @@
         "phone": "+34881976850",
         "website": "www.prblanco.com",
         "info": "PR Blanco is a small, modern accommodation near Santiago’s historic centre, combining a guesthouse with a separate pilgrim hostel known as Blanco Albergue. The hostel section has two shared dormitories with a total of around 20 beds, including bunk beds fitted with privacy curtains, individual lights, power sockets and lockers. Guests also have access to a kitchen, shared lounge and laundry facilities. Private rooms and self-catering apartments are available separately, making the property suitable for travellers who prefer more privacy as well as those looking for a dormitory bed. The location is particularly convenient for Camino walkers, with the Cathedral approximately 300 metres away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pr-blanco",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pr-blanco",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/blanco-santiago-de-compostela.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12499,14 +12558,15 @@
         "phone": "+34981943253",
         "website": "www.gescahoteles.com",
         "info": "PR Linares, also known as Albergue Linares, occupies a historic building in Santiago’s old town, around 300 metres from the Cathedral. The property combines a small private-room guesthouse with a separate hostel section offering 14 dormitory beds in two shared rooms, accommodating six and eight guests respectively. Individual beds can be booked, and the dormitories have lockers, while shared facilities include bathrooms, a dining area with a microwave and coffee machine, and laundry facilities. The location is convenient for exploring the old town and reaching the end of the Camino. Private rooms are also available for travellers who prefer their own space. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#pr-linares",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#pr-linares",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/pension-residencia-linares.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12532,14 +12592,15 @@
         "phone": "+34981591150",
         "website": "residenciaoregar.com",
         "info": "Residencia Universitaria Oregar is a student residence near Santiago de Compostela’s southern university campus, offering a more residential style of accommodation than a conventional backpacker hostel. The property has 20 rooms, including single and double options, with some rooms featuring private bathrooms. Facilities include Wi-Fi, television, heating, laundry, study areas and communal spaces, while a restaurant serves meals to students. The residence is primarily designed for university accommodation during the academic year, but local listings indicate that it also operates as a hostal during the summer. It is therefore a possible seasonal option for independent travellers, although it does not offer shared dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#residencia-universitaria-oregar",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#residencia-universitaria-oregar",
         "googleRating": "4.6 / 5",
         "booking": "https://www.booking.com/hotel/es/hostal-oregar.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12565,14 +12626,15 @@
         "phone": "+34981593550",
         "website": "www.rey-fernando.com",
         "info": "Despite its name, Rey Fernando is a small, straightforward guesthouse rather than a backpacker hostel. Located close to Santiago’s main railway and bus station, it offers private single, double and triple rooms, each with its own bathroom, television and Wi-Fi. Shared facilities include a television lounge, café and a communal microwave, while guests can also make use of luggage storage and a secure bicycle garage. The historic centre is around a 10-minute walk away, with the Cathedral approximately 15 minutes on foot. Its convenient transport connections make it a practical stop for Camino walkers and travellers passing through Santiago, but there are no individually bookable dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#rey-fernando-hostel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#rey-fernando-hostel",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/es/rey-fernando.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12598,14 +12660,15 @@
         "phone": "+34981888211",
         "website": "www.rjacobea.com",
         "info": "Ruta Jacobea is a three-star hotel in Lavacolla, alongside the final stretch of the Camino Francés and around 2 km from Santiago de Compostela Airport. The property has 16 guest rooms and four suites, with accommodation in private double and twin rooms, triple rooms and larger suites. Rooms are spacious and traditionally furnished, with Wi-Fi and television. Hotel facilities include a restaurant serving Galician and international cuisine, a café-bar, terrace, garden and free parking. An airport shuttle is also available, making it a convenient overnight stop for pilgrims approaching Santiago and travellers with early flights. Despite its Camino location, this is a conventional hotel rather than shared backpacker accommodation. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#ruta-jacobea",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#ruta-jacobea",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/es/ruta-jacobea.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12631,14 +12694,15 @@
         "phone": "+34881243968",
         "website": "santafilomena.es",
         "info": "Santa Filomena is a modern guesthouse in a renovated historic building in the heart of Santiago de Compostela, close to the Mercado de Abastos and within easy walking distance of the Cathedral. It offers five types of accommodation, including single rooms and several double-room configurations, some with balconies. Every room has a private bathroom, air conditioning, heating, a desk and Smart TV. Other facilities include free high-speed Wi-Fi, daily housekeeping, luggage storage, lift access and 24-hour entry using a personal access code. The property is particularly convenient for Camino pilgrims completing their journey, but it offers private rooms only rather than individually bookable dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#santa-filomena",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#santa-filomena",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/hospedaje-victorina.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12663,14 +12727,15 @@
         "phone": "+34679930317",
         "website": "www.seisaldabas.es",
         "info": "Seis Aldabas is a small apartment building in Santiago’s San Pedro neighbourhood, offering five fully equipped tourist apartments designed for families, couples and groups. The accommodation ranges from a compact 23 m² studio for two people to larger two-bedroom apartments sleeping up to seven. Units have private kitchens, living and dining areas, bathrooms and individual sleeping arrangements, with guests able to choose between double or twin beds in the bedrooms. Facilities include high-speed Wi-Fi, Smart TVs, washing machines, air conditioning and heating, while a dryer is available for an additional charge. The property is around an eight-minute walk from the historic centre and close to the Camino Francés approach into Santiago. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#seis-aldabas-apartamentos",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#seis-aldabas-apartamentos",
         "googleRating": "5.0 / 5",
         "booking": "https://www.booking.com/hotel/es/seis-aldabas-apartamentos.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12695,14 +12760,15 @@
         "phone": "+34981309686",
         "website": "luscofusco.es",
         "info": "Stellae Luscofusco is a small, three-storey guesthouse in Santiago’s San Pedro neighbourhood, just outside the historic centre. The property has eight individually furnished rooms, with accommodation in single, twin and double configurations, as well as family-sized options. All rooms have private bathrooms, Wi-Fi, heating, television and tea- and coffee-making facilities. The building also has a lift, garage parking, an outdoor terrace and a private garden with fruit trees and a pond. Its position on the Camino Francés approach makes it convenient for pilgrims arriving in Santiago, while the Cathedral and Praza do Obradoiro are approximately a kilometre away. Despite sometimes being labelled a hostel, it does not offer shared dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#stellae-luscofusco",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#stellae-luscofusco",
         "googleRating": "4.0 / 5",
         "booking": "https://www.booking.com/hotel/es/residencia-hostal-stella-el-luscofusco.es.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12725,13 +12791,14 @@
         "name": "THE RODA'S APARTMENT",
         "address": "Rúa das Rodas, 24, 15704 Santiago de Compostela, A Coruña",
         "info": "The Roda’s Apartment is a self-catering property in Santiago de Compostela’s historic centre, within easy walking distance of the Cathedral and the city’s main attractions. The accommodation is a private apartment rather than a conventional hotel or guesthouse, providing independent living space for travellers who prefer to prepare their own meals and have their own facilities. Its central location is convenient for exploring the old town, visiting nearby museums and restaurants, or spending a night in Santiago after completing the Camino. However, there is no evidence of shared dormitories or individually bookable beds, so it is better suited to couples or private travelling parties than backpackers looking for hostel accommodation. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#the-roda-s-apartment",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#the-roda-s-apartment",
         "googleRating": "2.7 / 5",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "guest_kitchen"
@@ -12755,14 +12822,15 @@
         "phone": "+34981742422",
         "website": "www.adelolo.com",
         "info": "Ultreia Seven Rooms is a modern, seven-room guesthouse on the Camino Francés approach to Santiago de Compostela, in the San Lázaro neighbourhood. The property offers seven double rooms, each configurable with either a king-size bed or two single beds, and equipped with a private bathroom, air conditioning, individual heating and television. There is also a private rear garden where guests can relax after a day on the Camino. Access is fully self-service, using a smartphone rather than a conventional reception desk, with assistance available from the management team if needed. Its position is convenient for pilgrims approaching the city, but the accommodation consists entirely of private rooms, not shared dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#ultreia-seven-rooms-by-adelolo",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#ultreia-seven-rooms-by-adelolo",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/ultreia-seven-rooms.html",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12787,7 +12855,7 @@
         "phone": "+34681075647",
         "website": "www.albergueafabrica.com",
         "info": "Albergue A Fábrica is a modern, privately operated pilgrim hostel in Lavacolla, housed in a renovated historic building close to the Camino Francés and approximately 2 km from Santiago Airport. Opened in 2023, it has 34 beds distributed across two shared dormitories, with individual bunks featuring privacy curtains, personal lights, power sockets and lockers. The facilities are particularly good for a Camino stopover, including a fully equipped communal kitchen, dining room, lounge, laundry with washing machine and dryer, and a spacious garden with terrace. Air conditioning, heating, free Wi-Fi and parking are also provided. Individual beds can be booked, and no pilgrim credential is required. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-a-fabrica",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-a-fabrica",
         "googleRating": "4.7 / 5",
         "booking": "https://www.booking.com/hotel/es/a-fabrica.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/321371/albergue-a-fabrica/",
@@ -12795,7 +12863,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12821,7 +12890,7 @@
         "phone": "+34981071254",
         "website": "www.albergueazabache.com",
         "info": "Albergue Azabache is a small, privately operated hostel in a beautifully located historic building just steps from Santiago Cathedral, making it an ideal final stop for Camino walkers. The property has approximately 20 beds across four shared rooms, with dormitories accommodating four or six guests. Individual bunks have lockable storage, personal lights and power sockets, while shared facilities include bathrooms, a communal kitchen with a refrigerator, microwave, toaster and kettle, and a lounge area. Laundry facilities include a washing machine, dryer and outdoor clothesline. Some rooms have a terrace or covered gallery. The hostel provides linen and blankets, and access is managed using an entry code. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-azabache",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-azabache",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-azabache-santiago-de-compostela.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/74102/azabache-hostel/",
@@ -12829,7 +12898,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12855,7 +12925,7 @@
         "phone": "+34881255386",
         "website": "www.montedogozo.com",
         "info": "Albergue Privado Monte do Gozo is a large pilgrim hostel complex on the outskirts of Santiago de Compostela, occupying an extensive green site on the Camino Francés. The accommodation is arranged in separate pavilion-style buildings, with shared dormitories as well as private rooms. Dormitory options include four- and six-person rooms, with individual beds available to book; some rooms have their own bathrooms. Facilities across the complex include a reception, bar and café, breakfast service, vending machines, luggage storage, lockers, bicycle storage and extensive outdoor leisure areas. The location is particularly significant for Camino walkers, as Monte do Gozo is where pilgrims traditionally catch their first distant view of the Cathedral towers. It is around 6 km from the historic centre. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-privado-monte-do-gozo",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-privado-monte-do-gozo",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/es/benvido-monte-do-gozo.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/313910/albergue-monte-do-gozo/",
@@ -12863,7 +12933,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12889,7 +12960,7 @@
         "phone": "+34692416730",
         "website": "alberguesp55.com",
         "info": "Albergue SP 55 is a recently renovated, modern hostel in Santiago’s historic San Pedro neighbourhood, conveniently positioned on the Camino Francés approach to the city. Its accommodation includes mixed dormitories with four, six and eight beds, with individual bunk beds available to book. An unusual feature is that every dormitory has its own private bathroom, giving guests more privacy than is typical in shared hostel accommodation. Bunks have individual sleeping spaces, and the property provides a communal kitchen, dining area, Wi-Fi, luggage storage and laundry facilities. The building has soundproofed rooms and automated entry, with access available around the clock. The Cathedral is approximately 600 metres away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-sp-55-by-bossh-hotels",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-sp-55-by-bossh-hotels",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/es/hostal-boutique-sp-55-by-bossh-hotels.en-gb.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/320435/hostel-sp-55-by-bossh-hotels/",
@@ -12897,7 +12968,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12922,12 +12994,13 @@
         "address": "Rúa do Carme de Abaixo, 6, 15705 Santiago de Compostela, A Coruña",
         "website": "caveexplorationlodge.eu",
         "info": "Carmine & Violet Home is a privately operated apartment accommodation in Santiago de Compostela, close to the historic centre and within comfortable walking distance of the Cathedral. The property offers self-contained apartments rather than conventional guesthouse rooms, with a private bedroom, bathroom and kitchen. The kitchens allow guests to prepare their own meals, while additional amenities include free Wi-Fi, a washing machine, heating and a flat-screen television. The accommodation is particularly suited to couples or independent travellers wanting their own space and the flexibility of self-catering. Its central position also makes it a convenient base for Camino pilgrims spending extra time in Santiago. There are no shared dormitories or individually bookable beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#carmine-violet-home",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#carmine-violet-home",
         "regions": [
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "guest_kitchen",
@@ -12953,7 +13026,7 @@
         "phone": "+34639966704",
         "website": "www.lacredencial.es",
         "info": "La Credencial is a privately operated pilgrim hostel on the Camino Francés as it enters Santiago de Compostela, in the San Pedro neighbourhood. It has 36 beds arranged across three shared dormitories, with bunk beds separated into smaller sleeping compartments for added privacy. Each bed has its own reading light and power socket, while lockable storage is provided for backpacks and valuables. Communal facilities include a fully equipped kitchen, dining room, television lounge, laundry with washing machine and dryer, and bicycle storage. Bed linen, blankets and towels are supplied, and free Wi-Fi is available throughout. The Cathedral is just over a kilometre away, making this a practical and well-equipped stop for Camino walkers. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#la-credencial-hostel",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#la-credencial-hostel",
         "googleRating": "4.4 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-turistico-la-credencial.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/319355/albergue-turistico-la-credencial/",
@@ -12961,7 +13034,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -12988,7 +13062,7 @@
         "phone": "+34981072903",
         "website": "www.smartrental.com",
         "info": "Lemonade Stays is a modern hotel operating within the larger Lemonade Fresh Living complex, a development that also houses a substantial university residence. Located in a renovated former hospital building on Rúa das Galeras, it offers contemporary private accommodation in a convenient position around ten minutes’ walk from Santiago Cathedral. Hotel rooms include single and double options, with private bathrooms, air conditioning, Wi-Fi, television and compact kitchenettes equipped with a microwave and minibar. Guests have access to a restaurant serving breakfast and other meals, while the wider complex includes communal areas and student facilities. Although the building combines hotel and student accommodation, neither section offers conventional backpacker dormitory beds. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#lemonade-santiago-de-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#lemonade-santiago-de-compostela",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/es/lemonade-santiago-de-compostela.html",
         "hostelworld": "https://www.hostelworld.com/hotels/p/334866/lemonade-santiago-de-compostela/",
@@ -12996,7 +13070,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -13022,7 +13097,7 @@
         "phone": "+34981585667",
         "website": "www.loopinnhostels.com",
         "info": "Loop INN is a large, well-equipped hostel in Santiago’s historic centre, within comfortable walking distance of the Cathedral and the main attractions. It offers a mixture of shared dormitories and private accommodation, with individually bookable bunks in mixed dorms as well as private twin, single, triple and family rooms. Some dormitories have en-suite bathrooms, and the bunk beds include individual power outlets. Communal facilities are a strong feature, with a large shared kitchen, several lounges, television and games areas, vending machines, luggage storage and laundry facilities. The hostel also serves a buffet breakfast, with views towards the Cathedral from its breakfast area. A useful option for both independent backpackers and Camino pilgrims. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#loop-inn-hotel-santiago-de-compostela",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#loop-inn-hotel-santiago-de-compostela",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/loop-inn-santiago-de-compostela.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/60196/loop-inn-hostel-santiago-de-compostela/",
@@ -13030,7 +13105,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -13057,7 +13133,7 @@
         "phone": "+34981570846",
         "website": "www.meigahostel.com",
         "info": "Meiga Backpackers is an established, independently run hostel that has welcomed travellers since 2009. Situated in the Basquiños neighbourhood, a short walk from Santiago’s historic centre, it has 30 beds spread across five dormitories accommodating four, six or eight guests. Individual bunks can be booked, with lockers, power sockets and bedding provided. The hostel has a particularly sociable layout, with a fully equipped communal kitchen, spacious lounge, large garden with hammocks and barbecue, and regular events including communal dinners, games and occasional live entertainment. Other facilities include laundry, bicycle storage, luggage storage and free Wi-Fi. It is a good choice for travellers who enjoy meeting other backpackers rather than simply having somewhere to sleep. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#meiga-backpackers",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#meiga-backpackers",
         "googleRating": "4.1 / 5",
         "booking": "https://www.booking.com/hotel/es/meiga-backpackers-hostel.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/14402/meiga-backpackers/",
@@ -13065,7 +13141,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -13093,7 +13170,7 @@
         "phone": "+34981598000",
         "website": "www.hostalmexico.com",
         "info": "México PR is a three-star guesthouse in Santiago’s Ensanche district, offering straightforward, budget-conscious accommodation in a convenient location between the railway station and the historic centre. The property has 56 private rooms spread across four floors, with single, double and twin configurations. Rooms are functional rather than luxurious, with private bathrooms, air conditioning, television, desks and free Wi-Fi. Some rooms have balconies, while two have larger private terraces. Shared facilities include a small television lounge, computer corner and drinks vending machine. Breakfast is available for an additional charge, and secure bicycle storage is provided free of charge. The Cathedral is approximately a 15-minute walk away, while the railway station is around eight minutes on foot. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#mexico-pr",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#mexico-pr",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/hostalmexicopr.html",
         "hostelworld": "https://www.hostelworld.com/bed-and-breakfasts/p/11401/hostal-r-mexico/",
@@ -13101,7 +13178,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -13127,7 +13205,7 @@
         "phone": "+34981563525",
         "website": "thelaststamp.es",
         "info": "The Last Stamp is a privately operated pilgrim hostel in the heart of Santiago’s historic centre, just 100 metres from the Cathedral. Housed in a renovated multi-storey building, it has 62 beds across eight rooms, with shared accommodation ranging from smaller four-person sleeping compartments to larger dormitories. Its distinctive bunk-bed design uses sliding partitions to create smaller, more private sleeping spaces. Each bed has an individual reading light, power socket and lockable personal cupboard. Communal facilities include a fully equipped kitchen, lounge, laundry with washing machine and dryer, luggage storage and bicycle parking in the interior courtyard. A lift serves the upper floors, and reception operates around the clock. Its exceptional location makes it particularly convenient for Camino pilgrims completing their journey. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#the-last-stamp-el-ultimo-sello",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#the-last-stamp-el-ultimo-sello",
         "googleRating": "3.9 / 5",
         "booking": "https://www.booking.com/hotel/es/the-last-stamp.en-gb.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/321823/the-last-stamp/",
@@ -13135,7 +13213,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -13162,7 +13241,7 @@
         "phone": "+34881031768",
         "website": "www.alberguesdelcamino.com",
         "info": "Housed in a former seminary building overlooking Belvís Park, Albergue Seminario Menor is a large, practical hostel popular with Camino de Santiago pilgrims. It offers individually bookable beds in spacious mixed dormitories, alongside private single rooms, with shared bathroom facilities throughout. The communal kitchen has microwaves, electric ovens and basic cooking equipment, while other facilities include a common room, laundry, luggage storage and free Wi-Fi. The setting is more institutional than a conventional backpacker hostel, but the scale and shared facilities make it a useful budget option. Santiago Cathedral is approximately a 10-minute walk away. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-seminario-menor",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-seminario-menor",
         "googleRating": "4.2 / 5",
         "booking": "https://www.booking.com/hotel/es/albergue-seminario-menor.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/35349/hostal-seminario-menor/",
@@ -13170,7 +13249,8 @@
           "galicia",
           "camino-de-santiago",
           "camino-frances",
-          "camino-portugues"
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
@@ -35787,11 +35867,14 @@
         "name": "Albergue la Estacion",
         "address": "Rúa de Xoana Nogueira, 14, bajo, 15702 Santiago de Compostela, La Coruña, Spain",
         "info": "Albergue La Estación is a practical, pilgrim-oriented hostel near Santiago de Compostela’s main railway and bus stations, making it particularly convenient for travellers arriving by public transport or completing the Camino de Santiago. It offers individually bookable beds in mixed shared dormitories, with bunk beds, lockers and shared bathrooms. The hostel has a communal kitchen, dining room and lounge, as well as laundry facilities with washing machine and dryer. There is also secure bicycle storage, making it useful for cyclists as well as walkers. The atmosphere is functional and focused on providing pilgrims with a comfortable place to rest, rather than offering a lively backpacker social scene. ",
-        "anchor": "/spain/en/hostels/camino-de-santiago#albergue-la-estacion-2",
+        "anchor": "/spain/en/hostels/santiago-de-compostela#albergue-la-estacion-2",
         "booking": "https://www.booking.com/hotel/es/albergue-la-estacion.html",
         "regions": [
           "galicia",
-          "camino-de-santiago"
+          "camino-de-santiago",
+          "camino-frances",
+          "camino-portugues",
+          "santiago-de-compostela"
         ],
         "tags": [
           "bookable_online",
