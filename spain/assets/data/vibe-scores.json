@@ -1,4 +1,16 @@
 {
+ "1930-boutique-hotel": {
+  "name": "1930 BOUTIQUE HOTEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 2.0,
+  "cleanliness": 9.9,
+  "value": 9.5,
+  "friendliness": 9.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "2060-the-newton-hostel": {
   "name": "2060 THE NEWTON HOSTEL",
   "location": 9.6,
@@ -35,6 +47,138 @@
   "value": 8.8,
   "friendliness": 9.3
  },
+ "a-casa-de-ardemil": {
+  "name": "A CASA DE ARDEMIL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.5,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-casa-do-horreo": {
+  "name": "A CASA DO HÓRREO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 1.5,
+  "cleanliness": 9.7,
+  "value": 9.0,
+  "friendliness": 9.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "a-casa-dos-parladoiros": {
+  "name": "A CASA DOS PARLADOIROS",
+  "meter": "camino",
+  "location": 7.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-casa-roque": {
+  "name": "A CASA ROQUE",
+  "meter": "camino",
+  "location": 8.7,
+  "sociability": 3.0,
+  "snore": 1.0,
+  "cleanliness": 7.7,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-casina-da-ponte": {
+  "name": "A CASIÑA DA PONTE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 8.9,
+  "value": 8.9,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-casina-de-estela": {
+  "name": "A CASIÑA DE ESTELA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.6,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-casina-de-isabel": {
+  "name": "A CASIÑA DE ISABEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.8,
+  "friendliness": 9.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-chamiseirina": {
+  "name": "A CHAMISEIRIÑA",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-conda": {
+  "name": "A CONDA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 5.0,
+  "cleanliness": 7.8,
+  "value": 7.2,
+  "friendliness": 7.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "a-darsena-do-frances": {
+  "name": "A DÁRSENA DO FRANCÉS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.0,
+  "snore": 7.0,
+  "cleanliness": 8.9,
+  "value": 9.1,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "a-marisma-hostal": {
+  "name": "A MARISMA HOSTAL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.1,
+  "value": 8.5,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "a-nuestra-senora-de-la-paloma": {
   "name": "A NUESTRA SEÑORA DE LA PALOMA",
   "location": 10,
@@ -43,6 +187,30 @@
   "activities": 3,
   "value": 8,
   "friendliness": 9
+ },
+ "a-parada-do-camino": {
+  "name": "A PARADA DO CAMIÑO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 7.6,
+  "value": 7.8,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "a-pension-de-teresa": {
+  "name": "A PENSIÓN DE TERESA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "a-room-in-the-city-hostel-san-sebastian": {
   "name": "A ROOM IN THE CITY - HOSTEL SAN SEBASTIAN",
@@ -53,14 +221,41 @@
   "value": 8,
   "friendliness": 9.1
  },
+ "a-senda-pension-bar": {
+  "name": "A SENDA PENSIÓN & BAR",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 6.5,
+  "snore": 7.5,
+  "cleanliness": 6.9,
+  "value": 7.0,
+  "friendliness": 7.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "a-tafona-do-peregrino": {
+  "name": "A TAFONA DO PEREGRINO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.5,
+  "value": 8.2,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "a-troita-hostel": {
-  "name": "O Lagar de Jesus",
-  "location": 8,
-  "partyness": 5.5,
-  "cleanliness": 9,
-  "activities": 7,
+  "name": "A TROITA HOSTEL",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 8.5,
+  "snore": 5.5,
+  "cleanliness": 9.1,
   "value": 8.8,
-  "friendliness": 9.2
+  "friendliness": 8.1,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "abel-victoriano": {
   "name": "ABEL VICTORIANO",
@@ -89,6 +284,18 @@
   "value": 7.8,
   "friendliness": 8.2
  },
+ "aires-do-umia": {
+  "name": "AIRES DO UMIA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.7,
+  "value": 9.3,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "airhostel-bcn": {
   "name": "AirHostel BCN",
   "location": 8.8,
@@ -97,6 +304,18 @@
   "activities": 1,
   "value": 7.8,
   "friendliness": 8.3
+ },
+ "alameda-rooms": {
+  "name": "ALAMEDA ROOMS",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.3,
+  "value": 7.9,
+  "friendliness": 8.2,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "alberg-barcelona-xanascat": {
   "name": "Alberg Barcelona Xanascat",
@@ -206,6 +425,162 @@
   "value": 7.5,
   "friendliness": 7.5
  },
+ "albergue-a-barca-de-pedra": {
+  "name": "ALBERGUE A BARCA DE PEDRA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.0,
+  "snore": 7.5,
+  "cleanliness": 7.8,
+  "value": 7.8,
+  "friendliness": 7.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-a-casa-da-herba-redondela": {
+  "name": "ALBERGUE A CASA DA HERBA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 8.6,
+  "value": 8.9,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-a-casa-de-carmen": {
+  "name": "ALBERGUE A CASA DE CARMEN",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 4.0,
+  "cleanliness": 9.5,
+  "value": 9.2,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-a-conserveira": {
+  "name": "ALBERGUE A CONSERVEIRA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 8.6,
+  "value": 8.8,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-a-fabrica": {
+  "name": "ALBERGUE A FABRICA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 5.0,
+  "cleanliness": 9.6,
+  "value": 9.4,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-a-filla-do-mar": {
+  "name": "ALBERGUE A FILLA DO MAR",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-a-fonte-de-compostela": {
+  "name": "ALBERGUE A FONTE DE COMPOSTELA",
+  "meter": "camino",
+  "location": 6.5,
+  "sociability": 7.5,
+  "snore": 8.0,
+  "cleanliness": 7.3,
+  "value": 7.2,
+  "friendliness": 8.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-a-pedra": {
+  "name": "ALBERGUE A PEDRA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 9.1,
+  "value": 9.1,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-a-pedra-vigo-de-sarria-23": {
+  "name": "ALBERGUE A PEDRA VIGO DE SARRIA 23",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 9.1,
+  "value": 9.1,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-a-ponte-de-ferreiros": {
+  "name": "ALBERGUE A PONTE DE FERREIROS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 9.0,
+  "value": 8.7,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-a-queimada-hostel": {
+  "name": "ALBERGUE A QUEIMADA HOSTEL",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 8.0,
+  "cleanliness": 8.6,
+  "value": 8.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-a-xesteira": {
+  "name": "ALBERGUE A XESTEIRA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 6.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-agarimo": {
+  "name": "ALBERGUE AGARIMO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.0,
+  "snore": 6.5,
+  "cleanliness": 8.9,
+  "value": 8.7,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "albergue-albarracin": {
   "name": "ALBERGUE ALBARRACÍN",
   "location": 9.8,
@@ -214,6 +589,102 @@
   "activities": 9,
   "value": 8.6,
   "friendliness": 9
+ },
+ "albergue-albor": {
+  "name": "ALBERGUE ALBOR",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-alfonso-ii-el-casto": {
+  "name": "ALBERGUE ALFONSO II EL CASTO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 8.4,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-alma-do-camino": {
+  "name": "ALBERGUE ALMA DO CAMIÑO",
+  "meter": "camino",
+  "location": 8.9,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 8.9,
+  "value": 8.7,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-aloxa": {
+  "name": "ALBERGUE ALOXA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 8.4,
+  "value": 8.2,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-amodino": {
+  "name": "ALBERGUE AMODIÑO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-aqua-portomarin": {
+  "name": "ALBERGUE AQUA PORTOMARIN",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-arraigos": {
+  "name": "ALBERGUE ARRAIGOS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 5.0,
+  "cleanliness": 9.2,
+  "value": 9.2,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-as-pozas-termais": {
+  "name": "ALBERGUE AS POZAS TERMAIS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "albergue-augas-quentes": {
   "name": "ALBERGUE AUGAS QUENTES",
@@ -233,6 +704,42 @@
   "value": 8.8,
   "friendliness": 8.5
  },
+ "albergue-azabache": {
+  "name": "ALBERGUE AZABACHE",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.2,
+  "value": 7.8,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-barosa-hostel": {
+  "name": "ALBERGUE BAROSA HOSTEL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 8.6,
+  "value": 8.7,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-barullo-sarria": {
+  "name": "ALBERGUE BARULLO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 5.5,
+  "cleanliness": 8.0,
+  "value": 8.6,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "albergue-bela-muxia": {
   "name": "ALBERGUE BELA MUXÍA",
   "location": 9.5,
@@ -241,6 +748,174 @@
   "activities": 4.5,
   "value": 9.1,
   "friendliness": 9.6
+ },
+ "albergue-boente": {
+  "name": "ALBERGUE BOENTE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 7.5,
+  "cleanliness": 9.2,
+  "value": 9.1,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-buen-camino": {
+  "name": "ALBERGUE BUEN CAMINO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 6.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-buen-camino-tui": {
+  "name": "ALBERGUE BUEN CAMINO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.0,
+  "snore": 9.5,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-camino-de-santiago-o-lar-de-pepa": {
+  "name": "ALBERGUE CAMIÑO DE SANTIAGO O LAR DE PEPA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-camino-do-sar": {
+  "name": "ALBERGUE CAMIÑO DO SAR",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 5.0,
+  "cleanliness": 9.1,
+  "value": 9.3,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-camino-santiago-porrino": {
+  "name": "ALBERGUE CAMINO SANTIAGO PORRIÑO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 7.9,
+  "value": 8.0,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-casa-calvar": {
+  "name": "ALBERGUE CASA CALVAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 7.5,
+  "cleanliness": 7.5,
+  "value": 8.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-casa-domingo": {
+  "name": "ALBERGUE CASA DOMINGO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.0,
+  "snore": 5.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-casa-peltre": {
+  "name": "ALBERGUE CASA PELTRE",
+  "meter": "camino",
+  "location": 9.4,
+  "sociability": 8.0,
+  "snore": 4.5,
+  "cleanliness": 8.8,
+  "value": 9.1,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-celenis": {
+  "name": "ALBERGUE CELENIS",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 8.6,
+  "value": 8.4,
+  "friendliness": 8.3,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-corredoiras-padron": {
+  "name": "ALBERGUE CORREDOIRAS PADRÓN",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 9.4,
+  "value": 9.4,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-credencial": {
+  "name": "ALBERGUE CREDENCIAL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 6.0,
+  "snore": 6.5,
+  "cleanliness": 8.0,
+  "value": 8.4,
+  "friendliness": 8.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-cruceiro": {
+  "name": "ALBERGUE CRUCEIRO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 8.5,
+  "cleanliness": 7.9,
+  "value": 8.0,
+  "friendliness": 8.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-cruces-inn": {
+  "name": "ALBERGUE CRUCES INN",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 6.8,
+  "value": 7.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "albergue-de-alcuescar-via-de-la-plata": {
   "name": "ALBERGUE DE ALCUÉSCAR (VÍA DE LA PLATA)",
@@ -251,6 +926,270 @@
   "value": 7.5,
   "friendliness": 8.4
  },
+ "albergue-de-la-xunta-del-monte-do-gozo": {
+  "name": "ALBERGUE DE LA XUNTA DEL MONTE DO GOZO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.5,
+  "snore": 10.0,
+  "cleanliness": 8.0,
+  "value": 10.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-mercadoiro": {
+  "name": "ALBERGUE DE MERCADOIRO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 6.0,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-de-peregrinos-arca": {
+  "name": "ALBERGUE DE PEREGRINOS ARCA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.5,
+  "snore": 9.5,
+  "cleanliness": 7.0,
+  "value": 9.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-casa-da-torre": {
+  "name": "ALBERGUE DE PEREGRINOS CASA DA TORRE",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 9.5,
+  "cleanliness": 8.0,
+  "value": 10.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-arzua": {
+  "name": "ALBERGUE DE PEREGRINOS DE ARZÚA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 7.5,
+  "value": 9.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-bruma": {
+  "name": "ALBERGUE DE PEREGRINOS DE BRUMA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 8.5,
+  "value": 10.0,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-de-peregrinos-de-ferreiros": {
+  "name": "ALBERGUE DE PEREGRINOS DE FERREIROS",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 5.5,
+  "snore": 6.0,
+  "cleanliness": 7.0,
+  "value": 10.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-mato-casanova": {
+  "name": "ALBERGUE DE PEREGRINOS DE MATO-CASANOVA",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 7.5,
+  "snore": 7.0,
+  "cleanliness": 9.0,
+  "value": 9.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-palas-de-rei": {
+  "name": "ALBERGUE DE PEREGRINOS DE PALAS DE REI",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.0,
+  "snore": 8.0,
+  "cleanliness": 8.5,
+  "value": 9.5,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-pontecesures": {
+  "name": "ALBERGUE DE PEREGRINOS DE PONTECESURES",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 9.2,
+  "value": 10.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-portomarin": {
+  "name": "ALBERGUE DE PEREGRINOS DE PORTOMARÍN",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 7.5,
+  "value": 10.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-poulo": {
+  "name": "ALBERGUE DE PEREGRINOS DE POULO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 8.5,
+  "value": 10.0,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-ribadixo": {
+  "name": "ALBERGUE DE PEREGRINOS DE RIBADIXO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 8.5,
+  "value": 10.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-de-santa-irene": {
+  "name": "ALBERGUE DE PEREGRINOS DE SANTA IRENE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 8.0,
+  "value": 9.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-hospital-da-cruz": {
+  "name": "ALBERGUE DE PEREGRINOS HOSPITAL DA CRUZ",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 7.0,
+  "value": 10.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-os-chacotes": {
+  "name": "ALBERGUE DE PEREGRINOS OS CHACOTES",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.0,
+  "snore": 9.5,
+  "cleanliness": 7.5,
+  "value": 9.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-de-peregrinos-timonel": {
+  "name": "ALBERGUE DE PEREGRINOS TIMONEL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 7.8,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-del-peregrino": {
+  "name": "ALBERGUE DEL PEREGRINO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 5.5,
+  "cleanliness": 6.5,
+  "value": 7.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-don-quijote": {
+  "name": "ALBERGUE DON QUIJOTE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 7.5,
+  "cleanliness": 7.9,
+  "value": 8.1,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-dream-in-santiago": {
+  "name": "ALBERGUE DREAM IN SANTIAGO",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 9.0,
+  "snore": 7.0,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-edreira": {
+  "name": "ALBERGUE EDREIRA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.8,
+  "value": 8.5,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-el-aleman": {
+  "name": "ALBERGUE EL ALEMAN",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 6.0,
+  "cleanliness": 9.6,
+  "value": 9.3,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "albergue-el-rio": {
   "name": "ALBERGUE EL RIO",
   "location": 8,
@@ -259,6 +1198,66 @@
   "activities": 8,
   "value": 9.5,
   "friendliness": 9.8
+ },
+ "albergue-espiritu-xacobeo": {
+  "name": "ALBERGUE ESPIRITU XACOBEO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 9.2,
+  "value": 9.2,
+  "friendliness": 9.7,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-ezequiel": {
+  "name": "ALBERGUE EZEQUIEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 5.5,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-ferramenteiro": {
+  "name": "ALBERGUE FERRAMENTEIRO",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 9.5,
+  "snore": 10.0,
+  "cleanliness": 7.7,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-fin-del-camino": {
+  "name": "ALBERGUE FIN DEL CAMINO",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 9.5,
+  "snore": 9.0,
+  "cleanliness": 7.0,
+  "value": 9.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-folgueira": {
+  "name": "ALBERGUE FOLGUEIRA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "albergue-francisco-giner-de-los-rios": {
   "name": "ALBERGUE FRANCISCO GINER DE LOS RÍOS",
@@ -269,6 +1268,30 @@
   "value": 9.2,
   "friendliness": 9.5
  },
+ "albergue-fuente-saleta": {
+  "name": "ALBERGUE FUENTE SALETA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 4.5,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-gbc-hostel": {
+  "name": "ALBERGUE GBC HOSTEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 8.2,
+  "value": 8.2,
+  "friendliness": 8.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "albergue-guiana-hostel": {
   "name": "ALBERGUE GUIANA-HOSTEL",
   "location": 9.5,
@@ -277,6 +1300,18 @@
   "activities": 7.5,
   "value": 9.2,
   "friendliness": 9.5
+ },
+ "albergue-hostal-a-lua-do-camino": {
+  "name": "ALBERGUE HOSTAL A LÚA DO CAMIÑO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.5,
+  "value": 9.1,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "albergue-hostel-las-escuelas": {
   "name": "ALBERGUE-HOSTEL &quot;LAS ESCUELAS&quot;",
@@ -295,6 +1330,30 @@
   "activities": 9,
   "value": 8.7,
   "friendliness": 9
+ },
+ "albergue-hr": {
+  "name": "ALBERGUE HR",
+  "meter": "camino",
+  "location": 8.8,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 8.8,
+  "value": 8.7,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-internacional": {
+  "name": "ALBERGUE INTERNACIONAL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 6.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "albergue-inturjoven-almeria": {
   "name": "ALBERGUE INTURJOVEN ALMERÍA",
@@ -395,6 +1454,30 @@
   "value": 8,
   "friendliness": 8.7
  },
+ "albergue-la-calabaza-del-peregrino": {
+  "name": "ALBERGUE LA CALABAZA DEL PEREGRINO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 7.4,
+  "value": 7.6,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-la-corona1": {
+  "name": "ALBERGUE LA CORONA 1",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "albergue-la-estacion": {
   "name": "ALBERGUE LA ESTACIÓN",
   "location": 9.8,
@@ -403,6 +1486,30 @@
   "activities": 9,
   "value": 9.3,
   "friendliness": 9.5
+ },
+ "albergue-la-estacion-2": {
+  "name": "ALBERGUE LA ESTACION",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 6.5,
+  "snore": 6.0,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-la-estrella-de-santiago": {
+  "name": "ALBERGUE LA ESTRELLA DE SANTIAGO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "albergue-la-laguna": {
   "name": "ALBERGUE LA LAGUNA",
@@ -413,6 +1520,558 @@
   "value": 6.5,
   "friendliness": 6.5
  },
+ "albergue-lavacolla": {
+  "name": "ALBERGUE LAVACOLLA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 8.0,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-los-blasones": {
+  "name": "ALBERGUE LOS BLASONES",
+  "meter": "camino",
+  "location": 9.4,
+  "sociability": 7.0,
+  "snore": 7.0,
+  "cleanliness": 8.8,
+  "value": 8.9,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-los-caminantes-arzua": {
+  "name": "ALBERGUE LOS CAMINANTES ARZÚA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 7.5,
+  "cleanliness": 6.8,
+  "value": 7.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-los-tres-abetos": {
+  "name": "ALBERGUE LOS TRES ABETOS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 8.8,
+  "value": 9.2,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-mayor": {
+  "name": "ALBERGUE MAYOR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 8.9,
+  "value": 9.2,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-melide": {
+  "name": "ALBERGUE MELIDE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-meson-de-benito": {
+  "name": "ALBERGUE MESÓN DE BENITO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 8.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-milpes": {
+  "name": "ALBERGUE MILPÉS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 5.5,
+  "cleanliness": 8.7,
+  "value": 8.7,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-mirador-de-pedrouzo": {
+  "name": "ALBERGUE MIRADOR DE PEDROUZO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.0,
+  "snore": 7.0,
+  "cleanliness": 8.7,
+  "value": 8.8,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-miraiso": {
+  "name": "ALBERGUE MIR AISO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 5.0,
+  "cleanliness": 9.1,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-monasterio-de-la-magdalena": {
+  "name": "ALBERGUE MONASTERIO DE LA MAGDALENA",
+  "meter": "camino",
+  "location": 8.4,
+  "sociability": 9.0,
+  "snore": 8.0,
+  "cleanliness": 8.0,
+  "value": 8.6,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-montoto": {
+  "name": "ALBERGUE MONTOTO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 5.5,
+  "snore": 4.0,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-municipal-de-peregrinos-de-melide": {
+  "name": "ALBERGUE MUNICIPAL DE PEREGRINOS DE MELIDE",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.5,
+  "snore": 9.5,
+  "cleanliness": 7.5,
+  "value": 9.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-municipal-de-peregrinos-de-sarria": {
+  "name": "ALBERGUE MUNICIPAL DE PEREGRINOS DE SARRIA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 8.0,
+  "cleanliness": 7.0,
+  "value": 10.0,
+  "friendliness": 7.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-o-abrigadoiro-en-san-xulian-do-camino": {
+  "name": "ALBERGUE O ABRIGADOIRO EN SAN XULIÁN DO CAMIÑO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-o-apalpador": {
+  "name": "ALBERGUE O APALPADOR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 8.1,
+  "value": 8.4,
+  "friendliness": 8.9,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-o-burgo": {
+  "name": "ALBERGUE O BURGO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.0,
+  "snore": 5.0,
+  "cleanliness": 9.1,
+  "value": 8.8,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-o-candil": {
+  "name": "ALBERGUE O CANDIL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 4.5,
+  "cleanliness": 9.6,
+  "value": 9.5,
+  "friendliness": 9.7,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-o-corisco": {
+  "name": "ALBERGUE O CORISCO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-o-cruceiro": {
+  "name": "ALBERGUE O CRUCEIRO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 6.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-o-cruceiro-melide": {
+  "name": "ALBERGUE O CRUCEIRO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-o-durminento": {
+  "name": "ALBERGUE O DURMIÑENTO",
+  "meter": "camino",
+  "location": 9.1,
+  "sociability": 6.5,
+  "snore": 6.0,
+  "cleanliness": 8.2,
+  "value": 8.7,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-o-fervello": {
+  "name": "ALBERGUE O FERVELLO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.0,
+  "snore": 7.5,
+  "cleanliness": 9.4,
+  "value": 9.1,
+  "friendliness": 8.7,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-o-pedron-hostel-rooms": {
+  "name": "ALBERGUE O PEDRÓN HOSTEL & ROOMS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 7.5,
+  "value": 7.6,
+  "friendliness": 8.3,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-o-pombal": {
+  "name": "ALBERGUE O POMBAL",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 6.5,
+  "snore": 5.0,
+  "cleanliness": 7.0,
+  "value": 7.5,
+  "friendliness": 6.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-o-santo": {
+  "name": "ALBERGUE O SANTO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 8.2,
+  "value": 8.2,
+  "friendliness": 8.7,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-o-trisquel": {
+  "name": "ALBERGUE O TRISQUEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.7,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-oasis": {
+  "name": "ALBERGUE OASIS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-ortiz": {
+  "name": "ALBERGUE ORTIZ",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 7.5,
+  "cleanliness": 7.0,
+  "value": 6.5,
+  "friendliness": 2.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-otero": {
+  "name": "ALBERGUE OTERO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 8.0,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-outeiro": {
+  "name": "ALBERGUE OUTEIRO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 6.5,
+  "cleanliness": 9.2,
+  "value": 9.4,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-pallanes": {
+  "name": "ALBERGUE PALLANES",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 6.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-pasino-a-pasino": {
+  "name": "ALBERGUE PASIÑO A PASIÑO",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 7.3,
+  "value": 7.8,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-pension-cima-do-lugar": {
+  "name": "ALBERGUE PENSIÓN CIMA DO LUGAR",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 5.0,
+  "cleanliness": 9.5,
+  "value": 9.3,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-pension-flavia": {
+  "name": "ALBERGUE PENSIÓN FLAVIA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 7.5,
+  "cleanliness": 6.9,
+  "value": 7.2,
+  "friendliness": 7.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-pension-gonzar": {
+  "name": "ALBERGUE PENSIÓN GONZAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 5.0,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-pension-pereiro": {
+  "name": "ALBERGUE PENSIÓN PEREIRO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 6.5,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-peregrinos-caldas-de-reis": {
+  "name": "ALBERGUE PEREGRINOS CALDAS DE REIS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 8.5,
+  "cleanliness": 8.4,
+  "value": 8.5,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-peregrinos-san-lazaro": {
+  "name": "ALBERGUE PEREGRINOS SAN LÁZARO",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 8.0,
+  "value": 10.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-pons-minea": {
+  "name": "ALBERGUE PONS MINEA",
+  "meter": "camino",
+  "location": 8.8,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 7.7,
+  "value": 7.7,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-porta-de-santiago": {
+  "name": "ALBERGUE PORTA DE SANTIAGO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-porta-real": {
+  "name": "ALBERGUE PORTA REAL",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 5.5,
+  "cleanliness": 8.4,
+  "value": 8.0,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-portosantiago": {
+  "name": "ALBERGUE PORTOSANTIAGO",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 7.5,
+  "snore": 5.0,
+  "cleanliness": 9.3,
+  "value": 8.8,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-privado-monte-do-gozo": {
+  "name": "ALBERGUE PRIVADO MONTE DO GOZO",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 9.5,
+  "snore": 9.0,
+  "cleanliness": 7.0,
+  "value": 7.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-privado-santa-irene": {
+  "name": "ALBERGUE PRIVADO SANTA IRENE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.5,
+  "snore": 5.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-publico-virxe-peregrina": {
+  "name": "ALBERGUE PÚBLICO VIRXE PEREGRINA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.5,
+  "snore": 9.0,
+  "cleanliness": 7.5,
+  "value": 10.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "albergue-puente": {
   "name": "ALBERGUE PUENTE",
   "location": 9,
@@ -422,6 +2081,42 @@
   "value": 8.4,
   "friendliness": 8.5
  },
+ "albergue-rem": {
+  "name": "ALBERGUE REM",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 7.5,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-restaurante-casa-cruceiro-de-ferreiros": {
+  "name": "ALBERGUE-RESTAURANTE CASA CRUCEIRO DE FERREIROS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.4,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-rooms-murgadan": {
+  "name": "ALBERGUE & ROOMS MURGADÁN",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 9.5,
+  "value": 9.4,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "albergue-salesiano": {
   "name": "ALBERGUE SALESIANO",
   "location": 9,
@@ -430,6 +2125,42 @@
   "activities": 7.5,
   "value": 8.5,
   "friendliness": 8.5
+ },
+ "albergue-san-anton": {
+  "name": "ALBERGUE SAN ANTÓN",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 9.1,
+  "value": 9.0,
+  "friendliness": 8.8,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-san-francisco-en-arzua": {
+  "name": "ALBERGUE SAN FRANCISCO EN ARZÚA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-san-lazaro-sarria": {
+  "name": "ALBERGUE SAN LÁZARO SARRIA",
+  "meter": "camino",
+  "location": 9.1,
+  "sociability": 7.0,
+  "snore": 5.5,
+  "cleanliness": 9.0,
+  "value": 9.2,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "albergue-san-nicolas": {
   "name": "ALBERGUE SAN NICOLAS",
@@ -449,6 +2180,126 @@
   "value": 8.9,
   "friendliness": 9.1
  },
+ "albergue-santiago-apostol": {
+  "name": "ALBERGUE SANTIAGO APÓSTOL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 7.0,
+  "value": 7.5,
+  "friendliness": 7.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-santiago-castaneda": {
+  "name": "ALBERGUE SANTIAGO CASTAÑEDA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.5,
+  "snore": 3.5,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 6.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-santiago-de-redondela": {
+  "name": "ALBERGUE SANTIAGO DE REDONDELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-santiago-de-vilavella-redondela": {
+  "name": "ALBERGUE SANTIAGO DE VILAVELLA - REDONDELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 9.0,
+  "cleanliness": 7.8,
+  "value": 8.3,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-santiago-km0": {
+  "name": "ALBERGUE SANTIAGO KM0",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 8.0,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-santo-santiago": {
+  "name": "ALBERGUE SANTO SANTIAGO",
+  "meter": "camino",
+  "location": 6.5,
+  "sociability": 8.0,
+  "snore": 7.5,
+  "cleanliness": 7.7,
+  "value": 7.5,
+  "friendliness": 8.3,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-santos": {
+  "name": "ALBERGUE SANTOS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 8.0,
+  "value": 7.7,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-scq": {
+  "name": "ALBERGUE SCQ",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 9.4,
+  "value": 9.2,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-segue-o-camino": {
+  "name": "ALBERGUE SEGUE O CAMIÑO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 10.0,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-seminario-menor": {
+  "name": "ALBERGUE SEMINARIO MENOR",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 8.7,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "albergue-sierra-de-gredos": {
   "name": "ALBERGUE SIERRA DE GREDOS",
   "location": 7.5,
@@ -457,6 +2308,138 @@
   "activities": 9.5,
   "value": 8.5,
   "friendliness": 8.5
+ },
+ "albergue-sixtos-no-caminho": {
+  "name": "ALBERGUE SIXTOS NO CAMINHO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 8.5,
+  "cleanliness": 8.7,
+  "value": 8.5,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "albergue-somos": {
+  "name": "ALBERGUE SOMOS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 8.9,
+  "value": 8.9,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-sp-55-by-bossh-hotels": {
+  "name": "ALBERGUE SP 55 BY BOSSH! HOTELS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 6.5,
+  "snore": 5.0,
+  "cleanliness": 8.3,
+  "value": 8.0,
+  "friendliness": 8.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-turistico-salceda": {
+  "name": "ALBERGUE TURÍSTICO SALCEDA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.7,
+  "value": 8.2,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-ultreia": {
+  "name": "ALBERGUE ULTREIA",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "albergue-ultreia-arzua": {
+  "name": "ALBERGUE ULTREIA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 5.5,
+  "cleanliness": 9.2,
+  "value": 9.3,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-valin-lama": {
+  "name": "ALBERGUE VALIN LAMA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 6.0,
+  "cleanliness": 9.2,
+  "value": 9.0,
+  "friendliness": 8.9,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-via-lactea": {
+  "name": "ALBERGUE VÍA LÁCTEA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 8.5,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-vintecatro": {
+  "name": "ALBERGUE VINTECATRO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "albergue-y-gelateria-il-nonno": {
+  "name": "ALBERGUE Y GELATERIA IL NONNO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 6.0,
+  "snore": 6.0,
+  "cleanliness": 7.0,
+  "value": 7.5,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "albergue-y-pension-san-marcos": {
+  "name": "ALBERGUE Y PENSIÓN SAN MARCOS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 6.5,
+  "cleanliness": 8.9,
+  "value": 8.9,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "albergue-zaragoza-hostel": {
   "name": "ALBERGUE ZARAGOZA HOSTEL",
@@ -484,6 +2467,54 @@
   "activities": 9,
   "value": 9.4,
   "friendliness": 9.3
+ },
+ "alda-cabanas-nature": {
+  "name": "ALDA CABANAS NATURE",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 4.0,
+  "snore": 3.0,
+  "cleanliness": 8.5,
+  "value": 8.3,
+  "friendliness": 6.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "alda-cabanas-playa": {
+  "name": "ALDA CABANAS PLAYA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 7.0,
+  "value": 7.0,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "alda-estacion-pontevedra": {
+  "name": "ALDA ESTACIÓN PONTEVEDRA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 4.5,
+  "cleanliness": 8.1,
+  "value": 7.8,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "alda-o-fogar-de-teodomiro": {
+  "name": "ALBERGUE ALDA O FOGAR DE TEODOMIRO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 7.0,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "alicante-beach-hostel": {
   "name": "ALICANTE BEACH HOSTEL",
@@ -521,6 +2552,66 @@
   "value": 9.8,
   "friendliness": 9.9
  },
+ "alojamiento-a-casa-do-san-paio-de-buscas": {
+  "name": "ALOJAMIENTO A CASA DO SAN PAIO DE BUSCÁS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 9.7,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "alojamiento-caldas-centro": {
+  "name": "ALOJAMIENTO CALDAS CENTRO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.6,
+  "friendliness": 9.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "alojamiento-camino-portugues": {
+  "name": "ALOJAMIENTO CAMINO PORTUGUES",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.5,
+  "snore": 6.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "alojamiento-hotelero-via-xix": {
+  "name": "ALOJAMIENTO HOTELERO VIA XIX",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "alojamiento-porrino-lugar-das-estrelas": {
+  "name": "ALOJAMIENTO PORRIÑO LUGAR DAS ESTRELAS",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.2,
+  "value": 8.5,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "alternative-creative-youth-hostel-barcelona": {
   "name": "Alternative Creative Youth Hostel Barcelona",
   "location": 9.9,
@@ -557,6 +2648,18 @@
   "value": 8.5,
   "friendliness": 9.5
  },
+ "anabelhome": {
+  "name": "ANABELHOME",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 3.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "ant-hostel-barcelona": {
   "name": "Ant Hostel Barcelona",
   "location": 2,
@@ -565,6 +2668,162 @@
   "activities": 2,
   "value": 2,
   "friendliness": 6
+ },
+ "apartamento-atico-credencial": {
+  "name": "APARTAMENTO ÁTICO CREDENCIAL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 2.5,
+  "cleanliness": 9.4,
+  "value": 9.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamento-peixe-frito": {
+  "name": "APARTAMENTO PEIXE FRITO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 2.5,
+  "cleanliness": 9.1,
+  "value": 9.0,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamento-rua-travesa": {
+  "name": "APARTAMENTO RUA TRAVESA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 1.5,
+  "snore": 2.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamento-transito-de-entrerruas": {
+  "name": "APARTAMENTO TRÁNSITO DE ENTERRUAS",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 1.5,
+  "snore": 2.5,
+  "cleanliness": 8.4,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-a-fontana-de-luxo": {
+  "name": "APARTAMENTOS A FONTANA DE LUXO",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 7.3,
+  "value": 7.0,
+  "friendliness": 7.9,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "apartamentos-arzua": {
+  "name": "APARTAMENTOS ARZÚA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.1,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-camino-de-santiago": {
+  "name": "APARTAMENTOS CAMINO DE SANTIAGO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 5.5,
+  "value": 7.0,
+  "friendliness": 7.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-cernadas": {
+  "name": "APARTAMENTOS CERNADAS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-rua-vella": {
+  "name": "APARTAMENTOS RUA VELLA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.1,
+  "friendliness": 8.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-turisticos-cancelas": {
+  "name": "APARTAMENTOS TURÍSTICOS CANCELAS",
+  "meter": "camino",
+  "location": 6.5,
+  "sociability": 1.5,
+  "snore": 2.0,
+  "cleanliness": 7.6,
+  "value": 7.3,
+  "friendliness": 7.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartamentos-turisticos-carballos-altos-en-arzua": {
+  "name": "APARTAMENTOS TURÍSTICOS CARBALLOS ALTOS EN ARZÚA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.7,
+  "friendliness": 9.9,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "apartamentos-turisticos-concheiros-5": {
+  "name": "APARTAMENTOS TURÍSTICOS CONCHEIROS 5",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.3,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "apartment-paraiso": {
+  "name": "APARTMENT PARAISO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.3,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "aptc-etxea": {
   "name": "APTC ETXEA",
@@ -629,6 +2888,18 @@
   "value": 6.2,
   "friendliness": 6.5
  },
+ "area-de-autocaravanas-de-padron": {
+  "name": "AREA DE AUTOCARAVANAS DE PADRÓN",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 8.0,
+  "cleanliness": 7.5,
+  "value": 10.0,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "area-surf-house": {
   "name": "AREA SURF HOUSE",
   "location": 9,
@@ -637,6 +2908,54 @@
   "activities": 8.5,
   "value": 8.3,
   "friendliness": 9.7
+ },
+ "as-madrinas-da-illa": {
+  "name": "AS MADRIÑAS DA ILLA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 3.0,
+  "cleanliness": 9.6,
+  "value": 9.5,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "as-mimosas-d-cross": {
+  "name": "AS MIMOSAS D'CROSS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.5,
+  "friendliness": 9.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "atalaia-b-b": {
+  "name": "ATALAIA B&B",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.7,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "autocamper-compostela": {
+  "name": "AUTOCAMPER COMPOSTELA",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 8.0,
+  "snore": 3.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "ava-rooms": {
   "name": "AVA ROOMS",
@@ -827,6 +3146,18 @@
   "value": 6.5,
   "friendliness": 6.5
  },
+ "bemar-do-camino": {
+  "name": "BEMAR DO CAMIÑO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.0,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "bilbao-akelarre-hostel": {
   "name": "BILBAO AKELARRE HOSTEL",
   "location": 8,
@@ -908,6 +3239,18 @@
   "value": 9.5,
   "friendliness": 9.9
  },
+ "borealix-inn-cesures": {
+  "name": "BOREALIX INN CESURES",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 2.0,
+  "snore": 3.5,
+  "cleanliness": 9.7,
+  "value": 8.8,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "born-barcelona-hostel": {
   "name": "Born Barcelona Hostel",
   "location": 9.6,
@@ -962,6 +3305,54 @@
   "value": 8.4,
   "friendliness": 9.1
  },
+ "cabana-del-molinero-apartamentos-turisticos": {
+  "name": "CABAÑA DEL MOLINERO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.6,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "camino-da-vieira": {
+  "name": "CAMIÑO DA VIEIRA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 5.5,
+  "cleanliness": 9.6,
+  "value": 9.4,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "camino-real-hostel": {
+  "name": "CAMIÑO REAL HOSTEL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "camper-park-amencer-santiago": {
+  "name": "CAMPER PARK AMENCER SANTIAGO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 2.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "camping-alberg-tivissa": {
   "name": "Càmping Alberg Tivissa",
   "location": 7.8,
@@ -970,6 +3361,18 @@
   "activities": 8,
   "value": 8.3,
   "friendliness": 8.3
+ },
+ "camping-peregrino-san-marcos": {
+  "name": "CAMPING PEREGRINO SAN MARCOS",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 8.0,
+  "snore": 3.0,
+  "cleanliness": 7.0,
+  "value": 8.0,
+  "friendliness": 7.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "campus-del-mar-residence-hall": {
   "name": "Campus del Mar Residence Hall",
@@ -1007,6 +3410,90 @@
   "value": 7.6,
   "friendliness": 8.2
  },
+ "carmine-violet-home": {
+  "name": "CARMINE & VIOLET HOME",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-africa-y-ramona": {
+  "name": "CASA ÁFRICA Y RAMONA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.3,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-alternativo": {
+  "name": "HOTEL AMORIÑO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.5,
+  "snore": 1.5,
+  "cleanliness": 10.0,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-arco": {
+  "name": "CASA ARCO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.5,
+  "snore": 2.0,
+  "cleanliness": 9.7,
+  "value": 9.2,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-arteleira": {
+  "name": "CASA ARTELEIRA",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 2.0,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 8.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-banderas": {
+  "name": "CASA BANDERAS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.0,
+  "snore": 3.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-baran": {
+  "name": "CASA BARAN",
+  "meter": "camino",
+  "location": 9.9,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.8,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "casa-barcelo-camp-nou-hostel": {
   "name": "Casa Barceló Camp Nou Hostel",
   "location": 7.9,
@@ -1024,6 +3511,30 @@
   "activities": 4,
   "value": 7.9,
   "friendliness": 9.2
+ },
+ "casa-bolumburu": {
+  "name": "CASA BOLUMBURU",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.6,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-buen-camino-arzua": {
+  "name": "CASA BUEN CAMINO ARZÚA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.6,
+  "value": 9.3,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "casa-caracol": {
   "name": "CASA CARACOL",
@@ -1043,6 +3554,150 @@
   "value": 8.8,
   "friendliness": 7.5
  },
+ "casa-costeira": {
+  "name": "CASA COSTEIRA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-cruz": {
+  "name": "CASA CRUZ",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 9.0,
+  "snore": 8.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-d-mina": {
+  "name": "CASA D’ MINA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.0,
+  "snore": 2.5,
+  "cleanliness": 9.8,
+  "value": 9.7,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-da-esfarrapada": {
+  "name": "CASA DA ESFARRAPADA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.2,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-da-marquesa-sarria": {
+  "name": "CASA DA MARQUESA SARRIA",
+  "meter": "camino",
+  "location": 9.7,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.4,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-da-pinguela": {
+  "name": "CASA DA PINGUELA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 9.3,
+  "value": 9.0,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-da-terela": {
+  "name": "CASA DA TERELA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-das-airas": {
+  "name": "CASA DAS AIRAS",
+  "meter": "camino",
+  "location": 8.8,
+  "sociability": 6.0,
+  "snore": 5.5,
+  "cleanliness": 7.0,
+  "value": 8.0,
+  "friendliness": 8.2,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-david": {
+  "name": "CASA DAVID",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 8.7,
+  "value": 8.9,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-de-amancio": {
+  "name": "CASA DE AMANCIO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 2.0,
+  "cleanliness": 9.5,
+  "value": 9.2,
+  "friendliness": 9.7,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-de-amigos": {
+  "name": "CASA DE AMIGOS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 6.5,
+  "snore": 7.5,
+  "cleanliness": 6.8,
+  "value": 7.0,
+  "friendliness": 6.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-de-campo-cruz-de-pedra": {
+  "name": "CASA DE CAMPO CRUZ DE PEDRA",
+  "meter": "camino",
+  "location": 7.0,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 5.0,
+  "value": 6.5,
+  "friendliness": 7.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "casa-de-la-abuela-albergue": {
   "name": "CASA DE LA ABUELA - ALBERGUE",
   "location": 9.5,
@@ -1051,6 +3706,30 @@
   "activities": 4.5,
   "value": 8.5,
   "friendliness": 9
+ },
+ "casa-de-los-somoza": {
+  "name": "CASA DE LOS SOMOZA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-de-ponte": {
+  "name": "CASA DE PONTE",
+  "meter": "camino",
+  "location": 7.0,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "casa-del-capitel-nazari": {
   "name": "CASA DEL CAPITEL NAZARÍ",
@@ -1061,6 +3740,42 @@
   "value": 8.9,
   "friendliness": 9.5
  },
+ "casa-do-horreo": {
+  "name": "CASA DO HÓRREO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.0,
+  "snore": 2.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-do-marabillas": {
+  "name": "CASA DO MARABILLAS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 4.5,
+  "cleanliness": 8.9,
+  "value": 8.7,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-do-medio": {
+  "name": "CASA DO MEDIO",
+  "meter": "camino",
+  "location": 9.8,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.5,
+  "friendliness": 9.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "casa-gracia": {
   "name": "Casa Gràcia",
   "location": 9.5,
@@ -1069,6 +3784,66 @@
   "activities": 8.5,
   "value": 8,
   "friendliness": 8.4
+ },
+ "casa-grande-da-capellania": {
+  "name": "CASA GRANDE DA CAPELLANÍA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 9.2,
+  "value": 8.9,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-guimaras": {
+  "name": "CASA GUIMARAS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 9.3,
+  "value": 9.4,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-heroes-de-puente-sampayo": {
+  "name": "CASA HÉROES DE PUENTE SAMPAYO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.1,
+  "value": 8.9,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "casa-herreria": {
+  "name": "CASA HERRERIA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "casa-iriense-vut-co-004308": {
+  "name": "CASA IRIENSE VUT-CO-004308",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.7,
+  "value": 9.5,
+  "friendliness": 9.7,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "casa-jam-barcelona": {
   "name": "Casa Jam Barcelona",
@@ -1079,6 +3854,18 @@
   "value": 8.9,
   "friendliness": 9.6
  },
+ "casa-leda": {
+  "name": "CASA LEDA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "casa-lolita-guesthouse": {
   "name": "Casa Lolita Guesthouse",
   "location": 9.4,
@@ -1087,6 +3874,42 @@
   "activities": 2.5,
   "value": 8.2,
   "friendliness": 9.3
+ },
+ "casa-mar-de-ardora": {
+  "name": "CASA MAR DE ARDORA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 1.5,
+  "snore": 3.5,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-milladoiro": {
+  "name": "CASA MILLADOIRO",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 3.0,
+  "snore": 1.0,
+  "cleanliness": 9.5,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-molar": {
+  "name": "CASA MOLAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 6.0,
+  "cleanliness": 8.0,
+  "value": 7.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "casa-nautilus-cadiz": {
   "name": "CASA NAUTILUS",
@@ -1097,6 +3920,18 @@
   "value": 8.7,
   "friendliness": 9
  },
+ "casa-rocha-velha": {
+  "name": "CASA ROCHA VELHA",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "casa-roma-hostel-boutique": {
   "name": "CASA ROMA Hostel Boutique",
   "location": 8,
@@ -1105,6 +3940,30 @@
   "activities": 5.5,
   "value": 8.9,
   "friendliness": 9.4
+ },
+ "casa-rural-a-eira-vella": {
+  "name": "CASA RURAL A EIRA VELLA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 10.0,
+  "value": 9.8,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-rural-dona-maria": {
+  "name": "CASA RURAL DOÑA MARÍA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "casa-rural-la-palmera-landetxea": {
   "name": "CASA RURAL LA PALMERA - LANDETXEA",
@@ -1115,6 +3974,126 @@
   "value": 8.9,
   "friendliness": 9.8
  },
+ "casa-rural-restaurante-parada-de-francos": {
+  "name": "CASA RURAL RESTAURANTE PARADA DE FRANCOS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 3.5,
+  "cleanliness": 7.0,
+  "value": 7.0,
+  "friendliness": 6.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-san-pedro": {
+  "name": "CASA SAN PEDRO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.5,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-sara": {
+  "name": "CASA SARA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 8.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-seoane": {
+  "name": "CASA SEOANE",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casa-tania": {
+  "name": "CASA TANIA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.0,
+  "snore": 2.5,
+  "cleanliness": 6.0,
+  "value": 6.5,
+  "friendliness": 5.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casa-teodora": {
+  "name": "CASA TEODORA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 9.2,
+  "value": 8.5,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-turismo-rural-fogar-de-lecer": {
+  "name": "CASA TURISMO RURAL FOGAR DE LECER",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "casa-vocacional-y-de-acogida-convento-de-san-jose": {
+  "name": "CASA VOCACIONAL Y DE ACOGIDA CONVENTO DE SAN JOSÉ",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.5,
+  "snore": 3.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casal-do-conde": {
+  "name": "CASAL DO CONDE",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 3.5,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "casas-a-beira": {
+  "name": "CASAS 'A BEIRA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.2,
+  "value": 8.9,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "caserio-areitz-soroa": {
   "name": "CASERÍO AREITZ SOROA",
   "location": 5.5,
@@ -1123,6 +4102,54 @@
   "activities": 8,
   "value": 9.7,
   "friendliness": 9.9
+ },
+ "casina-de-campo-en-sarria-lugo": {
+  "name": "CASIÑA DE CAMPO EN SARRIA LUGO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 8.7,
+  "value": 8.5,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casita-rural-puentesampaio": {
+  "name": "CASITA RURAL PUENTESAMPAIO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 8.7,
+  "value": 8.7,
+  "friendliness": 8.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "casona-da-ponte": {
+  "name": "CASONA DA PONTE",
+  "meter": "camino",
+  "location": 8.8,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "castro-hotel": {
+  "name": "CASTRO HOTEL",
+  "meter": "camino",
+  "location": 7.0,
+  "sociability": 3.0,
+  "snore": 2.5,
+  "cleanliness": 8.8,
+  "value": 8.5,
+  "friendliness": 8.6,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "cats-hostel-cordoba": {
   "name": "CATS HOSTEL CORDOBA",
@@ -1150,6 +4177,30 @@
   "activities": 6,
   "value": 8.3,
   "friendliness": 9.2
+ },
+ "ch-arzua-pilgrim-hostel": {
+  "name": "CH ARZÚA PILGRIM HOSTEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 4.5,
+  "cleanliness": 9.4,
+  "value": 9.4,
+  "friendliness": 9.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "chris-hotel": {
+  "name": "CHRIS HOTEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.5,
+  "snore": 2.5,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "cisne-by-nest-hostel-ibiza": {
   "name": "CISNE BY NEST HOSTEL IBIZA",
@@ -1196,6 +4247,18 @@
   "value": 8.5,
   "friendliness": 8.9
  },
+ "coliving-compostela": {
+  "name": "COLIVING COMPOSTELA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 2.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "colo-colo-hostel-san-sebastian": {
   "name": "COLO COLO HOSTEL SAN SEBASTIÁN",
   "location": 10,
@@ -1241,6 +4304,18 @@
   "value": 5.9,
   "friendliness": 6.5
  },
+ "cruce-de-caminos-arzua": {
+  "name": "CRUCE DE CAMINOS ARZÚA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 9.0,
+  "snore": 8.0,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.1,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "cubez-hostel-viladrau": {
   "name": "Cubez Hostel Viladrau",
   "location": 8.5,
@@ -1259,6 +4334,30 @@
   "value": 7,
   "friendliness": 7
  },
+ "de-camino-albergue": {
+  "name": "DE CAMINO ALBERGUE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 7.0,
+  "cleanliness": 6.5,
+  "value": 7.0,
+  "friendliness": 6.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "denike": {
+  "name": "DENIKÉ",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.7,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "downtown-river-hostel": {
   "name": "DOWNTOWN RIVER HOSTEL",
   "location": 9.8,
@@ -1276,6 +4375,18 @@
   "activities": 2.5,
   "value": 7.3,
   "friendliness": 8.7
+ },
+ "duplex-camino-de-santiago-ii": {
+  "name": "DUPLEX CAMINO DE SANTIAGO II",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 2.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "easy-sants-by-bossh": {
   "name": "Easy Sants by Bossh!",
@@ -1313,6 +4424,18 @@
   "value": 8.7,
   "friendliness": 9.5
  },
+ "el-naranjo": {
+  "name": "EL NARANJO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "el-patio-de-chueca-hostel": {
   "name": "EL PATIO DE CHUECA HOSTEL",
   "location": 9.8,
@@ -1348,6 +4471,18 @@
   "activities": 7,
   "value": 8.5,
   "friendliness": 8.8
+ },
+ "estrella-do-camino-hospedaje-sl": {
+  "name": "ESTRELLA DO CAMIÑO HOSPEDAJE SL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.0,
+  "snore": 3.5,
+  "cleanliness": 9.1,
+  "value": 8.7,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "europa-house": {
   "name": "EUROPA HOUSE",
@@ -1394,6 +4529,18 @@
   "value": 8.4,
   "friendliness": 9.2
  },
+ "fantasticare-loft": {
+  "name": "FANTASTICARE LOFT",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.8,
+  "value": 9.2,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "far-home-atocha": {
   "name": "FAR HOME ATOCHA",
   "location": 9.8,
@@ -1438,6 +4585,42 @@
   "activities": 6.5,
   "value": 6.2,
   "friendliness": 7.5
+ },
+ "finca-arcadia": {
+  "name": "FINCA ARCADIA",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 3.0,
+  "snore": 1.0,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "fogar-de-aurora": {
+  "name": "FOGAR DE AURORA",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 9.6,
+  "value": 9.3,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "fonte-de-mouros": {
+  "name": "FONTE DE MOUROS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.5,
+  "snore": 7.0,
+  "cleanliness": 7.5,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "forenna-hostel": {
   "name": "FORENNA HOSTEL",
@@ -1583,6 +4766,18 @@
   "value": 8.2,
   "friendliness": 8.8
  },
+ "h-l-fogar-do-camino": {
+  "name": "H & L FOGAR DO CAMIÑO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.3,
+  "value": 9.1,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "habitaciones-barra-89": {
   "name": "HABITACIONES BARRA 89",
   "location": 8.1,
@@ -1691,6 +4886,18 @@
   "value": 5.7,
   "friendliness": 6
  },
+ "hospedaje-jose-rey": {
+  "name": "HOSPEDAJE JOSÉ REY",
+  "meter": "camino",
+  "location": 6.5,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 8.9,
+  "value": 8.4,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hospederia-luis-de-gongora": {
   "name": "HOSPEDERIA LUIS DE GÓNGORA",
   "location": 9.5,
@@ -1717,6 +4924,18 @@
   "activities": 2,
   "value": 8.2,
   "friendliness": 8.5
+ },
+ "hostal-albergue-villa-san-clemente": {
+  "name": "HOSTAL ALBERGUE VILLA SAN CLEMENTE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 8.2,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "hostal-alcantara": {
   "name": "HOSTAL ALCÁNTARA",
@@ -1781,6 +5000,18 @@
   "value": 8.2,
   "friendliness": 9.2
  },
+ "hostal-as-margaritas": {
+  "name": "HOSTAL AS MARGARITAS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 2.5,
+  "cleanliness": 8.0,
+  "value": 7.6,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hostal-atlanta": {
   "name": "HOSTAL ATLANTA",
   "location": 9.5,
@@ -1816,6 +5047,18 @@
   "activities": 7,
   "value": 6.8,
   "friendliness": 7.8
+ },
+ "hostal-brasil-2": {
+  "name": "HOSTAL BRASIL 2",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 7.0,
+  "value": 7.5,
+  "friendliness": 7.0,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hostal-bruna-paseo-del-prado": {
   "name": "HOSTAL BRUÑA PASEO DEL PRADO",
@@ -1871,6 +5114,18 @@
   "value": 8.5,
   "friendliness": 8.6
  },
+ "hostal-dp-cristal": {
+  "name": "HOSTAL DP CRISTAL",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 8.4,
+  "value": 8.0,
+  "friendliness": 8.4,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hostal-edreira": {
   "name": "HOSTAL EDREIRA",
   "location": 9.8,
@@ -1916,6 +5171,18 @@
   "value": 8.5,
   "friendliness": 8
  },
+ "hostal-forest": {
+  "name": "HOSTAL FOREST",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 4.5,
+  "cleanliness": 6.1,
+  "value": 6.2,
+  "friendliness": 7.3,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "hostal-forum-tarragona": {
   "name": "Hostal Forum Tarragona",
   "location": 9.5,
@@ -1924,6 +5191,18 @@
   "activities": 1,
   "value": 7.9,
   "friendliness": 6.6
+ },
+ "hostal-giadas": {
+  "name": "HOSTAL GIADAS",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 8.8,
+  "value": 8.3,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "hostal-giramundo-ibiza": {
   "name": "HOSTAL GIRAMUNDO IBIZA",
@@ -1942,6 +5221,18 @@
   "activities": 2,
   "value": 7,
   "friendliness": 6.8
+ },
+ "hostal-hcelenis": {
+  "name": "HOSTAL HCELENIS",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.6,
+  "value": 9.1,
+  "friendliness": 9.7,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hostal-hermanos-gutierrez": {
   "name": "HOSTAL HERMANOS GUTIÉRREZ",
@@ -2141,6 +5432,18 @@
   "value": 7,
   "friendliness": 8
  },
+ "hostal-peregrino": {
+  "name": "HOSTAL PEREGRINO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hostal-puerta-del-valle": {
   "name": "HOSTAL PUERTA DEL VALLE",
   "location": 6.5,
@@ -2185,6 +5488,18 @@
   "activities": 5.5,
   "value": 8.8,
   "friendliness": 9
+ },
+ "hostal-san-lorenzo-de-bruma": {
+  "name": "HOSTAL SAN LORENZO DE BRUMA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "hostal-san-martin": {
   "name": "HOSTAL SAN MARTIN",
@@ -2249,6 +5564,30 @@
   "value": 8,
   "friendliness": 8.7
  },
+ "hostel-albergue-avoa-regina-redondela": {
+  "name": "HOSTEL ALBERGUE AVOA REGINA REDONDELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 7.5,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "hostel-albergue-o-meson": {
+  "name": "HOSTEL ALBERGUE O MESÓN",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 6.0,
+  "cleanliness": 9.8,
+  "value": 9.0,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "hostel-alhambra": {
   "name": "Hostel Alhambra",
   "location": 5.5,
@@ -2257,6 +5596,18 @@
   "activities": 2,
   "value": 4.5,
   "friendliness": 5.5
+ },
+ "hostel-andaina": {
+  "name": "HOSTEL ANDAINA",
+  "meter": "camino",
+  "location": 8.8,
+  "sociability": 7.0,
+  "snore": 4.0,
+  "cleanliness": 8.8,
+  "value": 9.0,
+  "friendliness": 8.8,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "hostel-anguita": {
   "name": "HOSTEL ANGUITA",
@@ -2276,6 +5627,18 @@
   "value": 6.8,
   "friendliness": 7
  },
+ "hostel-azul-cielo": {
+  "name": "HOSTEL AZUL CIELO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 7.5,
+  "cleanliness": 8.2,
+  "value": 8.0,
+  "friendliness": 8.3,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hostel-catedral-burgos": {
   "name": "HOSTEL CATEDRAL BURGOS",
   "location": 10,
@@ -2293,6 +5656,18 @@
   "activities": 5.5,
   "value": 8,
   "friendliness": 7.5
+ },
+ "hostel-charino": {
+  "name": "HOSTEL CHARINO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 9.8,
+  "value": 9.7,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hostel-cross": {
   "name": "HOSTEL CROSS",
@@ -2573,6 +5948,18 @@
   "value": 6.5,
   "friendliness": 7
  },
+ "hosteria-de-gonzar": {
+  "name": "HOSTERIA DE GONZAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-abanico-casa-palacio": {
   "name": "HOTEL ABANICO CASA PALACIO",
   "location": 9.6,
@@ -2581,6 +5968,30 @@
   "activities": 2,
   "value": 8.6,
   "friendliness": 9.5
+ },
+ "hotel-akelarre": {
+  "name": "HOTEL AKELARRE",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.0,
+  "snore": 2.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-amorino": {
+  "name": "HOTEL AMORIÑO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.5,
+  "snore": 1.5,
+  "cleanliness": 10.0,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-anaco": {
   "name": "HOTEL ANACO",
@@ -2591,6 +6002,18 @@
   "value": 6.5,
   "friendliness": 7.8
  },
+ "hotel-arzua": {
+  "name": "HOTEL ARZÚA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.9,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-balear": {
   "name": "HOTEL BALEAR",
   "location": 9.5,
@@ -2599,6 +6022,18 @@
   "activities": 3,
   "value": 7.7,
   "friendliness": 8.8
+ },
+ "hotel-balneario-davila": {
+  "name": "HOTEL BALNEARIO DAVILA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 3.5,
+  "cleanliness": 8.3,
+  "value": 7.5,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-bon-lloc": {
   "name": "Hotel Bon Lloc",
@@ -2609,6 +6044,54 @@
   "value": 8.5,
   "friendliness": 9.4
  },
+ "hotel-campanas-de-san-juan": {
+  "name": "HOTEL CAMPANAS DE SAN JUAN",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-cano-alto-s-l": {
+  "name": "HOTEL CANO ALTO, S.L.",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 4.0,
+  "snore": 7.5,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-capital-de-galicia": {
+  "name": "HOTEL CAPITAL DE GALICIA",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 3.0,
+  "snore": 2.5,
+  "cleanliness": 8.3,
+  "value": 7.7,
+  "friendliness": 7.4,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "hotel-carris-casa-de-la-troya": {
+  "name": "HOTEL CARRIS CASA DE LA TROYA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 9.2,
+  "value": 8.6,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-con-encanto-granada-arabeluj": {
   "name": "HOTEL CON ENCANTO GRANADA | ARABELUJ",
   "location": 7.5,
@@ -2617,6 +6100,18 @@
   "activities": 4,
   "value": 7.5,
   "friendliness": 8.5
+ },
+ "hotel-concheiros": {
+  "name": "HOTEL CONCHEIROS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 9.1,
+  "value": 8.4,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-copacabana-tarifa-beach-valdevaqueros": {
   "name": "HOTEL COPACABANA TARIFA BEACH VALDEVAQUEROS",
@@ -2636,6 +6131,30 @@
   "value": 8,
   "friendliness": 8.7
  },
+ "hotel-corona-de-padron": {
+  "name": "HOTEL CORONA DE PADRÓN",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 3.5,
+  "cleanliness": 9.1,
+  "value": 8.4,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-costa-vella": {
+  "name": "HOTEL COSTA VELLA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 6.0,
+  "snore": 2.5,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-dato": {
   "name": "HOTEL DATO",
   "location": 10,
@@ -2644,6 +6163,30 @@
   "activities": 1.5,
   "value": 8.3,
   "friendliness": 9.3
+ },
+ "hotel-duarte": {
+  "name": "HOTEL DUARTE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-fonte-de-san-roque": {
+  "name": "HOTEL FONTE DE SAN ROQUE",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.0,
+  "snore": 2.5,
+  "cleanliness": 8.8,
+  "value": 8.0,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-galera": {
   "name": "HOTEL GALERA",
@@ -2654,6 +6197,30 @@
   "value": 8.5,
   "friendliness": 9
  },
+ "hotel-garcas": {
+  "name": "HOTEL GARCAS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.5,
+  "snore": 2.5,
+  "cleanliness": 7.9,
+  "value": 7.3,
+  "friendliness": 8.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-gbc-avenida-pontevedra": {
+  "name": "HOTEL GBC AVENIDA PONTEVEDRA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 8.2,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-goya": {
   "name": "HOTEL GOYA",
   "location": 9.7,
@@ -2662,6 +6229,30 @@
   "activities": 2,
   "value": 8.3,
   "friendliness": 8.8
+ },
+ "hotel-henko": {
+  "name": "HOTEL HENKO",
+  "meter": "camino",
+  "location": 9.6,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.7,
+  "value": 8.7,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-kavia-sarria": {
+  "name": "HOTEL KAVIA SARRIA",
+  "meter": "camino",
+  "location": 9.6,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.3,
+  "value": 8.8,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "hotel-lis-mallorca": {
   "name": "HOTEL LIS MALLORCA",
@@ -2672,6 +6263,30 @@
   "value": 8.5,
   "friendliness": 9.3
  },
+ "hotel-lotus": {
+  "name": "HOTEL LOTUS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 2.5,
+  "cleanliness": 9.2,
+  "value": 8.9,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-montenegro-compostela": {
+  "name": "HOTEL MONTENEGRO COMPOSTELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 8.9,
+  "value": 8.3,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-nautico": {
   "name": "HOTEL NAUTICO",
   "location": 9.8,
@@ -2680,6 +6295,66 @@
   "activities": 3,
   "value": 7.6,
   "friendliness": 9
+ },
+ "hotel-o-pino": {
+  "name": "HOTEL O PINO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 3.5,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-pazos-alba": {
+  "name": "HOTEL PAZOS ALBA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.5,
+  "snore": 3.0,
+  "cleanliness": 9.1,
+  "value": 8.6,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-praza-quintana": {
+  "name": "HOTEL PRAZA QUINTANA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.5,
+  "snore": 3.5,
+  "cleanliness": 9.1,
+  "value": 8.5,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-restaurante-ruas-pontevedra": {
+  "name": "HOTEL RESTAURANTE RUAS PONTEVEDRA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.0,
+  "snore": 6.0,
+  "cleanliness": 8.8,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-roquino": {
+  "name": "HOTEL ROQUIÑO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.9,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-rosa-d-oro": {
   "name": "HOTEL ROSA D&#x27;ORO",
@@ -2690,6 +6365,18 @@
   "value": 8.4,
   "friendliness": 9.2
  },
+ "hotel-rural-rectoral-de-boente": {
+  "name": "HOTEL RURAL RECTORAL DE BOENTE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.8,
+  "value": 9.2,
+  "friendliness": 9.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-salles-aeroport-girona": {
   "name": "Sallés Hotel Aeroport Girona",
   "location": 5,
@@ -2698,6 +6385,66 @@
   "activities": 7.5,
   "value": 8.3,
   "friendliness": 8.6
+ },
+ "hotel-san-jacobo": {
+  "name": "HOTEL SAN JACOBO",
+  "meter": "camino",
+  "location": 7.0,
+  "sociability": 5.0,
+  "snore": 3.5,
+  "cleanliness": 8.3,
+  "value": 8.0,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-san-lazaro": {
+  "name": "HOTEL SAN LÁZARO",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 5.5,
+  "snore": 3.5,
+  "cleanliness": 8.8,
+  "value": 8.4,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-san-miguel": {
+  "name": "HOTEL SAN MIGUEL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 5.0,
+  "snore": 2.5,
+  "cleanliness": 9.7,
+  "value": 9.1,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-santiago-apostol": {
+  "name": "HOTEL SANTIAGO APÓSTOL",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 5.5,
+  "snore": 2.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-scala": {
+  "name": "HOTEL SCALA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 6.5,
+  "snore": 7.5,
+  "cleanliness": 8.4,
+  "value": 7.9,
+  "friendliness": 8.6,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "hotel-solplaya": {
   "name": "HOTEL SOLPLAYA",
@@ -2717,6 +6464,30 @@
   "value": 8,
   "friendliness": 9.3
  },
+ "hotel-virgen-del-camino": {
+  "name": "HOTEL VIRGEN DEL CAMINO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.5,
+  "snore": 6.0,
+  "cleanliness": 8.4,
+  "value": 7.9,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "hotel-virxe-da-cerca-by-pousadas-de-compostela": {
+  "name": "HOTEL VIRXE DA CERCA BY POUSADAS DE COMPOSTELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 5.5,
+  "snore": 2.5,
+  "cleanliness": 9.3,
+  "value": 8.5,
+  "friendliness": 9.4,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "hotel-y-apartamentos-dona-lola": {
   "name": "HOTEL Y APARTAMENTOS DOÑA LOLA",
   "location": 9.2,
@@ -2726,6 +6497,18 @@
   "value": 7.6,
   "friendliness": 8.2
  },
+ "hotel-y-apartamentos-sarga": {
+  "name": "HOTEL Y APARTAMENTOS SARGA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.5,
+  "snore": 2.0,
+  "cleanliness": 7.0,
+  "value": 6.5,
+  "friendliness": 7.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "hub-hostel-seville": {
   "name": "HUB HOSTEL SEVILLE",
   "location": 8.3,
@@ -2734,6 +6517,18 @@
   "activities": 5.5,
   "value": 7.6,
   "friendliness": 8.2
+ },
+ "huellas-albergue-turistico": {
+  "name": "HUELLAS ALBERGUE-TURÍSTICO",
+  "meter": "camino",
+  "location": 9.6,
+  "sociability": 7.5,
+  "snore": 3.5,
+  "cleanliness": 9.4,
+  "value": 9.4,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "ikigai-hostel-s-l": {
   "name": "IKIGAI HOSTEL S.L.",
@@ -2780,6 +6575,18 @@
   "value": 9.2,
   "friendliness": 9.6
  },
+ "javier-turistic-apartments": {
+  "name": "JAVIER TURISTIC APARTMENTS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "joy-plaza-de-armas-hostel-sevilla": {
   "name": "JOY PLAZA DE ARMAS HOSTEL SEVILLA",
   "location": 9.3,
@@ -2798,6 +6605,18 @@
   "value": 9,
   "friendliness": 9.4
  },
+ "jumboli": {
+  "name": "JUMBOLI",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 6.0,
+  "snore": 5.5,
+  "cleanliness": 7.2,
+  "value": 7.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "just-hostel-capsules": {
   "name": "JUST HOSTEL CAPSULES",
   "location": 7.9,
@@ -2806,6 +6625,30 @@
   "activities": 1.5,
   "value": 7,
   "friendliness": 7.4
+ },
+ "kalidas-hostel-suites": {
+  "name": "KALIDAS HOSTEL SUITES",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 2.5,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "km-100-casa-do-rego": {
+  "name": "KM 100 CASA DO REGO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 3.0,
+  "cleanliness": 9.5,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "koba-hostel": {
   "name": "KOBA HOSTEL",
@@ -2852,6 +6695,18 @@
   "value": 8.7,
   "friendliness": 9
  },
+ "la-cabana": {
+  "name": "LA CABAÑA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.5,
+  "snore": 2.0,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "la-candela-hostel-madrid": {
   "name": "LA CANDELA HOSTEL",
   "location": 9.5,
@@ -2861,6 +6716,18 @@
   "value": 8.8,
   "friendliness": 9
  },
+ "la-cansera-del-camino": {
+  "name": "LA CANSERA DEL CAMINO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.0,
+  "value": 7.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "la-casa-verde": {
   "name": "LA CASA VERDE",
   "location": 7.3,
@@ -2869,6 +6736,30 @@
   "activities": 6.5,
   "value": 7.6,
   "friendliness": 7.8
+ },
+ "la-casita-de-pepa": {
+  "name": "LA CASITA DE PEPA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.9,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "la-credencial-hostel": {
+  "name": "LA CREDENCIAL HOSTEL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 7.0,
+  "snore": 5.5,
+  "cleanliness": 8.9,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "la-flamenka-hostel": {
   "name": "LA FLAMENKA HOSTEL",
@@ -2906,6 +6797,18 @@
   "value": 8.5,
   "friendliness": 9
  },
+ "la-pallota-de-san-cristobal": {
+  "name": "LA PALLOTA DE SAN CRISTOBAL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 8.7,
+  "value": 8.5,
+  "friendliness": 9.1,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "lamia-bbk-women-hostel": {
   "name": "Lamia BBK Women Hostel",
   "location": 7.9,
@@ -2942,6 +6845,18 @@
   "value": 8.8,
   "friendliness": 9.2
  },
+ "lavacolla-camper-park-santiago": {
+  "name": "LAVACOLLA CAMPER PARK SANTIAGO",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 8.5,
+  "snore": 3.0,
+  "cleanliness": 9.0,
+  "value": 9.0,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "le-petit-paris": {
   "name": "LE PETIT PARÍS",
   "location": 9.2,
@@ -2968,6 +6883,18 @@
   "activities": 4.5,
   "value": 9,
   "friendliness": 9.5
+ },
+ "lemonade-santiago-de-compostela": {
+  "name": "LEMONADE SANTIAGO DE COMPOSTELA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.0,
+  "snore": 3.0,
+  "cleanliness": 8.0,
+  "value": 7.5,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "literal-hostel": {
   "name": "Literal Hostel",
@@ -3005,6 +6932,18 @@
   "value": 9.2,
   "friendliness": 9.3
  },
+ "loop-inn-hotel-santiago-de-compostela": {
+  "name": "LOOP INN HOTEL SANTIAGO DE COMPOSTELA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 6.5,
+  "cleanliness": 8.5,
+  "value": 8.3,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "m-pods-malaga": {
   "name": "M PODS MALAGA",
   "location": 8.5,
@@ -3031,6 +6970,18 @@
   "activities": 5.5,
   "value": 7.8,
   "friendliness": 8
+ },
+ "maison-only-pension-boutique": {
+  "name": "MAISON ONLY PENSIÓN BOUTIQUE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 10.0,
+  "value": 9.6,
+  "friendliness": 10.0,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "malacuna-barcelona": {
   "name": "Malacuna Barcelona",
@@ -3114,13 +7065,16 @@
   "friendliness": 8.8
  },
  "meiga-backpackers": {
-  "name": "Dream in Santiago",
-  "location": 7.5,
-  "partyness": 7.5,
-  "cleanliness": 9,
-  "activities": 8,
-  "value": 9,
-  "friendliness": 9
+  "name": "MEIGA BACKPACKERS",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 8.5,
+  "snore": 6.5,
+  "cleanliness": 7.9,
+  "value": 7.8,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "meininger-hotel-barcelona-fira-gran-via": {
   "name": "MEININGER Hotel Barcelona Fira Gran Via",
@@ -3140,6 +7094,18 @@
   "value": 7,
   "friendliness": 7.5
  },
+ "mexico-pr": {
+  "name": "MÉXICO PR",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.7,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "mihlton-barcelona-boutique-b-b": {
   "name": "Mihlton Barcelona Boutique B&B",
   "location": 9.7,
@@ -3148,6 +7114,18 @@
   "activities": 2.5,
   "value": 8.1,
   "friendliness": 9.2
+ },
+ "miradoiro-de-belvis": {
+  "name": "MIRADOIRO DE BELVÍS",
+  "meter": "camino",
+  "location": 9.8,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.9,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "moana-eco-surf-house": {
   "name": "MOANA ECO SURF HOUSE",
@@ -3184,6 +7162,30 @@
   "activities": 5,
   "value": 8.2,
   "friendliness": 9.6
+ },
+ "motel-punta-cana": {
+  "name": "MOTEL PUNTA CANA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 1.0,
+  "snore": 1.0,
+  "cleanliness": 7.8,
+  "value": 7.8,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "moure-hotel": {
+  "name": "MOURE HOTEL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.4,
+  "value": 9.1,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "mucha-masia-hostel-rural-urba": {
   "name": "Mucha Masia Hostel Rural-Urbà",
@@ -3230,6 +7232,18 @@
   "value": 6,
   "friendliness": 6
  },
+ "mundoalbergue": {
+  "name": "MUNDOALBERGUE",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 7.3,
+  "value": 6.7,
+  "friendliness": 8.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "nautico-de-razo": {
   "name": "NÁUTICO DE RAZO",
   "location": 10,
@@ -3256,6 +7270,18 @@
   "activities": 3.5,
   "value": 7,
   "friendliness": 7.8
+ },
+ "novo-porto-albergue": {
+  "name": "NOVO PORTO ALBERGUE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.0,
+  "snore": 6.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "numa-barcelona-brio": {
   "name": "NUMA Barcelona Brio",
@@ -3293,6 +7319,90 @@
   "value": 9,
   "friendliness": 9.5
  },
+ "o-albergue-da-meiga": {
+  "name": "O ALBERGUE DA MEIGA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.5,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 8.4,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "o-albergue-de-selmo": {
+  "name": "O ALBERGUE DE SELMO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 8.1,
+  "value": 8.1,
+  "friendliness": 8.9,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "o-descanso-do-camino": {
+  "name": "O DESCANSO DO CAMIÑO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.1,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "o-lagar-de-jesus": {
+  "name": "O LAGAR DE JESUS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 9.5,
+  "snore": 7.0,
+  "cleanliness": 9.5,
+  "value": 9.5,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "o-pedrouzo-pilgrim-camp": {
+  "name": "O PEDROUZO PILGRIM CAMP",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 9.0,
+  "snore": 5.5,
+  "cleanliness": 8.4,
+  "value": 8.3,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "o-refuxio-de-la-jerezana": {
+  "name": "O REFUXIO DE LA JEREZANA",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 9.0,
+  "snore": 9.0,
+  "cleanliness": 7.5,
+  "value": 8.0,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "o-remanso-de-arcade": {
+  "name": "O REMANSO DE ARCADE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "oasis-backpackers-hostel-toledo": {
   "name": "OASIS BACKPACKERS HOSTEL TOLEDO",
   "location": 9.8,
@@ -3301,6 +7411,18 @@
   "activities": 8.5,
   "value": 8.6,
   "friendliness": 9.4
+ },
+ "obradoiro": {
+  "name": "OBRADOIRO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 5.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "off-beat-guesthouse": {
   "name": "OFF BEAT GUESTHOUSE",
@@ -3482,6 +7604,18 @@
   "value": 7.8,
   "friendliness": 8.8
  },
+ "parador-a-rocha": {
+  "name": "PARADOR A ROCHA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 3.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "paraiso-hostel": {
   "name": "Paraiso Hostel",
   "location": 8.5,
@@ -3527,6 +7661,18 @@
   "value": 9.3,
   "friendliness": 9.5
  },
+ "pazo-de-petan-ou-de-santa-teresa": {
+  "name": "PAZO DE PETÁN OU DE SANTA TERESA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.5,
+  "snore": 1.5,
+  "cleanliness": 9.5,
+  "value": 7.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "pension-45": {
   "name": "Pensión 45",
   "location": 9.8,
@@ -3535,6 +7681,30 @@
   "activities": 1.5,
   "value": 6.5,
   "friendliness": 7.8
+ },
+ "pension-a-casa-do-peregrino": {
+  "name": "PENSIÓN A CASA DO PEREGRINO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.9,
+  "value": 8.4,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-a-solaina": {
+  "name": "PENSIÓN A SOLAINA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.5,
+  "snore": 3.5,
+  "cleanliness": 8.3,
+  "value": 7.8,
+  "friendliness": 8.6,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "pension-aia": {
   "name": "PENSION AIA",
@@ -3545,14 +7715,125 @@
   "value": 9.3,
   "friendliness": 9.9
  },
+ "pension-albergue-alborada": {
+  "name": "PENSIÓN ALBERGUE ALBORADA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "pension-albergue-casa-barbadelo": {
-  "name": "Albergue Espíritu Xacobeo",
-  "location": 8,
-  "partyness": 6.5,
-  "cleanliness": 9.5,
-  "activities": 8,
-  "value": 9,
-  "friendliness": 9.5
+  "name": "PENSIÓN-ALBERGUE CASA BARBADELO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-albergue-don-alvaro": {
+  "name": "PENSIÓN ALBERGUE DON ÁLVARO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 6.0,
+  "cleanliness": 9.1,
+  "value": 9.0,
+  "friendliness": 9.3,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "pension-albergue-los-caminantes-ribadiso": {
+  "name": "PENSIÓN ALBERGUE LOS CAMINANTES RIBADISO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 8.0,
+  "value": 8.2,
+  "friendliness": 8.9,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "pension-albergue-matias-locanda": {
+  "name": "PENSIÓN ALBERGUE MATIAS LOCANDA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.0,
+  "snore": 6.5,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "pension-albergue-puente-ribeira": {
+  "name": "PENSIÓN ALBERGUE PUENTE RIBEIRA",
+  "meter": "camino",
+  "location": 9.3,
+  "sociability": 7.5,
+  "snore": 5.5,
+  "cleanliness": 8.8,
+  "value": 8.9,
+  "friendliness": 9.4,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "pension-arca-pedrouzo": {
+  "name": "PENSIÓN ARCA PEDROUZO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.5,
+  "snore": 2.5,
+  "cleanliness": 9.6,
+  "value": 9.0,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
+ "pension-arcano": {
+  "name": "PENSION ARCANO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 5.5,
+  "snore": 3.5,
+  "cleanliness": 8.8,
+  "value": 8.6,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-atenea-via-romana-grupo-arcanos": {
+  "name": "PENSIÓN ATENEA & VIA ROMANA - GRUPO ARCANOS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.0,
+  "snore": 2.5,
+  "cleanliness": 8.7,
+  "value": 8.4,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-augas-quentes": {
+  "name": "PENSIÓN AUGAS QUENTES",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.0,
+  "snore": 4.0,
+  "cleanliness": 8.6,
+  "value": 8.1,
+  "friendliness": 8.2,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "pension-azahar": {
   "name": "PENSIÓN AZAHAR",
@@ -3563,6 +7844,18 @@
   "value": 7.8,
   "friendliness": 7
  },
+ "pension-casa-costoya": {
+  "name": "PENSIÓN CASA COSTOYA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.9,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "pension-catedral": {
   "name": "PENSIÓN CATEDRAL",
   "location": 9,
@@ -3571,6 +7864,78 @@
   "activities": 2,
   "value": 7.5,
   "friendliness": 7.5
+ },
+ "pension-codesal": {
+  "name": "PENSIÓN CODESAL",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 8.1,
+  "value": 7.3,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-d-canteira": {
+  "name": "PENSIÓN D'CANTEIRA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.3,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-da-estrela": {
+  "name": "PENSIÓN DA ESTRELA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 8.3,
+  "value": 8.0,
+  "friendliness": 8.4,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "pension-de-peregrinos-la-moderna": {
+  "name": "PENSIÓN DE PEREGRINOS LA MODERNA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.0,
+  "snore": 3.5,
+  "cleanliness": 8.6,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-diana": {
+  "name": "PENSION DIANA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.5,
+  "friendliness": 9.4,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-dorotea": {
+  "name": "PENSIÓN DOROTEA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.5,
+  "snore": 2.5,
+  "cleanliness": 8.4,
+  "value": 7.9,
+  "friendliness": 7.4,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "pension-dulces-suenos": {
   "name": "PENSION DULCES SUEÑOS",
@@ -3589,6 +7954,42 @@
   "activities": 3.5,
   "value": 7.3,
   "friendliness": 8.5
+ },
+ "pension-escalinata": {
+  "name": "PENSIÓN ESCALINATA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 5.5,
+  "snore": 5.5,
+  "cleanliness": 8.0,
+  "value": 8.4,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-glorioso-ii": {
+  "name": "PENSIÓN GLORIOSO II",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.0,
+  "snore": 3.5,
+  "cleanliness": 8.8,
+  "value": 8.7,
+  "friendliness": 8.9,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-la-intermodal": {
+  "name": "PENSIÓN LA INTERMODAL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.5,
+  "snore": 3.5,
+  "cleanliness": 8.1,
+  "value": 7.6,
+  "friendliness": 7.4,
+  "selfcatering": "yes",
+  "meals": "no"
  },
  "pension-larrea": {
   "name": "PENSION LARREA",
@@ -3617,6 +8018,78 @@
   "value": 9,
   "friendliness": 9
  },
+ "pension-lo": {
+  "name": "PENSIÓN LO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 8.5,
+  "value": 8.0,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-luis": {
+  "name": "PENSIÓN LUIS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.8,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-manuel": {
+  "name": "PENSION MANUEL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 4.0,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "pension-mar": {
+  "name": "PENSIÓN MAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-matias-rooms": {
+  "name": "PENSIÓN MATIAS ROOMS",
+  "meter": "camino",
+  "location": 7.7,
+  "sociability": 3.0,
+  "snore": 4.0,
+  "cleanliness": 6.5,
+  "value": 6.8,
+  "friendliness": 6.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "pension-mirador-de-rouris": {
+  "name": "PENSIÓN MIRADOR DE ROURÍS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.4,
+  "value": 9.0,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "pension-miramar": {
   "name": "PENSIÓN MIRAMAR",
   "location": 10,
@@ -3643,6 +8116,42 @@
   "activities": 5,
   "value": 7.6,
   "friendliness": 8.6
+ },
+ "pension-o-camino-hostel-pilgrims-rooms": {
+  "name": "PENSION O CAMIÑO - HOSTEL PILGRIMS ROOMS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 3.5,
+  "cleanliness": 8.6,
+  "value": 7.8,
+  "friendliness": 8.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-o-xardin-de-julia": {
+  "name": "PENSIÓN O XARDÍN DE JULIA",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 8.9,
+  "value": 8.2,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-palas": {
+  "name": "PENSIÓN PALAS",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.2,
+  "value": 8.8,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "pension-pena": {
   "name": "PENSIÓN PEŇA",
@@ -3671,6 +8180,66 @@
   "value": 8.9,
   "friendliness": 9.4
  },
+ "pension-ribadiso": {
+  "name": "PENSIÓN RIBADISO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.6,
+  "value": 8.9,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-rua": {
+  "name": "PENSION RUA",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.0,
+  "snore": 4.0,
+  "cleanliness": 8.6,
+  "value": 8.2,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-rua-nova": {
+  "name": "PENSIÓN RÚA NOVA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.2,
+  "value": 8.6,
+  "friendliness": 9.6,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-rua-peregrino": {
+  "name": "PENSIÓN RÚA PEREGRINO",
+  "meter": "camino",
+  "location": 9.2,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 9.2,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-rural-areal": {
+  "name": "PENSIÓN RURAL AREAL",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.0,
+  "value": 8.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "pension-san-lorenzo": {
   "name": "PENSIÓN SAN LORENZO",
   "location": 9.7,
@@ -3679,6 +8248,54 @@
   "activities": 3.5,
   "value": 9.4,
   "friendliness": 9.7
+ },
+ "pension-san-martino-pinario": {
+  "name": "PENSIÓN SAN MARTIÑO PINARIO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.5,
+  "value": 8.1,
+  "friendliness": 8.7,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-santirso": {
+  "name": "PENSIÓN SANTIRSO",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 9.4,
+  "value": 9.1,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-serrano": {
+  "name": "PENSIÓN SERRANO",
+  "meter": "camino",
+  "location": 8.7,
+  "sociability": 2.5,
+  "snore": 2.5,
+  "cleanliness": 9.2,
+  "value": 8.9,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pension-sevi": {
+  "name": "PENSION SEVI",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 5.5,
+  "cleanliness": 9.0,
+  "value": 9.5,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "pension-terminal": {
   "name": "PENSION TERMINAL",
@@ -3689,6 +8306,30 @@
   "value": 8,
   "friendliness": 9.3
  },
+ "pension-vilanova": {
+  "name": "PENSION VILANOVA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 4.5,
+  "snore": 2.0,
+  "cleanliness": 9.2,
+  "value": 8.7,
+  "friendliness": 9.3,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pension-xacobeo-lavacolla": {
+  "name": "PENSIÓN XACOBEO LAVACOLLA",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 6.5,
+  "snore": 2.0,
+  "cleanliness": 9.7,
+  "value": 9.3,
+  "friendliness": 9.8,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "pension-zacatin": {
   "name": "PENSIÓN ZACATÍN",
   "location": 9.5,
@@ -3697,6 +8338,18 @@
   "activities": 3,
   "value": 7.2,
   "friendliness": 8.1
+ },
+ "peregrina-pension-1": {
+  "name": "PEREGRINA PENSIÓN 1",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 5.0,
+  "snore": 2.5,
+  "cleanliness": 8.8,
+  "value": 8.2,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "petit-hostel-la-latina": {
   "name": "PETIT HOSTEL LA LATINA",
@@ -3716,6 +8369,18 @@
   "value": 8.2,
   "friendliness": 8.2
  },
+ "piso-bar-hospedage": {
+  "name": "PISO BAR HOSPEDAGE",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 3.5,
+  "cleanliness": 7.5,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "piulet-hostel": {
   "name": "Piulet Hostel",
   "location": 9.5,
@@ -3733,6 +8398,54 @@
   "activities": 6.5,
   "value": 8,
   "friendliness": 8.7
+ },
+ "pombal-rooms-santiago": {
+  "name": "POMBAL ROOMS SANTIAGO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 4.0,
+  "snore": 2.0,
+  "cleanliness": 8.9,
+  "value": 8.4,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "pontevedra-piso-vacacional-vut-po-010949": {
+  "name": "PONTEVEDRA PISO VACACIONAL VUT-PO-010949",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 2.0,
+  "snore": 2.0,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "portohouse": {
+  "name": "PORTOHOUSE",
+  "meter": "camino",
+  "location": 8.7,
+  "sociability": 2.0,
+  "snore": 1.0,
+  "cleanliness": 9.4,
+  "value": 8.9,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "portomino": {
+  "name": "PORTOMIÑO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.0,
+  "snore": 5.0,
+  "cleanliness": 7.5,
+  "value": 7.5,
+  "friendliness": 6.5,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "posada-san-gines": {
   "name": "POSADA SAN GINÉS",
@@ -3752,6 +8465,42 @@
   "value": 7.5,
   "friendliness": 8.3
  },
+ "pr-blanco": {
+  "name": "PR BLANCO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 7.5,
+  "snore": 6.0,
+  "cleanliness": 8.8,
+  "value": 8.6,
+  "friendliness": 8.8,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pr-linares": {
+  "name": "PR LINARES",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 7.0,
+  "snore": 6.0,
+  "cleanliness": 7.9,
+  "value": 7.8,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
+ "pr-pividal": {
+  "name": "PR PIVIDAL",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 3.5,
+  "snore": 6.0,
+  "cleanliness": 7.8,
+  "value": 7.8,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "primavera-hostel": {
   "name": "Primavera Hostel",
   "location": 9.5,
@@ -3761,6 +8510,18 @@
   "value": 9,
   "friendliness": 9.4
  },
+ "public-pilgrims-albergue-of-gonzar": {
+  "name": "PUBLIC PILGRIMS ALBERGUE OF GONZAR",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 8.5,
+  "snore": 8.0,
+  "cleanliness": 7.5,
+  "value": 10.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "public-pilgrims-hostel-of-a-guarda": {
   "name": "PUBLIC PILGRIMS HOSTEL OF A GUARDA",
   "location": 9,
@@ -3769,6 +8530,18 @@
   "activities": 2,
   "value": 9,
   "friendliness": 8
+ },
+ "public-pilgrims-hostel-of-eirexe": {
+  "name": "PUBLIC PILGRIMS' HOSTEL OF EIREXE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 8.0,
+  "snore": 7.0,
+  "cleanliness": 8.5,
+  "value": 9.0,
+  "friendliness": 8.0,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "purple-nest-hostel-valencia": {
   "name": "PURPLE NEST HOSTEL VALENCIA",
@@ -3841,6 +8614,18 @@
   "activities": 9,
   "value": 7,
   "friendliness": 7.6
+ },
+ "residencia-universitaria-oregar": {
+  "name": "RESIDENCIA UNIVERSITARIA OREGAR",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 6.5,
+  "snore": 2.5,
+  "cleanliness": 9.4,
+  "value": 9.0,
+  "friendliness": 9.2,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "residencia-universitaria-resa-barcelona-diagonal": {
   "name": "Residència Universitària Resa Barcelona Diagonal",
@@ -3922,6 +8707,30 @@
   "activities": 7,
   "value": 7.4,
   "friendliness": 8.3
+ },
+ "rest-pedrouzo": {
+  "name": "REST PEDROUZO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 10.0,
+  "value": 9.8,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "rey-fernando-hostel": {
+  "name": "REY FERNANDO HOSTEL",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 8.5,
+  "value": 7.9,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "rio-hostel": {
   "name": "RIO HOSTEL",
@@ -4013,6 +8822,18 @@
   "value": 6.5,
   "friendliness": 7.3
  },
+ "ruta-jacobea": {
+  "name": "RUTA JACOBEA",
+  "meter": "camino",
+  "location": 7.5,
+  "sociability": 5.0,
+  "snore": 2.0,
+  "cleanliness": 9.3,
+  "value": 8.7,
+  "friendliness": 9.2,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "safestay": {
   "name": "SAFESTAY",
   "location": 9.5,
@@ -4076,6 +8897,18 @@
   "value": 8.8,
   "friendliness": 9.6
  },
+ "san-vicente": {
+  "name": "SAN VICENTE",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.0,
+  "value": 7.5,
+  "friendliness": 8.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
  "sant-jordi-apartments-sagrada-familia": {
   "name": "Sant Jordi Apartments Sagrada Familia",
   "location": 8.8,
@@ -4112,6 +8945,18 @@
   "value": 8.6,
   "friendliness": 9.1
  },
+ "santa-filomena": {
+  "name": "SANTA FILOMENA",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.7,
+  "value": 9.2,
+  "friendliness": 9.8,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "sb-arenal": {
   "name": "SB ARENAL",
   "location": 9.7,
@@ -4130,6 +8975,18 @@
   "value": 6.8,
   "friendliness": 7
  },
+ "seis-aldabas-apartamentos": {
+  "name": "SEIS ALDABAS APARTAMENTOS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.6,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
+ },
  "seville-your-way": {
   "name": "SEVILLE YOUR WAY",
   "location": 8.3,
@@ -4147,6 +9004,18 @@
   "activities": 3,
   "value": 6,
   "friendliness": 6.5
+ },
+ "sleeping-sarria-hostel": {
+  "name": "SLEEPING SARRIA HOSTEL",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 9.0,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "solana-de-granada-outdoor-climbing-hostel": {
   "name": "SOLANA DE GRANADA - OUTDOOR &amp; CLIMBING HOSTEL",
@@ -4202,6 +9071,18 @@
   "value": 8.3,
   "friendliness": 8.7
  },
+ "stellae-luscofusco": {
+  "name": "STELLAE LUSCOFUSCO",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.5,
+  "snore": 2.0,
+  "cleanliness": 9.4,
+  "value": 8.9,
+  "friendliness": 8.6,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "sub-up-hostel": {
   "name": "SUB UP HOSTEL",
   "location": 9.7,
@@ -4246,6 +9127,18 @@
   "activities": 4,
   "value": 9,
   "friendliness": 8.5
+ },
+ "taberna-vella-albergue-heidi-s-place": {
+  "name": "TABERNA VELLA, ALBERGUE - HEIDI'S PLACE",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 10.0,
+  "snore": 3.0,
+  "cleanliness": 9.8,
+  "value": 9.5,
+  "friendliness": 10.0,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "tarragona-hostel": {
   "name": "Tarragona Hostel",
@@ -4355,6 +9248,18 @@
   "value": 9.3,
   "friendliness": 9.6
  },
+ "the-last-stamp-el-ultimo-sello": {
+  "name": "THE LAST STAMP / EL ÚLTIMO SELLO",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 8.5,
+  "snore": 7.5,
+  "cleanliness": 8.2,
+  "value": 8.1,
+  "friendliness": 9.1,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "the-lights-hostel-rooms": {
   "name": "The Lights Hostel",
   "location": 9.7,
@@ -4400,6 +9305,18 @@
   "value": 8.8,
   "friendliness": 9.5
  },
+ "the-roda-s-apartment": {
+  "name": "THE RODA'S APARTMENT",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 1.5,
+  "snore": 1.5,
+  "cleanliness": 6.0,
+  "value": 6.0,
+  "friendliness": 6.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "the-spot-central-hostel": {
   "name": "THE SPOT CENTRAL HOSTEL",
   "location": 10,
@@ -4426,6 +9343,18 @@
   "activities": 8.5,
   "value": 8.3,
   "friendliness": 9.1
+ },
+ "therma-pilgrim-hostel-albergue-camino-de-santiago-caldas-de-reis": {
+  "name": "THERMA PILGRIM HOSTEL - ALBERGUE CAMINO DE SANTIAGO CALDAS DE REIS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 6.5,
+  "snore": 4.5,
+  "cleanliness": 8.5,
+  "value": 8.6,
+  "friendliness": 8.4,
+  "selfcatering": "no",
+  "meals": "yes"
  },
  "toc-barcelona": {
   "name": "TOC Barcelona",
@@ -4472,6 +9401,18 @@
   "value": 9.7,
   "friendliness": 9.8
  },
+ "turoqua-hostel": {
+  "name": "TUROQUA HOSTEL",
+  "meter": "camino",
+  "location": 10.0,
+  "sociability": 6.5,
+  "snore": 5.0,
+  "cleanliness": 7.8,
+  "value": 7.5,
+  "friendliness": 7.5,
+  "selfcatering": "no",
+  "meals": "no"
+ },
  "twentytu-hi-tech-hostel-barcelona": {
   "name": "TwentyTú Hi-Tech Hostel Barcelona",
   "location": 8,
@@ -4516,6 +9457,18 @@
   "activities": 7,
   "value": 8.3,
   "friendliness": 9.3
+ },
+ "ultreia-seven-rooms-by-adelolo": {
+  "name": "ULTREIA SEVEN ROOMS BY ADELOLÓ",
+  "meter": "camino",
+  "location": 8.0,
+  "sociability": 2.5,
+  "snore": 2.0,
+  "cleanliness": 8.8,
+  "value": 8.3,
+  "friendliness": 7.9,
+  "selfcatering": "no",
+  "meals": "no"
  },
  "unite-hostel-barcelona": {
   "name": "Unite Hostel Barcelona",
@@ -4598,6 +9551,78 @@
   "value": 7.2,
   "friendliness": 8.6
  },
+ "veigas-de-iria-apartamentos-turisticos": {
+  "name": "VEIGAS DE IRIA - APARTAMENTOS TURÍSTICOS",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.9,
+  "value": 9.4,
+  "friendliness": 9.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "villa-galicia": {
+  "name": "VILLA GALICIA",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.5,
+  "snore": 2.5,
+  "cleanliness": 8.5,
+  "value": 8.5,
+  "friendliness": 9.0,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "vistalegre-hotel": {
+  "name": "VISTALEGRE HOTEL",
+  "meter": "camino",
+  "location": 9.7,
+  "sociability": 3.0,
+  "snore": 1.5,
+  "cleanliness": 9.6,
+  "value": 8.9,
+  "friendliness": 9.5,
+  "selfcatering": "no",
+  "meals": "yes"
+ },
+ "vivienda-fermina-padron": {
+  "name": "VIVIENDA FERMINA PADRON",
+  "meter": "camino",
+  "location": 8.5,
+  "sociability": 3.0,
+  "snore": 2.5,
+  "cleanliness": 9.2,
+  "value": 8.5,
+  "friendliness": 8.6,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "vivienda-turistica-sampayo": {
+  "name": "VIVIENDA TURÍSTICA SAMPAYO",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 8.0,
+  "value": 8.0,
+  "friendliness": 8.0,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
+ "vut-boente": {
+  "name": "VUT BOENTE",
+  "meter": "camino",
+  "location": 9.5,
+  "sociability": 2.0,
+  "snore": 1.5,
+  "cleanliness": 9.6,
+  "value": 9.5,
+  "friendliness": 9.5,
+  "selfcatering": "yes",
+  "meals": "no"
+ },
  "we-hostel-palma": {
   "name": "WE HOSTEL PALMA",
   "location": 8.5,
@@ -4615,6 +9640,18 @@
   "activities": 6.5,
   "value": 8,
   "friendliness": 9
+ },
+ "white-tree-rooms-and-apartments": {
+  "name": "WHITE TREE ROOMS AND APARTMENTS",
+  "meter": "camino",
+  "location": 9.0,
+  "sociability": 3.0,
+  "snore": 2.0,
+  "cleanliness": 8.9,
+  "value": 8.1,
+  "friendliness": 8.5,
+  "selfcatering": "yes",
+  "meals": "yes"
  },
  "wonder-hostel": {
   "name": "WONDER HOSTEL",
