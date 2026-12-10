@@ -1015,7 +1015,10 @@
           drawnRegions.add(key);
         }
 
-        const regionsToShow = REGION==='national' ? Object.keys(regions) : [REGION];
+        // cfg.extraRegions (data-extra-regions on the map shell): further regions.json entries drawn on a regional page, e.g. the
+        // three Camino trail lines on the Camino de Santiago page, whose own key is not in regions.json. Nothing changes without it.
+        const extraKeys = Array.isArray(cfg.extraRegions) ? cfg.extraRegions.filter(k => k && k !== REGION) : [];
+        const regionsToShow = REGION==='national' ? Object.keys(regions) : [REGION].concat(extraKeys);
         regionsToShow.forEach(key => drawRegionPolygon(key, REGION==='national'));
 
         // ── COASTLINES (v4.3) ────────────────────────────────────────────────
