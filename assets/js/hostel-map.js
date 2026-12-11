@@ -18,8 +18,9 @@
  *
  * v3 changes:
  *   - Map credits are tucked behind the small "i" button (compact attribution) until clicked.
- *   - A pin's name label is never hidden under neighbouring pins (hovered / focused / selected pin rises).
- *   - Larger desktop popups (320px wide, 13px text); long write-ups scroll inside the popup.
+ *   - A pin's name label is never hidden under neighbouring pins (hovered / focused / selected pin rises). The name is not clickable and
+ *     only the icon itself reacts to the mouse (v6.3).
+ *   - Larger desktop popups (13px text); square (340 x 340px, shorter only on a short window), long write-ups scroll inside the popup.
  *   - Booking.com / Hostelworld buttons now sit directly under the street address.
  *   - Mobile (<= 768px): popups are replaced by bottom sheets fixed to the bottom of the screen, outside the map.
  *     Several can stay open (newest in front, earlier ones as tappable strips; x closes one, "Close all" closes
@@ -268,7 +269,10 @@
   css.textContent = `
     .bb-marker { display:flex;align-items:center;cursor:pointer;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.15)); }
     .bb-marker-icon { width:32px;height:32px;display:block;flex-shrink:0; }
+    /* The name sits beside the pin without taking any room of its own (position:absolute), so the pin's clickable and hoverable
+       area is the icon alone; the name shows on mouse-over of the icon and can never be clicked or block a neighbouring pin. */
     .bb-marker-label {
+      position:absolute;left:100%;top:50%;transform:translateY(-50%);
       margin-left:8px;background:#fff;padding:2px 8px;border-radius:4px;
       border:1px solid ${BRAND_YELLOW};font-family:'Century Gothic',sans-serif;
       font-size:11px;font-weight:bold;color:#333;white-space:nowrap;
@@ -276,7 +280,7 @@
       opacity:0;pointer-events:none;transition:opacity 0.25s ease-in-out;
     }
     .bb-marker:hover .bb-marker-label,
-    .bb-marker:focus-within .bb-marker-label { opacity:1;pointer-events:auto; }
+    .bb-marker:focus-within .bb-marker-label { opacity:1; }
     .bb-region-marker {
       display:none;align-items:center;cursor:pointer;gap:8px;
       filter:drop-shadow(0 3px 4px rgba(0,0,0,0.3));
@@ -342,6 +346,12 @@
     .maplibregl-marker.bb-marker.bb-marker--active { z-index:1000 !important; }
     .maplibregl-popup { z-index:1100; }
     .bb-popup { max-height:var(--bb-popup-max,420px);overflow-y:auto;overscroll-behavior:contain;padding-right:4px; }
+    /* Desktop popups are square (height = width, set by --bb-pop-side) and the write-up scrolls inside them. */
+    .maplibregl-popup-content { box-sizing:border-box;width:var(--bb-pop-side,340px);height:var(--bb-pop-side,340px);overflow:hidden; }
+    .maplibregl-popup-content .bb-popup { width:auto;height:100%;max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b5b5b5 #eeeeee; }
+    .maplibregl-popup-content .bb-popup::-webkit-scrollbar { width:8px; }
+    .maplibregl-popup-content .bb-popup::-webkit-scrollbar-track { background:#eeeeee;border-radius:4px; }
+    .maplibregl-popup-content .bb-popup::-webkit-scrollbar-thumb { background:#b5b5b5;border-radius:4px; }
     .bb-popup-btns { margin:8px 0 6px; }
 
     /* v3 — mobile bottom sheets (replace popups at <= 768px). Several can be open at once: the newest sits at
@@ -1711,6 +1721,10 @@
           return Math.max(160, Math.min(base, Math.floor(a.bottom - a.top - 2 * POP_MARGIN - POP_CHROME)));
         }
 
+        // Side of the square desktop popup: 340px, smaller only when the window is too short to show it whole.
+        const POP_SIDE = 340;
+        function popupSide() { return Math.max(240, Math.min(POP_SIDE, popupMaxHeight() + 25)); }
+
         function fitPopup(p, pass) {
           const el = p.getElement();
           if (!el || !el.isConnected || p !== activePopup) return;
@@ -1731,8 +1745,9 @@
           if (markerEl && key) markViewed(key, markerEl);
           if (useSheet()) { openSheet(key || 'misc', coords, html, markerEl); return; }
           if (stack.length) closeAllSheets();
-          // long write-ups scroll inside the popup instead of running off the map
+          // long write-ups scroll inside the (square) popup instead of running off the map
           wrap.style.setProperty('--bb-popup-max', popupMaxHeight() + 'px');
+          wrap.style.setProperty('--bb-pop-side', popupSide() + 'px');
           setActiveMarker(markerEl);
           const open = () => {
             const p = new maplibregl.Popup({ offset:15, closeButton:false, maxWidth:'none' })
