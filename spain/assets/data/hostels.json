@@ -14534,7 +14534,6 @@
         "tags": [
           "bookable_online",
           "pilgrim_meal",
-          "guest_kitchen",
           "laundry",
           "private_rooms",
           "cyclists"
@@ -19035,7 +19034,6 @@
           "municipal",
           "no_booking",
           "bookable_online",
-          "guest_kitchen",
           "laundry",
           "accessible"
         ]
@@ -19292,7 +19290,6 @@
           "municipal",
           "no_booking",
           "bookable_online",
-          "guest_kitchen",
           "laundry",
           "accessible"
         ]
@@ -19422,7 +19419,6 @@
         "tags": [
           "municipal",
           "no_booking",
-          "guest_kitchen",
           "laundry",
           "cyclists",
           "accessible"
@@ -22436,7 +22432,6 @@
         "tags": [
           "municipal",
           "no_booking",
-          "guest_kitchen",
           "cyclists",
           "accessible"
         ]
