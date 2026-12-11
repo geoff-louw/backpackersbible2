@@ -80,7 +80,7 @@
   "cleanliness": 9.5,
   "value": 8.5,
   "friendliness": 9.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "a-casa-roque": {
@@ -176,7 +176,7 @@
   "cleanliness": 9.1,
   "value": 8.5,
   "friendliness": 9.3,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "a-nuestra-senora-de-la-paloma": {
@@ -293,7 +293,7 @@
   "cleanliness": 9.7,
   "value": 9.3,
   "friendliness": 9.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "airhostel-bcn": {
@@ -458,7 +458,7 @@
   "cleanliness": 9.5,
   "value": 9.2,
   "friendliness": 9.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-a-conserveira": {
@@ -554,7 +554,7 @@
   "cleanliness": 8.6,
   "value": 8.5,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-a-xesteira": {
@@ -611,7 +611,7 @@
   "cleanliness": 8.5,
   "value": 8.4,
   "friendliness": 8.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-alma-do-camino": {
@@ -623,7 +623,7 @@
   "cleanliness": 8.9,
   "value": 8.7,
   "friendliness": 8.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-aloxa": {
@@ -635,7 +635,7 @@
   "cleanliness": 8.4,
   "value": 8.2,
   "friendliness": 8.9,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-amodino": {
@@ -683,7 +683,7 @@
   "cleanliness": 9.0,
   "value": 8.8,
   "friendliness": 9.2,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-augas-quentes": {
@@ -713,7 +713,7 @@
   "cleanliness": 8.2,
   "value": 7.8,
   "friendliness": 9.1,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-barosa-hostel": {
@@ -758,7 +758,7 @@
   "cleanliness": 9.2,
   "value": 9.1,
   "friendliness": 9.3,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-buen-camino": {
@@ -830,7 +830,7 @@
   "cleanliness": 7.5,
   "value": 8.0,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-casa-domingo": {
@@ -959,7 +959,7 @@
   "cleanliness": 7.0,
   "value": 9.5,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-casa-da-torre": {
@@ -971,7 +971,7 @@
   "cleanliness": 8.0,
   "value": 10.0,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-arzua": {
@@ -995,7 +995,7 @@
   "cleanliness": 8.5,
   "value": 10.0,
   "friendliness": 9.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-de-peregrinos-de-ferreiros": {
@@ -1007,7 +1007,7 @@
   "cleanliness": 7.0,
   "value": 10.0,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-mato-casanova": {
@@ -1019,7 +1019,7 @@
   "cleanliness": 9.0,
   "value": 9.5,
   "friendliness": 9.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-palas-de-rei": {
@@ -1031,7 +1031,7 @@
   "cleanliness": 8.5,
   "value": 9.5,
   "friendliness": 7.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-pontecesures": {
@@ -1055,7 +1055,7 @@
   "cleanliness": 7.5,
   "value": 10.0,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-poulo": {
@@ -1067,7 +1067,7 @@
   "cleanliness": 8.5,
   "value": 10.0,
   "friendliness": 9.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-de-ribadixo": {
@@ -1115,7 +1115,7 @@
   "cleanliness": 7.5,
   "value": 9.0,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-de-peregrinos-timonel": {
@@ -1208,7 +1208,7 @@
   "cleanliness": 9.2,
   "value": 9.2,
   "friendliness": 9.7,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "albergue-ezequiel": {
@@ -1220,7 +1220,7 @@
   "cleanliness": 7.5,
   "value": 8.5,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-ferramenteiro": {
@@ -1244,7 +1244,7 @@
   "cleanliness": 7.0,
   "value": 9.0,
   "friendliness": 8.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-folgueira": {
@@ -1475,7 +1475,7 @@
   "cleanliness": 9.5,
   "value": 9.0,
   "friendliness": 9.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-la-estacion": {
@@ -1508,7 +1508,7 @@
   "cleanliness": 7.5,
   "value": 8.5,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "albergue-la-laguna": {
@@ -1541,7 +1541,7 @@
   "cleanliness": 8.8,
   "value": 8.9,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-los-caminantes-arzua": {
@@ -1553,7 +1553,7 @@
   "cleanliness": 6.8,
   "value": 7.0,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-los-tres-abetos": {
@@ -1577,7 +1577,7 @@
   "cleanliness": 8.9,
   "value": 9.2,
   "friendliness": 9.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "albergue-melide": {
@@ -1589,7 +1589,7 @@
   "cleanliness": 8.5,
   "value": 9.0,
   "friendliness": 8.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-meson-de-benito": {
@@ -1625,7 +1625,7 @@
   "cleanliness": 8.7,
   "value": 8.8,
   "friendliness": 9.2,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-miraiso": {
@@ -1649,7 +1649,7 @@
   "cleanliness": 8.0,
   "value": 8.6,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "albergue-montoto": {
@@ -1673,7 +1673,7 @@
   "cleanliness": 7.5,
   "value": 9.5,
   "friendliness": 7.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-municipal-de-peregrinos-de-sarria": {
@@ -1709,7 +1709,7 @@
   "cleanliness": 8.1,
   "value": 8.4,
   "friendliness": 8.9,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-o-burgo": {
@@ -1721,7 +1721,7 @@
   "cleanliness": 9.1,
   "value": 8.8,
   "friendliness": 9.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-o-candil": {
@@ -1769,7 +1769,7 @@
   "cleanliness": 7.5,
   "value": 8.5,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-o-durminento": {
@@ -2021,7 +2021,7 @@
   "cleanliness": 8.4,
   "value": 8.0,
   "friendliness": 9.6,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-portosantiago": {
@@ -2069,7 +2069,7 @@
   "cleanliness": 7.5,
   "value": 10.0,
   "friendliness": 8.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-puente": {
@@ -2114,7 +2114,7 @@
   "cleanliness": 9.5,
   "value": 9.4,
   "friendliness": 9.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-salesiano": {
@@ -2147,7 +2147,7 @@
   "cleanliness": 9.5,
   "value": 9.5,
   "friendliness": 9.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "albergue-san-lazaro-sarria": {
@@ -2159,7 +2159,7 @@
   "cleanliness": 9.0,
   "value": 9.2,
   "friendliness": 9.6,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "albergue-san-nicolas": {
@@ -2225,7 +2225,7 @@
   "cleanliness": 7.8,
   "value": 8.3,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-santiago-km0": {
@@ -2342,7 +2342,7 @@
   "cleanliness": 8.3,
   "value": 8.0,
   "friendliness": 8.6,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "albergue-turistico-salceda": {
@@ -2402,7 +2402,7 @@
   "cleanliness": 8.0,
   "value": 8.0,
   "friendliness": 8.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "albergue-vintecatro": {
@@ -2930,7 +2930,7 @@
   "cleanliness": 9.8,
   "value": 9.5,
   "friendliness": 9.9,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "atalaia-b-b": {
@@ -2954,7 +2954,7 @@
   "cleanliness": 9.0,
   "value": 8.5,
   "friendliness": 10.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "ava-rooms": {
@@ -3248,7 +3248,7 @@
   "cleanliness": 9.7,
   "value": 8.8,
   "friendliness": 9.4,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "born-barcelona-hostel": {
@@ -3350,7 +3350,7 @@
   "cleanliness": 9.5,
   "value": 9.0,
   "friendliness": 10.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "camping-alberg-tivissa": {
@@ -3371,7 +3371,7 @@
   "cleanliness": 7.0,
   "value": 8.0,
   "friendliness": 7.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "campus-del-mar-residence-hall": {
@@ -3587,7 +3587,7 @@
   "cleanliness": 9.8,
   "value": 9.7,
   "friendliness": 9.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "casa-da-esfarrapada": {
@@ -3635,7 +3635,7 @@
   "cleanliness": 9.5,
   "value": 9.0,
   "friendliness": 9.8,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "casa-das-airas": {
@@ -3647,7 +3647,7 @@
   "cleanliness": 7.0,
   "value": 8.0,
   "friendliness": 8.2,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "casa-david": {
@@ -3671,7 +3671,7 @@
   "cleanliness": 9.5,
   "value": 9.2,
   "friendliness": 9.7,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "casa-de-amigos": {
@@ -3818,7 +3818,7 @@
   "cleanliness": 9.1,
   "value": 8.9,
   "friendliness": 9.3,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "casa-herreria": {
@@ -3830,7 +3830,7 @@
   "cleanliness": 9.5,
   "value": 9.5,
   "friendliness": 9.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "casa-iriense-vut-co-004308": {
@@ -3842,7 +3842,7 @@
   "cleanliness": 9.7,
   "value": 9.5,
   "friendliness": 9.7,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "casa-jam-barcelona": {
@@ -3863,7 +3863,7 @@
   "cleanliness": 8.0,
   "value": 8.0,
   "friendliness": 8.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "casa-lolita-guesthouse": {
@@ -3884,7 +3884,7 @@
   "cleanliness": 9.5,
   "value": 9.5,
   "friendliness": 10.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "casa-milladoiro": {
@@ -3983,7 +3983,7 @@
   "cleanliness": 7.0,
   "value": 7.0,
   "friendliness": 6.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "casa-san-pedro": {
@@ -4031,7 +4031,7 @@
   "cleanliness": 6.0,
   "value": 6.5,
   "friendliness": 5.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "casa-teodora": {
@@ -4079,7 +4079,7 @@
   "cleanliness": 9.5,
   "value": 9.0,
   "friendliness": 10.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "casas-a-beira": {
@@ -4343,7 +4343,7 @@
   "cleanliness": 6.5,
   "value": 7.0,
   "friendliness": 6.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "denike": {
@@ -4433,7 +4433,7 @@
   "cleanliness": 9.0,
   "value": 8.8,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "el-patio-de-chueca-hostel": {
@@ -4481,7 +4481,7 @@
   "cleanliness": 9.1,
   "value": 8.7,
   "friendliness": 9.5,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "europa-house": {
@@ -4619,7 +4619,7 @@
   "cleanliness": 7.5,
   "value": 8.0,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "forenna-hostel": {
@@ -5636,7 +5636,7 @@
   "cleanliness": 8.2,
   "value": 8.0,
   "friendliness": 8.3,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "hostel-catedral-burgos": {
@@ -5666,7 +5666,7 @@
   "cleanliness": 9.8,
   "value": 9.7,
   "friendliness": 9.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "hostel-cross": {
@@ -6077,7 +6077,7 @@
   "cleanliness": 8.3,
   "value": 7.7,
   "friendliness": 7.4,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "hotel-carris-casa-de-la-troya": {
@@ -6140,7 +6140,7 @@
   "cleanliness": 9.1,
   "value": 8.4,
   "friendliness": 8.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "hotel-costa-vella": {
@@ -6251,7 +6251,7 @@
   "cleanliness": 9.3,
   "value": 8.8,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "hotel-lis-mallorca": {
@@ -6854,7 +6854,7 @@
   "cleanliness": 9.0,
   "value": 9.0,
   "friendliness": 9.8,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "le-petit-paris": {
@@ -7400,7 +7400,7 @@
   "cleanliness": 9.0,
   "value": 8.5,
   "friendliness": 9.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "oasis-backpackers-hostel-toledo": {
@@ -7421,7 +7421,7 @@
   "cleanliness": 8.5,
   "value": 9.0,
   "friendliness": 9.2,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "off-beat-guesthouse": {
@@ -7703,7 +7703,7 @@
   "cleanliness": 8.3,
   "value": 7.8,
   "friendliness": 8.6,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "pension-aia": {
@@ -7772,7 +7772,7 @@
   "cleanliness": 8.0,
   "value": 8.5,
   "friendliness": 9.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "pension-albergue-puente-ribeira": {
@@ -7784,7 +7784,7 @@
   "cleanliness": 8.8,
   "value": 8.9,
   "friendliness": 9.4,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "pension-arca-pedrouzo": {
@@ -7886,7 +7886,7 @@
   "cleanliness": 9.4,
   "value": 9.3,
   "friendliness": 9.6,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "pension-da-estrela": {
@@ -8294,7 +8294,7 @@
   "cleanliness": 9.0,
   "value": 9.5,
   "friendliness": 9.5,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "yes"
  },
  "pension-terminal": {
@@ -8474,7 +8474,7 @@
   "cleanliness": 8.8,
   "value": 8.6,
   "friendliness": 8.8,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "pr-linares": {
@@ -8519,7 +8519,7 @@
   "cleanliness": 7.5,
   "value": 10.0,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "public-pilgrims-hostel-of-a-guarda": {
@@ -8540,7 +8540,7 @@
   "cleanliness": 8.5,
   "value": 9.0,
   "friendliness": 8.0,
-  "selfcatering": "no",
+  "selfcatering": "yes",
   "meals": "no"
  },
  "purple-nest-hostel-valencia": {
@@ -8624,7 +8624,7 @@
   "cleanliness": 9.4,
   "value": 9.0,
   "friendliness": 9.2,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "residencia-universitaria-resa-barcelona-diagonal": {
@@ -8984,7 +8984,7 @@
   "cleanliness": 9.9,
   "value": 9.6,
   "friendliness": 10.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "yes"
  },
  "seville-your-way": {
@@ -9608,7 +9608,7 @@
   "cleanliness": 8.0,
   "value": 8.0,
   "friendliness": 8.0,
-  "selfcatering": "yes",
+  "selfcatering": "no",
   "meals": "no"
  },
  "vut-boente": {
