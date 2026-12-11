@@ -263,6 +263,7 @@
   }
 
   function resetGame() {
+    runActive = true; track('game_start');
     state='playing'; score=0; gameTick=0;
     huntFrame=0; frameTick=0; cooldown=0;
     arrows=[]; eland=[]; rhinos=[]; particles=[];
@@ -315,6 +316,20 @@
     }
     cooldown = COOLDOWN_F;
   }
+
+  // ── GOOGLE ANALYTICS ────────────────────────────────────────────────────────
+  // game_start = one hunt begun. game_over = hunt finished, with score and number of clicks/taps/key presses.
+  let runClicks = 0, runActive = false;
+  function track(name, params) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, Object.assign({ game_name: 'khoisan_hunter' }, params));
+  }
+  function trackEnd(reason) {
+    if (!runActive) return;
+    runActive = false;
+    track('game_over', { score: score, game_clicks: runClicks, end_reason: reason });
+    runClicks = 0;
+  }
+  window.addEventListener('pagehide', () => trackEnd('left_page'));   // left mid-hunt
 
   // ── UPDATE ───────────────────────────────────────────────────────────────────
   function update() {
@@ -468,6 +483,7 @@
   canvas.setAttribute('tabindex', '0');
 
   canvas.addEventListener('click', e => {
+    runClicks++;
     if (state==='start' || state==='dead') { resetGame(); return; }
     const rect = canvas.getBoundingClientRect();
     const high = (e.clientY - rect.top) < rect.height / 2;
@@ -476,6 +492,7 @@
 
   canvas.addEventListener('touchstart', e => {
     e.preventDefault();
+    runClicks++;
     if (state==='start' || state==='dead') { resetGame(); return; }
     const rect = canvas.getBoundingClientRect();
     const y = e.touches[0].clientY - rect.top;
@@ -502,6 +519,7 @@
     if (e.code==='ArrowUp') {
       if (!canvasInView) return;
       e.preventDefault();
+      if (!e.repeat) runClicks++;
       if (state==='start' || state==='dead') { resetGame(); return; }
       aimHigh = true;
       shoot(true);   // ↑ key fires a high arc shot directly
@@ -515,6 +533,7 @@
     if (e.code==='Space' || e.code==='Enter') {
       if (!canvasInView) return;
       e.preventDefault();
+      if (!e.repeat) runClicks++;
       if (state==='start' || state==='dead') { resetGame(); return; }
       shoot(false);  // Space/Enter fires flat
     }
@@ -537,6 +556,7 @@
   function checkAnnouncements() {
     if (state!==_lastState) {
       if (state==='playing') announce('Game started. Tap or press Space to shoot. Hold up arrow for high arc.');
+      if (state==='dead')    trackEnd('crashed');
       if (state==='dead')    announce('Game over. Score: '+score+'. Best: '+hiScore+'. Tap or press Enter to try again.');
       _lastState=state;
     }
