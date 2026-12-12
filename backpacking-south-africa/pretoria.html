@@ -27,7 +27,7 @@
   as="image"
   href="/assets/cartouche_backpacking_pretoria.webp"
   media="(min-width: 769px)"
-  fetchpriority="high"
+  fetchpriority="low"
 >
 
 <!-- Mobile -->
@@ -78,6 +78,17 @@
   gtag('config', 'G-8CFJW3TY8L');
 </script>
 
+<!-- Map loader: in the head (deferred) so the map is not queued behind the other scripts -->
+<script src="/assets/js/bb-map-loader.js?v=20261212a" defer></script>
+<!-- bb-map-hints:start (written by optimise-map-loading.mjs - safe to re-run) -->
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="preload" href="/assets/js/hostel-map.js?v=6.4" as="script" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js" as="script" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css" as="style" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="/assets/data/regions.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
+<!-- bb-map-hints:end -->
 </head>
 <body>
 
@@ -1680,7 +1691,6 @@ window.BB_TIPS = [
 <!-- Mobile menu end -->
 
 <!-- Map loader (replaces the iframe wake-up + filter script) -->
-<script src="/assets/js/bb-map-loader.js?v=20261208d" defer></script>
 
 <!-- Default Statcounter code for Backpackers Bible
 https://www.backpackersbible.com/ -->
