@@ -340,6 +340,21 @@
         .then(function (data) { SEARCH_DATA = data; })
         .catch(function () { SEARCH_DATA = []; });
 
+    /* Opens or closes a results list.
+       The desktop list sits inside the header, and the tour guide (#ma) is
+       stacked above the header, so while the guide is on screen it can swallow
+       clicks on the results. While the desktop list is open the whole header
+       is lifted above everything else, then put back when the list closes.
+       The mobile list is already in its own top-level layer (z-index 999999),
+       so it needs no lift. */
+    function setResultsOpen(resultsEl, isOpen) {
+        resultsEl.classList.toggle('is-open', isOpen);
+        if (resultsEl.id === 'site-search-results') {
+            var header = el('site-header');
+            if (header) header.style.zIndex = isOpen ? '999999' : '';
+        }
+    }
+
     function runSearch(query, resultsId) {
         var resultsEl = el(resultsId);
         if (!resultsEl) return;
@@ -348,7 +363,7 @@
 
         if (!query) {
             resultsEl.innerHTML = '';
-            resultsEl.classList.remove('is-open');
+            setResultsOpen(resultsEl, false);
             return;
         }
 
@@ -376,7 +391,7 @@
             }).join('');
         }
 
-        resultsEl.classList.add('is-open');
+        setResultsOpen(resultsEl, true);
     }
 
     function highlight(text, query) {
@@ -411,16 +426,22 @@
                     this.value ? 'true' : 'false');
             });
 
+            /* Pressing a result must not take focus off the input: the blur
+               below would close the list before the click has landed. */
+            desktopResults.addEventListener('mousedown', function (e) {
+                e.preventDefault();
+            });
+
             desktopInput.addEventListener('blur', function () {
                 setTimeout(function () {
-                    desktopResults.classList.remove('is-open');
+                    setResultsOpen(desktopResults, false);
                     desktopInput.setAttribute('aria-expanded', 'false');
                 }, 200);
             });
 
             desktopInput.addEventListener('focus', function () {
                 if (this.value) {
-                    desktopResults.classList.add('is-open');
+                    setResultsOpen(desktopResults, true);
                     desktopInput.setAttribute('aria-expanded', 'true');
                 }
             });
