@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.12: loads hostel-map.js v6.4, where the map is created without waiting for the hostel data; v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -299,7 +299,7 @@
       window.addEventListener('message', onMsg);
 
       var s = document.createElement('script');
-      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.2';
+      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.4';
       s.onerror = function () {
         window.removeEventListener('message', onMsg);
         // Put the poster back so the visitor still sees a map image

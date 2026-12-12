@@ -81,6 +81,15 @@
  *     "Tap the map to open it full-screen" but that tap is deliberately ignored in select mode, so it could not be moved at all.
  *     Cooperative gestures come back when select mode ends.
  *
+ * v6.4 changes (speed; nothing else changes):
+ *   - The map is now created as soon as MapLibre has loaded. It used to wait until hostels.json and regions.json had finished
+ *     downloading (1.8 MB for Spain), so the base map, style and tiles started loading only after all of that. They now load alongside it.
+ *   - hostels.json, regions.json (and the coastline file, if any) start downloading when this file runs, in parallel with MapLibre itself,
+ *     instead of after MapLibre had arrived.
+ *   - Everything that needs the hostel data (pins, region outlines, filters, the no-JavaScript list, BB_MAP_API and the BB_MAP_READY
+ *     signal) still runs in one go, once BOTH the map and the data are ready, whichever comes last. If the data cannot be fetched the
+ *     fallback picture is shown, exactly as before.
+ *
  * v6.1 change (offline app): when the browser is offline the map now waits up to 10 seconds to load from the saved
  *   offline copy before swapping in the fallback picture (it used to swap on the first map error).
  *
@@ -449,6 +458,17 @@
   `;
   document.head.appendChild(css);
 
+  // v6.4: start the data downloads now, in parallel with MapLibre, instead of after MapLibre has loaded.
+  const dataPromise = Promise.all([
+    // v4.3: a coastline-only map needs neither the hostels nor the regions
+    COAST_ONLY ? Promise.resolve({ features: [] }) : fetch(HOSTELS_URL).then(r => r.json()),
+    // A missing regions file is fine for a single-region page (no polygons are needed): fall back to {}
+    COAST_ONLY ? Promise.resolve({}) : fetch(REGIONS_URL).then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+    // v4.3: optional coastline lines (a missing file just means no lines)
+    COAST_URL ? fetch(COAST_URL).then(r => (r.ok ? r.json() : {})).catch(() => ({})) : Promise.resolve({})
+  ]);
+  dataPromise.catch(() => {});   // the failure is handled in initMap(); this only stops a second "uncaught" message in the console
+
   const cssLink = document.createElement('link');
   cssLink.rel   = 'stylesheet';
   cssLink.href  = cfg.maplibreCss || 'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css';
@@ -565,27 +585,9 @@
   }
 
   function initMap() {
-    Promise.all([
-      // v4.3: a coastline-only map needs neither the hostels nor the regions
-      COAST_ONLY ? Promise.resolve({ features: [] }) : fetch(HOSTELS_URL).then(r => r.json()),
-      // A missing regions file is fine for a single-region page (no polygons are needed): fall back to {}
-      COAST_ONLY ? Promise.resolve({}) : fetch(REGIONS_URL).then(r => (r.ok ? r.json() : {})).catch(() => ({})),
-      // v4.3: optional coastline lines (a missing file just means no lines)
-      COAST_URL ? fetch(COAST_URL).then(r => (r.ok ? r.json() : {})).catch(() => ({})) : Promise.resolve({})
-    ]).then(([hostelGeoJSON, regions, coast]) => {
-
-      const inRegion = f => f.properties.region === REGION || (Array.isArray(f.properties.regions) && f.properties.regions.indexOf(REGION) !== -1);
-      const features = REGION === 'national' ? hostelGeoJSON.features : hostelGeoJSON.features.filter(inRegion);
-      // v5.7: the other regions' hostels (regional pages only; cfg.neighbours = false turns this off)
-      const SHOW_NEIGHBOURS = cfg.neighbours !== false && !COAST_ONLY && REGION !== 'national';
-      const nbFeatures = SHOW_NEIGHBOURS ? hostelGeoJSON.features.filter(f => !inRegion(f)) : [];
-
-      const noscriptEl = wrap.querySelector('noscript');
-      if (noscriptEl) {
-        noscriptEl.innerHTML = `<ul aria-label="Hostel list">${
-          features.map(f => `<li><a href="${f.properties.anchor||'#'}">${f.properties.name}</a>${f.properties.address?' — '+f.properties.address:''}</li>`).join('')
-        }</ul>`;
-      }
+    // v6.4: the map is created straight away. The hostel data (already downloading since the top of this file) is only needed once
+    // the map has loaded, so the base map no longer waits for hostels.json. See the Promise.all further down.
+    try {
 
       // OpenFreeMap liberty style provides the base map: vector roads and labels that stay correctly
       // oriented regardless of map bearing. Used as it comes, with no satellite imagery on top.
@@ -817,7 +819,23 @@
         );
       });
 
-      map.on('load', () => {
+      // v6.4: everything below needs the hostel data AND the loaded map; it runs as soon as both are ready, whichever comes last.
+      // (A failed data download still ends in the fallback picture, as before.)
+      Promise.all([dataPromise, new Promise(resolve => map.once('load', resolve))]).then(([[hostelGeoJSON, regions, coast]]) => {
+
+        const inRegion = f => f.properties.region === REGION || (Array.isArray(f.properties.regions) && f.properties.regions.indexOf(REGION) !== -1);
+        const features = REGION === 'national' ? hostelGeoJSON.features : hostelGeoJSON.features.filter(inRegion);
+        // v5.7: the other regions' hostels (regional pages only; cfg.neighbours = false turns this off)
+        const SHOW_NEIGHBOURS = cfg.neighbours !== false && !COAST_ONLY && REGION !== 'national';
+        const nbFeatures = SHOW_NEIGHBOURS ? hostelGeoJSON.features.filter(f => !inRegion(f)) : [];
+
+        const noscriptEl = wrap.querySelector('noscript');
+        if (noscriptEl) {
+          noscriptEl.innerHTML = `<ul aria-label="Hostel list">${
+            features.map(f => `<li><a href="${f.properties.anchor||'#'}">${f.properties.name}</a>${f.properties.address?' — '+f.properties.address:''}</li>`).join('')
+          }</ul>`;
+        }
+
         map.resize();
 
         // ── SATELLITE ON REQUEST ───────────────────────────────────────────────
@@ -2163,9 +2181,9 @@
         // a click or pan to force the first draw.
         map.triggerRepaint();
 
-      }); // end map.on('load')
+      }, err => { console.error('BB map error:',err); showOffline(err); });   // end of the map + data handler (a data download that fails ends here)
 
-    }).catch(err => { console.error('BB map error:',err); showOffline(err); });
+    } catch (err) { console.error('BB map error:',err); showOffline(err); }
   }
 
 })();
