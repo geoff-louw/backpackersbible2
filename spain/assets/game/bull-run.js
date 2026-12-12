@@ -166,7 +166,21 @@ function reset() {
   distance = 0; bgOffset = 0;
   spawnT = OPENING_START; spawnCount = 0; sinceBoss = 0; bossAt = randInt(BOSS_EVERY[0], BOSS_EVERY[1]); bufJump = 0; bufRoll = 0;
 }
-function startGame() { reset(); paused = false; state = 'playing'; announce('Game started. Bulls are charging. Jump single bulls and somersault over pairs.'); }
+function startGame() { reset(); paused = false; state = 'playing'; announce('Game started. Bulls are charging. Jump single bulls and somersault over pairs.'); runActive = true; track('game_start'); }
+
+/* ================= GOOGLE ANALYTICS ================= */
+/* game_start = one run begun. game_over = run finished, with distance and number of clicks/taps/key presses. */
+let runClicks = 0, runActive = false;
+function track(name, params) {
+  if (typeof window.gtag === 'function') window.gtag('event', name, Object.assign({ game_name: 'running_of_the_guru' }, params));
+}
+function trackEnd(reason) {
+  if (!runActive) return;
+  runActive = false;
+  track('game_over', { score: metres(), game_clicks: runClicks, end_reason: reason });
+  runClicks = 0;
+}
+window.addEventListener('pagehide', () => trackEnd('left_page'));   // left mid-run
 
 /* ================= INPUT ================= */
 function doJump() {
@@ -195,6 +209,7 @@ ui.addEventListener('keydown', e => {
   const k = e.key;
   if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', ' '].includes(k)) e.preventDefault();
   if (e.repeat) return;
+  if (['arrowleft', 'arrowright', 'arrowup', 'arrowdown', ' ', 'a', 'd', 'w', 's'].includes(k.toLowerCase())) runClicks++;
   if (k === 'ArrowLeft' || k === 'a' || k === 'A') keys.left = true;
   else if (k === 'ArrowRight' || k === 'd' || k === 'D') keys.right = true;
   else if (k === ' ' || k === 'ArrowUp' || k === 'w' || k === 'W') action(doJump);
@@ -217,12 +232,14 @@ cvs.addEventListener('blur', () => root.classList.remove('br-kb'));
 
 cvs.addEventListener('pointerdown', () => {
   cvs.focus({ preventScroll: true });
+  runClicks++;
   if (paused || state === 'ready' || state === 'over') action(doJump);
 });
 
 root.querySelectorAll('.br-pad button').forEach(b => {
   const k = b.dataset.k;
   const down = () => {
+    runClicks++;
     if (k === 'left') keys.left = true;
     else if (k === 'right') keys.right = true;
     else action(k === 'jump' ? doJump : doRoll);
@@ -322,6 +339,7 @@ function update(dt) {
     if (!hitboxes(b).some(r => gx < r.x + r.w && gx + GURU_HB.w > r.x && gy < r.y + r.h && gy + GURU_HB.h > r.y)) continue;
     {
       state = 'over'; overT = 0;
+      trackEnd('crashed');
       const m = metres();
       const isBest = m > best;
       if (isBest) { best = m; try { localStorage.setItem('bullrun-best', String(best)); } catch (e) {} }
