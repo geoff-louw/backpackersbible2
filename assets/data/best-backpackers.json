@@ -1,0 +1,1200 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.40929,
+          -33.91031
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "big-backpackers",
+        "name": "B.I.G. BACKPACKERS",
+        "address": "18 Thornhill Rd, Green Point, Cape Town, 8005",
+        "phone": "+27214340688",
+        "email": "info@bigbackpackers.com",
+        "website": "bigbackpackers.com",
+        "info": "B.I.G. Backpackers, also known as THE BIG – Luxury Backpackers, is located on Thornhill Road in Green Point, within easy reach of several of Cape Town’s best-known attractions. The property combines dormitory accommodation with private rooms, including mixed and female-only dorm options. Its rooms are individually styled, and listings describe them as en suite, although room layouts and sizes vary, so check the details of your chosen category before booking. Facilities include an outdoor swimming pool, kitchen, communal lounge and dining areas, barbecue facilities, free Wi-Fi and parking. A continental breakfast is included, and the hostel can help arrange excursions and airport transfers. The atmosphere is generally described as relaxed and sociable rather than party-focused, with breakfasts and common areas offering opportunities to meet other travellers. The V&A Waterfront, Cape Town Stadium and Sea Point Promenade are within walking distance, making B.I.G. a convenient base for exploring the city.",
+        "anchor": "#big-backpackers",
+        "googleRating": "4.7 / 5",
+        "booking": "https://www.booking.com/hotel/za/the-b-i-g-backpackers.en-gb.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/59426/the-big/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27724942197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41854,
+          -33.92211
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "ninety-one-loop-boutique-hostel",
+        "name": "91 LOOP BOUTIQUE HOSTEL",
+        "address": "91 Loop Street, Cape Town CBD, 8001",
+        "phone": "+27212861469",
+        "email": "hello@91loop.co.za",
+        "website": "91loop.co.za",
+        "info": "91 Loop Boutique Hostel brings a contemporary, design-conscious approach to backpacker accommodation in the heart of Cape Town. The property offers a wide choice of accommodation, including mixed dormitories, female-only dorms, private en-suite rooms and distinctive capsule-style sleeping pods. The dormitories feature individual reading lights, charging points, lockers and en-suite bathrooms, while the pods provide additional privacy with individual curtains and personal storage. Communal facilities include a courtyard with outdoor seating and barbecue facilities, free Wi-Fi, a 24-hour reception and an on-site restaurant and bar, The Honey Badger. Breakfast is available, and the hostel organises activities including walking tours, movie nights and excursions around the city. Its central position places Greenmarket Square, Long Street and Bree Street within easy walking distance, with their restaurants, cafés, shops and nightlife. Combining modern facilities, unusual sleeping arrangements and a sociable atmosphere, 91 Loop appeals to travellers wanting hostel prices with a little extra comfort.",
+        "anchor": "#ninety-one-loop-boutique-hostel",
+        "googleRating": "4.4 / 5",
+        "booking": "https://www.booking.com/hotel/za/91-loop.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/100300/91-loop/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41649,
+          -33.92525
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "long-street-backpackers",
+        "name": "LONG STREET BACKPACKERS",
+        "address": "209 Long Street, Cape Town CBD, 8000",
+        "phone": "+27214230615",
+        "email": "reservations@longstreetbackpackers.co.za",
+        "website": "longstreetbackpackers.co.za",
+        "info": "Long Street Backpackers occupies a colourful building at 209 Long Street, right in the heart of Cape Town’s lively city centre. This established hostel has a distinctly social, party-friendly atmosphere, making it a popular choice for travellers looking to meet people and experience the city’s nightlife. Accommodation includes mixed dormitories, single rooms, twin rooms and doubles, with shared bathroom facilities. Communal amenities include a self-catering kitchen, television lounge, bar, pool table and free Wi-Fi. The hostel also has an attractive internal courtyard with seating and barbecue facilities, as well as several balconies overlooking Long Street, providing plenty of opportunities to relax and socialise. Its central location puts restaurants, cafés, bars and nightlife within easy walking distance. The Company’s Garden and Iziko South African Museum are nearby, while Table Mountain and the V&A Waterfront are accessible by public transport or a longer walk. Expect an energetic city-centre experience rather than a quiet retreat.",
+        "anchor": "#long-street-backpackers",
+        "googleRating": "4.3 / 5",
+        "booking": "https://www.booking.com/hotel/za/longstreet-backpackers.en-gb.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/1220/long-street-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27214230615"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41038,
+          -33.92714
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "villa-viva-cape-town",
+        "name": "VILLA VIVA CAPE TOWN",
+        "address": "74 New Church St, Tamboerskloof, Cape Town, 8001",
+        "phone": "+27214234530",
+        "email": "stay@villaviva-capetown.com",
+        "website": "villaviva-capetown.com",
+        "info": "Villa Viva Cape Town is a colourful, socially minded hostel and guesthouse spread across four adjoining houses in the Tamboerskloof neighbourhood. With views towards Table Mountain, the property combines traditional Cape Town architecture with creative communal spaces and a relaxed, sociable atmosphere. Accommodation includes mixed dormitories, female-only dorms, private rooms and a self-contained studio apartment. Some rooms have en-suite bathrooms, while others share facilities. Guests have access to an outdoor swimming pool, garden courtyards, a communal kitchen, lounge, café and bar. Continental breakfast, Wi-Fi and laundry facilities are also available. A distinctive feature of Villa Viva is its connection with Viva con Agua, an international social organisation supporting access to clean water and sanitation. The hostel incorporates this social mission into its identity, making it more than simply a place to sleep. Its central location provides convenient access to Kloof Street, Long Street, the Company’s Garden and Cape Town’s museums.",
+        "anchor": "#villa-viva-cape-town",
+        "googleRating": "4.6 / 5",
+        "booking": "https://www.booking.com/hotel/za/the-backpack-africa-travel-centre.en-gb.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/984/villa-viva-cape-town/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41012,
+          -33.92751
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "zebra-crossing-backpacker-lodge",
+        "name": "ZEBRA CROSSING BACKPACKER LODGE",
+        "address": "82 New Church Street, Tamboerskloof, Cape Town, 8001",
+        "phone": "+27214221265",
+        "email": "info@zebracrossingbp.com",
+        "website": "zebracrossingbp.com",
+        "info": "Zebra Crossing Backpacker Lodge is a long-established Cape Town hostel, having welcomed travellers for more than three decades. Situated on New Church Street in the Gardens neighbourhood, it occupies a leafy residential setting within easy reach of the city centre. Accommodation includes mixed and female-only dormitories, as well as private single, double, twin and multi-bed rooms. Dormitories have individual lockers, while private rooms include towels and quality linen. Shared facilities include a well-equipped self-catering kitchen, communal lounges, a book exchange and a piano. Outside, guests can relax in the garden courtyard or gather around the braai area for social evenings. The hostel also provides free Wi-Fi, laundry services, luggage storage and a travel desk offering assistance with local tours. Limited off-street parking is available for an additional charge. Zebra Crossing promotes a relaxed, home-away-from-home atmosphere, making it a good option for independent travellers seeking a friendly base for exploring Cape Town.",
+        "anchor": "#zebra-crossing-backpacker-lodge",
+        "googleRating": "4.4 / 5",
+        "booking": "https://www.booking.com/hotel/za/zebra-crossing-backpacker.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/13430/zebra-crossing/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27766017041"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.40638,
+          -33.9078
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "curiocity-green-point",
+        "name": "CURIOCITY GREEN POINT",
+        "address": "153 Main Rd, Green Point, Cape Town, 8005",
+        "phone": "+27214334310",
+        "email": "stay@curiocitycapetown.com",
+        "website": "curiocity.africa",
+        "info": "CURIOCITY Green Point is a contemporary hybrid hostel and hotel situated on Main Road, combining shared accommodation with the comfort of private suites and self-catering apartments. Accommodation options include shared rooms, private en-suite rooms, family suites and studio-style apartments, some featuring balconies and kitchenettes. The property has a communal kitchen, lounge and outdoor social areas, with a swimming pool providing somewhere to cool off after exploring the city. Guests can also enjoy the on-site bar, terrace, yoga classes and live music. A 24-hour reception, laundry facilities, luggage storage and tour desk add to the practical amenities, while staff can help arrange excursions and local experiences. The atmosphere is sociable without being exclusively party-oriented, making it suitable for solo travellers, couples and small groups. Its Green Point location provides convenient access to Cape Town Stadium, Green Point Park and the V&A Waterfront, with restaurants, cafés and shops close by. It offers a more hotel-like hostel experience.",
+        "anchor": "#curiocity-green-point",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/curiocity-cape-town.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/302857/curiocity-green-point/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27663524511"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4691,
+          -34.10792
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "african-soul-surfer-backpackers",
+        "name": "AFRICAN SOUL SURFER BACKPACKERS",
+        "address": "Surfers Corner, 13 York Road, Muizenberg, Cape Town, 7945",
+        "phone": "+27217881771",
+        "email": "info@africansoulsurfer.co.za",
+        "website": "africansoulsurfer.co.za",
+        "info": "African Soul Surfer is a beachfront surf hostel situated directly at Surfers Corner in Muizenberg, one of Cape Town’s best-known surfing destinations. Its accommodation includes private single, double, twin and family rooms, with some featuring en-suite bathrooms, sea views and private balconies. Female-only dormitories are also available, although the hostel currently advertises that shared dormitory accommodation is no longer offered for individual bookings. The property combines a relaxed surf-lodge atmosphere with a strong emphasis on wellness and community. Facilities include a communal kitchen, sea-facing yoga studio, co-working space and The Commons café and bar, which serves healthy food, coffee and drinks. Live music, art exhibitions and other cultural events feature in the programme. Surf lessons, equipment hire, coaching and surf camps can be arranged, while yoga classes offer an alternative way to unwind. With the beach immediately outside and restaurants, surf shops and Muizenberg village nearby, it is an excellent base for surfing and exploring the False Bay coastline.",
+        "anchor": "#african-soul-surfer-backpackers",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/african-soul-surfer.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/299441/african-soul-surfer/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27768057984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4069,
+          -33.93435
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "curiocity-kloof-street",
+        "name": "CURIOCITY KLOOF STREET",
+        "address": "112 Kloof Street, Gardens, Cape Town, 8001",
+        "phone": "+27105900210",
+        "email": "Kloof@curiocity.africa",
+        "website": "curiocity.africa",
+        "info": "CURIOCITY Kloof Street is a design-led hostel and apart-hotel situated on one of Cape Town’s most popular restaurant and entertainment streets. The property caters for a wide range of travellers, with accommodation ranging from mixed and female-only dormitories to private double rooms, deluxe suites and larger family apartments. The dormitories accommodate up to four or six guests and include en-suite bathrooms, individual charging points and storage facilities. Communal spaces include a shared kitchen, co-working areas, an outdoor lounge and a boma with views towards Table Mountain and the city. The property also incorporates a Bootlegger café, while organised activities provide opportunities to explore Cape Town and meet fellow travellers. These include guided excursions, hiking, yoga and social gatherings such as braai nights. Kloof Street is lined with independent cafés, restaurants and bars, all within easy walking distance. CURIOCITY offers a more contemporary, apartment-style hostel experience, combining social facilities with options for greater privacy and comfort.",
+        "anchor": "#curiocity-kloof-street",
+        "googleRating": "4.7 / 5",
+        "booking": "https://www.booking.com/hotel/za/112-kloof-street-apartments.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/327937/curiocity-kloof-street/",
+        "regions": [
+          "best-south-africa",
+          "cape-town"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27604884746"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.36977,
+          -34.05504
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "nothando-backpackers",
+        "name": "NOTHANDO BACKPACKERS ★",
+        "address": "5 Wilder Street, Plettenberg Bay, 6600",
+        "phone": "+27445330220",
+        "email": "info@nothando.co.za",
+        "website": "nothando.co.za",
+        "info": "Nothando Backpackers Lodge is a well-established, highly rated hostel in a quiet, tree-lined residential street in central Plettenberg Bay. The accommodation includes mixed dormitories, private double and twin rooms, and a family room with its own patio. Some private rooms have en-suite bathrooms, while others share bathroom facilities. All rooms have garden views, and tea- and coffee-making facilities are provided. Guests can use the communal self-catering kitchen, shared lounge and garden, with outdoor seating and a fireplace for evening braais. There is also a relaxed bar where travellers can meet and socialise. Free Wi-Fi is available throughout the property, and secure off-street parking is provided behind a gate. The hostel offers a tour desk and can help arrange transport to local adventure activities, including visits to Monkeyland and the Bloukrans bungy jump. Central Beach is about a 15-minute walk away, while the shops, restaurants and cafés of the town centre are approximately 500 metres from the property.",
+        "anchor": "#nothando-backpackers",
+        "googleRating": "4.6 / 5",
+        "booking": "https://www.booking.com/hotel/za/nothando-backpackers-lodge.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/319728/nothando/",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27828259811"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.56594,
+          -33.99528
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "wilderness-beach-house",
+        "name": "WILDERNESS BEACH HOUSE BACKPACKERS",
+        "address": "1 Western Road, Wilderness, 6560",
+        "phone": "+27714951814",
+        "email": "info@wildernessbeachhouse.com",
+        "website": "wildernessbeachhouse.com",
+        "info": "Wilderness Beach House Backpackers is a hillside hostel overlooking the Indian Ocean, approximately 100 metres from Wilderness Beach. Its accommodation caters for different budgets, with two mixed dormitories offering a total of 27 beds, private rooms with shared bathrooms, en-suite rooms and garden tents. The dormitories have sea-view decks, while linen and lockers are provided. Guests have access to a communal kitchen and shared bathrooms. Free Wi-Fi is available throughout the property. The on-site Beach House Bar and Kitchen serves wood-fired pizzas, light meals and drinks, with ocean views from its outdoor deck. The venue also hosts live music, including open-mic evenings and Sunday sessions. Wilderness village is within walking distance, while the surrounding Garden Route offers beaches, forests, lagoons and outdoor activities. The hostel is suited to travellers wanting a beachside base with a choice of dormitory or private accommodation and a social bar on the premises.",
+        "anchor": "#wilderness-beach-house",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/beach-house-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/52697/wilderness-beach-house-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27714951814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.57552,
+          -33.99459
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "wilderness-backpackers",
+        "name": "WILDERNESS BACKPACKERS",
+        "address": "196 George Rd, Wilderness, George, 6560",
+        "phone": "+27796310485",
+        "email": "wildernessbackpackers7@gmail.com",
+        "website": "wildernessbackpackers.africa",
+        "info": "Wilderness Backpackers is a centrally located hostel in the village of Wilderness on the Garden Route. The property offers shared dormitory accommodation as well as private double rooms with en-suite bathrooms. Guests can use a communal kitchen and relax in the garden, where patio loungers and hammocks provide outdoor seating beneath the milkwood trees. Free Wi-Fi is available. The hostel is close to the Touw River and around five minutes on foot from Wilderness Beach. Its village location also puts restaurants, shops and activities within easy reach. Nearby attractions and pursuits include the Map of Africa viewpoint, hiking trails, canoeing, kayaking and paragliding. However, there is an important drawback: the property is right next to the national road, so passing traffic can make it noisy. Light sleepers may find this disruptive, particularly if their room faces the road. It is a practical base for exploring Wilderness, but not necessarily the quietest place to stay.",
+        "anchor": "#wilderness-backpackers",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/wilderness-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/333292/wilderness-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27796310485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.59997,
+          -33.99263
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "fairy-knowe-backpackers",
+        "name": "FAIRY KNOWE BACKPACKERS",
+        "address": "1 Dumbleton Road, Wilderness, 6560",
+        "phone": "+27813550137",
+        "email": "info@wildernessbackpackers.com",
+        "website": "wildernessbackpackers.com",
+        "info": "Fairy Knowe Backpackers is a large, leafy property in Wilderness, set beside the Touw River and surrounded by extensive indigenous forest. The grounds give the place a spacious, natural feel, with plenty of room to explore and relax among the trees. Accommodation includes dormitory beds, private rooms and camping, catering for travellers with different budgets. Some private rooms have en-suite bathrooms, while others share facilities. Guests have access to a communal self-catering kitchen, lounge, bar and pool table, as well as outdoor braai areas. The river is close by, and kayaks can be hired for exploring the water. The surrounding Wilderness area offers hiking, birdwatching, canoeing and access to the trails and natural attractions of Wilderness National Park. With its extensive grounds, forest setting and riverside location, Fairy Knowe offers a different experience from a small, town-centre hostel. It is a place to settle in and enjoy the natural surroundings.",
+        "anchor": "#fairy-knowe-backpackers",
+        "googleRating": "4.4 / 5",
+        "booking": "https://www.booking.com/hotel/za/fairy-knowe-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/59083/fairy-knowe-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27834438384"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.88294,
+          -33.9728
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "tube-n-axe",
+        "name": "TUBE 'N AXE BUDGET ACCOMMODATION",
+        "address": "85 Darnell Street, Storms River, 6308",
+        "phone": "+27422811757",
+        "email": "info@tubenaxe.co.za",
+        "website": "tubenaxe.co.za",
+        "info": "Tube ’n Axe is a long-established backpackers lodge in the centre of Storms River Village, serving as a base for exploring the Tsitsikamma region. The property offers a wide choice of accommodation, including shared dormitories, private en-suite rooms, wooden cabins, luxury safari tents and group accommodation. There is also a designated camping area. Communal facilities include a restaurant, licensed bar, swimming pool, pool table, foosball and a large garden with an outdoor bonfire area. The restaurant serves meals throughout the day, while the outdoor fire provides a natural gathering point for guests in the evenings. Secure parking and free Wi-Fi are available, and the lodge operates a licensed shuttle service to local attractions and activities. Several of Tsitsikamma’s best-known adventures are close by, including Blackwater Tubing, Tsitsikamma Canopy Tours, Bloukrans Bungy and the trails of the national park. It is particularly well positioned for backpackers wanting to combine affordable accommodation with outdoor adventure.",
+        "anchor": "#tube-n-axe",
+        "googleRating": "4.3 / 5",
+        "booking": "https://www.booking.com/hotel/za/tube-n-axe-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/16476/tube-n-axe-backpackers-lodge/",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27761530151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.14312,
+          -34.18072
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "mile-crunchers-backpackers",
+        "name": "MILE CRUNCHERS BACKPACKERS",
+        "address": "7 Church Street, CBD, Mossel Bay, 6500",
+        "phone": "+27446904462",
+        "email": "milecrushers@gmail.com",
+        "website": "milecrunchers.co.za",
+        "info": "Mile Crunchers Backpackers and Hostelling is a centrally located hostel in the heart of Mossel Bay, making it a convenient stop for travellers exploring the Garden Route. Accommodation includes mixed dormitories, private double rooms and larger rooms suitable for families or groups. Guests share bathroom facilities, while communal amenities include a self-catering kitchen, lounge, games room and outdoor terrace. There is also a barbecue area and outdoor fireplace, providing places to relax and meet other travellers. Practical facilities include free Wi-Fi, laundry services, secure off-street parking and luggage storage. The hostel caters for a variety of groups, including sports teams, school parties, church groups, volunteers and independent backpackers. Its Church Street location is particularly useful: the Bartolomeu Dias Museum Complex is nearby, the historic Post Office Tree is a short walk away, and Santos Beach is only a few minutes on foot. It is a practical, no-frills base for discovering Mossel Bay on a budget.",
+        "anchor": "#mile-crunchers-backpackers",
+        "googleRating": "4.0 / 5",
+        "booking": "https://www.booking.com/hotel/za/mile-crunchers-backpackers-mossel-bay.html",
+        "regions": [
+          "best-south-africa",
+          "garden-route"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.14688,
+          -31.9888
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "coffee-shack-backpackers",
+        "name": "COFFEE SHACK BACKPACKERS",
+        "address": "1 Coffee Shack Way, Coffee Bay, 5082",
+        "phone": "+27475752048",
+        "email": "happydays@coffeeshack.co.za",
+        "website": "coffeeshack.co.za",
+        "info": "Coffee Shack is one of South Africa’s legendary backpackers, occupying a spectacular beachfront position in Coffee Bay on the Wild Coast. The property offers a choice of six- to eight-bed dormitories, traditional thatched rondavels, private rooms, a self-catering house and camping. Communal facilities include a bar, restaurant, shared kitchens and outdoor social spaces, with the beach practically on the doorstep. Surf lessons, guided hikes to Hole in the Wall and Mapuzi Caves, village walks and cultural experiences are among the organised activities. The hostel has long been famous for its sociable atmosphere and parties, and recent reviews suggest that its party reputation is still alive. March 2026 guests specifically mention fun parties, while June 2026 visitors praise the lively, welcoming social scene. However, the atmosphere also accommodates surfers, hikers and travellers seeking a more relaxed Wild Coast experience.",
+        "anchor": "#coffee-shack-backpackers",
+        "googleRating": "4.6 / 5",
+        "booking": "https://www.booking.com/hotel/za/coffee-shack-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/988/coffee-shack-adventure-backpackers-and-accommodation/",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27836564350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.01036,
+          -32.14006
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "bulungula-lodge",
+        "name": "BULUNGULA LODGE",
+        "address": "Nqileni Village, Xhora Mouth AA, Elliotdale District, 5070",
+        "phone": "+27475778900",
+        "email": "paradise@bulungula.com",
+        "website": "bulungula.com",
+        "info": "Bulungula Lodge is an outstanding example of community-based tourism, set on a remote stretch of the Wild Coast at the mouth of the Xhora River. The lodge is 100% owned and managed by the local Nqileni Xhosa community, with profits reinvested in village development. It also employs local residents and has helped establish a network of community-owned tourism businesses, ensuring that visitors’ money benefits the people who live here. Accommodation includes traditional Xhosa rondavels, backpacker dormitories, forest cabins and camping. The off-grid property is solar-powered, with compost toilets and environmentally conscious facilities. Guests can enjoy meals prepared by local cooks, or take part in activities run by community members, including village and cultural tours, guided coastal hikes, fishing, canoeing, drumming and traditional experiences. The lodge also helped give rise to the Bulungula Incubator, which works on education, health, nutrition and sustainable livelihoods. This is far more than somewhere to sleep: it is a remarkable model of tourism that puts the host community first.",
+        "anchor": "#bulungula-lodge",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/bulungula-lodge.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/309369/bulungula-lodge/",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27833915525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.08305,
+          -32.06656
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "wild-lubanzi-backpackers",
+        "name": "WILD LUBANZI BACKPACKERS LODGE",
+        "address": "Lubanzi Village, Mavaleleni Shinira, 5100",
+        "phone": "+27785308997",
+        "email": "wild@lubanzi.co.za",
+        "website": "lubanzi.co.za",
+        "info": "Wild Lubanzi EcoArt Backpackers is a wonderfully rustic, off-grid retreat perched on a hillside overlooking the beach and the traditional Xhosa village of Lubanzi. Built using reclaimed, upcycled and locally sourced materials, the property has a distinctly handmade character, with quirky accommodation ranging from an eight-bed dormitory to private safari tents and a small hobbit-style house. There is also camping, while neighbouring Ndawo’s Homestay offers additional family rooms and a traditional rondavel. Communal facilities include a fully equipped self-catering kitchen, braai area, shared bathrooms and free Wi-Fi. The lodge runs on solar power, so electricity and hot water are limited and guests are asked to be mindful of water use. The surrounding area is ideal for walking, with nearby caves, the Mncwasa River mouth and coastal hiking routes. Local guides can arrange village experiences and outdoor activities, while free luggage transfers are available for hikers travelling between participating backpackers. This is a remote, laid-back stop for travellers seeking an authentic Wild Coast experience.",
+        "anchor": "#wild-lubanzi-backpackers",
+        "googleRating": "4.7 / 5",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27785308997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.20895,
+          -31.93658
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "vukani-backpackers",
+        "name": "VUKANI BACKPACKERS",
+        "address": "Tshani Village, Mankosi A/A, Ngqeleni, 5100",
+        "phone": "+27718576989",
+        "email": "stay@vukanibackpackers.co.za",
+        "website": "vukanibackpackers.co.za",
+        "info": "Vukani Backpackers is a rustic, off-grid lodge perched in the hills above the Mdumbi coastline, with sweeping views across the surrounding landscape. It offers a relaxed, sociable base for exploring this remote stretch of the Wild Coast, with Mdumbi Beach about a 12-minute walk away. The accommodation is complemented by a restaurant and bar, with the on-site Tank & Tackle Restaurant providing a place to enjoy food and drinks while taking in the scenery. The lodge promotes a range of outdoor and cultural experiences, including hiking, surfing, kayaking and opportunities to connect with local village life. Its elevated position and wooden deck make the most of the coastal and river views, while the remote setting is part of its appeal for travellers looking to get away from busier tourist centres. Vukani is a good alternative to the more established Mdumbi Backpackers nearby, offering its own distinct atmosphere and a convenient base for enjoying the beaches and rural surroundings.",
+        "anchor": "#vukani-backpackers",
+        "googleRating": "4.8 / 5",
+        "hostelworld": "https://www.hostelworld.com/pwa/hosteldetails.php/Vukani-Backpackers/Port-St-Johns/301185",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27718576989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.11023,
+          -32.83675
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "buccaneers-chintsa-ss",
+        "name": "BUCCANEERS LODGE & BACKPACKERS",
+        "address": "1 David Way, Chintsa West, 5275",
+        "phone": "+27437343012",
+        "email": "info@buccaneers.co.za",
+        "website": "buccaneers.co.za",
+        "info": "Buccaneers is a Wild Coast institution, historically regarded as one of South Africa’s outstanding backpackers. Set on a sprawling, forested hillside overlooking Chintsa Lagoon and the sweeping bay, the property has private beach access and an extraordinary natural setting. However, it has evolved considerably from its backpacker roots. Rebranded as Buccaneers Beach Lodge in 2025, it now caters increasingly to couples, families, local holidaymakers, weddings, conferences and longer-stay guests, rather than primarily to young international backpackers. Accommodation still spans a broad range: two eight-bed dormitories, budget en-suite rooms, sea-view suites, family cottages and a large campsite tucked into the dune bush. There is a swimming pool, restaurant, Lee’s Pub, communal kitchens, a games area and plenty of outdoor space. Canoeing on the lagoon, surfing, beach walks and horse riding are among the activities. The social atmosphere remains, but the character of the place has shifted towards a more comfortable, mixed-market coastal resort. Backpackers can still stay here, but should not expect quite the same international hostel scene that made Buccaneers famous.",
+        "anchor": "#buccaneers-chintsa-ss",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/buccaneers-lodge-amp-backpackers.en-gb.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/1353/buccaneers-beach-lodge/",
+        "regions": [
+          "best-south-africa",
+          "sunshine-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27663172858"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.21387,
+          -31.93964
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "mdumbi-backpackers",
+        "name": "MDUMBI BACKPACKERS",
+        "address": "Tshani Village, Mankosi A/A, Ngqeleni, 5100",
+        "phone": "+27834611834",
+        "email": "mdumbi@mdumbi.co.za",
+        "website": "mdumbi.co.za",
+        "info": "Mdumbi Backpackers is a well-established, community-focused lodge set on a hill overlooking the beautiful beach and coastline of the Wild Coast. Founded in 2002, it has become one of the region’s best-known examples of sustainable, community-based tourism. The business has a distinctive ownership model in which local employees share in its profits, while many of the activities and supporting services are independently owned by members of the surrounding community. Accommodation ranges from traditional Xhosa rondavel dormitories and private rooms to ocean-view safari tents and camping. Communal facilities include a fully equipped kitchen, lounge with pool table, braai areas, solar-heated showers and the Mdumbi Café, which serves home-cooked meals. There's plenty to do, from surfing, swimming and snorkelling to kayaking on the Mdumbi River, village tours, cultural experiences and coastal hikes. The atmosphere is relaxed and sociable, with a strong emphasis on connecting visitors with local people and the natural environment. It is a particularly rewarding stop for travellers wanting more than just a beach holiday.",
+        "anchor": "#mdumbi-backpackers",
+        "googleRating": "4.7 / 5",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27834611834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.36769,
+          -31.75191
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "the-kraal-backpackers",
+        "name": "THE KRAAL BACKPACKERS",
+        "address": "Mpande District, Tsweleni, Port St. Johns, 5120",
+        "phone": "+27828714964",
+        "email": "info@thekraal.co.za",
+        "website": "thekraal.co.za",
+        "info": "The Kraal is an off-grid eco-lodge and backpackers tucked into a sheltered hollow in the hills above Mpande Beach on the Wild Coast. Its setting is unusual: while the surrounding hillsides are largely open and grass-covered, the owner has painstakingly established a lush garden of indigenous plants within the property. The result is a striking green oasis that feels almost unexpected in this exposed landscape, and is a testament to a real commitment to nurturing the local environment. The lodge has been operating off-grid for more than 27 years and describes itself as closely connected to the surrounding community, whose residents work at and contribute to the business. Accommodation includes dormitory beds, double rooms and safari tents. Facilities and activities include home-style cooking, fishing, hiking, trail running, surfing, snorkelling and river paddling. The beach is a short walk away, and the lodge offers a peaceful, remote base for exploring this beautiful part of the Wild Coast.",
+        "anchor": "#the-kraal-backpackers",
+        "googleRating": "4.6 / 5",
+        "regions": [
+          "best-south-africa",
+          "wild-coast"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27828714964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4264,
+          -29.74596
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "khotso-lodge",
+        "name": "KHOTSO LODGE & HORSE TRAILS",
+        "address": "Drakensberg Gardens Road, Underberg, 3257",
+        "phone": "+27824125540",
+        "email": "info@khotso.co.za",
+        "website": "khotso.co.za",
+        "info": "Khotso Lodge & Horse Trails is an adventure-oriented backpackers and working farm situated in the foothills of the Southern Drakensberg, just outside Underberg. Established by adventurer Steve Black, the property has been welcoming travellers for more than two decades and is particularly renowned for its horseback expeditions into Lesotho. Accommodation includes mixed dormitories, private double and twin rooms, en-suite rooms, traditional self-catering rondavels, a large log cabin and streamside campsites. The main lodge provides communal spaces for meals and socialising, with a shared kitchen and bar. Outdoor facilities include braai areas, mountain swimming pools and access to walking and cycling trails. Activities range from short horse rides and multi-day Lesotho expeditions to hiking, mountain biking and tubing on the Mzimkhulu River. The lodge is also conveniently positioned for exploring Sani Pass and the surrounding mountain wilderness. Its sociable atmosphere and extensive adventure programme make it a popular base for outdoor enthusiasts and independent travellers.",
+        "anchor": "#khotso-lodge",
+        "googleRating": "4.6 / 5",
+        "regions": [
+          "best-south-africa",
+          "drakensberg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27824125540"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.81858,
+          -28.51372
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "maluti-backpackers",
+        "name": "MALUTI BACKPACKERS",
+        "address": "3232 Nteo Street, Phuthaditjhaba-A, Phuthaditjhaba, 9866, Free State",
+        "phone": "+27761934444",
+        "email": "bookings@malutibackpackers.co.za",
+        "website": "malutibackpackers.co.za",
+        "info": "Maluti Backpackers is a guesthouse-style backpacker stop in Phuthaditjhaba, beneath the Maluti Mountains in the eastern Free State. Its most important advantage for hikers is its position: at approximately 25 kilometres, or around 30 minutes by road, from Sentinel Car Park, it is the closest backpacker accommodation to the starting point of the popular Tugela Falls hike. That makes it a particularly practical overnight base for travellers planning an early start on the mountain. The property offers private accommodation rather than conventional dormitory-style hostel rooms, with double, twin and multi-bed options, as well as self-catering units. En-suite bathrooms, kitchen facilities, complimentary Wi-Fi and on-site parking are listed among its amenities. The lodge also advertises guided hiking and tours, shuttle and transport arrangements, and locally guided township experiences. Mountain views and its location in Phuthaditjhaba give guests a taste of the Maluti region and its surrounding communities.",
+        "anchor": "#maluti-backpackers",
+        "googleRating": "3.9 / 5",
+        "booking": "https://www.booking.com/hotel/za/maluti-backpackers-phuthaditjhaba1.html",
+        "regions": [
+          "best-south-africa",
+          "drakensberg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27761934444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.15882,
+          -28.64329
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "amphitheatre-backpackers",
+        "name": "AMPHITHEATRE BACKPACKERS LODGE",
+        "address": "R74, Northern Drakensberg, Bergville, 3350",
+        "phone": "+27828559767",
+        "email": "bookings@amphibackpackers.co.za",
+        "website": "amphibackpackers.com",
+        "info": "Amphitheatre Backpackers Lodge is situated on the R74 in the Northern Drakensberg, with views towards the dramatic Amphitheatre escarpment. It offers a mix of shared dormitories, private rooms and camping, catering for independent travellers, hikers and groups. The dormitories have shared bathrooms, while private rooms vary between en-suite and shared facilities. Some rooms include kitchenettes or verandahs. Communal facilities include a restaurant, bar, shared kitchens, barbecue areas and a swimming pool. There is also a rock pool, hot tub, pool table and table tennis. The lodge serves as a base for exploring the surrounding mountains, with hiking, horse riding and guided excursions among the activities available. The famous Tugela Falls and Royal Natal National Park are major attractions in the wider area - although the Tugela Falls trailhead is over 150km away. Its combination of budget accommodation, outdoor activities and social facilities makes it a practical stop for travellers exploring this part of the Drakensberg.",
+        "anchor": "#amphitheatre-backpackers",
+        "googleRating": "4.1 / 5",
+        "booking": "https://www.booking.com/hotel/za/amphitheatre-backpackers-lodge.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/316894/amphitheatre-backpackers-lodge/",
+        "regions": [
+          "best-south-africa",
+          "drakensberg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27828559767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.45614,
+          -29.66232
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "sani-lodge-backpackers",
+        "name": "SANI LODGE BACKPACKERS",
+        "address": "10.5km along the Sani Pass Road, Mkhomazana Wilderness Area, Himeville, 3257",
+        "phone": "+27839873071",
+        "email": "info@sanilodge.co.za",
+        "website": "sanilodge.co.za",
+        "info": "Sani Lodge Backpackers is a family-run mountain lodge situated on a 30-hectare property in the Mkhomazana Wilderness Area, approximately 10.5km along the Sani Pass Road from Himeville. Surrounded by indigenous gardens, mountain scenery and riverine bush, it offers a peaceful base for backpackers, hikers and adventure travellers. Accommodation ranges from dormitory beds and budget private rooms to traditional rondavels and self-catering cottages. The backpacker facilities include shared kitchen and bathroom facilities, while the wider property offers a swimming pool, restaurant, bar, craft shop and communal outdoor spaces. The on-site Giant’s Cup Café serves meals made with locally sourced ingredients, including produce from the lodge’s own farm. Activities include hiking, birdwatching, pottery workshops and guided excursions up Sani Pass into Lesotho. The lodge is also a starting point for sections of the Giant’s Cup hiking trail. Fair Trade Tourism certification reflects its commitment to responsible tourism and supporting surrounding rural communities.",
+        "anchor": "#sani-lodge-backpackers",
+        "googleRating": "4.4 / 5",
+        "regions": [
+          "best-south-africa",
+          "drakensberg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27839873071"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.43671,
+          -29.01608
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "mountain-base-backpackers",
+        "name": "MOUNTAIN BASE BACKPACKERS",
+        "address": "R600 Cathkin Road, Champagne Valley, Central Drakensberg",
+        "phone": "+27364681031",
+        "email": "info@mountainbase.co.za",
+        "website": "mountainbase.co.za",
+        "info": "Mountain Base Backpackers is a budget-friendly adventure hostel situated at Dragon Peaks in the spectacular Champagne Valley of the Central Drakensberg. Positioned alongside the R600, it provides an ideal base for hikers, mountain bikers, birdwatchers and outdoor enthusiasts wanting to explore the surrounding mountains. The property offers a variety of accommodation, including mixed dormitories, private cabins and en-suite rooms, catering for travellers with different budgets and privacy requirements. The lodge has communal self-catering facilities where guests can prepare their own meals, while shared social spaces provide opportunities to meet fellow adventurers. Its location adjacent to Dragon Peaks Resort gives visitors convenient access to the wider area's recreational facilities and activities. Popular attractions nearby include the Drakensberg Canopy Tour, Monk’s Cowl hiking trails and the Drakensberg Boys Choir School. With its informal backpacker atmosphere, simple accommodation and proximity to outdoor adventures, Mountain Base is particularly suited to independent travellers looking for affordable accommodation in the heart of the Drakensberg.",
+        "anchor": "#mountain-base-backpackers",
+        "googleRating": "3.1 / 5",
+        "regions": [
+          "best-south-africa",
+          "drakensberg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27814798195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.77163,
+          -25.35146
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "kruger-inn-backpackers",
+        "name": "KRUGER INN BACKPACKERS",
+        "address": "2007 Olifant Drive, Marloth Park, 1340, Mpumalanga",
+        "phone": "+27716738484",
+        "website": "krugerinnbackpackers.com",
+        "info": "Kruger Inn Backpackers is a budget-friendly, self-catering hostel in Marloth Park, a wildlife conservancy bordering Kruger National Park. Accommodation includes four-bed mixed dormitories, private double rooms and family rooms, with en-suite bathrooms. Rooms have private entrances, and air conditioning is available. The communal facilities include a well-equipped kitchen with a large fridge, shared lounge, swimming pool, garden and outdoor seating areas. There are also braai facilities, free Wi-Fi, laundry services and secure parking. Guests regularly mention seeing wildlife such as impala, zebra, wildebeest and monkeys moving through the surrounding area, making the setting part of the experience. The hostel is approximately 21 kilometres from Crocodile Bridge Gate, one of the southern entrances to Kruger National Park, and around three kilometres from Lionspruit Game Reserve. Game drives and other excursions can be arranged, while the communal kitchen makes it practical for travellers preparing their own meals. A useful, affordable base for independent safari travellers.",
+        "anchor": "#kruger-inn-backpackers",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/kruger-inn-backpackers-marloth-park.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/33354/kruger-inn-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "kruger"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27716738484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.13201,
+          -24.56418
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "shik-shack-backpackers-kruger",
+        "name": "SHIK SHACK TOURS & BACKPACKERS",
+        "address": "Off the R531 Orpen Road, Sigagule Village, Acornhoek, 1380, Mpumalanga",
+        "phone": "+27726620970",
+        "email": "tourism@nourishecovillage.com",
+        "website": "shikshack.com",
+        "info": "Shik Shack is a community-run backpackers lodge at Nourish Eco Village in Sigagule, offering an unusual opportunity to experience rural Tsonga culture alongside the bushveld attractions of the Greater Kruger region. Rather than conventional dormitories, accommodation consists of safari tents, traditional huts and handmade teepees, each sleeping two guests. The units are simply furnished with twin beds, fans, mosquito nets where applicable, storage space and bedding. Bathrooms and hot-water showers are communal. Shared facilities include a self-catering kitchen, swimming pool and deck, an ecobrick-built lounge, fire pit and a bar known locally as the Shebeen. Free Wi-Fi is available. The lodge is particularly interesting for its community-based experiences: guided village walks introduce visitors to local traditions, crafts, food and everyday life, while Nourish Eco Village immersion tours offer insight into its educational and environmental projects. Kruger safaris, Manyeleti game drives, Panorama Route excursions, hiking and other outdoor adventures can also be arranged. This is a cultural experience as much as an accommodation stop.",
+        "anchor": "#shik-shack-backpackers-kruger",
+        "googleRating": "4.5 / 5",
+        "booking": "https://www.booking.com/hotel/za/shik-shack-backpackers.html",
+        "regions": [
+          "best-south-africa",
+          "kruger"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27726620970"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.98576,
+          -25.49391
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "old-vic-travellers-inn-kruger",
+        "name": "OLD VIC TRAVELLERS INN",
+        "address": "12 Impala Street, Mbombela (Nelspruit), 1200, Mpumalanga",
+        "phone": "+27137440993",
+        "email": "oldvic@mweb.co.za",
+        "website": "oldvictravellersinn.com",
+        "info": "Old Vic Travellers Inn is an owner-managed backpackers and travellers’ lodge in a leafy residential area of Mbombela, close to a nature reserve. It offers a range of accommodation, from shared dormitories and budget rooms to en-suite bedrooms and family units. Some rooms have bunk beds, while others combine double and single beds. Air conditioning, Wi-Fi and televisions are available in selected accommodation. Guests have access to a communal self-catering kitchen, swimming pool, garden and braai area. There is also a fully licensed bar with a pool table, providing a social space after a day exploring the Lowveld. The owners have a strong connection to local tourism and can arrange transfers, sightseeing excursions and safaris to Kruger National Park, as well as trips to other regional attractions. Its position near the town centre makes it a convenient base for travellers heading to Kruger, the Panorama Route or Mozambique. The atmosphere is more relaxed travellers’ lodge than urban party hostel.",
+        "anchor": "#old-vic-travellers-inn-kruger",
+        "googleRating": "4.1 / 5",
+        "booking": "https://www.booking.com/hotel/za/old-vic-travellers-inn-nelspruit.html",
+        "regions": [
+          "best-south-africa",
+          "kruger"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27823401508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1081,
+          -25.06555
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "hazyview-adventure-backpackers-kruger",
+        "name": "HAZYVIEW ADVENTURE BACKPACKERS",
+        "address": "Route R40, Numbi Park, Hazyview, 1240, Mpumalanga",
+        "phone": "+27838590212",
+        "email": "hazyviewadventure@gmail.com",
+        "website": "hazybackpack.weebly.com",
+        "info": "Set in a leafy, shaded garden in the Lowveld, Hazyview Adventure Backpackers offers a relaxed base for exploring Mpumalanga’s famous outdoor attractions. Accommodation ranges from dorm rooms and wooden cabins to family units, tented accommodation and self-catering en-suite suites. Guests can cool off in the swimming pool, enjoy the bar and boma, or spend time in the gardens. The backpackers offers access to a range of adventures, including river rafting, mountain boarding, abseiling, quad biking and hiking. It also arranges Kruger National Park safaris and Panorama Route excursions, making it a convenient base for discovering the region.",
+        "anchor": "#hazyview-adventure-backpackers-kruger",
+        "googleRating": "4.1 / 5",
+        "booking": "https://www.booking.com/hotel/za/hazyview-adventure-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/310620/hazyview-adventure-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "kruger"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27838590212"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.96082,
+          -25.42708
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "kruger-view-backpackers",
+        "name": "KRUGER VIEW BACKPACKERS",
+        "address": "61 Bosbok Street, Komatipoort, 1340, Mpumalanga",
+        "phone": "+27734459665",
+        "email": "info@krugerview.com",
+        "info": "Kruger View Backpackers is a relaxed, budget-oriented lodge overlooking the Crocodile River, with views across the river towards Kruger National Park. It offers a mixture of dormitory accommodation, private rooms and four-person cabins, making it suitable for backpackers, couples and small groups. Some rooms have air conditioning, while the cabins are simpler and do not all have this facility. Communal amenities include a self-catering kitchen, lounge, bar, restaurant and swimming pool, with a garden and outdoor areas where guests can unwind after a day exploring the bush. The lodge can assist with arranging game drives and other local excursions. Its location is a major selling point: Komatipoort is a convenient base for visiting the southern section of Kruger, with Crocodile Bridge Gate roughly 10–11 kilometres away. It is also well placed for travellers crossing into Mozambique or Eswatini. This is a practical safari stopover with a backpacker atmosphere, rather than a conventional party hostel.",
+        "anchor": "#kruger-view-backpackers",
+        "googleRating": "3.1 / 5",
+        "regions": [
+          "best-south-africa",
+          "kruger"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27734459665"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.91307,
+          -26.22454
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "lebos-soweto-backpackers",
+        "name": "LEBO'S SOWETO BACKPACKERS",
+        "address": "10823 Pooe St, Orlando West, Soweto, Johannesburg, 1804",
+        "phone": "+27119363444",
+        "email": "lebo@sowetobackpackers.com",
+        "website": "sowetobackpackers.com",
+        "info": "Lebo’s Soweto Backpackers offers much more than a bed for the night: it is a community-based accommodation and cultural experience in the heart of Orlando West. The lodge has mixed dormitories sleeping four or six guests, along with private single, twin and double rooms, some with en-suite bathrooms. Guests have access to a communal lounge, self-catering kitchen and courtyard, with free Wi-Fi throughout. Just across the road, the community park has an outdoor restaurant and bar where traditional meals are served. For a different kind of stay, the nearby Lebo-Land campsite offers tent pitches, hired tents and small camp chalets, with a mini-farm, permaculture garden, braai facilities and a hilltop view over Soweto. The hostel specialises in guided township experiences, including bicycle, walking and tuk-tuk tours exploring local neighbourhoods and historical landmarks. Group visits, educational tours and safari arrangements can also be organised. This is an excellent choice for travellers wanting to experience Soweto through local people, food and stories rather than simply sightseeing from a bus.",
+        "anchor": "#lebos-soweto-backpackers",
+        "googleRating": "4.6 / 5",
+        "booking": "https://www.booking.com/hotel/za/lebo-39-s-soweto-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/19555/lebo-s-soweto-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "johannesburg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27815242918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.08591,
+          -26.18015
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "brown-sugar-backpackers",
+        "name": "BROWN SUGAR BACKPACKERS",
+        "address": "75 Observatory Avenue, Observatory, Johannesburg, 2198",
+        "phone": "+27833779529",
+        "email": "info@brownsugarbackpackers.com",
+        "website": "brownsugarbackpackers.com",
+        "info": "Brown Sugar Backpackers occupies a distinctive former mansion in Observatory, an eastern suburb of Johannesburg. The property has been operating as a backpackers since 1998 and is set on approximately 3,000 square metres of sloping grounds, with mature trees, gardens, balconies, patios and views across the surrounding neighbourhood. Accommodation ranges from male and female dormitories to private single, double, twin and family rooms, with shared or en-suite bathroom options. The dormitories have individual sleeping cubicles, power points and lockers. Communal facilities include a self-catering kitchen, bar, television room, swimming pool and outdoor braai areas. Breakfast is available daily, and dinner can be arranged in advance. There is secure off-street parking, laundry facilities and Wi-Fi. The hostel also operates a travel desk, helping guests arrange airport transfers, Kruger safaris and local tours, and sells Baz Bus tickets. Its position makes it a convenient first or last stop for travellers arriving at or departing from OR Tambo International Airport.",
+        "anchor": "#brown-sugar-backpackers",
+        "googleRating": "4.1 / 5",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/6608/brown-sugar-backpackers/",
+        "regions": [
+          "best-south-africa",
+          "johannesburg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27833779529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.01721,
+          -26.14226
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "explorer-backpackers",
+        "name": "EXPLORER BACKPACKERS",
+        "address": "27 7th Street, Parkhurst, Johannesburg, 2193",
+        "phone": "+27711370207",
+        "email": "bookings@explorerbackpackers.com",
+        "website": "explorerbackpackers.com",
+        "info": "Explorer Backpackers is a well-equipped, sociable hostel in Parkhurst, one of Johannesburg’s more appealing northern suburbs. Accommodation includes mixed dormitories, female-only dorms and private rooms, including en-suite options. The communal facilities include a shared kitchen, comfortable lounge, garden and bar, with outdoor seating providing space to relax. Guests can make use of free Wi-Fi, lockers, luggage storage and on-site parking. Breakfast is available, and the hostel has recently introduced Explorer Kitchen, serving freshly prepared meals, including traditional South African braais. Free bicycles offer another way to explore the neighbourhood. The hostel also operates a tour desk and promotes a range of experiences, from Johannesburg sightseeing and cultural tours to nightlife excursions and safaris. Parkhurst is a particularly good location for travellers who enjoy exploring on foot: its popular 4th Avenue strip, with restaurants, cafés and bars, is close by. It makes a useful base for discovering Johannesburg while staying outside the busy city centre.",
+        "anchor": "#explorer-backpackers",
+        "googleRating": "4.7 / 5",
+        "booking": "https://www.booking.com/hotel/za/explorer-backpackers.html",
+        "hostelworld": "https://www.hostelworld.com/pwa/hosteldetails.php/Explorer-Backpackers/Johannesburg/303894",
+        "regions": [
+          "best-south-africa",
+          "johannesburg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27711370207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.00529,
+          -26.14713
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "joburg-backpackers",
+        "name": "JOBURG BACKPACKERS",
+        "address": "14 Umgwezi Road, Emmarentia, Johannesburg, 2195",
+        "phone": "+27118884742",
+        "email": "info@joburgbackpackers.com",
+        "info": "Joburg Backpackers, also known as Umgwezi Lodge, is a budget accommodation establishment in the leafy residential suburb of Emmarentia. It offers a broad mix of accommodation, including dormitory beds, private rooms, en-suite options and family rooms, making it suitable for solo travellers, couples and groups. The property has a large garden and outdoor swimming pool, with communal spaces where guests can relax. Self-catering facilities are available, while a bar and lounge provide somewhere to unwind and meet other travellers. Other listed amenities include free Wi-Fi, laundry facilities, secure off-street parking and luggage storage. The lodge can assist with airport transfers and sightseeing trips around Johannesburg, including Soweto, as well as longer excursions to destinations such as the Kruger National Park and Pilanesberg. Its location is a particular advantage: the Johannesburg Botanical Garden, Emmarentia Dam and Marks Park are nearby, while the restaurants, cafés and nightlife of Greenside are within walking distance.",
+        "anchor": "#joburg-backpackers",
+        "googleRating": "4.1 / 5",
+        "regions": [
+          "best-south-africa",
+          "johannesburg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.06142,
+          -26.20396
+        ]
+      },
+      "properties": {
+        "region": "best-south-africa",
+        "id": "curiocity-backpackers",
+        "name": "CURIOCITY BACKPACKERS",
+        "address": "302 Fox St, Maboneng, Johannesburg, 2094",
+        "phone": "+27116140163",
+        "email": "stay@curiocityjoburg.com",
+        "website": "curiocity.africa",
+        "info": "Curiocity Backpackers is a design-led urban hostel in Maboneng, Johannesburg’s inner-city arts and entertainment precinct. Housed in the former Pacific Press building, which has an interesting history linked to the anti-apartheid movement, it offers mixed and female-only dormitories, standard private rooms and more upmarket suites. Dorm beds come with individual reading lights, lockers and charging points. Facilities include a communal kitchen, lounge, bar, splash pool, rooftop terrace and outdoor social spaces. The hostel also arranges guided walking and cycling tours, street-art experiences and excursions to Soweto, making it a useful base for travellers wanting to explore Johannesburg with local guides. Maboneng itself has galleries, cafés, restaurants, markets and nightlife within walking distance. **An important safety consideration:** reaching Maboneng from other parts of downtown Johannesburg can involve passing through seriously run-down and potentially unsafe areas. Do not assume that the attractive precinct makes the surrounding inner city equally safe. Arrive by arranged transport or reputable ride-hailing, and avoid walking unfamiliar downtown routes, particularly after dark.",
+        "anchor": "#curiocity-backpackers",
+        "googleRating": "4.4 / 5",
+        "booking": "https://www.booking.com/hotel/za/curiocity-backpackers-johannesburg.html",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/90149/curiocity-joburg/",
+        "regions": [
+          "best-south-africa",
+          "johannesburg"
+        ],
+        "pin": "yellow",
+        "tags": [
+          "award",
+          "yellow"
+        ],
+        "whatsapp": "+27661626915"
+      }
+    }
+  ]
+}
