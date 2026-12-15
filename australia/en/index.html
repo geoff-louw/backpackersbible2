@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="color-scheme" content="light">
+
+  <title>Backpacking Australia: Interactive 3D Map & Free Offline Guides</title>
+
+  <meta name="description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+
+  <meta name="author" content="The Backpacker's Bible">
+
+  <link rel="canonical" href="https://www.backpackersbible.com/australia/en/">
+
+  <link rel="alternate" hreflang="x-default" href="https://www.backpackersbible.com/australia/en/">
+
+  <link rel="alternate" hreflang="en"         href="https://www.backpackersbible.com/australia/en/">
+
+<link rel="alternate" hreflang="es"         href="https://www.backpackersbible.com/spain/es/">
+
+<link rel="preload" href="/fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Desktop preload -->
+<link
+  rel="preload"
+  as="image"
+  href="/spain/assets/images/backpacking-spain-cartouche.webp"
+  media="(min-width: 769px)"
+  fetchpriority="low"
+>
+
+<!-- Mobile preload -->
+<link
+  rel="preload"
+  as="image"
+  href="/spain/assets/images/spain_backpacking_map_mobile.webp"
+  media="(max-width: 768px)"
+  fetchpriority="high"
+>
+
+<link rel="stylesheet" href="/css/style-2.css?v=20261208d">
+
+  <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+  <link rel="manifest" href="/spain/manifest.json">
+  <meta name="theme-color" content="#bc1d23">
+
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://www.backpackersbible.com/australia/en/">
+  <meta property="og:title"       content="Backpacking Australia: Interactive 3D Map & Free Offline Guides">
+  <meta property="og:description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+  <meta property="og:image"       content="https://www.backpackersbible.com/assets/social_preview.jpg">
+  <meta property="og:locale"      content="en_GB">
+
+
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:url"         content="https://www.backpackersbible.com/australia/en/">
+  <meta name="twitter:title"       content="Backpacking Australia: Interactive 3D Map & Free Offline Guides">
+  <meta name="twitter:description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+  <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/social_preview.jpg">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8CFJW3TY8L');
+</script>
+
+<!-- Map loader: in the head (deferred) so the map is not queued behind the other scripts -->
+<script src="/assets/js/bb-map-loader.js?v=20261212a" defer></script>
+<!-- bb-map-hints:start (written by optimise-map-loading.mjs - safe to re-run) -->
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="preload" href="/assets/js/hostel-map.js?v=6.4" as="script" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js" as="script" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css" as="style" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="/spain/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="/spain/assets/data/regions.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
+<!-- bb-map-hints:end -->
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#site-nav">Skip to navigation</a>
+<a class="skip-link" href="#site-search">Skip to search</a>
+
+<!-- Header -->
+
+<header id="site-header" aria-label="Site header">
+
+    <div class="site-header__bar">
+
+        <div class="site-header__branding">
+
+            <a href="https://www.backpackersbible.com" class="site-header__logo-link">
+                <img src="/assets/logo-backpackers-bible.png"
+                     alt="Backpackers Bible — home"
+                     class="site-header__logo"
+                     width="80"
+                     height="80">
+            </a>
+
+            <div class="site-header__brand-text">
+
+                <div class="site-header__brand-row">
+
+                    <span class="site-header__brand-name">BackpackersBible.com</span>
+
+                    <!-- BREADCRUMB -->
+
+                    <nav class="site-header__breadcrumb" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a href="/">Home</a></li>
+                            <li aria-current="page">Australia</li>
+                        </ol>
+                    </nav>
+
+                </div>
+
+                <span class="site-header__payoff">The World In Your Pocket</span>
+
+            </div>
+
+        </div>
+
+        <div class="site-header__controls">
+
+            <button class="site-header__nav-toggle"
+                    id="nav-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-menu">
+                <span class="site-header__nav-toggle-bar" aria-hidden="true"></span>
+                <span class="site-header__nav-toggle-bar" aria-hidden="true"></span>
+                <span class="site-header__nav-toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <div class="site-header__search" id="site-search" role="search">
+                <div class="site-header__search-bar">
+                    <input  class="site-header__search-input"
+                            id="site-search-input"
+                            type="search"
+                            placeholder="Search this site..."
+                            autocomplete="off"
+                            aria-label="Search this site"
+                            aria-autocomplete="list"
+                            aria-controls="site-search-results"
+                            aria-expanded="false">
+                    <span class="site-header__search-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7"/>
+                            <line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                        </svg>
+                    </span>
+                </div>
+                <div class="site-header__search-results"
+                     id="site-search-results"
+                     role="listbox"
+                     aria-live="polite"
+                     aria-label="Search results"></div>
+            </div>
+
+            <!-- Language selector -->
+
+            <div class="lang-switch" id="lang-switch">
+                <button type="button" class="lang-switch__btn" id="lang-switch-btn"
+                        aria-expanded="false" aria-controls="lang-switch-menu"
+                        aria-label="Language: English. Change language" title="English">
+                    <img src="/assets/flags/gb.svg" alt="" width="28" height="21">
+                    <span class="lang-switch__caret" aria-hidden="true"></span>
+                </button>
+                <ul class="lang-switch__menu" id="lang-switch-menu" hidden>
+                    <li>
+                        <a class="lang-switch__link" href="/spain/es/" hreflang="es" lang="es" title="Español">
+                            <img src="/assets/flags/es.svg" alt="" width="28" height="21">
+                            <span class="sr-only">Español</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mega Menu -->
+
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+
+            <!-- Downloads -->
+
+<div class="site-nav__item">
+
+                    <button class="site-nav__mega-trigger site-nav__mega-trigger--downloads"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            aria-controls="mega-downloads">
+                        ★ <strong>Free Offline Guides</strong>
+                    </button>
+
+                    <div class="site-nav__mega-menu site-nav__mega-menu--downloads" id="mega-downloads" role="menu" aria-label="Free offline guides">
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">PDF Hostel Guide</h3>
+                            <p class="site-nav__mega-desc">A compact interactive PDF with a clickable map, regional guides and contact details of Australia's backpacking hostels. No wifi needed — just save it to your phone and go.</p>
+                            <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf"
+                               class="site-nav__mega-btn"
+                               target="_blank">
+                                Download PDF <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                            <p class="site-nav__mega-spec">(Interactive PDF — 5mb — free)</p>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Full Backpackers Bible App</h3>
+                            <p class="site-nav__mega-desc">The complete guide — maps, regions, advice, tours, and hostel reviews — installed as an app icon on your home screen. Works fully offline.</p>
+                            <a href="/australia/en/get-the-app/" class="site-nav__mega-btn" data-bb-install="spain-en">
+                                Get the App →
+                            </a>
+                            <p class="site-nav__mega-spec">(Progressive Web App — free)</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Home dropdown -->
+
+                <div class="site-nav__item site-nav__item--dropdown">
+                    <button class="site-nav__mega-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="mega-home">Home</button>
+                    <div class="site-nav__mega-menu site-nav__mega-menu--dropdown" id="mega-home" role="menu" aria-label="Choose a guide">
+                        <a href="/" role="menuitem">Home</a>
+                        <a href="/" role="menuitem">South Africa</a>
+                        <a href="/spain/en/" role="menuitem">Spain</a>
+                        <a href="/australia/en/" role="menuitem" aria-current="page">Australia</a>
+                    </div>
+                </div>
+
+                <!-- Regions / City Guides -->
+
+                <div class="site-nav__item">
+                    <button class="site-nav__mega-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="mega-regions">Regions/City Guides</button>
+                    <div class="site-nav__mega-menu site-nav__mega-menu--4col" id="mega-regions" role="menu" aria-label="Regions and city guides">
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading"><a href="/australia/en/" role="menuitem">Australia Overview</a></h3>
+                            <a href="/australia/en/regions/" role="menuitem">All Regions</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">States &amp; Regions</h3>
+                            <a href="/australia/en/regions/new-south-wales" role="menuitem">New South Wales</a>
+                            <a href="/australia/en/regions/tasmania" role="menuitem">Tasmania</a>
+                            <a href="/australia/en/regions/south-australia" role="menuitem">South Australia</a>
+                            <a href="/australia/en/regions/byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a href="/australia/en/regions/gold-coast" role="menuitem">Gold Coast</a>
+                            <a href="/australia/en/regions/sunshine-coast" role="menuitem">Sunshine Coast</a>
+                            <a href="/australia/en/regions/townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a href="/australia/en/regions/cairns" role="menuitem">Cairns &amp; the Reef</a>
+                            <a href="/australia/en/regions/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
+                            <a href="/australia/en/regions/south-west-wa" role="menuitem">South West WA</a>
+                            <a href="/australia/en/regions/coral-coast" role="menuitem">Coral Coast</a>
+                            <a href="/australia/en/regions/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Cities</h3>
+                            <a href="/australia/en/regions/sydney" role="menuitem">Sydney</a>
+                            <a href="/australia/en/regions/melbourne" role="menuitem">Melbourne</a>
+                            <a href="/australia/en/regions/brisbane" role="menuitem">Brisbane</a>
+                            <a href="/australia/en/regions/perth" role="menuitem">Perth</a>
+                        </div>
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Special</h3>
+                            <a href="/australia/en/regions/east-coast" role="menuitem">East Coast</a>
+                            <a href="/australia/en/regions/great-ocean-road" role="menuitem">Great Ocean Road</a>
+                            <a href="/australia/en/regions/kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a href="/australia/en/regions/whitsundays" role="menuitem">Whitsundays</a>
+                            <a href="/australia/en/regions/red-centre" role="menuitem">Red Centre</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hostels -->
+
+                <div class="site-nav__item">
+                    <button class="site-nav__mega-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="mega-hostels">Hostels</button>
+                    <div class="site-nav__mega-menu site-nav__mega-menu--4col" id="mega-hostels" role="menu" aria-label="Hostels by region and city">
+                        <div class="site-nav__mega-col">
+
+                            <h3 class="site-nav__mega-heading">All Backpacker Hostels</h3>
+
+                            <a href="/australia/en/hostels" role="menuitem">Hostel Directory</a>
+
+                            <h3 class="site-nav__mega-heading">Best Hostels in:</h3>
+
+                            <a href="/australia/en/hostels/best-hostels/best-hostels-australia" role="menuitem">Best Hostels Australia</a>
+
+                            <a href="/australia/en/hostels/best-hostels/sydney" role="menuitem">Sydney</a>
+
+                            <a href="/australia/en/hostels/best-hostels/melbourne" role="menuitem">Melbourne</a>
+
+                            <a href="/australia/en/hostels/best-hostels/brisbane" role="menuitem">Brisbane</a>
+
+                            <a href="/australia/en/hostels/best-hostels/cairns" role="menuitem">Cairns</a>
+
+                            <a href="/australia/en/hostels/best-hostels/byron-bay" role="menuitem">Byron Bay</a>
+
+                            <a href="/australia/en/hostels/best-hostels/perth" role="menuitem">Perth</a>
+
+                            </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">States &amp; Regions</h3>
+                            <a href="/australia/en/hostels/new-south-wales" role="menuitem">New South Wales</a>
+                            <a href="/australia/en/hostels/tasmania" role="menuitem">Tasmania</a>
+                            <a href="/australia/en/hostels/south-australia" role="menuitem">South Australia</a>
+                            <a href="/australia/en/hostels/byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a href="/australia/en/hostels/gold-coast" role="menuitem">Gold Coast</a>
+                            <a href="/australia/en/hostels/sunshine-coast" role="menuitem">Sunshine Coast</a>
+                            <a href="/australia/en/hostels/townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a href="/australia/en/hostels/cairns" role="menuitem">Cairns &amp; the Reef</a>
+                            <a href="/australia/en/hostels/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
+                            <a href="/australia/en/hostels/south-west-wa" role="menuitem">South West WA</a>
+                            <a href="/australia/en/hostels/coral-coast" role="menuitem">Coral Coast</a>
+                            <a href="/australia/en/hostels/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Cities</h3>
+                            <a href="/australia/en/hostels/sydney" role="menuitem">Sydney</a>
+                            <a href="/australia/en/hostels/melbourne" role="menuitem">Melbourne</a>
+                            <a href="/australia/en/hostels/brisbane" role="menuitem">Brisbane</a>
+                            <a href="/australia/en/hostels/perth" role="menuitem">Perth</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Special</h3>
+                            <a href="/australia/en/hostels/east-coast" role="menuitem">East Coast</a>
+                            <a href="/australia/en/hostels/great-ocean-road" role="menuitem">Great Ocean Road</a>
+                            <a href="/australia/en/hostels/kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a href="/australia/en/hostels/whitsundays" role="menuitem">Whitsundays</a>
+                            <a href="/australia/en/hostels/red-centre" role="menuitem">Red Centre</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice -->
+
+                <div class="site-nav__item">
+                    <button class="site-nav__mega-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="mega-advice">Advice</button>
+                    <div class="site-nav__mega-menu" id="mega-advice" role="menu" aria-label="Advice sections">
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Preparation</h3>
+                            <a href="/australia/en/advice/#checklists" role="menuitem">Preflight Checklist</a>
+                            <a href="/australia/en/advice/#safety" role="menuitem">Staying Safe &amp; Travelling Well</a>
+                            <a href="/australia/en/advice/#money" role="menuitem">Money &amp; Budgeting</a>
+                            <a href="/australia/en/advice/#medical" role="menuitem">Medical</a>
+                            <a href="/australia/en/advice/#embassies" role="menuitem">Embassies</a>
+                            <a href="/australia/en/advice/#drinking" role="menuitem">Drinking &amp; Nightlife Laws</a>
+                            <a href="/australia/en/advice/#apps" role="menuitem">Useful Apps</a>
+                        </div>
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">In-Country</h3>
+                            <a href="/australia/en/advice/in-country#emergencies" role="menuitem">Emergencies</a>
+                            <a href="/australia/en/advice/in-country#transport" role="menuitem">Transport</a>
+                            <a href="/australia/en/advice/in-country#food-and-drink" role="menuitem">Food &amp; Drink</a>
+                            <a href="/australia/en/advice/in-country#language" role="menuitem">Language &amp; Slang</a>
+                            <a href="/australia/en/advice/in-country#etiquette" role="menuitem">Australian Etiquette</a>
+                            <a href="/australia/en/advice/in-country#games" role="menuitem">Fun &amp; Games</a>
+                            <a href="/australia/en/advice/in-country#onward-travel" role="menuitem">Onward Travel</a>
+                        </div>
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Specific Interests</h3>
+                            <a href="/australia/en/advice/specifics#festivals" role="menuitem">Festivals &amp; Events</a>
+                            <a href="/australia/en/advice/specifics#digital-nomads" role="menuitem">Digital Nomads</a>
+                            <a href="/australia/en/advice/specifics#working-holidays" role="menuitem">Working Holidays &amp; Farm Work</a>
+                            <a href="/australia/en/advice/specifics#surfing" role="menuitem">Surfing</a>
+                            <a href="/australia/en/advice/specifics#cycling" role="menuitem">Cycle Touring</a>
+                            <a href="/australia/en/advice/specifics#diving" role="menuitem">Diving &amp; the Reef</a>
+                            <a href="/australia/en/advice/specifics#accessible-travel" role="menuitem">Accessible Travel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Itineraries -->
+
+                <div class="site-nav__item">
+
+                    <button class="site-nav__mega-trigger"
+                            aria-haspopup="menu"
+                            aria-expanded="false"
+                            aria-controls="mega-tours">
+                        Itineraries
+                    </button>
+
+                    <div class="site-nav__mega-menu site-nav__mega-menu--4col" id="mega-tours" role="menu" aria-label="Australia itineraries">
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Short Stays</h3>
+                            <a href="/australia/en/itineraries/#sydney-5-days" role="menuitem">5 Days: Sydney City Stay</a>
+                            <a href="/australia/en/itineraries/#melbourne-5-days" role="menuitem">5 Days: Melbourne</a>
+                            <a href="/australia/en/itineraries/#red-centre" role="menuitem">7 Days: Uluru and the Red Centre</a>
+                            <a href="/australia/en/itineraries/#accessible-australia" role="menuitem">8 Days: Accessible Australia</a>
+                            <a href="/australia/en/itineraries/#melbourne-to-adelaide" role="menuitem">10 Days: Melbourne to Adelaide</a>
+                            <a href="/australia/en/itineraries/#whitsundays-to-cairns" role="menuitem">10 Days: Whitsundays to Cairns</a>
+                            <a href="/australia/en/itineraries/#party-tour" role="menuitem">2 Weeks: The Party Hostel Tour</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Long Trips</h3>
+                            <a href="/australia/en/itineraries/#sydney-to-cairns" role="menuitem">3 Weeks: Sydney to Cairns</a>
+                            <a href="/australia/en/itineraries/#perth-to-broome" role="menuitem">4 Weeks: Perth to Broome</a>
+                            <a href="/australia/en/itineraries/#big-lap" role="menuitem">3 Months: The Big Lap</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">By Budget</h3>
+                            <a href="/australia/en/itineraries/#shoestring" role="menuitem">2 Weeks: The Shoestring Tour</a>
+                            <a href="/australia/en/itineraries/#flashpacker" role="menuitem">2 Weeks: The Flashpacker's Australia</a>
+                        </div>
+
+                        <div class="site-nav__mega-col">
+                            <h3 class="site-nav__mega-heading">Tours &amp; Day Trips</h3>
+                            <a href="/australia/en/regions/east-coast#gygtours" role="menuitem">East Coast</a>
+                            <a href="/australia/en/regions/melbourne#gygtours" role="menuitem">Melbourne</a>
+                            <a href="/australia/en/regions/great-ocean-road#gygtours" role="menuitem">Great Ocean Road</a>
+                            <a href="/australia/en/regions/tasmania#gygtours" role="menuitem">Tasmania</a>
+                            <a href="/australia/en/regions/south-australia#gygtours" role="menuitem">South Australia</a>
+                            <a href="/australia/en/regions/sydney#gygtours" role="menuitem">Sydney</a>
+                            <a href="/australia/en/regions/new-south-wales#gygtours" role="menuitem">New South Wales</a>
+                            <a href="/australia/en/regions/byron-bay#gygtours" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a href="/australia/en/regions/gold-coast#gygtours" role="menuitem">Gold Coast</a>
+                            <a href="/australia/en/regions/brisbane#gygtours" role="menuitem">Brisbane</a>
+                            <a href="/australia/en/regions/sunshine-coast#gygtours" role="menuitem">Sunshine Coast</a>
+                            <a href="/australia/en/regions/kgari-fraser-coast#gygtours" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a href="/australia/en/regions/whitsundays#gygtours" role="menuitem">Whitsundays</a>
+                            <a href="/australia/en/regions/townsville-magnetic-island#gygtours" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a href="/australia/en/regions/cairns#gygtours" role="menuitem">Cairns &amp; the Reef</a>
+                            <a href="/australia/en/regions/darwin-top-end#gygtours" role="menuitem">Darwin &amp; Top End</a>
+                            <a href="/australia/en/regions/red-centre#gygtours" role="menuitem">Red Centre</a>
+                            <a href="/australia/en/regions/perth#gygtours" role="menuitem">Perth</a>
+                            <a href="/australia/en/regions/south-west-wa#gygtours" role="menuitem">South West WA</a>
+                            <a href="/australia/en/regions/coral-coast#gygtours" role="menuitem">Coral Coast</a>
+                            <a href="/australia/en/regions/broome-kimberley#gygtours" role="menuitem">Broome &amp; Kimberley</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="/misc/about-backpacking" class="site-nav__link">About Backpacking</a>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+    <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+    <div class="site-header__strip site-header__strip--yellow" aria-hidden="true"></div>
+    <div class="site-header__strip site-header__strip--blue"   aria-hidden="true"></div>
+    <div class="site-header__strip site-header__strip--green"  aria-hidden="true"></div>
+
+</header>
+
+<div class="header-spacer" aria-hidden="true"></div>
+
+<main id="main-content">
+
+<!-- Map description -->
+<div class="map-description" id="hostel-map-description">
+  <span class="map-description__text"><strong>HOSTEL FINDER:</strong> The easiest way to choose the best hostels in Australia. Our interactive map lets you filter hostels by vibe, setup and value. Results are calculated from thousands of traveller reviews across the web.</span>
+</div>
+
+  <!-- Map filter buttons -->
+
+<h2 class="sr-only">
+    Search Australia Backpacker Hostels
+</h2>
+
+<p class="sr-only">
+    Filter Australia hostels by party atmosphere, how social they are, peacefulness, solo female traveller friendliness, digital nomad suitability, couples, cyclists, activities, accessibility, eco-friendliness, camping, airport proximity, group suitability, budget and value for money. You can select more than one filter at once, and hostels must match all of them.
+</p>
+
+<div class="map-filter-bar">
+    <div class="map-filter-bar__scroll">
+        <div class="map-filter-bar__row" role="toolbar" aria-label="Filter hostels by category">
+
+            <a href="#" class="map-filter-btn map-filter-btn--active" role="button" style="background-color: #ffd400; color: #000000;" data-filter="all" aria-pressed="true" aria-label="Show all backpackers hostels in Australia">★ All Hostels</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #b01c22;" data-filter="best_overall" aria-pressed="false" aria-label="Show the top-rated backpackers hostels">Top Picks</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="party" aria-pressed="false" aria-label="Show backpackers hostels which have the best parties">Best Parties</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="best_value" aria-pressed="false" aria-label="Show backpackers hostels which deliver the best value for money">Best Value</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="budget" aria-pressed="false" aria-label="Show the budget backpackers hostels">Budget</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="flashpacker" aria-pressed="false" aria-label="Show upmarket flashpacker hostels">Flashpackers</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="social" aria-pressed="false" aria-label="Show the most sociable backpackers hostels for meeting other travellers">Most Social</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="peaceful" aria-pressed="false" aria-label="Show peaceful, quiet backpackers hostels">Peaceful</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="solo_women" aria-pressed="false" aria-label="Show backpackers hostels which are best for solo women travellers">Solo Women</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="digital_nomad" aria-pressed="false" aria-label="Show backpackers hostels which are best for digital nomads">Digital Nomads</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="couples" aria-pressed="false" aria-label="Show backpackers hostels which are best for couples">Couples</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="cyclists" aria-pressed="false" aria-label="Show backpackers hostels which are best for cyclists">Cyclists</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="activities" aria-pressed="false" aria-label="Show backpackers hostels with the best activities and tours">Activities</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="accessible" aria-pressed="false" aria-label="Show backpackers hostels with confirmed accessibility features">Accessible</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="eco" aria-pressed="false" aria-label="Show eco-friendly and certified sustainable backpackers hostels">Eco-Friendly</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="camping" aria-pressed="false" aria-label="Show hostels which offer camping as an accommodation option">Camping</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="near_airport" aria-pressed="false" aria-label="Show hostels close to an airport">Near Airport</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="groups" aria-pressed="false" aria-label="Show hostels which welcome groups of backpackers">Groups</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="surfers" aria-pressed="false" aria-label="Show backpackers hostels which are best for surfers">Surfers</a>
+        </div>
+    </div>
+</div>
+
+<!-- ░░ HOSTEL MAP ░░ -->
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="hostel-map-description"
+  data-bb-map
+  data-region="national"
+  data-country="Spain"
+  data-center="-3.6,40.2"
+  data-zoom="5.2"
+  data-mobile-zoom="4.2"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/spain/assets/data/hostels.json"
+  data-regions-url="/spain/assets/data/regions.json"
+  data-terrain=""
+  data-locate-bounds="-19,27,5,44.5"
+  data-threshold="7"
+  data-autoload="viewport">
+
+<!-- Poster image: shows before the visitor loads the map -->
+<picture class="sa-hostel-map-poster">
+  <!-- Mobile: square poster -->
+  <source
+    media="(max-width: 767px)"
+    srcset="/spain/assets/images/spain_backpacking_map_mobile.webp">
+
+  <!-- Desktop: wide poster -->
+  <img
+    src="/spain/assets/images/spain_backpacking_map.webp"
+    alt="Interactive backpacker hostel map of Australia showing hostels that can be filtered by travel style, budget, solo female travellers, digital nomads, cycling and more."
+    loading="eager"
+    fetchpriority="high"
+    decoding="async">
+</picture>
+
+  <!-- Keyboard and screen-reader route to the map (the poster itself is tap-to-load) -->
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive hostel map</button>
+
+  <!-- The map renders here (inline, no iframe) once the visitor taps the poster or a filter -->
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe bb-map-iframe" hidden></div>
+
+  <div class="map-overlay-circle" aria-hidden="true">
+    We list ALL the hostels<br>in Australia!<br>Click the icons for info.
+  </div>
+
+</section>
+<!-- ░░ END HOSTEL MAP ░░ -->
+
+
+<!-- Horizontal regional menu -->
+
+<section class="jump-menu-section">
+<nav class="jump-menu-container" id="top-jump" aria-label="Regions jump menu">
+    <a href="/australia/en/" class="jump-card" data-photo="/spain/assets/images/map_spain.webp"><img src="/spain/assets/images/photo_spain.webp" alt="Backpacking Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">MAIN</div></a>
+    <a href="/australia/en/regions/east-coast" class="jump-card" data-photo="/spain/assets/images/map_coastal_regions.webp"><img src="/spain/assets/images/photo_costa_del_sol.webp" alt="East Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">EAST COAST</div></a>
+    <a href="/australia/en/regions/melbourne" class="jump-card" data-photo="/spain/assets/images/map_catalonia.webp"><img src="/spain/assets/images/photo_catalonia.webp" alt="Melbourne map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">MELBOURNE</div></a>
+    <a href="/australia/en/regions/great-ocean-road" class="jump-card" data-photo="/spain/assets/images/map_barcelona.webp"><img src="/spain/assets/images/photo_barcelona.webp" alt="Great Ocean Road map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">GREAT OCEAN ROAD</div></a>
+    <a href="/australia/en/regions/tasmania" class="jump-card" data-photo="/spain/assets/images/map_madrid.webp"><img src="/spain/assets/images/photo_madrid.webp" alt="Tasmania map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">TASMANIA</div></a>
+    <a href="/australia/en/regions/south-australia" class="jump-card" data-photo="/spain/assets/images/map_andalusia.webp"><img src="/spain/assets/images/photo_andalusia.webp" alt="South Australia map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">SOUTH AUSTRALIA</div></a>
+    <a href="/australia/en/regions/sydney" class="jump-card" data-photo="/spain/assets/images/map_seville.webp"><img src="/spain/assets/images/photo_seville.webp" alt="Sydney map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">SYDNEY</div></a>
+    <a href="/australia/en/regions/new-south-wales" class="jump-card" data-photo="/spain/assets/images/map_valencia.webp"><img src="/spain/assets/images/photo_valencia.webp" alt="New South Wales map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">NEW SOUTH WALES</div></a>
+    <a href="/australia/en/regions/byron-bay" class="jump-card" data-photo="/spain/assets/images/map_basque_country.webp"><img src="/spain/assets/images/photo_basque_country.webp" alt="Byron Bay and North Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">BYRON BAY &AMP; NORTH COAST</div></a>
+    <a href="/australia/en/regions/gold-coast" class="jump-card" data-photo="/spain/assets/images/map_galicia.webp"><img src="/spain/assets/images/photo_galicia.webp" alt="Gold Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">GOLD COAST</div></a>
+    <a href="/australia/en/regions/brisbane" class="jump-card" data-photo="/spain/assets/images/map_camino_de_santiago.webp"><img src="/spain/assets/images/photo_camino_de_santiago.webp" alt="Brisbane map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">BRISBANE</div></a>
+    <a href="/australia/en/regions/sunshine-coast" class="jump-card" data-photo="/spain/assets/images/map_asturias.webp"><img src="/spain/assets/images/photo_asturias.webp" alt="Sunshine Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">SUNSHINE COAST</div></a>
+    <a href="/australia/en/regions/kgari-fraser-coast" class="jump-card" data-photo="/spain/assets/images/map_cantabria.webp"><img src="/spain/assets/images/photo_cantabria.webp" alt="K'gari and Fraser Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">K'GARI &AMP; FRASER COAST</div></a>
+    <a href="/australia/en/regions/whitsundays" class="jump-card" data-photo="/spain/assets/images/map_castille_and_leon.webp"><img src="/spain/assets/images/photo_castille_and_leon.webp" alt="Whitsundays map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">WHITSUNDAYS</div></a>
+    <a href="/australia/en/regions/townsville-magnetic-island" class="jump-card" data-photo="/spain/assets/images/map_castilla_la_mancha.webp"><img src="/spain/assets/images/photo_castilla_la_mancha.webp" alt="Townsville and Magnetic Island map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">TOWNSVILLE &AMP; MAGNETIC ISLAND</div></a>
+    <a href="/australia/en/regions/cairns" class="jump-card" data-photo="/spain/assets/images/map_toledo.webp"><img src="/spain/assets/images/photo_toledo.webp" alt="Cairns and the Reef map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">CAIRNS &AMP; THE REEF</div></a>
+    <a href="/australia/en/regions/darwin-top-end" class="jump-card" data-photo="/spain/assets/images/map_aragon.webp"><img src="/spain/assets/images/photo_aragon.webp" alt="Darwin and Top End map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">DARWIN &AMP; TOP END</div></a>
+    <a href="/australia/en/regions/red-centre" class="jump-card" data-photo="/spain/assets/images/map_navarre.webp"><img src="/spain/assets/images/photo_navarre.webp" alt="Red Centre map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">RED CENTRE</div></a>
+    <a href="/australia/en/regions/perth" class="jump-card" data-photo="/spain/assets/images/map_la_rioja.webp"><img src="/spain/assets/images/photo_la_rioja.webp" alt="Perth map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">PERTH</div></a>
+    <a href="/australia/en/regions/south-west-wa" class="jump-card" data-photo="/spain/assets/images/map_extremadura.webp"><img src="/spain/assets/images/photo_extremadura.webp" alt="South West WA map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">SOUTH WEST WA</div></a>
+    <a href="/australia/en/regions/coral-coast" class="jump-card" data-photo="/spain/assets/images/map_murcia.webp"><img src="/spain/assets/images/photo_murcia.webp" alt="Coral Coast map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">CORAL COAST</div></a>
+    <a href="/australia/en/regions/broome-kimberley" class="jump-card" data-photo="/spain/assets/images/map_balearic_islands.webp"><img src="/spain/assets/images/photo_balearic_islands.webp" alt="Broome and Kimberley map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low"><div class="jump-card-overlay">BROOME &AMP; KIMBERLEY</div></a>
+</nav>
+</section>
+
+    <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+
+<!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
+
+<div class="bb-it-intro">
+  <h2>Australia Itinerary Planner</h2>
+  <p>Use our wizard to plan your trip, based on what <strong>you</strong> want to see and do, and your budget. Costs calculated according to 2026 prices.</p>
+  <button type="button" class="bb-it-cta" id="bb-it-open-btn" aria-expanded="false" aria-controls="bb-itinerary-mount">
+Build your own itinerary
+  </button>
+</div>
+
+<div id="bb-itinerary-mount" style="display:none;"></div>
+
+<script>
+(function () {
+  var openBtn   = document.getElementById('bb-it-open-btn');
+  var mount     = document.getElementById('bb-itinerary-mount');
+  var mapFrame  = document.querySelector('.bb-map-iframe');
+  var REGION    = null;            /* ← CHANGE PER PAGE (null, or e.g. 'catalonia') */
+  var loaded    = false;
+
+  openBtn.addEventListener('click', function () {
+    openBtn.style.display = 'none';
+    openBtn.setAttribute('aria-expanded', 'true');
+    mount.style.display = '';
+    mount.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    /* The wizard's first step needs the live map so people can click regions on it,
+       so wake it up here whether or not the visitor has tapped the map yet. */
+    if (window.BB_WakeUpMap) window.BB_WakeUpMap();
+
+    /* The tour guide character can sit invisible-but-clickable over parts of the page;
+       suspend it the instant the wizard is asked to open. */
+    if (window.BB_TourGuide) window.BB_TourGuide.suspend();
+
+    if (loaded) {
+      if (window.BB_ITINERARY_INIT) {
+        window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
+      }
+      return;
+    }
+    loaded = true;
+
+    mount.innerHTML = '<div style="text-align:center;padding:30px 0;font-family:\'Century Gothic\',sans-serif;color:#777;">Loading the itinerary builder…</div>';
+
+    var script = document.createElement('script');
+    script.src = '/spain/assets/js/itinerary-builder.js?v=1';
+    script.onload = function () {
+      window.BB_ITINERARY_INIT({ mount: mount, mapFrame: mapFrame, currentRegion: REGION });
+    };
+    script.onerror = function () {
+      mount.innerHTML = '<p style="text-align:center;padding:30px 0;">Sorry — the itinerary builder couldn\'t load. Please check your connection and try again.</p>';
+    };
+    document.head.appendChild(script);
+  });
+})();
+</script>
+
+<!-- ░░ END BUILD YOUR OWN ITINERARY ░░ -->
+
+     <!-- Tour guide initial -->
+
+<div id="ma">
+    <img id="ma-img" src="/assets/_god_6.png" alt="">
+    <div id="ma-bubble">
+        <div id="t-out"></div>
+        <div id="t-in"></div>
+        <p id="ma-text">Welcome to our guide to backpacking Australia!</p>
+        <a id="ma-link" href="/australia/en/">Discover more</a>
+    </div>
+</div>
+
+     <!-- Quick jump menu -->
+
+<div class="yellow-menu-backdrop"></div>
+
+<nav id="quick-jump-menu" aria-label="Quick region jump menu">
+    <a href="#faq">About</a>
+    <a href="#activities">Activities</a>
+    <a href="#hostels">Hostels</a>
+</nav>
+
+     <!-- Mobile breadcrumb -->
+
+<nav id="page-title-bar" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="/australia/en/">Australia</a></li>
+    </ol>
+</nav>
+
+     <!-- Content section -->
+
+<section class="area-hero-container" id="guide">
+
+    <h1 class="area-hero-title" id="faq">Backpacking Australia</h1>
+
+        <p class="intro-p">Most people picture Australia before they've ever set foot in it — kangaroos on the beach, a prawn on the barbie, a koala in every tree and something venomous under every rock. Some of that is real. Most of it is the postcard version of a country that's far bigger, emptier and more fun than the brochures let on. This is a country where you can walk across a harbour bridge before breakfast and be learning to surf by lunchtime, where the sea is warm enough to snorkel over the world's largest coral reef, and where the middle of the map is so empty you can drive all day and meet nothing but a road train and an emu. Forget the souvenir-shop Australia — this is Australia built for people who want a genuinely big adventure, not just a fortnight in the sun.</p>
+
+        <p class="intro-p">The first thing to understand is the scale. Australia is roughly the size of the contiguous United States — around 7.7 million square kilometres — but has only about 28 million people, most of them clinging to the coast. Sydney to Perth is a flight of over four hours; the coach from Sydney to Cairns takes around 48 hours. From the UK or Europe it's the best part of a day just to get here, and the seasons are the wrong way round: Christmas is a beach day and July is winter. Head up the east coast and you'll find the well-worn backpacker trail of surf towns, islands and hostel bars that makes it easy to meet people on day one. Head into the Red Centre, the Top End or Western Australia and you'll find a country that's wilder, hotter and emptier than you'd believe, with fewer travellers and far longer drives between them.</p>
+
+        <p class="intro-p">And then there's what it costs, which is the part most first-timers don't see coming. Australia isn't cheap: a dorm bed typically runs A$35–A$50 a night, a pub meal A$22–A$35 and a beer in a bar A$10–A$14. But it's also a country that pays high wages and has built its hostels around travellers who work — the Working Holiday visa lets most under-30s (and under-35s from the UK and a few other countries) stay for a year — which is why hostel kitchens are so well equipped and so many backpackers end up staying twelve months instead of two weeks. If you're not working, budget roughly A$90–A$140 a day in 2026; cook for yourself, swim at the free beaches and walk the free coastal paths, and Australia gets a great deal cheaper than its reputation.
+
+</section>
+
+     <!-- Cartouche -->
+
+<div class="cartouche-container">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/spain/assets/images/backpacking-spain-cartouche_mobile.webp" width="400" height="400" loading="lazy" decoding="async" fetchpriority="low">
+    <img src="/spain/assets/images/backpacking-spain-cartouche.webp"
+         alt="An illustration in a heraldic style, showing a male and female backpacker, a globe map of spain, and images of Spain's tourist attractions."
+         width="800"
+         height="800" loading="lazy" decoding="async" fetchpriority="low">
+  </picture>
+</div>
+
+    <!-- Popup travel guru -->
+
+<div id="tip2"></div>
+
+     <!-- Quick Facts -->
+
+<section class="area-hero-container" id="quickfacts">
+
+<h3 class="section-heading-desktop">Quick Facts</h3>
+
+<div class="quick-facts-grid" aria-label="Quick travel facts about Australia">
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/sun.webp" alt="Sun icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Sunniest Month:</strong> January in the south, July in the tropical north
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/value.webp" alt="Money value icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Best Value:</strong> May
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/hiking.webp" alt="Hiking boots icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Best Hiking:</strong> April and May — the Red Centre has cooled off and the tropical north has dried out
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/safari.webp" alt="Festival icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Best For Festivals:</strong> December to March (Sydney New Year's Eve, the Australian Open, Mardi Gras and the Adelaide and Perth Fringe festivals)
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/whale.webp" alt="Beach icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Best Beach Weather:</strong> January and February in the south; June to September in the tropical north, once the stingers have gone
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/surf.webp" alt="Surfing icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Best Surf:</strong> March to May on the east coast; June to August in Victoria and the south-west of Western Australia
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/cape-town.webp" alt="City skyline icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Most Popular:</strong> Sydney
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/route.webp" alt="Travel route icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>The Classic Backpacking Route:</strong> Sydney → Byron Bay → Brisbane → K'gari → the Whitsundays → Cairns (or the same route in reverse), with side trips to the Red Centre, Tasmania or Western Australia.
+        </div>
+    </div>
+
+    <div class="quick-fact">
+        <div class="quick-fact-icon" aria-hidden="true">
+            <img src="/assets/forest.webp" alt="Forest icon" width="100" height="100" loading="lazy" decoding="async" fetchpriority="low">
+        </div>
+        <div class="quick-fact-content">
+            <strong>Most Underrated:</strong> Tasmania, South Australia and the south-west of Western Australia — they see a fraction of the backpackers the east coast does, for no good reason.
+        </div>
+    </div>
+
+</div>
+
+<details aria-label="Read more about Australia travel seasons">
+  <summary>Read More</summary>
+  <div class="expanded-text">
+
+    <p class="intro-p">
+        Australia's seasons run opposite to Europe's, and the country is far too big for one answer. The south — Sydney, Melbourne, Adelaide, Tasmania and the south-west of Western Australia — is at its best in summer and the shoulder months, roughly October to April. The tropical north — Cairns, Darwin and the Kimberley — does the opposite: it's at its best from May to October, when it's dry, and hot, humid and wet from November to April, which is also cyclone season and, from roughly November to May, stinger season, when box jellyfish and irukandji make the sea dangerous.
+    </p>
+
+    <p class="intro-p">
+        December and January are peak season across the south: school holidays, Christmas, New Year's Eve in Sydney, and prices to match, so book ahead if you're travelling then. April, May, September and October work almost everywhere — warm in the south, dry in the north, and with fewer crowds and lower prices. May is the sweet spot for Uluru and Darwin.
+    </p>
+
+    <p class="intro-p">
+        Winter (June to August) is cold in Melbourne, Tasmania and the Australian Alps, where the ski season runs from about June to early October, and the Red Centre swings from warm days to near-freezing nights. It's also whale season on the east coast, with humpbacks migrating past from roughly June to November. Summer in the interior is something else: the Red Centre can pass 40°C, and bushfire season is a real consideration across the south.
+
+  </div>
+</details>
+
+</section>
+
+     <!-- Parallax image -->
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/spain/assets/images/festivals_tomatina.webp');
+            --bg-mobile: url('/spain/assets/images/festivals_tomatina_mobile.webp');">
+
+    <div class="attribution-toggle">
+        <button type="button" class="attribution-toggle__btn" aria-label="Image attribution" aria-expanded="false" aria-controls="attr-1">i</button>
+        <div class="attribution-toggle__panel" id="attr-1">
+<strong>La Tomatina, the world's largest annual food fight, held in the town of Buñol in Valencia</strong> | By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/35026367@N00">Graham McLellan</a> from London, UK - <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/35026367@N00/156223672/">00690016</a>, <a href="https://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4725328">Link</a>
+        </div>
+    </div>
+
+</div>
+
+     <!-- Spacer -->
+
+<div class="hostel-grid-spacer"></div>
+
+<!-- ===== GAME ===== -->
+
+<div id="bull-run">
+
+  <img class="br-fallback" src="/spain/assets/game/img/poster.webp" width="900" height="500"
+       alt="The Backpackers Bible guru, a dreadlocked backpacker in a Hawaiian shirt, leaping over a charging black bull on a cobbled street in Spain">
+
+  <noscript><p class="br-about">The game needs JavaScript. Please enable it to play.</p></noscript>
+</div>
+
+<link rel="stylesheet" href="/spain/assets/game/bull-run.css">
+<script src="/spain/assets/game/bull-run.js" defer></script>
+
+<!-- ===== END GAME ===== -->
+
+     <!-- About section -->
+
+<section id="content-section-2" class="text-section--after-parallax">
+    <div class="container-wide">
+
+            <h2 class="area-hero-title">About Australia</h2>
+
+<p class="intro-p">Australia sits between the Indian and Pacific oceans, and it's the world's sixth-largest country by area, covering about 7.7 million square kilometres, with a population of around 28 million. It's made up of six states (New South Wales, Victoria, Queensland, South Australia, Western Australia and Tasmania) and two mainland territories (the Northern Territory and the Australian Capital Territory, home to the capital, Canberra). The landscapes are wildly varied: tropical rainforest and coral reef in the north-east, red desert across the interior, cool temperate forest and wild surf coasts in the south, and snow-capped ranges in the south-east. Most Australians live in a handful of coastal cities — Sydney, Melbourne, Brisbane, Perth and Adelaide — and the vast inland is one of the emptiest places on Earth.</p>
+
+<details>
+  <summary>Read More</summary>
+  <div class="expanded-text">
+
+<p class="intro-p">English is the national language, though it comes with an accent and a vocabulary that will take a few days to decode: a servo is a petrol station, an arvo is the afternoon, thongs are flip-flops and a bottle-o is a bottle shop. Australia's First Nations peoples — Aboriginal and Torres Strait Islander peoples — have lived here for at least 60,000 years, making theirs one of the oldest continuous cultures on Earth, and many Indigenous languages are still spoken. Everyday Australia is relaxed, friendly and informal, with a strong outdoor culture and a love of sport, barbecues and good coffee. Tipping isn't expected, because wages are high.</p>
+
+<p class="intro-p">Australia uses the Australian dollar (A$). Cards and contactless payments are accepted almost everywhere, tap water is safe to drink and the emergency number is 000. The plugs are angled flat-pin Type I, so UK and European travellers will need an adapter. Almost every visitor needs a visa or electronic travel authority before flying — usually an ETA or eVisitor for stays of up to three months — and the Working Holiday visa lets people generally aged 18 to 30, or up to 35 for UK passport holders and a few other nationalities, work and travel for a year. Always apply through the official Department of Home Affairs website or app, never a third-party site that adds fees. Biosecurity checks at the border are among the strictest anywhere: declare all food, seeds, wooden items and dirty hiking boots, or risk a heavy fine.</p>
+
+<p class="intro-p">Climate depends entirely on where you are. The tropical north has a hot, humid wet season from November to April; the Red Centre is arid, scorching in summer and cold at night in winter; the south has four seasons, and Melbourne is famous for fitting all of them into one day; Tasmania is cool and green. Whatever the season, the sun is extreme, with burn times under fifteen minutes in summer, so cover up and use SPF 50+. Australia also has three main time zones, and in summer the states that use daylight saving (New South Wales, Victoria, South Australia, Tasmania and the Australian Capital Territory) are an hour ahead of Queensland — a trap for anyone crossing the border at the Gold Coast.</p>
+
+<h3 class="section-heading-desktop expanded-text__first-heading">Frequently Asked Questions</h3>
+
+<h4 class="sub-heading-desktop">How Much Do Things Cost In Australia</h4>
+
+<p class="intro-p">How expensive is Australia? More than most backpackers expect — wages are high and so are prices, particularly for eating out and drinking in bars — but the biggest lever on your budget is one you control: whether you cook for yourself. The easiest way to get a feel for it is to look at the price of ordinary things you are likely to buy every day.</p>
+
+<p class="intro-p">These are useful <strong>2026 guide prices in Australian dollars (A$)</strong>, rather than fixed national prices. Sydney, Melbourne, Perth and tourist hotspots such as Byron Bay and the Whitsundays can be considerably more expensive than a country town, and remote areas can cost more again because everything has to be trucked in. Buying from a supermarket (Coles, Woolworths or Aldi) is also usually much cheaper than eating out.</p>
+
+<table class="centered-table">
+ <thead>
+ <tr>
+ <th>Everyday item</th> <th>Typical price</th> </tr> </thead> <tbody> <tr> <td>Loaf of bread from a supermarket</td> <td>A$3–A$5</td> </tr> <tr> <td>1 litre of milk</td> <td>A$1.80–A$3.00</td> </tr> <tr> <td>12 eggs</td> <td>about A$5–A$8</td> </tr> <tr> <td>Flat white at a café</td> <td>about A$4.50–A$6.50</td> </tr> <tr> <td>Beer at a bar</td> <td>about A$10–A$14</td> </tr> <tr> <td>Café breakfast</td> <td>about A$18–A$28</td> </tr> <tr> <td>Takeaway / fast-food meal</td> <td>about A$12–A$20</td> </tr> <tr> <td>Pub meal</td> <td>about A$22–A$35</td> </tr> <tr> <td>Cheap restaurant meal</td> <td>about A$20–A$35</td> </tr> <tr> <td>Three-course meal for two at a mid-range restaurant</td> <td>about A$100–A$180</td> </tr> 
+ </tbody>
+ </table>
+
+<p class="intro-p"><strong>Self-catering is the backpacker's friend.</strong> Australian hostel kitchens are unusually well equipped, because so many guests cook, and the big supermarkets are where most backpackers actually eat. A simple cooked dinner costs a fraction of a pub meal, and a few days of cooking buys a lot of reef trips.</p>
+
+<p class="intro-p"><strong>Eating out cheaply is possible if you pick your cuisine.</strong> The best-value meals are often multicultural — Vietnamese, Chinese, Lebanese, Greek and Thai restaurants, where a meal is often A$12–A$20 — rather than a pub dinner or café brunch. Many pubs and hostel bars also run cheap weekly meal deals.</p>
+
+<p class="intro-p"><strong>Alcohol is where budgets quietly disappear.</strong> A beer in a bar can cost A$10–A$14 and cocktails considerably more, while the same drink from a bottle shop is far cheaper. Pre-drinking at the hostel is standard practice here. Carry photo ID everywhere — venues check, whatever your age.</p>
+
+<p class="intro-p">As a rough backpacker's rule of thumb, if you cook for yourself, use hostels and coaches or share a campervan, and lean on free beaches, coastal walks and public barbecues, you can keep day-to-day spending to roughly A$90–A$140 in 2026, before big-ticket tours and domestic flights. If you eat every meal out, drink in bars and stay in private rooms, it will disappear much faster. And don't assume all of Australia costs the same: remote areas, islands and peak-season resort towns are all substantially dearer.</p>
+
+<h4 class="sub-heading-desktop">How much does a dorm bed cost?</h4>
+<p class="intro-p">A dorm bed at a good Australian hostel runs roughly A$30–A$60 a night in 2026, depending heavily on city and season. Sydney sits at the top of that range, especially around Christmas and New Year — book well ahead for December and January. Melbourne, Brisbane and Cairns are usually A$30–A$50, and smaller towns can be cheaper still. Prices also climb during school holidays and big events, so check your dates before you commit.</p>
+
+<h4 class="sub-heading-desktop">What does a private room cost?</h4>
+<p class="intro-p">A private double room at a hostel, usually with a shared bathroom, typically costs roughly A$90–A$160 a night, with Sydney at the higher end and smaller towns considerably less. Split between two people, this is often not much more than two dorm beds and gets you a door that locks — worth it after a few nights of communal snoring.</p>
+
+<h4 class="sub-heading-desktop">How do I get around?</h4>
+<p class="intro-p">Australia is built for flying and driving, and the gaps between places are enormous. The good news is that the east coast backpacker route is so well worn that getting around is easy, with options for every budget.</p>
+
+<p class="intro-p"><strong>Flights:</strong> Jetstar, Virgin Australia, Qantas and Rex connect the cities and cover the long legs. Sydney to Cairns or Perth takes three to five hours; the alternative is days of driving. Fares booked ahead can be cheap, but baggage fees add up.</p>
+
+<p class="intro-p"><strong>Coaches:</strong> Greyhound Australia runs the main coach network up the east coast, with hop-on, hop-off passes, and Premier Motor Service also serves the coast. Firefly Express links Melbourne, Adelaide and Sydney, and in Western Australia Integrity Coach Lines runs from Perth to Broome. Sydney to Cairns by coach takes around 48 hours.</p>
+
+<p class="intro-p"><strong>Campervans and cars:</strong> The classic east-coast trip is to rent or buy a campervan, sleep in it and drive. Relocation deals, one-way hires and second-hand vans bought from other backpackers are all common. Australians drive on the left, kangaroos make dawn and dusk driving risky in rural areas, outback fuel stops can be hundreds of kilometres apart, and road trains take a long time to overtake. Free camping rules differ by state and fines are real, so check before you park up.</p>
+
+<p class="intro-p"><strong>Trains and cities:</strong> Long-distance trains exist, but they are slow and rarely cheaper than a coach or a budget flight; the Ghan (Darwin to Adelaide) and the Indian Pacific (Sydney to Perth) are bucket-list journeys priced accordingly. In the cities, Sydney's Opal card and Melbourne's myki have daily fare caps, and Melbourne's central tram zone is free.</p>
+
+<h4 class="sub-heading-desktop">Is Australia safe?</h4>
+<p class="intro-p">Yes, overwhelmingly. Violent crime against tourists is rare, and the real risks are environmental — though not the ones people expect. The sun is the daily hazard: slip on a shirt, slop on sunscreen and slap on a hat, and stay in the shade between 10am and 3pm. The sea is the other: rips drown swimmers every year, so swim between the red-and-yellow flags on patrolled beaches. In the tropical north, box jellyfish and irukandji are a danger from roughly November to May, and saltwater crocodiles live in northern rivers, estuaries and some beaches, so obey every sign. Snakes and spiders worry visitors far more than they hurt them. Keep valuables out of sight in parked cars, and carry plenty of water on any remote drive. See our full <a href="/australia/en/advice/#safety" class="blue-link">Staying Safe &amp; Travelling Well</a> guide for the details.
+
+  </div>
+</details>
+
+</section>
+
+     <!-- Parallax image -->
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/spain/assets/images/backpacking-spain.webp');
+            --bg-mobile: url('/spain/assets/images/backpacking-spain_mobile.webp');">
+</div>
+
+    <!-- Popup travel guru -->
+
+<div id="tip1"></div>
+
+     <!-- Things To Do In Spain -->
+
+<section id="content-section-3" class="text-section--after-parallax" aria-labelledby="activities">
+    <div class="container-wide">
+
+    <h2 class="area-hero-title area-hero-title--section-gap" id="activities">Things To Do In Australia</h2>
+
+<p class="intro-p">Australia rewards a slower kind of travel than a checklist of landmarks — but it also has a spectacular checklist. Here's the shortlist to build your trip around, plus what to do when the budget runs low and how to catch a live match while you're here.</p>
+
+<h3 class="section-heading-desktop">The Big Hits</h3>
+
+<p class="intro-p"><strong>Sydney Opera House and Harbour Bridge, Sydney:</strong> The two most recognisable silhouettes in the country, a short walk apart. Walking around the Opera House and across the Harbour Bridge on the pedestrian walkway costs nothing, and a harbour ferry to Manly is one of the best-value boat rides anywhere. Tours of the Opera House and the Bridge Climb are the splurges.</p>
+
+<details>
+  <summary>Read More</summary>
+  <div class="expanded-text">
+
+<p class="intro-p"><strong>The Great Barrier Reef, Cairns and Airlie Beach:</strong> The world's largest coral reef system, stretching about 2,300km along the Queensland coast. Day boats leave Cairns and Airlie Beach daily, and a snorkelling day trip typically costs around A$200–A$300. Choose operators with reef-safe credentials: the reef has been through repeated bleaching events and the better operators are open about it.</p>
+
+<p class="intro-p"><strong>Uluru and Kata Tjuta, the Red Centre:</strong> Uluru is sacred to the Anangu, and climbing it has been banned since 2019. Walk the base of the rock, ideally with an Anangu guide, and visit Kata Tjuta nearby, which gets far fewer people. A park pass costs A$38 for three days (under-18s go free).</p>
+
+<p class="intro-p"><strong>The Whitsunday Islands, Queensland:</strong> Seventy-four islands, Whitehaven Beach's pure white silica sand and the Hill Inlet lookout. Two- and three-day sailing trips from Airlie Beach run from roughly A$450 to A$800 a person, depending on the boat and the season.</p>
+
+<p class="intro-p"><strong>The Great Ocean Road, Victoria:</strong> A coastal road from Torquay past surf beaches, rainforest and the Twelve Apostles. It's free to drive and best over two days from Melbourne rather than one.</p>
+
+<h3 class="section-heading-desktop">Adrenaline &amp; Adventure</h3>
+
+<p class="intro-p"><strong>Surfing at Byron Bay and the Gold Coast:</strong> Byron Bay's Main Beach is one of the best places in the country to learn, with a proper beginner scene and board hire and lessons everywhere. Group lessons of two to two and a half hours run roughly A$85–A$95.</p>
+
+<p class="intro-p"><strong>4WD adventures on K'gari (Fraser Island):</strong> The world's largest sand island, with freshwater lakes, rainforest and a shipwreck on the beach. Three-day 4WD tours from Rainbow Beach and Hervey Bay are a backpacker rite of passage. Dingoes are wild animals: never feed them or approach them.</p>
+
+<p class="intro-p"><strong>Walking in Tasmania and whale watching:</strong> Tasmania has some of the best multi-day walking in the country, from Cradle Mountain to Wineglass Bay on the Freycinet Peninsula. On the east coast, humpback whales migrate past from roughly June to November.</p>
+
+<h3 class="section-heading-desktop">Free Things To Do</h3>
+
+<p class="intro-p"><strong>Beaches, everywhere:</strong> Australia's beaches are public and free, from Bondi and Manly to Cottesloe in Perth. Swim between the flags.</p>
+
+<p class="intro-p"><strong>The Bondi to Coogee coastal walk, Sydney:</strong> About six kilometres of clifftop path past rock pools and beaches, and one of the best free days out in the country.</p>
+
+<p class="intro-p"><strong>Free walking tours, Sydney and Melbourne:</strong> Both cities run tip-based walking tours that are a sociable first orientation and a good way to meet other backpackers on day one. In Melbourne, the central tram zone is free and the laneway street art costs nothing.</p>
+
+<p class="intro-p"><strong>Public barbecues, nationwide:</strong> Many parks and beaches have free public barbecues. Buy sausages at Coles or Woolworths and you have dinner with a view for next to nothing.</p>
+
+<h3 class="section-heading-desktop">Live Sport</h3>
+
+<p class="intro-p"><strong>Australian Rules football (AFL, March–September):</strong> A day at the footy at the MCG in Melbourne is a genuine slice of local life, and it's cheap: in 2026, adult general admission at the MCG and Marvel Stadium was frozen at A$27. The Grand Final at the MCG closes the season.</p>
+
+<p class="intro-p"><strong>Cricket, summer:</strong> The Boxing Day Test at the MCG on 26 December is a national tradition, and Sydney hosts the New Year Test soon after. The Australian Open tennis takes over Melbourne each January.</p>
+
+<p class="intro-p"><strong>Rugby league (NRL):</strong> The winter game in New South Wales and Queensland, with a season that runs from March into the finals in September and October.
+
+<p class="section-cta__label"><strong>SUGGESTED ITINERARIES, INCLUDING COST BREAKDOWNS AND DAILY DISTANCES:</strong></p>
+<div class="section-cta">
+    <a href="/australia/en/itineraries/" class="download-btn">Itineraries For Australia</a>
+</div>
+
+  </div>
+</details>
+
+</section>
+
+     <!-- Cartoon -->
+
+<div class="cartouche-container">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/spain/assets/images/backpacking-spain-cartoon_mobile.webp" width="400" height="400">
+    <img src="/spain/assets/images/backpacking-spain-cartoon.webp"
+         alt="Backpacking Spain cartoon - our travel guru giving the shaka sign. He does not notice that a bull, enraged by his red shirt, is charging him from behind."
+         width="800"
+         height="800">
+  </picture>
+</div>
+
+    <!-- GetYourGuide tours -->
+
+<section class="tour-section">
+
+    <h2 class="section-heading-desktop">Top-Rated Australia Tours on GetYourGuide.com</h2>
+
+    <div class="tour-grid">
+
+        <a href="https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-ticket-t50027/" class="tour-card" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_sagrada-familia-entry-ticket.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Barcelona: Sagrada Família Skip-the-Line Tour <span class="sr-only">(opens in a new tab)</span></h3>
+                <p class="tour-price">From €33</p>
+            </div>
+        </a>
+
+        <a href="https://www.getyourguide.com/andalusia-l68/malaga-guided-tour-to-caminito-del-rey-t426133/" class="tour-card" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_caminito-del-rey.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Caminito del Rey<span class="sr-only">(opens in a new tab)</span></h3>
+                <p class="tour-price">From €15</p>
+            </div>
+        </a>
+
+        <a href="https://www.getyourguide.com/granada-l207/skip-the-line-alhambra-and-generalife-guided-tour-t54011" class="tour-card" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_alhambra.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Granada: Alhambra Tour <span class="sr-only">(opens in a new tab)</span></h3>
+                <p class="tour-price">From €65</p>
+            </div>
+        </a>
+
+        <a href="https://www.getyourguide.com/madrid-l46/from-madrid-full-day-segovia-toledo-tour-t117462/" class="tour-card tour-card--desktop-only" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_segovia.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Full Day Segovia Tour</h3>
+                <p class="tour-price">From €29</p>
+            </div>
+        </a>
+
+        <a href="https://www.getyourguide.com/nerja-l90213/nerja-free-kayak-route-no-tour-guide-25-hour-sightseeing-tour-nerja-maro-waterfall-t987541/" class="tour-card tour-card--desktop-only" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_kayak.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Kayak Nerja Maro Waterfall <span class="sr-only">(opens in a new tab)</span></h3>
+                <p class="tour-price">From €90</p>
+            </div>
+        </a>
+
+        <a href="https://www.getyourguide.com/valencia-l49/from-valencia-montanejos-hiking-tour-thermal-pools-t468119/" class="tour-card tour-card--desktop-only" target="_blank" rel="sponsored">
+            <div class="tour-image" style="background-image: url('/spain/assets/images/gyg_montanejos.webp');">
+        <span class="img-attr">Photo: GetYourGuide.com</span>
+</div>
+            <div class="tour-info">
+                <h3>Montanejos Thermal Pools <span class="sr-only">(opens in a new tab)</span></h3>
+                <p class="tour-price">From €10</p>
+            </div>
+        </a>
+
+</div>
+
+        <div class="booking-btn-container">
+            <a href="https://www.getyourguide.com/spain-l169003/" target="_blank" class="btn-getyourguide-com" rel="sponsored">GetYourGuide <span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+
+</section>
+
+<section class="text-section--after-parallax" id="activities" style="scroll-margin-top: 175px;">
+
+    <h2 class="area-hero-title">Festival Guide!</h2>
+
+     <!-- Cartoon -->
+
+<div class="cartouche-container">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/spain/assets/images/spain_fiesta_guide_mobile.webp" width="400" height="400">
+    <img src="/spain/assets/images/spain_fiesta_guide.webp" 
+         alt="Australia festival guide" 
+         width="800" 
+         height="800">
+  </picture>
+</div>
+
+        <p class="intro-p">Australia doesn't do fiestas the Spanish way, but it does festivals — big, sunny, mostly outdoors and often free. Sydney sets off one of the world's most famous New Year's Eve fireworks displays over the harbour, Sydney's Mardi Gras fills the streets with a parade each February or March, Melbourne hosts the Moomba Festival in March and has a live-music scene that never really stops, and Perth and Adelaide each hold a huge Fringe festival in summer. Add the Boxing Day Test, the Australian Open and a calendar of footy, and there's nearly always something happening somewhere. Our festival guide will help you plan your trip around the fun.</p>
+
+<div class="section-cta">
+    <a href="/australia/en/advice/specifics#festivals" target="_blank" class="hostel-dir-btn">Festival Guide <br> (Advice page)</a>
+</div>
+
+     <!-- Spacer -->
+
+<div class="hostel-grid-spacer"></div>
+
+</section>
+
+     <!-- Parallax image -->
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/spain/assets/images/backpacking_camino_monument.webp');
+            --bg-mobile: url('/spain/assets/images/backpacking_camino_monument_mobile.webp');">
+
+    <div class="attribution-toggle">
+        <button type="button" class="attribution-toggle__btn" aria-label="Image attribution" aria-expanded="false" aria-controls="attr-2">i</button>
+        <div class="attribution-toggle__panel" id="attr-2">
+       <strong>MONUMENT TO CAMINO DE SANTIAGO PILGRIMS, BURGOS</strong> | By <a href="//commons.wikimedia.org/wiki/User:Uspn" title="User:Uspn">Bjørn Christian Tørrissen</a> - Own work by uploader, <a rel="nofollow" class="external free" href="http://bjornfree.com/galleries.html">http://bjornfree.com/galleries.html</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=12708091">Link</a>
+        </div>
+    </div>
+
+</div>
+
+    <!-- Popup travel guru -->
+
+<div id="tip3"></div>
+
+     <!-- Spacer -->
+
+<div class="hostel-grid-spacer"></div>
+
+     <!-- Section 3: Hostel Directory -->
+
+<section class="hostel-list-section" id="list-container">
+
+    <div class="container-wide">
+
+    <h2 class="area-hero-title" id="hostels">Budget Accommodation In Australia</h2>
+
+    <h3 class="sub-heading-desktop">Hostels listed on Booking.com and Hostelworld</h3>
+
+        <div class="booking-btn-container">
+            <a href="https://www.booking.com/hostels/country/au.html" target="_blank" class="btn-booking-com">Booking<span>.com</span></a>
+            <a href="https://www.hostelworld.com/hostels/oceania/australia/" target="_blank" class="btn-hostelworld-com">HOSTELWORLD</a>
+        </div>
+
+     <!-- Understanding budget accommodation -->
+
+<h3 class="section-heading-desktop" id="budget" style="scroll-margin-top: 175px;">Understanding Budget Accommodation In Australia</h3>
+
+<p class="intro-p">In Australia, a hostel is very often called a <strong>backpackers</strong> — and that's the word you'll see on the sign.</p>
+
+<p class="intro-p"><strong>Backpacker hostels — the classic option</strong><br> If you're coming from the UK or elsewhere in Europe, this is probably what you mean when you say "hostel". Dormitory beds, shared kitchens, common areas and a social atmosphere are the usual features, and female-only dorms are common. In backpacker towns such as Byron Bay, Airlie Beach and Cairns, hostel bars run cheap meal deals and organised nights, which is where a lot of the social life happens.</p>
+
+<details>
+  <summary>Read More</summary>
+  <div class="expanded-text">
+
+<p class="intro-p"><strong>YHA and Hostelling International</strong><br> YHA Australia is part of <strong>Hostelling International (HI)</strong>, the international network of youth hostels, and has hostels in several major cities. If you already have a valid HI card from another country, it can be useful here too.</p>
+
+<p class="intro-p"><a href="https://www.yha.com.au/" class="blue-link" target="_blank" rel="noopener">YHA Australia</a></p>
+
+<p class="intro-p"><a href="https://www.hihostels.com/" class="blue-link" target="_blank" rel="noopener">Hostelling International</a></p>
+
+<p class="intro-p"><strong>Working hostels</strong><br> In farming and regional towns, some hostels cater mainly to working holiday makers, with weekly rates and help finding jobs. Many are good and some are not, so read recent reviews, check any minimum stay, and be wary of anyone who charges you for the promise of work.</p>
+
+<p class="intro-p"><strong>Pub accommodation</strong><br> Many Australian pubs (often called "hotels") rent simple rooms upstairs, usually with shared bathrooms. In outback towns they can be the only budget option, though weekends can be noisy.</p>
+
+<p class="intro-p"><strong>Holiday parks and campsites</strong><br> Holiday parks such as BIG4 and Discovery Parks offer powered sites for campervans, tent sites and budget cabins, with camp kitchens. National parks also have campgrounds, which often need to be booked online in advance.</p>
+
+<p class="intro-p"><strong>Free camping and rest areas</strong><br> Free camping exists, but the rules differ by state and often by council: some rest areas allow overnight stays for a limited time, others ban them, and fines are real. Camping apps such as WikiCamps list free and low-cost sites.</p>
+
+<p class="intro-p"><strong>Farm stays, volunteering and motels</strong><br> Exchanges such as WWOOF and Workaway trade a few hours of work for a bed and food, but check your visa conditions first. In regional towns, motels can be good value for two or more people sharing.</p>
+
+<p class="intro-p"><strong>Wild camping — is it allowed?</strong><br>Don't assume it is. Camping outside designated sites is banned in many places, including most national parks outside their campgrounds, with fines to match. Bushfire risk makes campfires dangerous as well as illegal in hot, dry weather, so always check local rules before you pitch a tent.</p>
+
+<p class="intro-p"><strong>The important distinction:</strong> if you want the classic backpacker experience — dorm beds, other independent travellers, a common room and the chance to meet people — look for a <strong>backpackers</strong> or <strong>hostel</strong>. If you search for a pub, motel or holiday park, you're looking at private rooms or a pitch instead. The easiest way to choose is to use the filter buttons on our <a href="#hostel-map" class="blue-link">interactive map</a> at the top of the page.
+
+  </div>
+</details>
+
+     <!-- Spacer -->
+
+<div class="hostel-grid-spacer"></div>
+
+    </div>
+</section>
+
+     <!-- Parallax image -->
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/spain/assets/images/backpacking_aragon_river_basilica.webp');
+            --bg-mobile: url('/spain/assets/images/backpacking_aragon_river_basilica_mobile.webp');">
+
+    <div class="attribution-toggle">
+        <button type="button" class="attribution-toggle__btn" aria-label="Image attribution" aria-expanded="false" aria-controls="attr-3">i</button>
+        <div class="attribution-toggle__panel" id="attr-3">
+            <strong>ZARAGOZA AND THE EBRO RIVER</strong> | By <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/99181891@N00">Paulo Brandao</a> - originally posted to <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a> as <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/99181891@N00/2740345393">Basilica del Pilar, sunset</a>, <a href="https://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4866442">Link</a>
+        </div>
+    </div>
+
+</div>
+
+    <!-- Footer -->
+
+<footer role="contentinfo">
+
+    <section class="affiliate-disclosure" aria-label="Affiliate disclosure">
+        <h4>Please Support The Backpacker's Bible</h4>
+        <p class="disclosure-text">If you find this guide useful, please book through us. We use affiliate links to help keep the guide going, and will receive a small commission - at no extra cost to you - when you hit the Booking.com, Hostelworld or GetYourGuide buttons. <a href="/misc/affiliate-links-disclosure">MORE INFO...</a></p>
+        <p class="disclosure-text">Not everyone wants to use booking platforms though, so we've provided the hostels' full contact details too. Please tell the hostels that you found them on BackpackersBible.com. Share the love of travelling by clicking the WhatsApp icon below to send the link to fellow travellers.</p>
+        <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img src="/assets/heart.png" alt="" aria-hidden="true"></p>
+        <div class="affiliate-disclosure__cta">
+            <img src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
+            <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DOWNLOAD THE FREE OFFLINE GUIDE <span class="sr-only">(opens in a new tab)</span></a>
+            <p class="file-specs" id="pdf-info">(Interactive PDF - 5mb)</p>
+        </div>
+    </section>
+
+    <div class="f-strip black"></div>
+    <div class="f-strip yellow"></div>
+    <div class="f-strip blue"></div>
+    <div class="f-strip green"></div>
+
+    <section class="footer-main-red" aria-label="Site footer">
+
+        <a href="https://www.backpackersbible.com">
+<img
+    id="footer-character"
+    class="footer-character"
+    src="/assets/_god_1.png"
+    alt="Backpackers Bible logo"
+    width="300"
+    height="314"
+>
+        </a>
+        <h2 class="footer-brand">BackpackersBible.com</h2>
+        <p class="footer-payoff">The World In Your Pocket</p>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/">Home</a>
+            <a href="/misc/privacy">Privacy</a>
+            <a href="/misc/contents">Contents of this Site</a>
+            <a href="/404.html">404</a>
+            <a href="/misc/about-backpackers-bible">About Us</a>
+        </nav>
+<div class="footer-share">
+    <a href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="/assets/whatsapp_icon_round.png"
+             alt="Share on WhatsApp"
+             class="footer-share__icon">
+    </a>
+
+    <a href="https://www.reddit.com/submit?url="
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
+        <img src="/assets/reddit_icon_round.svg"
+             alt="Share on Reddit"
+             class="footer-share__icon">
+    </a>
+</div>
+    </section>
+
+    <div class="footer-contribute">
+        Help keep this guide up-to-date and accurate:<br>
+        <span class="contact-link-multi"></span>
+    </div>
+
+    <div class="footer-copyright">
+        © BackpackersBible.com 2026
+    </div>
+
+</footer>
+
+     <!-- Footer end -->
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <span class="arrow-up"></span>
+</button>
+
+<div id="cookie-banner" class="cookie-container">
+    <div class="cookie-content">
+        <p>This guide uses cookies to improve your experience and keep it free. <a href="/misc/privacy">Read our Cookie Policy.</a></p>
+        <div class="cookie-buttons">
+            <button id="accept-cookies" class="cookie-btn accept">Accept All</button>
+            <button id="decline-cookies" class="cookie-btn decline">Necessary Only</button>
+        </div>
+    </div>
+</div>
+
+     <!-- Popup Travel Guru -->
+
+<script>
+/* Page-specific tour guide tips — read by tourguide.js */
+window.BB_TIPS = [
+    { trigger: 'tip2', side: 'right', mobileSide: 'left',
+      img:  '/assets/_god_5.png',
+      text: 'Where to go, how long to stay, what will it cost? I have planned routes from a 5-day city break to three months on the road, each with a cost breakdown per person.',
+      href: '/australia/en/itineraries/' },
+    { trigger: 'tip1', side: 'left',
+      img:  '/assets/_god_1.png',
+      text: 'Sunburn, rips, stingers, visas, money, road trains, barbecues, working holidays, Aussie slang — whatever you need to know, before you go or once you are here, my Advice pages have it covered.',
+      href: '/australia/en/advice/' },
+    { trigger: 'tip3', side: 'left', mobileSide: 'right',
+      img:  '/assets/_god_4.png',
+      text: 'Please support this guide! If you find it useful, please book through us. When you hit the Booking.com, Hostelworld or GetYourGuide buttons we receive a small commission, at no extra cost to you, which helps keep the guide going.',
+      href: '#list-container' }
+];
+</script>
+
+<script src="/js/tourguide.js" defer></script>
+
+<!-- PWA: offline download & install. File lists in /pwa-packs.json -->
+<script src="/js/pwa.js?v=3" defer></script>
+
+    <!-- Mobile menu -->
+
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+
+    <button class="mobile-menu__close" id="mobile-menu-close" aria-label="Close navigation menu">&times;</button>
+
+    <div class="mobile-menu__search" role="search">
+        <div class="mobile-menu__search-bar">
+            <span class="mobile-menu__search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                </svg>
+            </span>
+            <input  id="mobile-menu-search-input"
+                    class="mobile-menu__search-input"
+                    type="search"
+                    placeholder="Search this site..."
+                    autocomplete="off"
+                    aria-label="Search this site"
+                    aria-autocomplete="list"
+                    aria-controls="mobile-menu-search-results"
+                    aria-expanded="false">
+        </div>
+        <div id="mobile-menu-search-results" class="mobile-menu__search-results" role="listbox" aria-live="polite" aria-label="Search results"></div>
+    </div>
+
+    <button class="accordion accordion--downloads" aria-expanded="false" aria-controls="panel-downloads">★ FREE OFFLINE GUIDES</button>
+
+    <div class="panel" id="panel-downloads" role="region" aria-label="Free offline guides">
+
+        <h3>PDF Hostel Guide</h3>
+        <p class="panel__desc">A compact interactive PDF with a clickable map, regional guides and contact details of Australia's backpacking hostels. No wifi needed — just save it to your phone and go.</p>
+        <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank">Download PDF <span class="sr-only">(opens in a new tab)</span></a>
+        <p class="panel__spec">(Interactive PDF — 5mb — free)</p>
+        <h3>Full Backpackers Bible App</h3>
+        <p class="panel__desc">The complete guide — maps, regions, advice, tours, and hostel reviews — installed as an app icon on your home screen. Works fully offline.</p>
+        <a href="/australia/en/get-the-app/" data-bb-install="spain-en">Get the App →</a>
+        <p class="panel__spec">(Progressive Web App — free)</p>
+
+    </div>
+
+    <button class="accordion" aria-expanded="false" aria-controls="panel-home">HOME</button>
+
+    <div class="panel" id="panel-home" role="region" aria-label="Choose a guide">
+
+        <a href="/">Home</a>
+        <a href="/">South Africa</a>
+        <a href="/spain/en/">Spain</a>
+        <a href="/australia/en/" aria-current="page">Australia</a>
+
+    </div>
+
+    <button class="accordion" aria-expanded="false" aria-controls="panel-regions">REGIONS/CITY GUIDES</button>
+
+    <div class="panel" id="panel-regions" role="region" aria-label="Regions and city guides">
+
+        <h3><a href="/australia/en/">Australia Overview</a></h3>
+        <a href="/australia/en/regions/">Regions Map</a>
+        <h3>The East Coast</h3>
+        <a href="/australia/en/regions/east-coast">East Coast</a>
+        <a href="/australia/en/regions/sydney">Sydney</a>
+        <a href="/australia/en/regions/new-south-wales">New South Wales</a>
+        <a href="/australia/en/regions/byron-bay">Byron Bay &amp; North Coast</a>
+        <a href="/australia/en/regions/gold-coast">Gold Coast</a>
+        <a href="/australia/en/regions/brisbane">Brisbane</a>
+        <a href="/australia/en/regions/sunshine-coast">Sunshine Coast</a>
+        <a href="/australia/en/regions/kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
+        <a href="/australia/en/regions/whitsundays">Whitsundays</a>
+        <a href="/australia/en/regions/townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
+        <a href="/australia/en/regions/cairns">Cairns &amp; the Reef</a>
+        <h3>Victoria, Tasmania &amp; South Australia</h3>
+        <a href="/australia/en/regions/melbourne">Melbourne</a>
+        <a href="/australia/en/regions/great-ocean-road">Great Ocean Road</a>
+        <a href="/australia/en/regions/tasmania">Tasmania</a>
+        <a href="/australia/en/regions/south-australia">South Australia</a>
+        <h3>The Outback &amp; Top End</h3>
+        <a href="/australia/en/regions/red-centre">Red Centre</a>
+        <a href="/australia/en/regions/darwin-top-end">Darwin &amp; Top End</a>
+        <h3>Western Australia</h3>
+        <a href="/australia/en/regions/perth">Perth</a>
+        <a href="/australia/en/regions/south-west-wa">South West WA</a>
+        <a href="/australia/en/regions/coral-coast">Coral Coast</a>
+        <a href="/australia/en/regions/broome-kimberley">Broome &amp; Kimberley</a>
+
+    </div>
+
+    <button class="accordion" aria-expanded="false" aria-controls="panel-hostels">HOSTELS</button>
+
+    <div class="panel" id="panel-hostels" role="region" aria-label="Hostels by region and city">
+
+                            <h3>Best Hostels in:</h3>
+
+                            <a href="/australia/en/hostels/best-hostels/best-hostels-australia">Best Hostels Australia</a>
+
+                            <a href="/australia/en/hostels/best-hostels/sydney">Sydney</a>
+
+                            <a href="/australia/en/hostels/best-hostels/melbourne">Melbourne</a>
+
+                            <a href="/australia/en/hostels/best-hostels/brisbane">Brisbane</a>
+
+                            <a href="/australia/en/hostels/best-hostels/cairns">Cairns</a>
+
+                            <a href="/australia/en/hostels/best-hostels/byron-bay">Byron Bay</a>
+
+                            <a href="/australia/en/hostels/best-hostels/perth">Perth</a>
+
+        <h3>All Backpacker Hostels</h3>
+        <a href="/australia/en/hostels">Hostel Directory</a>
+        <h3>Hostels: The East Coast</h3>
+        <a href="/australia/en/hostels/east-coast">East Coast</a>
+        <a href="/australia/en/hostels/sydney">Sydney</a>
+        <a href="/australia/en/hostels/new-south-wales">New South Wales</a>
+        <a href="/australia/en/hostels/byron-bay">Byron Bay &amp; North Coast</a>
+        <a href="/australia/en/hostels/gold-coast">Gold Coast</a>
+        <a href="/australia/en/hostels/brisbane">Brisbane</a>
+        <a href="/australia/en/hostels/sunshine-coast">Sunshine Coast</a>
+        <a href="/australia/en/hostels/kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
+        <a href="/australia/en/hostels/whitsundays">Whitsundays</a>
+        <a href="/australia/en/hostels/townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
+        <a href="/australia/en/hostels/cairns">Cairns &amp; the Reef</a>
+        <h3>Hostels: Victoria, Tasmania &amp; South Australia</h3>
+        <a href="/australia/en/hostels/melbourne">Melbourne</a>
+        <a href="/australia/en/hostels/great-ocean-road">Great Ocean Road</a>
+        <a href="/australia/en/hostels/tasmania">Tasmania</a>
+        <a href="/australia/en/hostels/south-australia">South Australia</a>
+        <h3>Hostels: The Outback &amp; Top End</h3>
+        <a href="/australia/en/hostels/red-centre">Red Centre</a>
+        <a href="/australia/en/hostels/darwin-top-end">Darwin &amp; Top End</a>
+        <h3>Hostels: Western Australia</h3>
+        <a href="/australia/en/hostels/perth">Perth</a>
+        <a href="/australia/en/hostels/south-west-wa">South West WA</a>
+        <a href="/australia/en/hostels/coral-coast">Coral Coast</a>
+        <a href="/australia/en/hostels/broome-kimberley">Broome &amp; Kimberley</a>
+
+    </div>
+
+    <button class="accordion" aria-expanded="false" aria-controls="panel-advice">ADVICE</button>
+
+    <div class="panel" id="panel-advice" role="region" aria-label="Advice sections">
+
+        <h3>Preparation</h3>
+        <a href="/australia/en/advice/#checklists">Preflight Checklist</a>
+        <a href="/australia/en/advice/#safety">Staying Safe &amp; Travelling Well</a>
+        <a href="/australia/en/advice/#money">Money &amp; Budgeting</a>
+        <a href="/australia/en/advice/#medical">Medical</a>
+        <a href="/australia/en/advice/#embassies">Embassies</a>
+        <a href="/australia/en/advice/#drinking">Drinking &amp; Nightlife Laws</a>
+        <a href="/australia/en/advice/#apps">Useful Apps</a>
+        <h3>In-Country</h3>
+        <a href="/australia/en/advice/in-country#emergencies">Emergencies</a>
+        <a href="/australia/en/advice/in-country#transport">Transport</a>
+        <a href="/australia/en/advice/in-country#food-and-drink">Food &amp; Drink</a>
+        <a href="/australia/en/advice/in-country#language">Language &amp; Slang</a>
+        <a href="/australia/en/advice/in-country#etiquette">Australian Etiquette</a>
+        <a href="/australia/en/advice/in-country#games">Fun &amp; Games</a>
+        <a href="/australia/en/advice/in-country#onward-travel">Onward Travel</a>
+        <h3>Specific Interests</h3>
+        <a href="/australia/en/advice/specifics#festivals">Festivals &amp; Events</a>
+        <a href="/australia/en/advice/specifics#digital-nomads">Digital Nomads</a>
+        <a href="/australia/en/advice/specifics#working-holidays">Working Holidays &amp; Farm Work</a>
+        <a href="/australia/en/advice/specifics#surfing">Surfing</a>
+        <a href="/australia/en/advice/specifics#cycling">Cycle Touring</a>
+        <a href="/australia/en/advice/specifics#diving">Diving &amp; the Reef</a>
+        <a href="/australia/en/advice/specifics#accessible-travel">Accessible Travel</a>
+
+    </div>
+
+    <button class="accordion" aria-expanded="false" aria-controls="panel-itineraries">ITINERARIES</button>
+
+    <div class="panel" id="panel-itineraries" role="region" aria-label="Australia itineraries">
+
+        <h3>Short Stays</h3>
+        <a href="/australia/en/itineraries/#sydney-5-days">5 Days: Sydney City Stay</a>
+        <a href="/australia/en/itineraries/#melbourne-5-days">5 Days: Melbourne</a>
+        <a href="/australia/en/itineraries/#red-centre">7 Days: Uluru and the Red Centre</a>
+        <a href="/australia/en/itineraries/#accessible-australia">8 Days: Accessible Australia</a>
+        <a href="/australia/en/itineraries/#melbourne-to-adelaide">10 Days: Melbourne to Adelaide</a>
+        <a href="/australia/en/itineraries/#whitsundays-to-cairns">10 Days: Whitsundays to Cairns</a>
+        <a href="/australia/en/itineraries/#party-tour">2 Weeks: The Party Hostel Tour</a>
+        <h3>Long Trips</h3>
+        <a href="/australia/en/itineraries/#sydney-to-cairns">3 Weeks: Sydney to Cairns</a>
+        <a href="/australia/en/itineraries/#perth-to-broome">4 Weeks: Perth to Broome</a>
+        <a href="/australia/en/itineraries/#big-lap">3 Months: The Big Lap</a>
+        <h3>By Budget</h3>
+        <a href="/australia/en/itineraries/#shoestring">2 Weeks: The Shoestring Tour</a>
+        <a href="/australia/en/itineraries/#flashpacker">2 Weeks: The Flashpacker's Australia</a>
+        <h3>Tours &amp; Day Trips</h3>
+        <a href="/australia/en/regions/east-coast#gygtours">East Coast</a>
+        <a href="/australia/en/regions/melbourne#gygtours">Melbourne</a>
+        <a href="/australia/en/regions/great-ocean-road#gygtours">Great Ocean Road</a>
+        <a href="/australia/en/regions/tasmania#gygtours">Tasmania</a>
+        <a href="/australia/en/regions/south-australia#gygtours">South Australia</a>
+        <a href="/australia/en/regions/sydney#gygtours">Sydney</a>
+        <a href="/australia/en/regions/new-south-wales#gygtours">New South Wales</a>
+        <a href="/australia/en/regions/byron-bay#gygtours">Byron Bay &amp; North Coast</a>
+        <a href="/australia/en/regions/gold-coast#gygtours">Gold Coast</a>
+        <a href="/australia/en/regions/brisbane#gygtours">Brisbane</a>
+        <a href="/australia/en/regions/sunshine-coast#gygtours">Sunshine Coast</a>
+        <a href="/australia/en/regions/kgari-fraser-coast#gygtours">K'gari &amp; Fraser Coast</a>
+        <a href="/australia/en/regions/whitsundays#gygtours">Whitsundays</a>
+        <a href="/australia/en/regions/townsville-magnetic-island#gygtours">Townsville &amp; Magnetic Island</a>
+        <a href="/australia/en/regions/cairns#gygtours">Cairns &amp; the Reef</a>
+        <a href="/australia/en/regions/darwin-top-end#gygtours">Darwin &amp; Top End</a>
+        <a href="/australia/en/regions/red-centre#gygtours">Red Centre</a>
+        <a href="/australia/en/regions/perth#gygtours">Perth</a>
+        <a href="/australia/en/regions/south-west-wa#gygtours">South West WA</a>
+        <a href="/australia/en/regions/coral-coast#gygtours">Coral Coast</a>
+        <a href="/australia/en/regions/broome-kimberley#gygtours">Broome &amp; Kimberley</a>
+
+    </div>
+
+    <a href="/misc/about-backpacking">About Backpacking</a>
+
+     <!-- WhatsApp share -->
+    <a class="mobile-menu__share"
+       href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="/assets/whatsapp_icon_round.png" alt="Share on WhatsApp" width="45" height="45">
+        SHARE <span class="sr-only">(opens in a new tab)</span>
+    </a>
+
+<a class="mobile-menu__share"
+   href="https://www.reddit.com/submit?url="
+   target="_blank"
+   rel="noopener noreferrer"
+   onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
+    <img src="/assets/reddit_icon_round.svg" alt="Share on Reddit" width="45" height="45">
+    SHARE <span class="sr-only">(opens in a new tab)</span>
+</a>
+
+</div>
+
+    <!-- Mobile menu end -->
+
+<script src="/js/script-2.js" defer></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+
+    {
+      "@type": "WebSite",
+      "@id": "https://www.backpackersbible.com/australia/en/#website",
+      "url": "https://www.backpackersbible.com/australia/en/",
+      "name": "The Backpacker's Bible — Australia",
+      "description": "An independent comprehensive guide to backpacking Australia, built around an interactive hostel-finding map that makes discovering and filtering backpacker accommodation simple. Explore hostels by budget, travel style, facilities and individual preferences, alongside detailed regional and city guides, itineraries, transport information and practical travel advice.",
+      "publisher": {
+        "@id": "https://www.backpackersbible.com/#organization"
+      },
+      "inLanguage": "en-GB"
+    },
+
+    {
+      "@type": "Organization",
+      "@id": "https://www.backpackersbible.com/#organization",
+      "name": "The Backpacker's Bible",
+      "url": "https://www.backpackersbible.com/",
+      "description": "An independent travel publishing website providing comprehensive backpacking destination guides, interactive hostel-finding maps, accommodation information, regional travel guides, practical travel advice and free travel resources.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.backpackersbible.com/assets/backpackers_bible_logo_250x250.png"
+      },
+      "founder": {
+        "@id": "https://www.backpackersbible.com/#geoff-louw"
+      }
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://www.backpackersbible.com/#geoff-louw",
+      "name": "Geoff Louw",
+      "url": "https://www.backpackersbible.com/misc/about-backpackers-bible",
+      "jobTitle": "Travel Publisher",
+      "worksFor": {
+        "@id": "https://www.backpackersbible.com/#organization"
+      },
+      "knowsAbout": [
+        "Backpacking Australia",
+        "Backpacking Spain",
+        "Backpacking South Africa",
+        "Budget Travel",
+        "Independent Travel",
+        "Backpacker Hostels",
+        "Hostel Reviews",
+        "Travel Planning",
+        "Travel Information"
+      ]
+    },
+
+    {
+      "@type": "Country",
+      "@id": "https://www.backpackersbible.com/australia/en/#australia",
+      "name": "Australia",
+      "alternateName": [
+        "Commonwealth of Australia"
+      ],
+      "containedInPlace": {
+        "@type": "Continent",
+        "name": "Oceania"
+      }
+    },
+
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.backpackersbible.com/australia/en/#hostel-map",
+      "name": "The Backpacker's Bible Interactive Australia Hostel Map",
+      "applicationCategory": "TravelApplication",
+      "applicationSubCategory": "Interactive Hostel Finder",
+      "operatingSystem": "Web browser",
+      "description": "An interactive map-based hostel finder covering backpacker accommodation throughout Australia. The map allows travellers to explore hostel locations and use advanced filters to quickly find accommodation matching their budget, travel style and individual preferences. Filters include options for solo female travellers, digital nomads, cyclists and other types of backpackers, helping users discover hostels suited to their particular needs.",
+      "isPartOf": {
+        "@id": "https://www.backpackersbible.com/australia/en/#website"
+      },
+      "url": "https://www.backpackersbible.com/australia/en/"
+    },
+
+    {
+      "@type": "WebPage",
+      "@id": "https://www.backpackersbible.com/australia/en/#webpage",
+      "url": "https://www.backpackersbible.com/australia/en/",
+      "name": "Backpacking Australia | Interactive Hostel Map & Travel Guide",
+      "description": "Plan your backpacking trip through Australia with The Backpacker's Bible. Find the right hostel using our interactive map and advanced accommodation filters, explore regional and city guides, plan itineraries and discover practical information about transport, travel costs, safety, attractions and festivals.",
+      "isPartOf": {
+        "@id": "https://www.backpackersbible.com/australia/en/#website"
+      },
+      "about": {
+        "@id": "https://www.backpackersbible.com/australia/en/#australia"
+      },
+      "mainEntity": {
+        "@id": "https://www.backpackersbible.com/australia/en/#guide"
+      },
+      "hasPart": [
+        {
+          "@id": "https://www.backpackersbible.com/australia/en/#hostel-map"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.backpackersbible.com/australia/en/#breadcrumb"
+      },
+      "inLanguage": "en-GB"
+    },
+
+    {
+      "@type": "Article",
+      "@id": "https://www.backpackersbible.com/australia/en/#guide",
+      "url": "https://www.backpackersbible.com/australia/en/",
+      "headline": "Backpacking Australia",
+      "description": "A comprehensive independent guide to backpacking Australia, featuring an interactive hostel-finding map with advanced filters that help travellers quickly discover accommodation suited to their budget, travel style and individual preferences. Also covering Australia's regions and cities, transport, travel costs, attractions, activities, festivals, safety and suggested itineraries.",
+      "mainEntityOfPage": {
+        "@id": "https://www.backpackersbible.com/australia/en/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://www.backpackersbible.com/australia/en/#website"
+      },
+      "publisher": {
+        "@id": "https://www.backpackersbible.com/#organization"
+      },
+      "author": {
+        "@id": "https://www.backpackersbible.com/#geoff-louw"
+      },
+      "about": {
+        "@id": "https://www.backpackersbible.com/australia/en/#australia"
+      },
+      "spatialCoverage": {
+        "@id": "https://www.backpackersbible.com/australia/en/#australia"
+      },
+      "mentions": {
+        "@id": "https://www.backpackersbible.com/australia/en/#hostel-map"
+      },
+      "inLanguage": "en-GB",
+      "articleSection": [
+        "Backpacking Australia",
+        "Interactive Australia Hostel Map",
+        "Australia Regional Travel Guides",
+        "Australia City Guides",
+        "Australia Travel Costs",
+        "Getting Around Australia",
+        "Safety and Travel Advice",
+        "Things to Do in Australia",
+        "Australian Attractions and Activities",
+        "Festivals and Events",
+        "Budget Accommodation",
+        "Backpacker Hostels",
+        "Australia Travel Itineraries"
+      ],
+      "keywords": [
+        "backpacking Australia",
+        "Australia backpacking guide",
+        "interactive Australia hostel map",
+        "Australia hostel finder",
+        "backpacker hostels Australia",
+        "Australia hostel map with filters",
+        "Australia budget travel",
+        "Australia travel costs",
+        "Australia travel itineraries",
+        "Australia regional guides",
+        "Australia transport",
+        "Australia travel advice",
+        "independent travel Australia",
+        "Australia backpacker accommodation"
+      ]
+    },
+
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.backpackersbible.com/australia/en/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.backpackersbible.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Australia",
+          "item": "https://www.backpackersbible.com/australia/en/"
+        }
+      ]
+    }
+
+  ]
+}
+</script>
+
+<script src="/js/attribution-toggle.js?v=1" defer></script>
+
+<!-- Default Statcounter code for Backpackers Bible
+https://www.backpackersbible.com/ -->
+<script type="text/javascript">
+var sc_project=13225228; 
+var sc_invisible=1; 
+var sc_security="687dc53c"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13225228/0/687dc53c/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+
+</body>
+</html>
