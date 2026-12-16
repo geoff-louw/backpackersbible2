@@ -32,7 +32,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261216c">
+<link rel="stylesheet" href="/css/style-2.css?v=20261216d">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -55,8 +55,33 @@
   <meta name="twitter:description" content="An independent hostel-first guide to backpacking Cantabria — prehistoric cave art, the Picos de Europa, Santander's beaches, and real budget and safety advice for backpackers touring Green Spain.">
   <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/images/social_preview.jpg">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L"></script>
+<!-- bb-analytics:start (written by bb-speed.mjs) -->
+<!-- Analytics files download on first interaction, or 5 seconds after the page has loaded -->
+<script>
+(function () {
+  var done = false;
+  var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+  function inject() {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
+     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  }
+  function load() {
+    if (done) return;
+    done = true;
+    events.forEach(function (e) { window.removeEventListener(e, load); });
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', inject);
+    else inject();
+  }
+  events.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
+  window.addEventListener('load', function () { setTimeout(load, 5000); });
+})();
+</script>
+<!-- bb-analytics:end -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -609,7 +634,7 @@
      <!-- Tour guide initial -->
 
 <div id="ma">
-    <img id="ma-img" src="/assets/_god_6.png" alt="">
+    <img loading="lazy" decoding="async" id="ma-img" src="/assets/_god_6.png" alt="">
     <div id="ma-bubble">
         <div id="t-out"></div>
         <div id="t-in"></div>
@@ -954,9 +979,9 @@ CANTABRIA
         <h4>Please Support The Backpacker's Bible</h4>
         <p class="disclosure-text">If you find this guide useful, please book through us. We use affiliate links to help keep the guide going, and will receive a small commission - at no extra cost to you - when you hit the Booking.com, Hostelworld or GetYourGuide buttons. <a href="/misc/affiliate-links-disclosure">MORE INFO...</a></p>
         <p class="disclosure-text">Not everyone wants to use booking platforms though, so we've provided the hostels' full contact details too. Please tell the hostels that you found them on BackpackersBible.com. Share the love of travelling by clicking the WhatsApp icon below to send the link to fellow travellers.</p>
-        <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img src="/assets/heart.png" alt="" aria-hidden="true"></p>
+        <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img loading="lazy" decoding="async" src="/assets/heart.png" alt="" aria-hidden="true"></p>
         <div class="affiliate-disclosure__cta">
-            <img src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
+            <img loading="lazy" decoding="async" src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
             <a href="#" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DOWNLOAD THE FREE OFFLINE GUIDE <span class="sr-only">(opens in a new tab)</span></a>
             <p class="file-specs" id="pdf-info">(Interactive PDF - 5mb)</p>
         </div>
@@ -970,7 +995,7 @@ CANTABRIA
     <section class="footer-main-red" aria-label="Site footer">
 
         <a href="https://www.backpackersbible.com">
-<img
+<img loading="lazy" decoding="async"
     id="footer-character"
     class="footer-character"
     src="/assets/_god_1.png"
@@ -994,7 +1019,7 @@ CANTABRIA
     <a href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
        target="_blank"
        rel="noopener noreferrer">
-        <img src="/assets/whatsapp_icon_round.png"
+        <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png"
              alt="Share on WhatsApp"
              class="footer-share__icon">
     </a>
@@ -1003,7 +1028,7 @@ CANTABRIA
        target="_blank"
        rel="noopener noreferrer"
        onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
-        <img src="/assets/reddit_icon_round.svg"
+        <img loading="lazy" decoding="async" src="/assets/reddit_icon_round.svg"
              alt="Share on Reddit"
              class="footer-share__icon">
     </a>
@@ -1297,7 +1322,7 @@ window.BB_TIPS = [
        href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
        target="_blank"
        rel="noopener noreferrer">
-        <img src="/assets/whatsapp_icon_round.png" alt="Share on WhatsApp" width="45" height="45">
+        <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png" alt="Share on WhatsApp" width="45" height="45">
         SHARE <span class="sr-only">(opens in a new tab)</span>
     </a>
 
@@ -1306,7 +1331,7 @@ window.BB_TIPS = [
    target="_blank"
    rel="noopener noreferrer"
    onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
-    <img src="/assets/reddit_icon_round.svg" alt="Share on Reddit" width="45" height="45">
+    <img loading="lazy" decoding="async" src="/assets/reddit_icon_round.svg" alt="Share on Reddit" width="45" height="45">
     SHARE <span class="sr-only">(opens in a new tab)</span>
 </a>
 
@@ -1324,9 +1349,7 @@ var sc_project=13225228;
 var sc_invisible=1; 
 var sc_security="687dc53c"; 
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
+
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img
 class="statcounter"

@@ -43,7 +43,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261216c">
+<link rel="stylesheet" href="/css/style-2.css?v=20261216d">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -66,8 +66,33 @@
   <meta name="twitter:description" content="An independent hostel-first guide to backpacking Asturias — the Picos de Europa, hidden beaches, cider culture, and real budget and safety advice for backpackers touring Green Spain.">
   <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/images/social_preview.jpg">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L"></script>
+<!-- bb-analytics:start (written by bb-speed.mjs) -->
+<!-- Analytics files download on first interaction, or 5 seconds after the page has loaded -->
+<script>
+(function () {
+  var done = false;
+  var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+  function inject() {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
+     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  }
+  function load() {
+    if (done) return;
+    done = true;
+    events.forEach(function (e) { window.removeEventListener(e, load); });
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', inject);
+    else inject();
+  }
+  events.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
+  window.addEventListener('load', function () { setTimeout(load, 5000); });
+})();
+</script>
+<!-- bb-analytics:end -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -87,6 +112,36 @@
 <link rel="preload" href="/spain/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="/spain/assets/data/regions.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <!-- bb-map-hints:end -->
+<!-- bb-lazybg:start (written by bb-speed.mjs) -->
+<!-- Parallax and tour-card backgrounds only download when scrolled near -->
+<script>
+if ('IntersectionObserver' in window && 'MutationObserver' in window) {
+  document.documentElement.classList.add('bb-lazybg');
+  document.addEventListener('DOMContentLoaded', function () {
+    var sel = '.parallax-window, .tour-image';
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('bb-bg-in');
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '400px 0px' });
+    function watch(el) { io.observe(el); }
+    document.querySelectorAll(sel).forEach(watch);
+    /* also catch anything a script adds later */
+    new MutationObserver(function (list) {
+      list.forEach(function (m) {
+        m.addedNodes.forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          if (n.matches(sel)) watch(n);
+          n.querySelectorAll(sel).forEach(watch);
+        });
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+}
+</script>
+<!-- bb-lazybg:end -->
 </head>
 <body>
 
@@ -682,7 +737,7 @@ Build your own itinerary
      <!-- Tour guide initial -->
 
 <div id="ma">
-    <img id="ma-img" src="/assets/_god_6.png" alt="">
+    <img loading="lazy" decoding="async" id="ma-img" src="/assets/_god_6.png" alt="">
     <div id="ma-bubble">
         <div id="t-out"></div>
         <div id="t-in"></div>
@@ -965,16 +1020,23 @@ Build your own itinerary
 
 <!-- ===== GAME ===== -->
 
-<div id="bull-run">
+<div id="bull-run" class="bb-desktop-only">
 
-  <img class="br-fallback" src="/spain/assets/game/img/poster.webp" width="900" height="500"
+  <img loading="lazy" class="br-fallback" src="/spain/assets/game/img/poster.webp" width="900" height="500"
        alt="The Backpackers Bible guru, a dreadlocked backpacker in a Hawaiian shirt, leaping over a charging black bull on a cobbled street in Spain">
 
   <noscript><p class="br-about">The game needs JavaScript. Please enable it to play.</p></noscript>
 </div>
 
-<link rel="stylesheet" href="/spain/assets/game/bull-run.css">
-<script src="/spain/assets/game/bull-run.js" defer></script>
+<link rel="stylesheet" href="/spain/assets/game/bull-run.css" media="(min-width: 768px)">
+<script>
+/* The game is not downloaded at all on phones */
+if (window.matchMedia('(min-width: 768px)').matches) {
+  var br = document.createElement('script');
+  br.src = '/spain/assets/game/bull-run.js';
+  document.body.appendChild(br);
+}
+</script>
 
 <!-- ===== END GAME ===== -->
 
@@ -1328,9 +1390,9 @@ ASTURIAS
         <h4>Please Support The Backpacker's Bible</h4>
         <p class="disclosure-text">If you find this guide useful, please book through us. We use affiliate links to help keep the guide going, and will receive a small commission - at no extra cost to you - when you hit the Booking.com, Hostelworld or GetYourGuide buttons. <a href="/misc/affiliate-links-disclosure">MORE INFO...</a></p>
         <p class="disclosure-text">Not everyone wants to use booking platforms though, so we've provided the hostels' full contact details too. Please tell the hostels that you found them on BackpackersBible.com. Share the love of travelling by clicking the WhatsApp icon below to send the link to fellow travellers.</p>
-        <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img src="/assets/heart.png" alt="" aria-hidden="true"></p>
+        <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img loading="lazy" decoding="async" src="/assets/heart.png" alt="" aria-hidden="true"></p>
         <div class="affiliate-disclosure__cta">
-            <img src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
+            <img loading="lazy" decoding="async" src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
             <a href="/spain/assets/pdf/BackpackersBible-Spain.pdf" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DOWNLOAD THE FREE OFFLINE GUIDE <span class="sr-only">(opens in a new tab)</span></a>
             <p class="file-specs" id="pdf-info">(Interactive PDF - 5mb)</p>
         </div>
@@ -1344,7 +1406,7 @@ ASTURIAS
     <section class="footer-main-red" aria-label="Site footer">
 
         <a href="https://www.backpackersbible.com">
-<img
+<img loading="lazy" decoding="async"
     id="footer-character"
     class="footer-character"
     src="/assets/_god_1.png"
@@ -1368,7 +1430,7 @@ ASTURIAS
     <a href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
        target="_blank"
        rel="noopener noreferrer">
-        <img src="/assets/whatsapp_icon_round.png"
+        <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png"
              alt="Share on WhatsApp"
              class="footer-share__icon">
     </a>
@@ -1377,7 +1439,7 @@ ASTURIAS
        target="_blank"
        rel="noopener noreferrer"
        onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
-        <img src="/assets/reddit_icon_round.svg"
+        <img loading="lazy" decoding="async" src="/assets/reddit_icon_round.svg"
              alt="Share on Reddit"
              class="footer-share__icon">
     </a>
@@ -1671,7 +1733,7 @@ window.BB_TIPS = [
        href="https://wa.me/?text=Check%20out%20the%20Backpackers%20Bible%20https://backpackersbible.com"
        target="_blank"
        rel="noopener noreferrer">
-        <img src="/assets/whatsapp_icon_round.png" alt="Share on WhatsApp" width="45" height="45">
+        <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png" alt="Share on WhatsApp" width="45" height="45">
         SHARE <span class="sr-only">(opens in a new tab)</span>
     </a>
 
@@ -1680,7 +1742,7 @@ window.BB_TIPS = [
    target="_blank"
    rel="noopener noreferrer"
    onclick="this.href='https://www.reddit.com/submit?url='+encodeURIComponent(window.location.href)+'&title='+encodeURIComponent(document.title)">
-    <img src="/assets/reddit_icon_round.svg" alt="Share on Reddit" width="45" height="45">
+    <img loading="lazy" decoding="async" src="/assets/reddit_icon_round.svg" alt="Share on Reddit" width="45" height="45">
     SHARE <span class="sr-only">(opens in a new tab)</span>
 </a>
 
@@ -1698,9 +1760,7 @@ var sc_project=13225228;
 var sc_invisible=1; 
 var sc_security="687dc53c"; 
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
+
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img
 class="statcounter"

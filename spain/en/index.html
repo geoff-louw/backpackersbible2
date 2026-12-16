@@ -99,23 +99,6 @@
   })();
 </script>
 
-<!-- Parallax and tour-card backgrounds: only download when scrolled near -->
-<script>
-  if ('IntersectionObserver' in window) {
-    document.documentElement.classList.add('bb-lazybg');
-    document.addEventListener('DOMContentLoaded', function () {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (!en.isIntersecting) return;
-          en.target.classList.add('bb-bg-in');
-          io.unobserve(en.target);
-        });
-      }, { rootMargin: '400px 0px' });
-      document.querySelectorAll('.parallax-window, .tour-image').forEach(function (el) { io.observe(el); });
-    });
-  }
-</script>
-
 <!-- Map loader: in the head (deferred) so the map is not queued behind the other scripts -->
 <script src="/assets/js/bb-map-loader.js?v=20261212a" defer></script>
 <!-- bb-map-hints:start (written by optimise-map-loading.mjs - safe to re-run) -->
@@ -127,6 +110,36 @@
 <link rel="preload" href="/spain/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="/spain/assets/data/regions.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <!-- bb-map-hints:end -->
+<!-- bb-lazybg:start (written by bb-speed.mjs) -->
+<!-- Parallax and tour-card backgrounds only download when scrolled near -->
+<script>
+if ('IntersectionObserver' in window && 'MutationObserver' in window) {
+  document.documentElement.classList.add('bb-lazybg');
+  document.addEventListener('DOMContentLoaded', function () {
+    var sel = '.parallax-window, .tour-image';
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('bb-bg-in');
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '400px 0px' });
+    function watch(el) { io.observe(el); }
+    document.querySelectorAll(sel).forEach(watch);
+    /* also catch anything a script adds later */
+    new MutationObserver(function (list) {
+      list.forEach(function (m) {
+        m.addedNodes.forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          if (n.matches(sel)) watch(n);
+          n.querySelectorAll(sel).forEach(watch);
+        });
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+}
+</script>
+<!-- bb-lazybg:end -->
 </head>
 <body>
 

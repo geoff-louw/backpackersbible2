@@ -43,7 +43,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261216c">
+<link rel="stylesheet" href="/css/style-2.css?v=20261216d">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -66,8 +66,33 @@
   <meta name="twitter:description" content="Guía independiente y centrada en los hostels para mochilear por Navarra: los Sanfermines, el desierto de las Bardenas Reales, el punto de partida español del Camino y consejos reales de presupuesto y seguridad para mochileros que recorren un antiguo reino independiente.">
   <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/images/social_preview.jpg">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L"></script>
+<!-- bb-analytics:start (written by bb-speed.mjs) -->
+<!-- Analytics files download on first interaction, or 5 seconds after the page has loaded -->
+<script>
+(function () {
+  var done = false;
+  var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+  function inject() {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
+     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  }
+  function load() {
+    if (done) return;
+    done = true;
+    events.forEach(function (e) { window.removeEventListener(e, load); });
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', inject);
+    else inject();
+  }
+  events.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
+  window.addEventListener('load', function () { setTimeout(load, 5000); });
+})();
+</script>
+<!-- bb-analytics:end -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -87,6 +112,36 @@
 <link rel="preload" href="/spain/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="/spain/assets/data/regions.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
 <!-- bb-map-hints:end -->
+<!-- bb-lazybg:start (written by bb-speed.mjs) -->
+<!-- Parallax and tour-card backgrounds only download when scrolled near -->
+<script>
+if ('IntersectionObserver' in window && 'MutationObserver' in window) {
+  document.documentElement.classList.add('bb-lazybg');
+  document.addEventListener('DOMContentLoaded', function () {
+    var sel = '.parallax-window, .tour-image';
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('bb-bg-in');
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '400px 0px' });
+    function watch(el) { io.observe(el); }
+    document.querySelectorAll(sel).forEach(watch);
+    /* also catch anything a script adds later */
+    new MutationObserver(function (list) {
+      list.forEach(function (m) {
+        m.addedNodes.forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          if (n.matches(sel)) watch(n);
+          n.querySelectorAll(sel).forEach(watch);
+        });
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+}
+</script>
+<!-- bb-lazybg:end -->
 </head>
 <body>
 
@@ -597,7 +652,7 @@
      <!-- Tour guide initial -->
 
 <div id="ma">
-    <img id="ma-img" src="/assets/_god_6.png" alt="">
+    <img loading="lazy" decoding="async" id="ma-img" src="/assets/_god_6.png" alt="">
     <div id="ma-bubble">
         <div id="t-out"></div>
         <div id="t-in"></div>
@@ -858,16 +913,23 @@
 
 <div class="hostel-grid-spacer"></div>
 
-<div id="bull-run">
+<div id="bull-run" class="bb-desktop-only">
 
-  <img class="br-fallback" src="/spain/assets/game/img/poster.webp" width="900" height="500"
+  <img loading="lazy" class="br-fallback" src="/spain/assets/game/img/poster.webp" width="900" height="500"
        alt="El gurú de Backpackers Bible, un mochilero con rastas y camisa hawaiana, saltando sobre un toro negro que embiste en una calle empedrada de España">
 
   <noscript><p class="br-about">El juego necesita JavaScript. Actívalo para jugar.</p></noscript>
 </div>
 
-<link rel="stylesheet" href="/spain/assets/game/bull-run.css">
-<script src="/spain/assets/game/bull-run-es.js" defer></script>
+<link rel="stylesheet" href="/spain/assets/game/bull-run.css" media="(min-width: 768px)">
+<script>
+/* The game is not downloaded at all on phones */
+if (window.matchMedia('(min-width: 768px)').matches) {
+  var br = document.createElement('script');
+  br.src = '/spain/assets/game/bull-run-es.js';
+  document.body.appendChild(br);
+}
+</script>
 
 <!-- ===== END GAME ===== -->
 
@@ -1217,9 +1279,9 @@ NAVARRA
         <h4>Apoya a The Backpacker's Bible</h4>
         <p class="disclosure-text">Si esta guía te resulta útil, por favor reserva a través de nosotros. Usamos enlaces de afiliado para ayudar a que la guía siga adelante, y recibiremos una pequeña comisión —sin ningún coste extra para ti— cuando pulses los botones de Booking.com, Hostelworld o GetYourGuide. <a href="/misc/affiliate-links-disclosure">MÁS INFORMACIÓN...</a></p>
         <p class="disclosure-text">Aun así, no todo el mundo quiere usar plataformas de reservas, así que también incluimos los datos de contacto completos de los hostels. Por favor, diles a los hostels que los encontraste en BackpackersBible.com. Comparte el amor por viajar pulsando el icono de WhatsApp de abajo para enviar el enlace a otros viajeros.</p>
-        <p class="disclosure-text">¡Gracias! ¡Buen viaje, y que disfrutes de unas vacaciones fantásticas! <img src="/assets/heart.png" alt="" aria-hidden="true"></p>
+        <p class="disclosure-text">¡Gracias! ¡Buen viaje, y que disfrutes de unas vacaciones fantásticas! <img loading="lazy" decoding="async" src="/assets/heart.png" alt="" aria-hidden="true"></p>
         <div class="affiliate-disclosure__cta">
-            <img src="/assets/hand-phone__backpacking_map_small2.png" alt="Guía para mochileros en un teléfono móvil">
+            <img loading="lazy" decoding="async" src="/assets/hand-phone__backpacking_map_small2.png" alt="Guía para mochileros en un teléfono móvil">
             <a href="/spain/assets/pdf/BackpackersBible-Spain.pdf" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DESCARGA LA GUÍA OFFLINE GRATIS <span class="sr-only">(se abre en una pestaña nueva)</span></a>
             <p class="file-specs" id="pdf-info">(PDF interactivo - 5 MB)</p>
         </div>
@@ -1233,7 +1295,7 @@ NAVARRA
     <section class="footer-main-red" aria-label="Pie de página">
 
         <a href="https://www.backpackersbible.com">
-<img
+<img loading="lazy" decoding="async"
     id="footer-character"
     class="footer-character"
     src="/assets/_god_1.png"
@@ -1256,7 +1318,7 @@ NAVARRA
         <div class="footer-share">
             <span aria-hidden="true">COMPARTIR</span>
             <a href="https://wa.me/?text=Echa%20un%20vistazo%20a%20Backpackers%20Bible%20https://backpackersbible.com/spain/es/" target="_blank" aria-label="Compartir BackpackersBible.com en WhatsApp (se abre en una pestaña nueva)">
-                <img src="/assets/whatsapp_icon_round.png" alt="" aria-hidden="true" class="footer-share__icon">
+                <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png" alt="" aria-hidden="true" class="footer-share__icon">
             </a>
         </div>
     </section>
@@ -1525,7 +1587,7 @@ window.BB_TIPS = [
        href="https://wa.me/?text=Echa%20un%20vistazo%20a%20Backpackers%20Bible%20https://backpackersbible.com/spain/es/"
        target="_blank"
        rel="noopener noreferrer">
-        <img src="/assets/whatsapp_icon_round.png" alt="Compartir en WhatsApp" width="45" height="45">
+        <img loading="lazy" decoding="async" src="/assets/whatsapp_icon_round.png" alt="Compartir en WhatsApp" width="45" height="45">
         COMPARTIR <span class="sr-only">(se abre en una pestaña nueva)</span>
     </a>
 
@@ -1543,9 +1605,7 @@ var sc_project=13225228;
 var sc_invisible=1; 
 var sc_security="687dc53c"; 
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
+
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img
 class="statcounter"
