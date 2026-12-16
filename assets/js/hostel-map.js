@@ -186,6 +186,11 @@
          role="application"
          aria-label="${cfg.ariaLabel ? String(cfg.ariaLabel).replace(/"/g, '&quot;') : COAST_ONLY ? 'Interactive map of the coastal regions of ' + (cfg.countryName || 'Spain') + '. Click or tap a coloured coastline for details.' : 'Interactive map of backpacker hostels' + (REGION !== 'national' ? ' in this region' : ' across ' + (cfg.countryName || 'South Africa'))}"
          tabindex="0"></div>
+    <div id="bb-map-zoom-hint" role="status" aria-live="polite" aria-hidden="true">
+      <strong>Want to zoom the map?</strong>
+      <span>Hold Ctrl and scroll</span>
+      <small>Hold ⌘ on a Mac</small>
+    </div>
     <button id="bb-map-toggle"
             aria-pressed="true"
             aria-label="Switch map to 2D flat view"
@@ -348,6 +353,22 @@
     #bb-map-sat:disabled { cursor:not-allowed; }
     #bb-map-sat[aria-pressed="true"] { background:#fff9d6; }
     #bb-map:focus { outline:3px solid ${BRAND_YELLOW};outline-offset:2px; }
+    #bb-map-zoom-hint {
+      position:absolute;top:50%;left:50%;z-index:20;
+      transform:translate(-50%,-50%);
+      display:flex;flex-direction:column;align-items:center;gap:6px;
+      box-sizing:border-box;max-width:calc(100% - 32px);padding:15px 20px;
+      border-radius:6px;background:rgba(25,25,25,0.88);color:#fff;
+      font-family:'Century Gothic',sans-serif;text-align:center;
+      box-shadow:0 2px 12px rgba(0,0,0,0.3);
+      opacity:0;visibility:hidden;pointer-events:none;
+      transition:opacity 0.2s ease,visibility 0.2s ease;
+    }
+    #bb-map-zoom-hint.bb-zoom-hint-visible { opacity:1;visibility:visible; }
+    #bb-map-zoom-hint strong { font-size:13px;font-weight:bold; }
+    #bb-map-zoom-hint span { color:${BRAND_YELLOW};font-size:16px;font-weight:bold;white-space:nowrap; }
+    #bb-map-zoom-hint small { font-size:11px;color:#ddd; }
+    @media (prefers-reduced-motion:reduce) { #bb-map-zoom-hint { transition:none; } }
 
     /* v3 — a hovered / focused / selected pin rises above its neighbours so its name is never hidden */
     .maplibregl-marker.bb-marker:hover,
@@ -659,20 +680,42 @@
       // scroll the page rather than zoom the map; the on-screen +/−
       // buttons and Cmd/Ctrl+scroll (still zooms in both cases) remain
       // available either way.
+      const zoomHint = document.getElementById('bb-map-zoom-hint');
+      let zoomHintTimer = null;
+      function showZoomHint() {
+        if (!zoomHint) return;
+        zoomHint.classList.add('bb-zoom-hint-visible');
+        zoomHint.setAttribute('aria-hidden', 'false');
+        clearTimeout(zoomHintTimer);
+        zoomHintTimer = setTimeout(() => {
+          zoomHint.classList.remove('bb-zoom-hint-visible');
+          zoomHint.setAttribute('aria-hidden', 'true');
+        }, 2800);
+      }
+      function hideZoomHint() {
+        if (!zoomHint) return;
+        clearTimeout(zoomHintTimer);
+        zoomHint.classList.remove('bb-zoom-hint-visible');
+        zoomHint.setAttribute('aria-hidden', 'true');
+      }
+
       wrap.addEventListener('wheel', function (e) {
+        // Ctrl/Command + scroll is the deliberate gesture for trackpad zoom.
+        if (e.ctrlKey || e.metaKey) {
+          hideZoomHint();
+          return;
+        }
 
-  // Always allow deliberate Ctrl/Command + scroll to zoom
-  if (e.ctrlKey || e.metaKey) return;
+        const isRealWheelNotch =
+          e.deltaMode === 1 ||
+          (e.deltaX === 0 && Number.isInteger(e.deltaY) && Math.abs(e.deltaY) >= 40);
 
-  const isRealWheelNotch =
-    e.deltaMode === 1 ||
-    (e.deltaX === 0 && Number.isInteger(e.deltaY) && Math.abs(e.deltaY) >= 40);
-
-  if (!isRealWheelNotch) {
-    e.stopPropagation();
-  }
-
-}, { capture: true, passive: true });
+        if (!isRealWheelNotch) {
+          // Smooth trackpad scrolling moves the page; explain how to zoom the map.
+          showZoomHint();
+          e.stopPropagation();
+        }
+      }, { capture: true, passive: true });
 
       // Only fall back if the map never managed to load AND the browser is
       // genuinely offline. A single failed tile (status 0) on a slow or flaky
