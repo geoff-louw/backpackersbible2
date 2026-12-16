@@ -6522,3 +6522,21 @@ table.centered-table td {
 .bb-video-caption em {
   color: #000;
 }
+
+/* ============================================================
+   PERFORMANCE HELPERS
+   ============================================================ */
+
+/* Hold back background images until scrolled near. The bb-lazybg
+   class is only added by pages that include the matching script. */
+html.bb-lazybg .parallax-window:not(.bb-bg-in),
+html.bb-lazybg .tour-image:not(.bb-bg-in) {
+    background-image: none !important;
+}
+
+/* Elements not shown on phones (e.g. the bull run game) */
+@media (max-width: 767px) {
+    .bb-desktop-only {
+        display: none !important;
+    }
+}
