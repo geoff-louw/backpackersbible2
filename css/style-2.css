@@ -1061,12 +1061,18 @@ body {
     }
 
     .site-header__branding {
-        gap: 10px;
+        gap: 8px;
     }
 
     .site-header__logo {
-        width: clamp(48px, 14.5vw, 56px);
-        height: clamp(48px, 14.5vw, 56px);
+        width: clamp(52px, 16vw, 64px);
+        height: clamp(52px, 16vw, 64px);
+    }
+
+    /* Nudge the name down towards the payoff; the payoff stays put */
+    .site-header__brand-row {
+        position: relative;
+        top: 4px;
     }
 
     .site-header__brand-name {
