@@ -358,6 +358,7 @@ body {
     width: 80px;
     height: 80px;
     display: block;
+    object-fit: contain; /* never stretch the artwork */
 }
 
 .site-header__brand-text {
@@ -1056,21 +1057,25 @@ body {
 
     .site-header__bar {
         height: 75px;
-        padding: 0 15px;
+        padding: 0 10px;
+    }
+
+    .site-header__branding {
+        gap: 10px;
     }
 
     .site-header__logo {
-        width: 45px;
-        height: 45px;
+        width: clamp(48px, 14.5vw, 56px);
+        height: clamp(48px, 14.5vw, 56px);
     }
 
     .site-header__brand-name {
-        font-size: var(--text-md);
+        font-size: clamp(1.1rem, 5.5vw, 1.4rem); /* scales to fit narrow phones */
         white-space: normal;
     }
 
     .site-header__payoff {
-        font-size: var(--text-xs);
+        font-size: var(--text-sm);
     }
 
     /* Hidden on mobile — jump menu provides location context */
