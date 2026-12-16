@@ -603,7 +603,7 @@
         container: 'bb-map',
         style: 'https://tiles.openfreemap.org/styles/liberty',
         center: CENTER, zoom: ZOOM, pitch: PITCH, bearing: BEARING,
-        cooperativeGestures: true,
+        cooperativeGestures: isTouchDevice,
         maxPitch: FLAT ? 0 : 60,         // phones: never tilted
         dragRotate: !FLAT,               // phones: never rotated
         touchPitch: !FLAT,
@@ -660,13 +660,19 @@
       // buttons and Cmd/Ctrl+scroll (still zooms in both cases) remain
       // available either way.
       wrap.addEventListener('wheel', function (e) {
-        const isRealWheelNotch =
-          e.deltaMode === 1 ||                                   // Firefox line mode
-          (e.deltaX === 0 && Number.isInteger(e.deltaY) && Math.abs(e.deltaY) >= 40);
-        if (!isRealWheelNotch) {
-          e.stopPropagation(); // never reaches MapLibre's handler; page scrolls as normal
-        }
-      }, { capture: true, passive: true });
+
+  // Always allow deliberate Ctrl/Command + scroll to zoom
+  if (e.ctrlKey || e.metaKey) return;
+
+  const isRealWheelNotch =
+    e.deltaMode === 1 ||
+    (e.deltaX === 0 && Number.isInteger(e.deltaY) && Math.abs(e.deltaY) >= 40);
+
+  if (!isRealWheelNotch) {
+    e.stopPropagation();
+  }
+
+}, { capture: true, passive: true });
 
       // Only fall back if the map never managed to load AND the browser is
       // genuinely offline. A single failed tile (status 0) on a slow or flaky
