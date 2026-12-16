@@ -603,7 +603,7 @@
         container: 'bb-map',
         style: 'https://tiles.openfreemap.org/styles/liberty',
         center: CENTER, zoom: ZOOM, pitch: PITCH, bearing: BEARING,
-        cooperativeGestures: isTouchDevice,
+        cooperativeGestures: true,
         maxPitch: FLAT ? 0 : 60,         // phones: never tilted
         dragRotate: !FLAT,               // phones: never rotated
         touchPitch: !FLAT,
