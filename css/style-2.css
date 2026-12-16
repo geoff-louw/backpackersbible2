@@ -1494,7 +1494,7 @@ main {
    10. JUMP MENU
    The horizontally scrolling region card strip.
    Desktop: sits in normal page flow.
-   Mobile:  fixed below header, hides with header on scroll.
+   Mobile:  fixed above the quick jump bar, hides on scroll down.
    ============================================================ */
 
 .jump-menu-section {
@@ -1607,8 +1607,23 @@ main {
     font-weight: bold;
 }
 
-/* Mobile jump menu — in-flow below map, smaller cards */
+/* Mobile jump menu — fixed flush above #quick-jump-menu, smaller cards.
+   Slides off screen with it on scroll down. */
 @media (max-width: 1100px) {
+
+    /* :has() keeps the strip in normal flow on any page without the red bar */
+    body:has(#quick-jump-menu) .jump-menu-section {
+        position: fixed;
+        bottom: 55px; /* flush with top of 55px #quick-jump-menu */
+        left: 0;
+        z-index: calc(var(--z-header) - 1); /* 9998 */
+        transition: transform var(--transition-slide);
+    }
+
+    /* JS adds .is-hidden to the red bar on scroll down; the strip follows */
+    body:has(#quick-jump-menu.is-hidden) .jump-menu-section {
+        transform: translateY(calc(100% + 55px));
+    }
 
     .jump-menu-container {
         scrollbar-width: none;
@@ -1731,7 +1746,7 @@ main {
 
     /* ── Mobile page title bar — sits flush above #quick-jump-menu ── */
     #page-title-bar {
-        display: block;
+        display: none; /* hidden — the jump menu sits here now */
         position: fixed;
         bottom: 55px; /* flush with top of 55px quick-jump-menu */
         left: 0;
