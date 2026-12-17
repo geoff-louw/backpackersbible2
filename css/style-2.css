@@ -2204,7 +2204,7 @@ details:not([open]) {
     bottom: 10px;
     right: 20px;
     left: auto;
-    background: rgba(0, 0, 0, 0.55);
+    background: rgba(0, 0, 0, 0.6);
     color: rgba(255, 255, 255, 0.9);
     font-size: var(--text-xs);
     font-family: Arial, sans-serif;
@@ -2499,7 +2499,7 @@ details:not([open]) {
     bottom: 8px;
     right: 8px;
     font-size: 9px;
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(0, 0, 0, 0.6);
     color: white;
     padding: 2px 5px;
     border-radius: 3px;
