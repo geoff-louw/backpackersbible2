@@ -32,7 +32,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261216d">
+<link rel="stylesheet" href="/css/style-2.css?v=20261217a">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -1700,5 +1700,14 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 }
 </script>
 
+<script>
+/* role="button" links must also work with the space bar */
+document.addEventListener('keydown', function (e) {
+  if (e.key === ' ' && e.target.matches('a.map-filter-btn[role="button"]')) {
+    e.preventDefault();
+    e.target.click();
+  }
+});
+</script>
 </body>
 </html>

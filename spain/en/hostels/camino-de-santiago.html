@@ -32,7 +32,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261216d">
+<link rel="stylesheet" href="/css/style-2.css?v=20261217a">
 <style id="camino-choose-2x2">
 /* Camino chooser: four maps in two lines of two (Francés, Inglés / Portugués, Santiago) */
 .camino-choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:720px;margin-left:auto;margin-right:auto;padding:0;list-style:none}
@@ -2854,5 +2854,14 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 }
 </script>
 
+<script>
+/* role="button" links must also work with the space bar */
+document.addEventListener('keydown', function (e) {
+  if (e.key === ' ' && e.target.matches('a.map-filter-btn[role="button"]')) {
+    e.preventDefault();
+    e.target.click();
+  }
+});
+</script>
 </body>
 </html>
