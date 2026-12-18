@@ -6559,8 +6559,15 @@ html.bb-lazybg .tour-image:not(.bb-bg-in) {
     flex-wrap: wrap;
     justify-content: center;   /* centres a lone button on the last row */
     gap: var(--hdg-gap);
-    margin: 40px 0 0 0;
-    padding-bottom: var(--space-section-gap);
+
+    /* Same 1200px page width as .intro-p. The extra 30px is the 15px side
+       padding, so the buttons themselves get the full 1200px on large
+       screens and keep a 15px margin from the screen edge on smaller ones. */
+    box-sizing: border-box;
+    width: 100%;
+    max-width: calc(var(--container-max) + 30px);
+    margin: 40px auto 0 auto;
+    padding: 0 15px var(--space-section-gap) 15px;
 }
 
 .hostel-dir-grid .hostel-dir-btn {
