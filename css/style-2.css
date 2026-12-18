@@ -6540,3 +6540,49 @@ html.bb-lazybg .tour-image:not(.bb-bg-in) {
         display: none !important;
     }
 }
+
+/* ============================================================
+   51. HOSTEL DIRECTORY BUTTON GRID
+   "Best hostels in…" button block on the Spain index page.
+   Desktop: 4 equal-width buttons per row.
+   Mobile (≤600px): 2 equal-width buttons per row.
+   A lone button on the last row is centred automatically.
+   Width is set by the grid, never by the label length.
+   Use with: <div class="hostel-dir-grid"> + .hostel-dir-btn links
+   ============================================================ */
+
+.hostel-dir-grid {
+    --hdg-cols: 4;
+    --hdg-gap: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;   /* centres a lone button on the last row */
+    gap: var(--hdg-gap);
+    margin: 40px 0 0 0;
+    padding-bottom: var(--space-section-gap);
+}
+
+.hostel-dir-grid .hostel-dir-btn {
+    /* Fixed share of the row: (100% minus the gaps) ÷ columns */
+    flex: 0 0 calc((100% - (var(--hdg-cols) - 1) * var(--hdg-gap)) / var(--hdg-cols) - 0.5px);
+    width: auto;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 0 16px;
+    text-align: center;
+    line-height: 1.2;
+    white-space: normal;       /* long labels wrap instead of stretching the button */
+}
+
+@media (max-width: 600px) {
+    .hostel-dir-grid {
+        --hdg-cols: 2;
+        --hdg-gap: 12px;
+    }
+
+    .hostel-dir-grid .hostel-dir-btn {
+        padding: 0 8px;
+    }
+}
