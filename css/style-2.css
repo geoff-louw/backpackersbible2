@@ -6626,3 +6626,19 @@ html.bb-lazybg .tour-image:not(.bb-bg-in) {
         padding: 0 8px;
     }
 }
+
+/* >>> bb-content-visibility:start */
+/* Skip style/layout/paint for big sections until they are near the viewport (Lighthouse "Style & Layout").
+   "auto" in contain-intrinsic-size makes the browser remember each section's real height once seen.
+   Deliberately NOT applied to: the map shell, jump menus, #guide, #quickfacts, per-hostel sections or itinerary
+   sections, because those are in-page jump targets and html has scroll-behavior: smooth.
+   To undo: node add-content-visibility.mjs --remove */
+footer[role="contentinfo"],
+.tour-section:not([id]),
+.text-section--after-parallax:not(#guide),
+.tour-section,
+.hostel-list-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+}
+/* <<< bb-content-visibility:end */
