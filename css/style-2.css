@@ -1936,26 +1936,23 @@ main {
 }
 
 /* Offline-guides callout (intro block on the main, region and hostel pages).
-   Same 1200px width as .intro-p; the inner .intro-p keeps its text styling
-   but loses its own margin/padding so the box controls the spacing. */
+   A slightly paler yellow panel on the #ffd400 page, no outline. Same 1200px
+   width as .intro-p; the inner .intro-p keeps its text styling but loses its own
+   margin/padding so the panel controls the spacing.
+   To go back to plain text, delete this whole block including the media query:
+   the paragraph inside is a normal .intro-p and looks right on its own. */
 .bb-offline-callout {
     box-sizing: border-box;
     max-width: var(--container-max);
     margin: 0 auto 30px auto;
     padding: 1rem 1.25rem;
-    background-color: var(--color-white);
-    border: 1px solid #670000;
-    border-left: 6px solid #FFD700;
+    background-color: #ffe14c;
     border-radius: 6px;
 }
 
 .bb-offline-callout .intro-p {
     margin: 0;
     padding: 0;
-}
-
-.bb-offline-callout strong {
-    color: #670000;
 }
 
 /* Below 1230px (1200px + 15px each side) keep the same 15px gutter as .intro-p */
