@@ -44,7 +44,7 @@
 <link rel="preload" href="/fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheet -->
-<link rel="stylesheet" href="/css/style-2.css?v=20261219a">
+<link rel="stylesheet" href="/css/style-2.css?v=20261220a">
 
 <script src="/js/script-2.js" defer></script>
 
@@ -75,8 +75,7 @@
   var done = false;
   var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
   function inject() {
-    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
-     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L'].forEach(function (src) {
       var s = document.createElement('script');
       s.src = src;
       s.async = true;
@@ -215,6 +214,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                             type="search"
                             placeholder="Search this site..."
                             autocomplete="off"
+                            role="combobox"
                             aria-label="Search this site"
                             aria-autocomplete="list"
                             aria-controls="site-search-results"
@@ -534,7 +534,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <!-- Map description -->
 <div class="map-description" id="hostel-map-description">
-  <span class="map-description__text"><strong>BACKPACKERS FINDER:</strong> The easiest way to choose the best Wild Coast hostels. Our interactive map lets you filter hostels by vibe, setup and value. Results are calculated from thousands of traveller reviews across the web.</span>
+  <span class="map-description__text"><strong>BACKPACKERS FINDER:</strong> Find the best Wild Coast hostels on our interactive map. Explore hostel details, contact info and booking options. Filter by travel style, vibe and value, with Vibe Meter scores based on what fellow travellers say.</span>
 </div>
 
   <!-- Map filter buttons -->
@@ -669,9 +669,8 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
         <a href="/backpacking-south-africa/lesotho" class="jump-card"><img src="/assets/hostels_thumb_lesotho.webp" alt="Backpacking Lesotho" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="148" height="148"><div class="jump-card-overlay">LESOTHO</div></a>
 </nav>
-</section>
-
     <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+</section>
 
 <!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
 
@@ -1803,22 +1802,6 @@ window.BB_TIPS = [
 <!-- Mobile menu end -->
 
 <!-- Map loader (replaces the iframe wake-up + filter script) -->
-
-<!-- Default Statcounter code for Backpackers Bible
-https://www.backpackersbible.com/ -->
-<script type="text/javascript">
-var sc_project=13225228; 
-var sc_invisible=1; 
-var sc_security="687dc53c"; 
-</script>
-
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/13225228/0/687dc53c/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
 
 <script src="/js/pwa.js?v=3" defer></script>
 <script>

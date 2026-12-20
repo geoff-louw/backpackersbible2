@@ -22,14 +22,14 @@
 <link rel="dns-prefetch" href="https://maps.googleapis.com">
 <link rel="dns-prefetch" href="https://maps.gstatic.com">
 
-<link rel="preload" as="style" href="/css/style-2.css?v=20261219a">
+<link rel="preload" as="style" href="/css/style-2.css?v=20261220a">
 <script src="/js/pwa.js?v=3" defer></script>
 
 <link rel="preload" href="/fonts/CenturyGothic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheet -->
-<link rel="stylesheet" href="/css/style-2.css?v=20261219a">
+<link rel="stylesheet" href="/css/style-2.css?v=20261220a">
 <script src="/js/script-2.js" defer></script>
 
 <!-- Favicon -->
@@ -58,8 +58,7 @@
   var done = false;
   var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
   function inject() {
-    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
-     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L'].forEach(function (src) {
       var s = document.createElement('script');
       s.src = src;
       s.async = true;
@@ -151,6 +150,7 @@
                             type="search"
                             placeholder="Search this site..."
                             autocomplete="off"
+                            role="combobox"
                             aria-label="Search this site"
                             aria-autocomplete="list"
                             aria-controls="site-search-results"
@@ -1440,15 +1440,6 @@ This utility page serves as the site’s automated "Page Not Found" alert, desig
 </div>
 
     <!-- Mobile menu end -->
-
-<!-- Statcounter -->
-<script type="text/javascript">
-var sc_project=13225228;
-var sc_invisible=1;
-var sc_security="687dc53c";
-</script>
-
-<noscript><div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank"><img class="statcounter" src="https://c.statcounter.com/13225228/0/687dc53c/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 
 </body>
 </html>
