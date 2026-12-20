@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.14: on phones and tablets, tapping a filter button opens the map full-screen with that filter applied (also when the poster is showing again after a full-screen visit); v2.13: on phones and tablets, closing the full-screen map puts the poster ("tap to open") back instead of leaving a live map on the page; a tap on the poster opens the full-screen map again; "find on map" links bring the map back; opt out with data-poster-on-close="off" on the map shell; loads hostel-map.js v6.5; v2.12: loads hostel-map.js v6.4, where the map is created without waiting for the hostel data; v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.15: on desktop pages with data-autoload="viewport" the map no longer starts the moment the page loads: it waits until the visitor has also done something (moved the mouse, scrolled, pressed a key or touched the screen) as well as the map being near the viewport, so the map's start-up work stays out of the page-load window (Lighthouse desktop Total Blocking Time); taps, filter buttons, "find on map" and ?filter= links are unchanged; opt out with data-autoload-wait="off" on the map shell; v2.14: on phones and tablets, tapping a filter button opens the map full-screen with that filter applied (also when the poster is showing again after a full-screen visit); v2.13: on phones and tablets, closing the full-screen map puts the poster ("tap to open") back instead of leaving a live map on the page; a tap on the poster opens the full-screen map again; "find on map" links bring the map back; opt out with data-poster-on-close="off" on the map shell; loads hostel-map.js v6.5; v2.12: loads hostel-map.js v6.4, where the map is created without waiting for the hostel data; v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -33,7 +33,7 @@
  *   data-pitch, data-bearing, data-country, data-hostels-url, data-regions-url,
  *   data-terrain="region,region" (ignored since hostel-map.js v5: no 3D terrain), data-locate-bounds="west,south,east,north",
  *   data-threshold="7", data-maplibre-js, data-maplibre-css, data-map-script,
- *   data-autoload="tap" (default) | "viewport" (load when scrolled near, desktop only)
+ *   data-autoload="tap" (default) | "viewport" (load when scrolled near AND after the visitor's first interaction, desktop only; data-autoload-wait="off" skips the interaction wait)
  *   data-coast-url="/spain/assets/data/coastal-regions.json"  coloured coastlines (LineString entries, regions.json format)
  *   data-coast-page="/spain/es/regiones/espana-costera"  page the popups' "More info" links go to (keeps each line's #anchor)
  *   data-aria-label="..."  the map's screen-reader label, for pages not in English
@@ -453,11 +453,40 @@
     }
   } catch (e) { /* ignore */ }
 
-  /* ── optional: load when scrolled near (desktop only) ────────────────── */
+  /* ── optional: load when scrolled near AND the visitor has interacted (desktop only) ──────────────────
+     v2.15: starting MapLibre + the hostel data costs several seconds of main-thread work. Doing it the moment the page
+     loads put that work inside the page-load window (Lighthouse desktop: Total Blocking Time 4,350 ms). The map now
+     starts once the shell is within 300px of the viewport AND the visitor has done something (mouse move, scroll,
+     key press, touch). Everything else that wakes the map (a tap on the poster, the filter buttons, "find on map"
+     links, ?filter= links) is unchanged.
+     data-autoload-wait="off" on the shell brings back the old behaviour (load as soon as the shell is near). */
   if (ds.autoload === 'viewport' && window.innerWidth >= 1024 && 'IntersectionObserver' in window) {
+    var waitForInteraction = ds.autoloadWait !== 'off';
+    var isNear = false, hasInteracted = !waitForInteraction, autoStarted = false;
+    var INTERACTION_EVENTS = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart', 'scroll'];
+
     var io = new IntersectionObserver(function (entries) {
-      if (entries[0].isIntersecting) { io.disconnect(); wake(); }
+      isNear = entries[entries.length - 1].isIntersecting;
+      maybeAutoStart();
     }, { rootMargin: '300px' });
+
+    function onInteract() { hasInteracted = true; maybeAutoStart(); }
+
+    function maybeAutoStart() {
+      if (autoStarted || !isNear || !hasInteracted) return;
+      autoStarted = true;
+      io.disconnect();
+      INTERACTION_EVENTS.forEach(function (ev) { window.removeEventListener(ev, onInteract, true); });
+      // Let the interaction that triggered this finish first, so the page responds before the map's heavy start-up
+      if ('requestIdleCallback' in window) window.requestIdleCallback(function () { wake(); }, { timeout: 1500 });
+      else setTimeout(function () { wake(); }, 200);
+    }
+
+    if (waitForInteraction) {
+      INTERACTION_EVENTS.forEach(function (ev) {
+        window.addEventListener(ev, onInteract, { capture: true, passive: true });
+      });
+    }
     io.observe(shell);
   }
 })();
