@@ -1,5 +1,5 @@
 /**
- * bb-map-loader.js  —  BackpackersBible.com   (v2.12: loads hostel-map.js v6.4, where the map is created without waiting for the hostel data; v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
+ * bb-map-loader.js  —  BackpackersBible.com   (v2.14: on phones and tablets, tapping a filter button opens the map full-screen with that filter applied (also when the poster is showing again after a full-screen visit); v2.13: on phones and tablets, closing the full-screen map puts the poster ("tap to open") back instead of leaving a live map on the page; a tap on the poster opens the full-screen map again; "find on map" links bring the map back; opt out with data-poster-on-close="off" on the map shell; loads hostel-map.js v6.5; v2.12: loads hostel-map.js v6.4, where the map is created without waiting for the hostel data; v2.11: new optional data-extra-regions="key,key" on the map shell: those regions.json entries are drawn as well as the page's own (the Camino de Santiago page uses it for its three trail lines); v2.10: loads bb-vibe-grow.js v2, which draws the Camino dial for Camino hostels; v2.9: vibe meter overlay and popup fit, both on by default (opt out with data-vibe-grow="off" / data-popup-fit="off" on the map shell); v2.8: a filter button that turns out to match nothing, clicked before the map had loaded (or reached by a ?filter= link), now says so instead of being quietly dropped; v2.7: status lines and tooltips in Spanish on pages with lang="es"; v2.6: a fully rated region where nothing matches a filter now says so, instead of "still being compiled"; one filter at a time (MULTI_SELECT switch); filter_used analytics event; loads hostel-map.js v6.0)
  * Shared, tiny (no dependencies) loader for the inline hostel map. Replaces the iframe
  * "wakeUpMap" + filter-button script that used to be pasted into every page.
  *
@@ -92,6 +92,7 @@
   }
   var readyPromise = null;
   var isReady = false;
+  var parked = false;           // v2.13: true while the map is loaded but hidden and the poster is showing again
   var selected = [];            // active filter keys (the buttons' own data-filter values)
   var filtersReady = true;      // false while no hostel carries any filter data yet
 
@@ -299,7 +300,7 @@
       window.addEventListener('message', onMsg);
 
       var s = document.createElement('script');
-      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.4';
+      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.5';
       s.onerror = function () {
         window.removeEventListener('message', onMsg);
         // Put the poster back so the visitor still sees a map image
@@ -326,6 +327,28 @@
     return readyPromise;
   }
   window.BB_WakeUpMap = wake; // kept for pages/scripts that already call it
+
+  // v2.13: after the full-screen map is closed (phones / tablets), hide the live map and show the poster again.
+  // The map stays loaded in the background, so tapping the poster reopens it at once, with any filter still applied.
+  function parkMap() {
+    if (ds.posterOnClose === 'off' || ds.posterOnClose === 'false') return;
+    if (!poster || parked) return;
+    parked = true;
+    wrap.hidden = true;
+    wrap.style.display = 'none';
+    poster.style.display = '';
+    shell.classList.remove('bb-map-loaded');
+    if (loadBtn) { try { loadBtn.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+  }
+  function unparkMap() {
+    if (!parked) return;
+    parked = false;
+    shell.classList.add('bb-map-loaded');
+    wrap.hidden = false;
+    wrap.style.display = '';
+    if (poster) poster.style.display = 'none';
+  }
+  window.addEventListener('bb-map-fullscreen-exit', parkMap);
 
   function afterReady() {
     var api = window.BB_MAP_API;
@@ -367,19 +390,37 @@
   });
   // First tap on the map shell: load the map, and on phones carry straight on into the full-screen view
   // (openFullscreen() does nothing on desktop, so desktop behaviour is unchanged).
+  // v2.13: this is no longer a one-off. After the full-screen map has been closed the poster is back, and a tap on it
+  // brings the (already loaded) map back and opens it full-screen again.
+  var firstTapDone = false;
   shell.addEventListener('click', function () {
+    if (parked) {
+      unparkMap();
+      if (window.BB_MAP_API && window.BB_MAP_API.openFullscreen) window.BB_MAP_API.openFullscreen();
+      return;
+    }
+    if (firstTapDone) return;
+    firstTapDone = true;
     wake().then(function () {
       if (window.BB_MAP_API && window.BB_MAP_API.openFullscreen) window.BB_MAP_API.openFullscreen();
     }, function () { /* poster restored; nothing else to do */ });
-  }, { once: true });
+  });
   if (loadBtn) loadBtn.addEventListener('click', function () { wake(); });
+
+  // v2.14: phones / tablets: a filter tap carries straight on into the full-screen map, like a tap on the poster.
+  // Does nothing on desktop (openFullscreen() is not available there), and nothing if the map is already full-screen
+  // (the filter bar stays live on top of it, so its buttons are tapped while the map is open).
+  function openFullscreenForFilter() {
+    unparkMap();   // poster showing again after a full-screen visit: bring the map back first
+    if (window.BB_MAP_API && window.BB_MAP_API.openFullscreen) window.BB_MAP_API.openFullscreen();
+  }
 
   buttons.forEach(function (btn) {
     btn.addEventListener('click', function (e) {
       e.preventDefault();
       if (btn.getAttribute('aria-disabled') === 'true') return;
       toggle(keyOf(btn));
-      wake();
+      wake().then(openFullscreenForFilter, function () { /* poster restored; nothing else to do */ });
     });
     // The buttons are role="button" links, so Space must work as well as Enter
     btn.addEventListener('keydown', function (e) {
@@ -394,6 +435,7 @@
     e.preventDefault();
     var id = link.getAttribute('data-hostel');
     shell.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    unparkMap();   // v2.13: if the poster is showing again after a full-screen visit, bring the map back first
     wake().then(function () {
       window.postMessage({ type: 'BB_OPEN_HOSTEL', id: id }, window.location.origin);
     }, function () { /* poster restored; nothing else to do */ });

@@ -81,6 +81,10 @@
  *     "Tap the map to open it full-screen" but that tap is deliberately ignored in select mode, so it could not be moved at all.
  *     Cooperative gestures come back when select mode ends.
  *
+ * v6.5 change (phones / tablets): when the full-screen map is closed it now announces that with a window event, "bb-map-fullscreen-exit"
+ *   (not sent while the itinerary builder's region-select mode is on). bb-map-loader.js v2.13 listens for it and puts the poster
+ *   picture back, so the page is not left with a live map that gets in the way of scrolling. Nothing else changes.
+ *
  * v6.4 changes (speed; nothing else changes):
  *   - The map is now created as soon as MapLibre has loaded. It used to wait until hostels.json and regions.json had finished
  *     downloading (1.8 MB for Spain), so the base map, style and tiles started loading only after all of that. They now load alongside it.
@@ -1697,6 +1701,8 @@
           fsBarHolder = null;
           map.cooperativeGestures.enable();
           map.resize();
+          // v6.5: tell the page loader the full-screen view has closed, so it can put the poster back (not while the itinerary builder is selecting regions)
+          if (!selectModeActive) { try { window.dispatchEvent(new CustomEvent('bb-map-fullscreen-exit')); } catch (e) { /* ignore */ } }
           window.scrollTo({ top: fsSavedY, left: 0, behavior: 'instant' });
           if (window.BB_TourGuide && typeof window.BB_TourGuide.suspend === 'function' && typeof window.BB_TourGuide.resume === 'function') {
             try { window.BB_TourGuide.resume(); } catch (e) { /* ignore */ }
