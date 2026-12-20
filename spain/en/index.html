@@ -45,7 +45,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261219a">
+<link rel="stylesheet" href="/css/style-2.css?v=20261220a">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -68,17 +68,12 @@
   <meta name="twitter:description" content="Discover Spain like never before! Find ALL the backpacker hostels, explore interactive maps, download free offline guides and build your own adventure with real travel costs.">
   <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/social_preview.jpg">
 
-<!-- Analytics: gtag() calls are queued straight away; the Google and StatCounter
-     files download on first interaction, or 5 seconds after the page has loaded -->
+<!-- Analytics: gtag() calls are queued straight away; the Google file downloads on first interaction, or 5 seconds after the page has loaded -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-8CFJW3TY8L');
-
-  var sc_project = 13225228;
-  var sc_invisible = 1;
-  var sc_security = "687dc53c";
 
   (function () {
     var done = false;
@@ -94,7 +89,6 @@
       done = true;
       events.forEach(function (e) { window.removeEventListener(e, load); });
       add('https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L');
-      add('https://www.statcounter.com/counter/counter.js');
     }
     events.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
     window.addEventListener('load', function () { setTimeout(load, 5000); });
@@ -207,6 +201,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                             type="search"
                             placeholder="Search this site..."
                             autocomplete="off"
+                            role="combobox"
                             aria-label="Search this site"
                             aria-autocomplete="list"
                             aria-controls="site-search-results"
@@ -550,7 +545,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <!-- Map description -->
 <div class="map-description" id="hostel-map-description">
-  <span class="map-description__text"><strong>HOSTEL FINDER:</strong> The easiest way to choose the best hostels in Spain. Our interactive map lets you filter hostels by vibe, setup and value. Results are calculated from thousands of traveller reviews across the web.</span>
+  <span class="map-description__text"><strong>HOSTEL FINDER:</strong> Find the best hostels in Spain on our interactive map. Explore hostel details, contact info and booking options. Filter by travel style, vibe and value, with Vibe Meter scores based on what fellow travellers say.</span>
 </div>
 
   <!-- Map filter buttons -->
@@ -669,9 +664,8 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
     <a href="/spain/en/regions/canary-islands" class="jump-card" data-photo="/spain/assets/images/map_canary_islands.webp"><img src="/spain/assets/images/photo_canary_islands.webp" alt="Canary Islands map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">CANARY ISLANDS</div></a>
     <a href="/spain/en/regions/ceuta-melilla" class="jump-card" data-photo="/spain/assets/images/map_ceuta_melilla.webp"><img src="/spain/assets/images/photo_ceuta_melilla.webp" alt="Ceuta and Melilla map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">CEUTA &amp; MELILLA</div></a>
 </nav>
-</section>
-
     <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+</section>
 
 <!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
 
@@ -1873,16 +1867,6 @@ window.BB_TIPS = [
 </script>
 
 <script src="/js/attribution-toggle.js?v=1" defer></script>
-
-<!-- Default Statcounter code for Backpackers Bible
-https://www.backpackersbible.com/ -->
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/13225228/0/687dc53c/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
 
 <script>
 /* role="button" links must also work with the space bar */

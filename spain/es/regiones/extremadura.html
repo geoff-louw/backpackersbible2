@@ -44,7 +44,7 @@
   fetchpriority="high"
 >
 
-<link rel="stylesheet" href="/css/style-2.css?v=20261219a">
+<link rel="stylesheet" href="/css/style-2.css?v=20261220a">
 
   <link rel="icon" type="image/x-icon"        href="/assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -74,8 +74,7 @@
   var done = false;
   var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
   function inject() {
-    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
-     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L'].forEach(function (src) {
       var s = document.createElement('script');
       s.src = src;
       s.async = true;
@@ -210,6 +209,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                             type="search"
                             placeholder="Buscar en este sitio..."
                             autocomplete="off"
+                            role="combobox"
                             aria-label="Buscar en este sitio"
                             aria-autocomplete="list"
                             aria-controls="site-search-results"
@@ -639,9 +639,8 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
     <a href="/spain/es/regiones/islas-canarias" class="jump-card" data-photo="/spain/assets/images/map_canary_islands.webp"><img src="/spain/assets/images/photo_canary_islands.webp" alt="Mapa de las Islas Canarias" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ISLAS CANARIAS</div></a>
     <a href="/spain/es/regiones/ceuta-melilla" class="jump-card" data-photo="/spain/assets/images/map_ceuta_melilla.webp"><img src="/spain/assets/images/photo_ceuta_melilla.webp" alt="Mapa de Ceuta y Melilla" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">CEUTA Y MELILLA</div></a>
 </nav>
-</section>
-
     <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+</section>
 
      <!-- Tour guide initial -->
 
@@ -1598,19 +1597,6 @@ window.BB_TIPS = [
 <script src="/js/script-2.js?v=20261208d" defer></script>
 
 <script src="/js/attribution-toggle.js?v=1" defer></script>
-
-<script type="text/javascript">
-var sc_project=13225228; 
-var sc_invisible=1; 
-var sc_security="687dc53c"; 
-</script>
-
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/13225228/0/687dc53c/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 
 <script>
 /* role="button" links must also work with the space bar */
