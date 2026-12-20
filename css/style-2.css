@@ -4098,7 +4098,7 @@ img.bb-marker-icon {
 @media screen and (max-width: 600px) {
     .map-description {
         font-size: 16px;
-        padding: 3px 7px;
+        padding: 10px 7px 3px 7px;
     }
 }
 
