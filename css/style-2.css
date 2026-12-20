@@ -6642,3 +6642,50 @@ footer[role="contentinfo"],
     contain-intrinsic-size: auto 900px;
 }
 /* <<< bb-content-visibility:end */
+
+/* >>> bb-tweaks:start */
+/* 1) The black strip now lives INSIDE .jump-menu-section, after the <nav>. Taking it out of the flex layout means the
+      scrolling menu always keeps the whole width (a second full-width item in the flex row squeezed it to half);
+      the 6px of padding gives the strip its own room under the cards. Mobile: it now travels with the menu. */
+.jump-menu-section:has(> .site-header__strip) {
+    padding-bottom: 6px;
+}
+.jump-menu-section > .site-header__strip {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+/* 2) A hairline of the yellow page background between the black map-description bar and the black filter bar below
+      it: paint 1px of black over the seam from both sides (no layout change). */
+.map-description {
+    box-shadow: 0 1px 0 #000000;
+}
+.map-filter-bar {
+    box-shadow: 0 -1px 0 #000000;
+}
+/* To undo all of this: node patch-css.mjs --remove */
+/* <<< bb-tweaks:end */
+
+/* >>> bb-pulse:start */
+/* "Free Offline Guides" attention pulse. The text colour no longer changes (orange-on-red failed the contrast check);
+   a glow around the bright-yellow text pulses instead, with a 6% swell. Starts at the glow, eases to normal, five pulses
+   (9 half-cycles, alternating), and ends on the normal look. Reduced-motion users get the normal look straight away
+   via the global prefers-reduced-motion rule. To undo: node patch-pulse.mjs --remove */
+@keyframes bbbOfferGlow {
+    from {
+        text-shadow: 0 0 4px #fff200, 0 0 12px #ff7200, 0 0 24px #ff7200;
+        transform: scale(1.06);
+    }
+    to {
+        text-shadow: 0 0 0 rgba(255, 114, 0, 0);
+        transform: scale(1);
+    }
+}
+
+.site-nav__mega-trigger--downloads {
+    color: var(--color-yellow-bright);
+    animation: bbbOfferGlow 0.7s ease-in-out 0.5s 9 alternate backwards;
+}
+/* <<< bb-pulse:end */
