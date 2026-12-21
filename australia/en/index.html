@@ -9,9 +9,9 @@
 
   <meta name="color-scheme" content="light">
 
-  <title>Backpacking Australia: Interactive 3D Map & Free Offline Guides</title>
+  <title>NEW! By far the most useful guide to Backpacking Australia!</title>
 
-  <meta name="description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+  <meta name="description" content="Free interactive hostel map and travel advice for backpackers. Find somewhere to stay and explore Australia on your terms.">
 
   <meta name="author" content="The Backpacker's Bible">
 
@@ -28,7 +28,7 @@
 <link
   rel="preload"
   as="image"
-  href="/spain/assets/images/backpacking-australia-cartouche.webp"
+  href="/australia/assets/images/backpacking-australia-cartouche.webp"
   media="(min-width: 768px)"
   fetchpriority="low"
 >
@@ -37,7 +37,7 @@
 <link
   rel="preload"
   as="image"
-  href="/spain/assets/images/australia_backpackers_map_mobile.webp"
+  href="/australia/assets/images/australia_backpackers_map_mobile.webp"
   media="(max-width: 767px)"
   fetchpriority="high"
 >
@@ -48,21 +48,21 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 
-  <link rel="manifest" href="/spain/manifest.json">
+  <!-- off until Australia has its own: <link rel="manifest" href="/spain/manifest.json"> -->
   <meta name="theme-color" content="#bc1d23">
 
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://www.backpackersbible.com/australia/en/">
-  <meta property="og:title"       content="Backpacking Australia: Interactive 3D Map & Free Offline Guides">
-  <meta property="og:description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+  <meta property="og:title"       content="NEW! By far the most useful guide to Backpacking Australia!">
+  <meta property="og:description" content="Free interactive hostel map and travel advice for backpackers. Find somewhere to stay and explore Australia on your terms.">
   <meta property="og:image"       content="https://www.backpackersbible.com/assets/social_preview.jpg">
   <meta property="og:locale"      content="en_GB">
 
 
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:url"         content="https://www.backpackersbible.com/australia/en/">
-  <meta name="twitter:title"       content="Backpacking Australia: Interactive 3D Map & Free Offline Guides">
-  <meta name="twitter:description" content="Budget your Australian adventure with real 2026 costs, backpacker routes, and direct hostel details—plus a filterable map and free offline downloads.">
+  <meta name="twitter:title"       content="NEW! By far the most useful guide to Backpacking Australia!">
+  <meta name="twitter:description" content="Free interactive hostel map and travel advice for backpackers. Find somewhere to stay and explore Australia on your terms.">
   <meta name="twitter:image"       content="https://www.backpackersbible.com/assets/social_preview.jpg">
 
 <!-- bb-analytics:start (written by bb-speed.mjs) -->
@@ -224,25 +224,6 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                      aria-label="Search results"></div>
             </div>
 
-            <!-- Language selector -->
-
-            <div class="lang-switch" id="lang-switch">
-                <button type="button" class="lang-switch__btn" id="lang-switch-btn"
-                        aria-expanded="false" aria-controls="lang-switch-menu"
-                        aria-label="Language: English. Change language" title="English">
-                    <img src="/assets/flags/gb.svg" alt="" width="28" height="21">
-                    <span class="lang-switch__caret" aria-hidden="true"></span>
-                </button>
-                <ul class="lang-switch__menu" id="lang-switch-menu" hidden>
-                    <li>
-                        <a class="lang-switch__link" href="/spain/es/" hreflang="es" lang="es" title="Español">
-                            <img src="/assets/flags/es.svg" alt="" width="28" height="21">
-                            <span class="sr-only">Español</span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
             <!-- Mega Menu -->
 
             <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
@@ -263,7 +244,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">PDF Hostel Guide</h3>
                             <p class="site-nav__mega-desc">A compact interactive PDF with a clickable map, regional guides and contact details of Australia's backpacking hostels. No wifi needed — just save it to your phone and go.</p>
-                            <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf"
+                            <a data-off-href="/australia/assets/pdf/BackpackersBible-Australia.pdf"
                                class="site-nav__mega-btn"
                                target="_blank">
                                 Download PDF <span class="sr-only">(opens in a new tab)</span>
@@ -274,7 +255,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Full Backpackers Bible App</h3>
                             <p class="site-nav__mega-desc">The complete guide — maps, regions, advice, tours, and hostel reviews — installed as an app icon on your home screen. Works fully offline.</p>
-                            <a href="/australia/en/get-the-app/" class="site-nav__mega-btn" data-bb-install="spain-en">
+                            <a data-off-href="/australia/en/get-the-app/" class="site-nav__mega-btn" data-off-install="australia-en">
                                 Get the App →
                             </a>
                             <p class="site-nav__mega-spec">(Progressive Web App — free)</p>
@@ -303,39 +284,39 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                     <div class="site-nav__mega-menu site-nav__mega-menu--4col" id="mega-regions" role="menu" aria-label="Regions and city guides">
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading"><a href="/australia/en/" role="menuitem">Australia Overview</a></h3>
-                            <a href="/australia/en/regions/" role="menuitem">All Regions</a>
+                            <a data-off-href="/australia/en/regions/" role="menuitem">All Regions</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">States &amp; Regions</h3>
-                            <a href="/australia/en/regions/new-south-wales" role="menuitem">New South Wales</a>
-                            <a href="/australia/en/regions/tasmania" role="menuitem">Tasmania</a>
-                            <a href="/australia/en/regions/south-australia" role="menuitem">South Australia</a>
-                            <a href="/australia/en/regions/byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
-                            <a href="/australia/en/regions/gold-coast" role="menuitem">Gold Coast</a>
-                            <a href="/australia/en/regions/sunshine-coast" role="menuitem">Sunshine Coast</a>
-                            <a href="/australia/en/regions/townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
-                            <a href="/australia/en/regions/cairns" role="menuitem">Cairns &amp; the Reef</a>
-                            <a href="/australia/en/regions/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
-                            <a href="/australia/en/regions/south-west-wa" role="menuitem">South West WA</a>
-                            <a href="/australia/en/regions/coral-coast" role="menuitem">Coral Coast</a>
-                            <a href="/australia/en/regions/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
+                            <a data-off-href="/australia/en/regions/new-south-wales" role="menuitem">New South Wales</a>
+                            <a data-off-href="/australia/en/regions/tasmania" role="menuitem">Tasmania</a>
+                            <a data-off-href="/australia/en/regions/south-australia" role="menuitem">South Australia</a>
+                            <a data-off-href="/australia/en/east-coast#byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a data-off-href="/australia/en/east-coast#gold-coast" role="menuitem">Gold Coast</a>
+                            <a data-off-href="/australia/en/east-coast#sunshine-coast" role="menuitem">Sunshine Coast</a>
+                            <a data-off-href="/australia/en/east-coast#townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a data-off-href="/australia/en/east-coast#cairns" role="menuitem">Cairns &amp; the Reef</a>
+                            <a data-off-href="/australia/en/regions/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
+                            <a data-off-href="/australia/en/regions/south-west-wa" role="menuitem">South West WA</a>
+                            <a data-off-href="/australia/en/regions/coral-coast" role="menuitem">Coral Coast</a>
+                            <a data-off-href="/australia/en/regions/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Cities</h3>
-                            <a href="/australia/en/regions/sydney" role="menuitem">Sydney</a>
-                            <a href="/australia/en/regions/melbourne" role="menuitem">Melbourne</a>
-                            <a href="/australia/en/regions/brisbane" role="menuitem">Brisbane</a>
-                            <a href="/australia/en/regions/perth" role="menuitem">Perth</a>
+                            <a data-off-href="/australia/en/regions/sydney" role="menuitem">Sydney</a>
+                            <a data-off-href="/australia/en/regions/melbourne" role="menuitem">Melbourne</a>
+                            <a data-off-href="/australia/en/regions/brisbane" role="menuitem">Brisbane</a>
+                            <a data-off-href="/australia/en/regions/perth" role="menuitem">Perth</a>
                         </div>
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Special</h3>
-                            <a href="/australia/en/regions/east-coast" role="menuitem">East Coast</a>
-                            <a href="/australia/en/regions/great-ocean-road" role="menuitem">Great Ocean Road</a>
-                            <a href="/australia/en/regions/kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
-                            <a href="/australia/en/regions/whitsundays" role="menuitem">Whitsundays</a>
-                            <a href="/australia/en/regions/red-centre" role="menuitem">Red Centre</a>
+                            <a data-off-href="/australia/en/east-coast" role="menuitem">East Coast</a>
+                            <a data-off-href="/australia/en/regions/great-ocean-road" role="menuitem">Great Ocean Road</a>
+                            <a data-off-href="/australia/en/east-coast#kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a data-off-href="/australia/en/east-coast#whitsundays" role="menuitem">Whitsundays</a>
+                            <a data-off-href="/australia/en/regions/red-centre" role="menuitem">Red Centre</a>
                         </div>
                     </div>
                 </div>
@@ -349,57 +330,57 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
                             <h3 class="site-nav__mega-heading">All Backpacker Hostels</h3>
 
-                            <a href="/australia/en/hostels" role="menuitem">Hostel Directory</a>
+                            <a data-off-href="/australia/en/hostels" role="menuitem">Hostel Directory</a>
 
                             <h3 class="site-nav__mega-heading">Best Hostels in:</h3>
 
-                            <a href="/australia/en/hostels/best-hostels/best-hostels-australia" role="menuitem">Best Hostels Australia</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/best-hostels-australia" role="menuitem">Best Hostels Australia</a>
 
-                            <a href="/australia/en/hostels/best-hostels/sydney" role="menuitem">Sydney</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/sydney" role="menuitem">Sydney</a>
 
-                            <a href="/australia/en/hostels/best-hostels/melbourne" role="menuitem">Melbourne</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/melbourne" role="menuitem">Melbourne</a>
 
-                            <a href="/australia/en/hostels/best-hostels/brisbane" role="menuitem">Brisbane</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/brisbane" role="menuitem">Brisbane</a>
 
-                            <a href="/australia/en/hostels/best-hostels/cairns" role="menuitem">Cairns</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/cairns" role="menuitem">Cairns</a>
 
-                            <a href="/australia/en/hostels/best-hostels/byron-bay" role="menuitem">Byron Bay</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/byron-bay" role="menuitem">Byron Bay</a>
 
-                            <a href="/australia/en/hostels/best-hostels/perth" role="menuitem">Perth</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/perth" role="menuitem">Perth</a>
 
                             </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">States &amp; Regions</h3>
-                            <a href="/australia/en/hostels/new-south-wales" role="menuitem">New South Wales</a>
-                            <a href="/australia/en/hostels/tasmania" role="menuitem">Tasmania</a>
-                            <a href="/australia/en/hostels/south-australia" role="menuitem">South Australia</a>
-                            <a href="/australia/en/hostels/byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
-                            <a href="/australia/en/hostels/gold-coast" role="menuitem">Gold Coast</a>
-                            <a href="/australia/en/hostels/sunshine-coast" role="menuitem">Sunshine Coast</a>
-                            <a href="/australia/en/hostels/townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
-                            <a href="/australia/en/hostels/cairns" role="menuitem">Cairns &amp; the Reef</a>
-                            <a href="/australia/en/hostels/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
-                            <a href="/australia/en/hostels/south-west-wa" role="menuitem">South West WA</a>
-                            <a href="/australia/en/hostels/coral-coast" role="menuitem">Coral Coast</a>
-                            <a href="/australia/en/hostels/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
+                            <a data-off-href="/australia/en/hostels/new-south-wales" role="menuitem">New South Wales</a>
+                            <a data-off-href="/australia/en/hostels/tasmania" role="menuitem">Tasmania</a>
+                            <a data-off-href="/australia/en/hostels/south-australia" role="menuitem">South Australia</a>
+                            <a data-off-href="/australia/en/hostels/byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a data-off-href="/australia/en/hostels/gold-coast" role="menuitem">Gold Coast</a>
+                            <a data-off-href="/australia/en/hostels/sunshine-coast" role="menuitem">Sunshine Coast</a>
+                            <a data-off-href="/australia/en/hostels/townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a data-off-href="/australia/en/hostels/cairns" role="menuitem">Cairns &amp; the Reef</a>
+                            <a data-off-href="/australia/en/hostels/darwin-top-end" role="menuitem">Darwin &amp; Top End</a>
+                            <a data-off-href="/australia/en/hostels/south-west-wa" role="menuitem">South West WA</a>
+                            <a data-off-href="/australia/en/hostels/coral-coast" role="menuitem">Coral Coast</a>
+                            <a data-off-href="/australia/en/hostels/broome-kimberley" role="menuitem">Broome &amp; Kimberley</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Cities</h3>
-                            <a href="/australia/en/hostels/sydney" role="menuitem">Sydney</a>
-                            <a href="/australia/en/hostels/melbourne" role="menuitem">Melbourne</a>
-                            <a href="/australia/en/hostels/brisbane" role="menuitem">Brisbane</a>
-                            <a href="/australia/en/hostels/perth" role="menuitem">Perth</a>
+                            <a data-off-href="/australia/en/hostels/sydney" role="menuitem">Sydney</a>
+                            <a data-off-href="/australia/en/hostels/melbourne" role="menuitem">Melbourne</a>
+                            <a data-off-href="/australia/en/hostels/brisbane" role="menuitem">Brisbane</a>
+                            <a data-off-href="/australia/en/hostels/perth" role="menuitem">Perth</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Special</h3>
-                            <a href="/australia/en/hostels/east-coast" role="menuitem">East Coast</a>
-                            <a href="/australia/en/hostels/great-ocean-road" role="menuitem">Great Ocean Road</a>
-                            <a href="/australia/en/hostels/kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
-                            <a href="/australia/en/hostels/whitsundays" role="menuitem">Whitsundays</a>
-                            <a href="/australia/en/hostels/red-centre" role="menuitem">Red Centre</a>
+                            <a data-off-href="/australia/en/hostels/east-coast" role="menuitem">East Coast</a>
+                            <a data-off-href="/australia/en/hostels/great-ocean-road" role="menuitem">Great Ocean Road</a>
+                            <a data-off-href="/australia/en/hostels/kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a data-off-href="/australia/en/hostels/whitsundays" role="menuitem">Whitsundays</a>
+                            <a data-off-href="/australia/en/hostels/red-centre" role="menuitem">Red Centre</a>
                         </div>
                     </div>
                 </div>
@@ -411,33 +392,33 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                     <div class="site-nav__mega-menu" id="mega-advice" role="menu" aria-label="Advice sections">
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Preparation</h3>
-                            <a href="/australia/en/advice/#checklists" role="menuitem">Preflight Checklist</a>
-                            <a href="/australia/en/advice/#safety" role="menuitem">Staying Safe &amp; Travelling Well</a>
-                            <a href="/australia/en/advice/#money" role="menuitem">Money &amp; Budgeting</a>
-                            <a href="/australia/en/advice/#medical" role="menuitem">Medical</a>
-                            <a href="/australia/en/advice/#embassies" role="menuitem">Embassies</a>
-                            <a href="/australia/en/advice/#drinking" role="menuitem">Drinking &amp; Nightlife Laws</a>
-                            <a href="/australia/en/advice/#apps" role="menuitem">Useful Apps</a>
+                            <a data-off-href="/australia/en/advice/#checklists" role="menuitem">Preflight Checklist</a>
+                            <a data-off-href="/australia/en/advice/#safety" role="menuitem">Staying Safe &amp; Travelling Well</a>
+                            <a data-off-href="/australia/en/advice/#money" role="menuitem">Money &amp; Budgeting</a>
+                            <a data-off-href="/australia/en/advice/#medical" role="menuitem">Medical</a>
+                            <a data-off-href="/australia/en/advice/#embassies" role="menuitem">Embassies</a>
+                            <a data-off-href="/australia/en/advice/#drinking" role="menuitem">Drinking &amp; Nightlife Laws</a>
+                            <a data-off-href="/australia/en/advice/#apps" role="menuitem">Useful Apps</a>
                         </div>
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">In-Country</h3>
-                            <a href="/australia/en/advice/in-country#emergencies" role="menuitem">Emergencies</a>
-                            <a href="/australia/en/advice/in-country#transport" role="menuitem">Transport</a>
-                            <a href="/australia/en/advice/in-country#food-and-drink" role="menuitem">Food &amp; Drink</a>
-                            <a href="/australia/en/advice/in-country#language" role="menuitem">Language &amp; Slang</a>
-                            <a href="/australia/en/advice/in-country#etiquette" role="menuitem">Australian Etiquette</a>
-                            <a href="/australia/en/advice/in-country#games" role="menuitem">Fun &amp; Games</a>
-                            <a href="/australia/en/advice/in-country#onward-travel" role="menuitem">Onward Travel</a>
+                            <a data-off-href="/australia/en/advice/in-country#emergencies" role="menuitem">Emergencies</a>
+                            <a data-off-href="/australia/en/advice/in-country#transport" role="menuitem">Transport</a>
+                            <a data-off-href="/australia/en/advice/in-country#food-and-drink" role="menuitem">Food &amp; Drink</a>
+                            <a data-off-href="/australia/en/advice/in-country#language" role="menuitem">Language &amp; Slang</a>
+                            <a data-off-href="/australia/en/advice/in-country#etiquette" role="menuitem">Australian Etiquette</a>
+                            <a data-off-href="/australia/en/advice/in-country#games" role="menuitem">Fun &amp; Games</a>
+                            <a data-off-href="/australia/en/advice/in-country#onward-travel" role="menuitem">Onward Travel</a>
                         </div>
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Specific Interests</h3>
-                            <a href="/australia/en/advice/specifics#festivals" role="menuitem">Festivals &amp; Events</a>
-                            <a href="/australia/en/advice/specifics#digital-nomads" role="menuitem">Digital Nomads</a>
-                            <a href="/australia/en/advice/specifics#working-holidays" role="menuitem">Working Holidays &amp; Farm Work</a>
-                            <a href="/australia/en/advice/specifics#surfing" role="menuitem">Surfing</a>
-                            <a href="/australia/en/advice/specifics#cycling" role="menuitem">Cycle Touring</a>
-                            <a href="/australia/en/advice/specifics#diving" role="menuitem">Diving &amp; the Reef</a>
-                            <a href="/australia/en/advice/specifics#accessible-travel" role="menuitem">Accessible Travel</a>
+                            <a data-off-href="/australia/en/advice/specifics#festivals" role="menuitem">Festivals &amp; Events</a>
+                            <a data-off-href="/australia/en/advice/specifics#digital-nomads" role="menuitem">Digital Nomads</a>
+                            <a data-off-href="/australia/en/advice/specifics#working-holidays" role="menuitem">Working Holidays &amp; Farm Work</a>
+                            <a data-off-href="/australia/en/advice/specifics#surfing" role="menuitem">Surfing</a>
+                            <a data-off-href="/australia/en/advice/specifics#cycling" role="menuitem">Cycle Touring</a>
+                            <a data-off-href="/australia/en/advice/specifics#diving" role="menuitem">Diving &amp; the Reef</a>
+                            <a data-off-href="/australia/en/advice/specifics#accessible-travel" role="menuitem">Accessible Travel</a>
                         </div>
                     </div>
                 </div>
@@ -457,51 +438,51 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Short Stays</h3>
-                            <a href="/australia/en/itineraries/#sydney-5-days" role="menuitem">5 Days: Sydney City Stay</a>
-                            <a href="/australia/en/itineraries/#melbourne-5-days" role="menuitem">5 Days: Melbourne</a>
-                            <a href="/australia/en/itineraries/#red-centre" role="menuitem">7 Days: Uluru and the Red Centre</a>
-                            <a href="/australia/en/itineraries/#accessible-australia" role="menuitem">8 Days: Accessible Australia</a>
-                            <a href="/australia/en/itineraries/#melbourne-to-adelaide" role="menuitem">10 Days: Melbourne to Adelaide</a>
-                            <a href="/australia/en/itineraries/#whitsundays-to-cairns" role="menuitem">10 Days: Whitsundays to Cairns</a>
-                            <a href="/australia/en/itineraries/#party-tour" role="menuitem">2 Weeks: The Party Hostel Tour</a>
+                            <a data-off-href="/australia/en/itineraries/#sydney-5-days" role="menuitem">5 Days: Sydney City Stay</a>
+                            <a data-off-href="/australia/en/itineraries/#melbourne-5-days" role="menuitem">5 Days: Melbourne</a>
+                            <a data-off-href="/australia/en/itineraries/#red-centre" role="menuitem">7 Days: Uluru and the Red Centre</a>
+                            <a data-off-href="/australia/en/itineraries/#accessible-australia" role="menuitem">8 Days: Accessible Australia</a>
+                            <a data-off-href="/australia/en/itineraries/#melbourne-to-adelaide" role="menuitem">10 Days: Melbourne to Adelaide</a>
+                            <a data-off-href="/australia/en/itineraries/#whitsundays-to-cairns" role="menuitem">10 Days: Whitsundays to Cairns</a>
+                            <a data-off-href="/australia/en/itineraries/#party-tour" role="menuitem">2 Weeks: The Party Hostel Tour</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Long Trips</h3>
-                            <a href="/australia/en/itineraries/#sydney-to-cairns" role="menuitem">3 Weeks: Sydney to Cairns</a>
-                            <a href="/australia/en/itineraries/#perth-to-broome" role="menuitem">4 Weeks: Perth to Broome</a>
-                            <a href="/australia/en/itineraries/#big-lap" role="menuitem">3 Months: The Big Lap</a>
+                            <a data-off-href="/australia/en/itineraries/#sydney-to-cairns" role="menuitem">3 Weeks: Sydney to Cairns</a>
+                            <a data-off-href="/australia/en/itineraries/#perth-to-broome" role="menuitem">4 Weeks: Perth to Broome</a>
+                            <a data-off-href="/australia/en/itineraries/#big-lap" role="menuitem">3 Months: The Big Lap</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">By Budget</h3>
-                            <a href="/australia/en/itineraries/#shoestring" role="menuitem">2 Weeks: The Shoestring Tour</a>
-                            <a href="/australia/en/itineraries/#flashpacker" role="menuitem">2 Weeks: The Flashpacker's Australia</a>
+                            <a data-off-href="/australia/en/itineraries/#shoestring" role="menuitem">2 Weeks: The Shoestring Tour</a>
+                            <a data-off-href="/australia/en/itineraries/#flashpacker" role="menuitem">2 Weeks: The Flashpacker's Australia</a>
                         </div>
 
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Tours &amp; Day Trips</h3>
-                            <a href="/australia/en/regions/east-coast#gygtours" role="menuitem">East Coast</a>
-                            <a href="/australia/en/regions/melbourne#gygtours" role="menuitem">Melbourne</a>
-                            <a href="/australia/en/regions/great-ocean-road#gygtours" role="menuitem">Great Ocean Road</a>
-                            <a href="/australia/en/regions/tasmania#gygtours" role="menuitem">Tasmania</a>
-                            <a href="/australia/en/regions/south-australia#gygtours" role="menuitem">South Australia</a>
-                            <a href="/australia/en/regions/sydney#gygtours" role="menuitem">Sydney</a>
-                            <a href="/australia/en/regions/new-south-wales#gygtours" role="menuitem">New South Wales</a>
-                            <a href="/australia/en/regions/byron-bay#gygtours" role="menuitem">Byron Bay &amp; North Coast</a>
-                            <a href="/australia/en/regions/gold-coast#gygtours" role="menuitem">Gold Coast</a>
-                            <a href="/australia/en/regions/brisbane#gygtours" role="menuitem">Brisbane</a>
-                            <a href="/australia/en/regions/sunshine-coast#gygtours" role="menuitem">Sunshine Coast</a>
-                            <a href="/australia/en/regions/kgari-fraser-coast#gygtours" role="menuitem">K'gari &amp; Fraser Coast</a>
-                            <a href="/australia/en/regions/whitsundays#gygtours" role="menuitem">Whitsundays</a>
-                            <a href="/australia/en/regions/townsville-magnetic-island#gygtours" role="menuitem">Townsville &amp; Magnetic Island</a>
-                            <a href="/australia/en/regions/cairns#gygtours" role="menuitem">Cairns &amp; the Reef</a>
-                            <a href="/australia/en/regions/darwin-top-end#gygtours" role="menuitem">Darwin &amp; Top End</a>
-                            <a href="/australia/en/regions/red-centre#gygtours" role="menuitem">Red Centre</a>
-                            <a href="/australia/en/regions/perth#gygtours" role="menuitem">Perth</a>
-                            <a href="/australia/en/regions/south-west-wa#gygtours" role="menuitem">South West WA</a>
-                            <a href="/australia/en/regions/coral-coast#gygtours" role="menuitem">Coral Coast</a>
-                            <a href="/australia/en/regions/broome-kimberley#gygtours" role="menuitem">Broome &amp; Kimberley</a>
+                            <a data-off-href="/australia/en/east-coast#gygtours" role="menuitem">East Coast</a>
+                            <a data-off-href="/australia/en/regions/melbourne#gygtours" role="menuitem">Melbourne</a>
+                            <a data-off-href="/australia/en/regions/great-ocean-road#gygtours" role="menuitem">Great Ocean Road</a>
+                            <a data-off-href="/australia/en/regions/tasmania#gygtours" role="menuitem">Tasmania</a>
+                            <a data-off-href="/australia/en/regions/south-australia#gygtours" role="menuitem">South Australia</a>
+                            <a data-off-href="/australia/en/regions/sydney#gygtours" role="menuitem">Sydney</a>
+                            <a data-off-href="/australia/en/regions/new-south-wales#gygtours" role="menuitem">New South Wales</a>
+                            <a data-off-href="/australia/en/east-coast#byron-bay" role="menuitem">Byron Bay &amp; North Coast</a>
+                            <a data-off-href="/australia/en/east-coast#gold-coast" role="menuitem">Gold Coast</a>
+                            <a data-off-href="/australia/en/regions/brisbane#gygtours" role="menuitem">Brisbane</a>
+                            <a data-off-href="/australia/en/east-coast#sunshine-coast" role="menuitem">Sunshine Coast</a>
+                            <a data-off-href="/australia/en/east-coast#kgari-fraser-coast" role="menuitem">K'gari &amp; Fraser Coast</a>
+                            <a data-off-href="/australia/en/east-coast#whitsundays" role="menuitem">Whitsundays</a>
+                            <a data-off-href="/australia/en/east-coast#townsville-magnetic-island" role="menuitem">Townsville &amp; Magnetic Island</a>
+                            <a data-off-href="/australia/en/east-coast#cairns" role="menuitem">Cairns &amp; the Reef</a>
+                            <a data-off-href="/australia/en/regions/darwin-top-end#gygtours" role="menuitem">Darwin &amp; Top End</a>
+                            <a data-off-href="/australia/en/regions/red-centre#gygtours" role="menuitem">Red Centre</a>
+                            <a data-off-href="/australia/en/regions/perth#gygtours" role="menuitem">Perth</a>
+                            <a data-off-href="/australia/en/regions/south-west-wa#gygtours" role="menuitem">South West WA</a>
+                            <a data-off-href="/australia/en/regions/coral-coast#gygtours" role="menuitem">Coral Coast</a>
+                            <a data-off-href="/australia/en/regions/broome-kimberley#gygtours" role="menuitem">Broome &amp; Kimberley</a>
                         </div>
 
                     </div>
@@ -623,35 +604,35 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
     <a href="/australia/en/" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map.webp"><img src="/australia/assets/images/australia_backpacking_flag.webp" alt="Backpacking Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">AUSTRALIA</div></a>
 
-    <a href="/australia/en/work/" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map.webp"><img src="/australia/assets/images/australia_working_holidays.webp" alt="Working in Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WORKING HOLIDAYS</div></a>
+    <a data-off-href="/australia/en/work/" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map.webp"><img src="/australia/assets/images/australia_working_holidays.webp" alt="Working in Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WORKING HOLIDAYS</div></a>
 
-    <a href="/australia/en/east-coast" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_east_coast.webp"><img src="/australia/assets/images/australia_backpacking_east_coast.webp" alt="Backpacking Australia's East Coast" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">EAST COAST</div></a>
+    <a data-off-href="/australia/en/east-coast" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_east_coast.webp"><img src="/australia/assets/images/australia_backpacking_east_coast.webp" alt="Backpacking Australia's East Coast" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">EAST COAST</div></a>
 
-    <a href="/australia/en/regions/new-south-wales" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_nsw.webp"><img src="/australia/assets/images/australia_backpacking_nsw.webp" alt="Backpacking New South Wales" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NEW SOUTH WALES</div></a>
+    <a data-off-href="/australia/en/regions/new-south-wales" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_nsw.webp"><img src="/australia/assets/images/australia_backpacking_nsw.webp" alt="Backpacking New South Wales" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NEW SOUTH WALES</div></a>
 
-    <a href="/australia/en/regions/sydney" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_sydney.webp"><img src="/australia/assets/images/australia_backpacking_sydney.webp" alt="Backpacking Sydney" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SYDNEY</div></a>
+    <a data-off-href="/australia/en/regions/sydney" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_sydney.webp"><img src="/australia/assets/images/australia_backpacking_sydney.webp" alt="Backpacking Sydney" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SYDNEY</div></a>
 
-    <a href="/australia/en/regions/victoria" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_victoria.webp"><img src="/australia/assets/images/australia_backpacking_victoria.webp" alt="Backpacking Victoria" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">VICTORIA</div></a>
+    <a data-off-href="/australia/en/regions/victoria" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_victoria.webp"><img src="/australia/assets/images/australia_backpacking_victoria.webp" alt="Backpacking Victoria" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">VICTORIA</div></a>
 
-    <a href="/australia/en/regions/melbourne" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_melbourne.webp"><img src="/australia/assets/images/australia_backpacking_melbourne.webp" alt="Backpacking Melbourne" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">MELBOURNE</div></a>
+    <a data-off-href="/australia/en/regions/melbourne" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_melbourne.webp"><img src="/australia/assets/images/australia_backpacking_melbourne.webp" alt="Backpacking Melbourne" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">MELBOURNE</div></a>
 
-    <a href="/australia/en/regions/queensland" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_queensland.webp"><img src="/australia/assets/images/australia_backpacking_queensland.webp" alt="Backpacking Queensland" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">QUEENSLAND</div></a>
+    <a data-off-href="/australia/en/regions/queensland" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_queensland.webp"><img src="/australia/assets/images/australia_backpacking_queensland.webp" alt="Backpacking Queensland" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">QUEENSLAND</div></a>
 
-    <a href="/australia/en/regions/brisbane" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_brisbane.webp"><img src="/australia/assets/images/australia_backpacking_brisbane.webp" alt="Backpacking Brisbane" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">BRISBANE</div></a>
+    <a data-off-href="/australia/en/regions/brisbane" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_brisbane.webp"><img src="/australia/assets/images/australia_backpacking_brisbane.webp" alt="Backpacking Brisbane" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">BRISBANE</div></a>
 
-    <a href="/australia/en/regions/western-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_western_australia.webp"><img src="/australia/assets/images/australia_backpacking_western_australia.webp" alt="Backpacking Western Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WESTERN AUSTRALIA</div></a>
+    <a data-off-href="/australia/en/regions/western-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_western_australia.webp"><img src="/australia/assets/images/australia_backpacking_western_australia.webp" alt="Backpacking Western Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WESTERN AUSTRALIA</div></a>
 
-    <a href="/australia/en/regions/perth" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_perth.webp"><img src="/australia/assets/images/australia_backpacking_perth.webp" alt="Backpacking Perth" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">PERTH</div></a>
+    <a data-off-href="/australia/en/regions/perth" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_perth.webp"><img src="/australia/assets/images/australia_backpacking_perth.webp" alt="Backpacking Perth" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">PERTH</div></a>
 
-    <a href="/australia/en/regions/south-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_south_australia.webp"><img src="/australia/assets/images/australia_backpacking_south_australia.webp" alt="Backpacking South Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SOUTH AUSTRALIA</div></a>
+    <a data-off-href="/australia/en/regions/south-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_south_australia.webp"><img src="/australia/assets/images/australia_backpacking_south_australia.webp" alt="Backpacking South Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SOUTH AUSTRALIA</div></a>
 
-    <a href="/australia/en/regions/adelaide" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_adelaide.webp"><img src="/australia/assets/images/australia_backpacking_adelaide.webp" alt="Backpacking Adelaide" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ADELAIDE</div></a>
+    <a data-off-href="/australia/en/regions/adelaide" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_adelaide.webp"><img src="/australia/assets/images/australia_backpacking_adelaide.webp" alt="Backpacking Adelaide" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ADELAIDE</div></a>
 
-    <a href="/australia/en/regions/tasmania" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_tasmania.webp"><img src="/australia/assets/images/australia_backpacking_tasmania.webp" alt="Backpacking Tasmania" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">TASMANIA</div></a>
+    <a data-off-href="/australia/en/regions/tasmania" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_tasmania.webp"><img src="/australia/assets/images/australia_backpacking_tasmania.webp" alt="Backpacking Tasmania" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">TASMANIA</div></a>
 
-    <a href="/australia/en/regions/northern-territory" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_northern_territory.webp"><img src="/australia/assets/images/australia_backpacking_northern_territory.webp" alt="Backpacking Northern Territory" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NORTHERN TERRITORY</div></a>
+    <a data-off-href="/australia/en/regions/northern-territory" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_northern_territory.webp"><img src="/australia/assets/images/australia_backpacking_northern_territory.webp" alt="Backpacking Northern Territory" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NORTHERN TERRITORY</div></a>
 
-    <a href="/australia/en/regions/darwin-top-end" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_darwin.webp"><img src="/australia/assets/images/australia_backpacking_darwin.webp" alt="Backpacking Darwin and Top End map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">DARWIN &AMP; TOP END</div></a>
+    <a data-off-href="/australia/en/regions/darwin-top-end" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_darwin.webp"><img src="/australia/assets/images/australia_backpacking_darwin.webp" alt="Backpacking Darwin and Top End map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">DARWIN &AMP; TOP END</div></a>
 
 </nav>
     <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
@@ -662,7 +643,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 <div class="bb-it-intro">
   <h2>Australia Itinerary Planner</h2>
   <p>Use our wizard to plan your trip, based on what <strong>you</strong> want to see and do, and your budget. Costs calculated according to 2026 prices.</p>
-  <button type="button" class="bb-it-cta" id="bb-it-open-btn" aria-expanded="false" aria-controls="bb-itinerary-mount">
+  <button type="button" class="bb-it-cta" id="bb-it-open-btn" disabled aria-expanded="false" aria-controls="bb-itinerary-mount">
 Build your own itinerary
   </button>
 </div>
@@ -959,7 +940,7 @@ Build your own itinerary
 <p class="intro-p"><strong>Trains and cities:</strong> Long-distance trains exist, but they are slow and rarely cheaper than a coach or a budget flight; the Ghan (Darwin to Adelaide) and the Indian Pacific (Sydney to Perth) are bucket-list journeys priced accordingly. In the cities, Sydney's Opal card and Melbourne's myki have daily fare caps, and Melbourne's central tram zone is free.</p>
 
 <h4 class="sub-heading-desktop">Is Australia safe?</h4>
-<p class="intro-p">Yes, overwhelmingly. Violent crime against tourists is rare, and the real risks are environmental — though not the ones people expect. The sun is the daily hazard: slip on a shirt, slop on sunscreen and slap on a hat, and stay in the shade between 10am and 3pm. The sea is the other: rips drown swimmers every year, so swim between the red-and-yellow flags on patrolled beaches. In the tropical north, box jellyfish and irukandji are a danger from roughly November to May, and saltwater crocodiles live in northern rivers, estuaries and some beaches, so obey every sign. Snakes and spiders worry visitors far more than they hurt them. Keep valuables out of sight in parked cars, and carry plenty of water on any remote drive. See our full <a href="/australia/en/advice/#safety" class="blue-link">Staying Safe &amp; Travelling Well</a> guide for the details.
+<p class="intro-p">Yes, overwhelmingly. Violent crime against tourists is rare, and the real risks are environmental — though not the ones people expect. The sun is the daily hazard: slip on a shirt, slop on sunscreen and slap on a hat, and stay in the shade between 10am and 3pm. The sea is the other: rips drown swimmers every year, so swim between the red-and-yellow flags on patrolled beaches. In the tropical north, box jellyfish and irukandji are a danger from roughly November to May, and saltwater crocodiles live in northern rivers, estuaries and some beaches, so obey every sign. Snakes and spiders worry visitors far more than they hurt them. Keep valuables out of sight in parked cars, and carry plenty of water on any remote drive. See our full <a data-off-href="/australia/en/advice/#safety" class="blue-link">Staying Safe &amp; Travelling Well</a> guide for the details.
 
   </div>
 </details>
@@ -1030,7 +1011,7 @@ Build your own itinerary
 
 <p class="section-cta__label"><strong>SUGGESTED ITINERARIES, INCLUDING COST BREAKDOWNS AND DAILY DISTANCES:</strong></p>
 <div class="section-cta">
-    <a href="/australia/en/itineraries/" class="download-btn">Itineraries For Australia</a>
+    <a data-off-href="/australia/en/itineraries/" class="download-btn">Itineraries For Australia</a>
 </div>
 
   </div>
@@ -1145,7 +1126,7 @@ Build your own itinerary
         <p class="intro-p">Australia doesn't do fiestas the Spanish way, but it does festivals — big, sunny, mostly outdoors and often free. Sydney sets off one of the world's most famous New Year's Eve fireworks displays over the harbour, Sydney's Mardi Gras fills the streets with a parade each February or March, Melbourne hosts the Moomba Festival in March and has a live-music scene that never really stops, and Perth and Adelaide each hold a huge Fringe festival in summer. Add the Boxing Day Test, the Australian Open and a calendar of footy, and there's nearly always something happening somewhere. Our festival guide will help you plan your trip around the fun.</p>
 
 <div class="section-cta">
-    <a href="/australia/en/advice/specifics#festivals" target="_blank" class="hostel-dir-btn">Festival Guide <br> (Advice page)</a>
+    <a data-off-href="/australia/en/advice/specifics#festivals" target="_blank" class="hostel-dir-btn">Festival Guide <br> (Advice page)</a>
 </div>
 
      <!-- Spacer -->
@@ -1260,7 +1241,7 @@ Build your own itinerary
         <p class="disclosure-text">Thank you. Safe travels, and may you have a fantastic holiday! <img loading="lazy" decoding="async" src="/assets/heart.png" alt="" aria-hidden="true"></p>
         <div class="affiliate-disclosure__cta">
             <img loading="lazy" decoding="async" src="/assets/hand-phone__backpacking_map_small2.png" alt="Backpacking guide on mobile phone">
-            <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DOWNLOAD THE FREE OFFLINE GUIDE <span class="sr-only">(opens in a new tab)</span></a>
+            <a data-off-href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank" class="download-btn-yellow" aria-describedby="pdf-info">DOWNLOAD THE FREE OFFLINE GUIDE <span class="sr-only">(opens in a new tab)</span></a>
             <p class="file-specs" id="pdf-info">(Interactive PDF - 5mb)</p>
         </div>
     </section>
@@ -1396,11 +1377,11 @@ window.BB_TIPS = [
 
         <h3>PDF Hostel Guide</h3>
         <p class="panel__desc">A compact interactive PDF with a clickable map, regional guides and contact details of Australia's backpacking hostels. No wifi needed — just save it to your phone and go.</p>
-        <a href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank">Download PDF <span class="sr-only">(opens in a new tab)</span></a>
+        <a data-off-href="/australia/assets/pdf/BackpackersBible-Australia.pdf" target="_blank">Download PDF <span class="sr-only">(opens in a new tab)</span></a>
         <p class="panel__spec">(Interactive PDF — 5mb — free)</p>
         <h3>Full Backpackers Bible App</h3>
         <p class="panel__desc">The complete guide — maps, regions, advice, tours, and hostel reviews — installed as an app icon on your home screen. Works fully offline.</p>
-        <a href="/australia/en/get-the-app/" data-bb-install="spain-en">Get the App →</a>
+        <a data-off-href="/australia/en/get-the-app/" data-off-install="australia-en">Get the App →</a>
         <p class="panel__spec">(Progressive Web App — free)</p>
 
     </div>
@@ -1421,32 +1402,32 @@ window.BB_TIPS = [
     <div class="panel" id="panel-regions" role="region" aria-label="Regions and city guides">
 
         <h3><a href="/australia/en/">Australia Overview</a></h3>
-        <a href="/australia/en/regions/">Regions Map</a>
+        <a data-off-href="/australia/en/regions/">Regions Map</a>
         <h3>The East Coast</h3>
-        <a href="/australia/en/regions/east-coast">East Coast</a>
-        <a href="/australia/en/regions/sydney">Sydney</a>
-        <a href="/australia/en/regions/new-south-wales">New South Wales</a>
-        <a href="/australia/en/regions/byron-bay">Byron Bay &amp; North Coast</a>
-        <a href="/australia/en/regions/gold-coast">Gold Coast</a>
-        <a href="/australia/en/regions/brisbane">Brisbane</a>
-        <a href="/australia/en/regions/sunshine-coast">Sunshine Coast</a>
-        <a href="/australia/en/regions/kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
-        <a href="/australia/en/regions/whitsundays">Whitsundays</a>
-        <a href="/australia/en/regions/townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
-        <a href="/australia/en/regions/cairns">Cairns &amp; the Reef</a>
+        <a data-off-href="/australia/en/east-coast">East Coast</a>
+        <a data-off-href="/australia/en/regions/sydney">Sydney</a>
+        <a data-off-href="/australia/en/regions/new-south-wales">New South Wales</a>
+        <a data-off-href="/australia/en/east-coast#byron-bay">Byron Bay &amp; North Coast</a>
+        <a data-off-href="/australia/en/east-coast#gold-coast">Gold Coast</a>
+        <a data-off-href="/australia/en/regions/brisbane">Brisbane</a>
+        <a data-off-href="/australia/en/east-coast#sunshine-coast">Sunshine Coast</a>
+        <a data-off-href="/australia/en/east-coast#kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
+        <a data-off-href="/australia/en/east-coast#whitsundays">Whitsundays</a>
+        <a data-off-href="/australia/en/east-coast#townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
+        <a data-off-href="/australia/en/east-coast#cairns">Cairns &amp; the Reef</a>
         <h3>Victoria, Tasmania &amp; South Australia</h3>
-        <a href="/australia/en/regions/melbourne">Melbourne</a>
-        <a href="/australia/en/regions/great-ocean-road">Great Ocean Road</a>
-        <a href="/australia/en/regions/tasmania">Tasmania</a>
-        <a href="/australia/en/regions/south-australia">South Australia</a>
+        <a data-off-href="/australia/en/regions/melbourne">Melbourne</a>
+        <a data-off-href="/australia/en/regions/great-ocean-road">Great Ocean Road</a>
+        <a data-off-href="/australia/en/regions/tasmania">Tasmania</a>
+        <a data-off-href="/australia/en/regions/south-australia">South Australia</a>
         <h3>The Outback &amp; Top End</h3>
-        <a href="/australia/en/regions/red-centre">Red Centre</a>
-        <a href="/australia/en/regions/darwin-top-end">Darwin &amp; Top End</a>
+        <a data-off-href="/australia/en/regions/red-centre">Red Centre</a>
+        <a data-off-href="/australia/en/regions/darwin-top-end">Darwin &amp; Top End</a>
         <h3>Western Australia</h3>
-        <a href="/australia/en/regions/perth">Perth</a>
-        <a href="/australia/en/regions/south-west-wa">South West WA</a>
-        <a href="/australia/en/regions/coral-coast">Coral Coast</a>
-        <a href="/australia/en/regions/broome-kimberley">Broome &amp; Kimberley</a>
+        <a data-off-href="/australia/en/regions/perth">Perth</a>
+        <a data-off-href="/australia/en/regions/south-west-wa">South West WA</a>
+        <a data-off-href="/australia/en/regions/coral-coast">Coral Coast</a>
+        <a data-off-href="/australia/en/regions/broome-kimberley">Broome &amp; Kimberley</a>
 
     </div>
 
@@ -1456,47 +1437,47 @@ window.BB_TIPS = [
 
                             <h3>Best Hostels in:</h3>
 
-                            <a href="/australia/en/hostels/best-hostels/best-hostels-australia">Best Hostels Australia</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/best-hostels-australia">Best Hostels Australia</a>
 
-                            <a href="/australia/en/hostels/best-hostels/sydney">Sydney</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/sydney">Sydney</a>
 
-                            <a href="/australia/en/hostels/best-hostels/melbourne">Melbourne</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/melbourne">Melbourne</a>
 
-                            <a href="/australia/en/hostels/best-hostels/brisbane">Brisbane</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/brisbane">Brisbane</a>
 
-                            <a href="/australia/en/hostels/best-hostels/cairns">Cairns</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/cairns">Cairns</a>
 
-                            <a href="/australia/en/hostels/best-hostels/byron-bay">Byron Bay</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/byron-bay">Byron Bay</a>
 
-                            <a href="/australia/en/hostels/best-hostels/perth">Perth</a>
+                            <a data-off-href="/australia/en/hostels/best-hostels/perth">Perth</a>
 
         <h3>All Backpacker Hostels</h3>
-        <a href="/australia/en/hostels">Hostel Directory</a>
+        <a data-off-href="/australia/en/hostels">Hostel Directory</a>
         <h3>Hostels: The East Coast</h3>
-        <a href="/australia/en/hostels/east-coast">East Coast</a>
-        <a href="/australia/en/hostels/sydney">Sydney</a>
-        <a href="/australia/en/hostels/new-south-wales">New South Wales</a>
-        <a href="/australia/en/hostels/byron-bay">Byron Bay &amp; North Coast</a>
-        <a href="/australia/en/hostels/gold-coast">Gold Coast</a>
-        <a href="/australia/en/hostels/brisbane">Brisbane</a>
-        <a href="/australia/en/hostels/sunshine-coast">Sunshine Coast</a>
-        <a href="/australia/en/hostels/kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
-        <a href="/australia/en/hostels/whitsundays">Whitsundays</a>
-        <a href="/australia/en/hostels/townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
-        <a href="/australia/en/hostels/cairns">Cairns &amp; the Reef</a>
+        <a data-off-href="/australia/en/hostels/east-coast">East Coast</a>
+        <a data-off-href="/australia/en/hostels/sydney">Sydney</a>
+        <a data-off-href="/australia/en/hostels/new-south-wales">New South Wales</a>
+        <a data-off-href="/australia/en/hostels/byron-bay">Byron Bay &amp; North Coast</a>
+        <a data-off-href="/australia/en/hostels/gold-coast">Gold Coast</a>
+        <a data-off-href="/australia/en/hostels/brisbane">Brisbane</a>
+        <a data-off-href="/australia/en/hostels/sunshine-coast">Sunshine Coast</a>
+        <a data-off-href="/australia/en/hostels/kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
+        <a data-off-href="/australia/en/hostels/whitsundays">Whitsundays</a>
+        <a data-off-href="/australia/en/hostels/townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
+        <a data-off-href="/australia/en/hostels/cairns">Cairns &amp; the Reef</a>
         <h3>Hostels: Victoria, Tasmania &amp; South Australia</h3>
-        <a href="/australia/en/hostels/melbourne">Melbourne</a>
-        <a href="/australia/en/hostels/great-ocean-road">Great Ocean Road</a>
-        <a href="/australia/en/hostels/tasmania">Tasmania</a>
-        <a href="/australia/en/hostels/south-australia">South Australia</a>
+        <a data-off-href="/australia/en/hostels/melbourne">Melbourne</a>
+        <a data-off-href="/australia/en/hostels/great-ocean-road">Great Ocean Road</a>
+        <a data-off-href="/australia/en/hostels/tasmania">Tasmania</a>
+        <a data-off-href="/australia/en/hostels/south-australia">South Australia</a>
         <h3>Hostels: The Outback &amp; Top End</h3>
-        <a href="/australia/en/hostels/red-centre">Red Centre</a>
-        <a href="/australia/en/hostels/darwin-top-end">Darwin &amp; Top End</a>
+        <a data-off-href="/australia/en/hostels/red-centre">Red Centre</a>
+        <a data-off-href="/australia/en/hostels/darwin-top-end">Darwin &amp; Top End</a>
         <h3>Hostels: Western Australia</h3>
-        <a href="/australia/en/hostels/perth">Perth</a>
-        <a href="/australia/en/hostels/south-west-wa">South West WA</a>
-        <a href="/australia/en/hostels/coral-coast">Coral Coast</a>
-        <a href="/australia/en/hostels/broome-kimberley">Broome &amp; Kimberley</a>
+        <a data-off-href="/australia/en/hostels/perth">Perth</a>
+        <a data-off-href="/australia/en/hostels/south-west-wa">South West WA</a>
+        <a data-off-href="/australia/en/hostels/coral-coast">Coral Coast</a>
+        <a data-off-href="/australia/en/hostels/broome-kimberley">Broome &amp; Kimberley</a>
 
     </div>
 
@@ -1505,29 +1486,29 @@ window.BB_TIPS = [
     <div class="panel" id="panel-advice" role="region" aria-label="Advice sections">
 
         <h3>Preparation</h3>
-        <a href="/australia/en/advice/#checklists">Preflight Checklist</a>
-        <a href="/australia/en/advice/#safety">Staying Safe &amp; Travelling Well</a>
-        <a href="/australia/en/advice/#money">Money &amp; Budgeting</a>
-        <a href="/australia/en/advice/#medical">Medical</a>
-        <a href="/australia/en/advice/#embassies">Embassies</a>
-        <a href="/australia/en/advice/#drinking">Drinking &amp; Nightlife Laws</a>
-        <a href="/australia/en/advice/#apps">Useful Apps</a>
+        <a data-off-href="/australia/en/advice/#checklists">Preflight Checklist</a>
+        <a data-off-href="/australia/en/advice/#safety">Staying Safe &amp; Travelling Well</a>
+        <a data-off-href="/australia/en/advice/#money">Money &amp; Budgeting</a>
+        <a data-off-href="/australia/en/advice/#medical">Medical</a>
+        <a data-off-href="/australia/en/advice/#embassies">Embassies</a>
+        <a data-off-href="/australia/en/advice/#drinking">Drinking &amp; Nightlife Laws</a>
+        <a data-off-href="/australia/en/advice/#apps">Useful Apps</a>
         <h3>In-Country</h3>
-        <a href="/australia/en/advice/in-country#emergencies">Emergencies</a>
-        <a href="/australia/en/advice/in-country#transport">Transport</a>
-        <a href="/australia/en/advice/in-country#food-and-drink">Food &amp; Drink</a>
-        <a href="/australia/en/advice/in-country#language">Language &amp; Slang</a>
-        <a href="/australia/en/advice/in-country#etiquette">Australian Etiquette</a>
-        <a href="/australia/en/advice/in-country#games">Fun &amp; Games</a>
-        <a href="/australia/en/advice/in-country#onward-travel">Onward Travel</a>
+        <a data-off-href="/australia/en/advice/in-country#emergencies">Emergencies</a>
+        <a data-off-href="/australia/en/advice/in-country#transport">Transport</a>
+        <a data-off-href="/australia/en/advice/in-country#food-and-drink">Food &amp; Drink</a>
+        <a data-off-href="/australia/en/advice/in-country#language">Language &amp; Slang</a>
+        <a data-off-href="/australia/en/advice/in-country#etiquette">Australian Etiquette</a>
+        <a data-off-href="/australia/en/advice/in-country#games">Fun &amp; Games</a>
+        <a data-off-href="/australia/en/advice/in-country#onward-travel">Onward Travel</a>
         <h3>Specific Interests</h3>
-        <a href="/australia/en/advice/specifics#festivals">Festivals &amp; Events</a>
-        <a href="/australia/en/advice/specifics#digital-nomads">Digital Nomads</a>
-        <a href="/australia/en/advice/specifics#working-holidays">Working Holidays &amp; Farm Work</a>
-        <a href="/australia/en/advice/specifics#surfing">Surfing</a>
-        <a href="/australia/en/advice/specifics#cycling">Cycle Touring</a>
-        <a href="/australia/en/advice/specifics#diving">Diving &amp; the Reef</a>
-        <a href="/australia/en/advice/specifics#accessible-travel">Accessible Travel</a>
+        <a data-off-href="/australia/en/advice/specifics#festivals">Festivals &amp; Events</a>
+        <a data-off-href="/australia/en/advice/specifics#digital-nomads">Digital Nomads</a>
+        <a data-off-href="/australia/en/advice/specifics#working-holidays">Working Holidays &amp; Farm Work</a>
+        <a data-off-href="/australia/en/advice/specifics#surfing">Surfing</a>
+        <a data-off-href="/australia/en/advice/specifics#cycling">Cycle Touring</a>
+        <a data-off-href="/australia/en/advice/specifics#diving">Diving &amp; the Reef</a>
+        <a data-off-href="/australia/en/advice/specifics#accessible-travel">Accessible Travel</a>
 
     </div>
 
@@ -1536,42 +1517,42 @@ window.BB_TIPS = [
     <div class="panel" id="panel-itineraries" role="region" aria-label="Australia itineraries">
 
         <h3>Short Stays</h3>
-        <a href="/australia/en/itineraries/#sydney-5-days">5 Days: Sydney City Stay</a>
-        <a href="/australia/en/itineraries/#melbourne-5-days">5 Days: Melbourne</a>
-        <a href="/australia/en/itineraries/#red-centre">7 Days: Uluru and the Red Centre</a>
-        <a href="/australia/en/itineraries/#accessible-australia">8 Days: Accessible Australia</a>
-        <a href="/australia/en/itineraries/#melbourne-to-adelaide">10 Days: Melbourne to Adelaide</a>
-        <a href="/australia/en/itineraries/#whitsundays-to-cairns">10 Days: Whitsundays to Cairns</a>
-        <a href="/australia/en/itineraries/#party-tour">2 Weeks: The Party Hostel Tour</a>
+        <a data-off-href="/australia/en/itineraries/#sydney-5-days">5 Days: Sydney City Stay</a>
+        <a data-off-href="/australia/en/itineraries/#melbourne-5-days">5 Days: Melbourne</a>
+        <a data-off-href="/australia/en/itineraries/#red-centre">7 Days: Uluru and the Red Centre</a>
+        <a data-off-href="/australia/en/itineraries/#accessible-australia">8 Days: Accessible Australia</a>
+        <a data-off-href="/australia/en/itineraries/#melbourne-to-adelaide">10 Days: Melbourne to Adelaide</a>
+        <a data-off-href="/australia/en/itineraries/#whitsundays-to-cairns">10 Days: Whitsundays to Cairns</a>
+        <a data-off-href="/australia/en/itineraries/#party-tour">2 Weeks: The Party Hostel Tour</a>
         <h3>Long Trips</h3>
-        <a href="/australia/en/itineraries/#sydney-to-cairns">3 Weeks: Sydney to Cairns</a>
-        <a href="/australia/en/itineraries/#perth-to-broome">4 Weeks: Perth to Broome</a>
-        <a href="/australia/en/itineraries/#big-lap">3 Months: The Big Lap</a>
+        <a data-off-href="/australia/en/itineraries/#sydney-to-cairns">3 Weeks: Sydney to Cairns</a>
+        <a data-off-href="/australia/en/itineraries/#perth-to-broome">4 Weeks: Perth to Broome</a>
+        <a data-off-href="/australia/en/itineraries/#big-lap">3 Months: The Big Lap</a>
         <h3>By Budget</h3>
-        <a href="/australia/en/itineraries/#shoestring">2 Weeks: The Shoestring Tour</a>
-        <a href="/australia/en/itineraries/#flashpacker">2 Weeks: The Flashpacker's Australia</a>
+        <a data-off-href="/australia/en/itineraries/#shoestring">2 Weeks: The Shoestring Tour</a>
+        <a data-off-href="/australia/en/itineraries/#flashpacker">2 Weeks: The Flashpacker's Australia</a>
         <h3>Tours &amp; Day Trips</h3>
-        <a href="/australia/en/regions/east-coast#gygtours">East Coast</a>
-        <a href="/australia/en/regions/melbourne#gygtours">Melbourne</a>
-        <a href="/australia/en/regions/great-ocean-road#gygtours">Great Ocean Road</a>
-        <a href="/australia/en/regions/tasmania#gygtours">Tasmania</a>
-        <a href="/australia/en/regions/south-australia#gygtours">South Australia</a>
-        <a href="/australia/en/regions/sydney#gygtours">Sydney</a>
-        <a href="/australia/en/regions/new-south-wales#gygtours">New South Wales</a>
-        <a href="/australia/en/regions/byron-bay#gygtours">Byron Bay &amp; North Coast</a>
-        <a href="/australia/en/regions/gold-coast#gygtours">Gold Coast</a>
-        <a href="/australia/en/regions/brisbane#gygtours">Brisbane</a>
-        <a href="/australia/en/regions/sunshine-coast#gygtours">Sunshine Coast</a>
-        <a href="/australia/en/regions/kgari-fraser-coast#gygtours">K'gari &amp; Fraser Coast</a>
-        <a href="/australia/en/regions/whitsundays#gygtours">Whitsundays</a>
-        <a href="/australia/en/regions/townsville-magnetic-island#gygtours">Townsville &amp; Magnetic Island</a>
-        <a href="/australia/en/regions/cairns#gygtours">Cairns &amp; the Reef</a>
-        <a href="/australia/en/regions/darwin-top-end#gygtours">Darwin &amp; Top End</a>
-        <a href="/australia/en/regions/red-centre#gygtours">Red Centre</a>
-        <a href="/australia/en/regions/perth#gygtours">Perth</a>
-        <a href="/australia/en/regions/south-west-wa#gygtours">South West WA</a>
-        <a href="/australia/en/regions/coral-coast#gygtours">Coral Coast</a>
-        <a href="/australia/en/regions/broome-kimberley#gygtours">Broome &amp; Kimberley</a>
+        <a data-off-href="/australia/en/east-coast#gygtours">East Coast</a>
+        <a data-off-href="/australia/en/regions/melbourne#gygtours">Melbourne</a>
+        <a data-off-href="/australia/en/regions/great-ocean-road#gygtours">Great Ocean Road</a>
+        <a data-off-href="/australia/en/regions/tasmania#gygtours">Tasmania</a>
+        <a data-off-href="/australia/en/regions/south-australia#gygtours">South Australia</a>
+        <a data-off-href="/australia/en/regions/sydney#gygtours">Sydney</a>
+        <a data-off-href="/australia/en/regions/new-south-wales#gygtours">New South Wales</a>
+        <a data-off-href="/australia/en/east-coast#byron-bay">Byron Bay &amp; North Coast</a>
+        <a data-off-href="/australia/en/east-coast#gold-coast">Gold Coast</a>
+        <a data-off-href="/australia/en/regions/brisbane#gygtours">Brisbane</a>
+        <a data-off-href="/australia/en/east-coast#sunshine-coast">Sunshine Coast</a>
+        <a data-off-href="/australia/en/east-coast#kgari-fraser-coast">K'gari &amp; Fraser Coast</a>
+        <a data-off-href="/australia/en/east-coast#whitsundays">Whitsundays</a>
+        <a data-off-href="/australia/en/east-coast#townsville-magnetic-island">Townsville &amp; Magnetic Island</a>
+        <a data-off-href="/australia/en/east-coast#cairns">Cairns &amp; the Reef</a>
+        <a data-off-href="/australia/en/regions/darwin-top-end#gygtours">Darwin &amp; Top End</a>
+        <a data-off-href="/australia/en/regions/red-centre#gygtours">Red Centre</a>
+        <a data-off-href="/australia/en/regions/perth#gygtours">Perth</a>
+        <a data-off-href="/australia/en/regions/south-west-wa#gygtours">South West WA</a>
+        <a data-off-href="/australia/en/regions/coral-coast#gygtours">Coral Coast</a>
+        <a data-off-href="/australia/en/regions/broome-kimberley#gygtours">Broome &amp; Kimberley</a>
 
     </div>
 
