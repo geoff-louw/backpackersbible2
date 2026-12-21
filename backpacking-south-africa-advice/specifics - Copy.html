@@ -23,7 +23,7 @@
 <link rel="preload" href="/fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Stylesheet -->
-<link rel="stylesheet" href="/css/style-2.css?v=20261217a">
+<link rel="stylesheet" href="/css/style-2.css?v=20261220a">
 <script src="/js/script-2.js" defer></script>
 
 <!-- Favicon -->
@@ -52,8 +52,7 @@
   var done = false;
   var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
   function inject() {
-    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L',
-     'https://www.statcounter.com/counter/counter.js'].forEach(function (src) {
+    ['https://www.googletagmanager.com/gtag/js?id=G-8CFJW3TY8L'].forEach(function (src) {
       var s = document.createElement('script');
       s.src = src;
       s.async = true;
@@ -128,7 +127,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
         <div class="site-header__branding">
 
             <a href="https://www.backpackersbible.com" class="site-header__logo-link">
-                <img src="/assets/logo-backpackers-bible.png"
+                <img src="/assets/logo-backpackers-bible.webp"
                      alt="Backpackers Bible — home"
                      class="site-header__logo"
                      width="80"
@@ -183,6 +182,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                             type="search"
                             placeholder="Search this site..."
                             autocomplete="off"
+                            role="combobox"
                             aria-label="Search this site"
                             aria-autocomplete="list"
                             aria-controls="site-search-results"
@@ -250,6 +250,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                         <a href="/" role="menuitem">Home</a>
                         <a href="/" role="menuitem" aria-current="page">South Africa</a>
                         <a href="/spain/en/" role="menuitem">Spain</a>
+                        <a href="/australia/en/" role="menuitem">Australia</a>
                     </div>
                 </div>
 
@@ -511,27 +512,27 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 <!-- Jump menu -->
 <section class="jump-menu-section" aria-label="Advice topics">
     <nav class="jump-menu-container" id="top-jump" aria-label="Advice topics jump menu">
-        <a href="/backpacking-south-africa-advice/#checklists" class="jump-card"><img src="/assets/advice_graphics_preflight.png" class="jump-card-img" alt=""><div class="jump-card-overlay">PREFLIGHT CHECKLIST</div></a>
-        <a href="/backpacking-south-africa-advice/#safety" class="jump-card"><img src="/assets/advice_graphics_safety.png" class="jump-card-img" alt=""><div class="jump-card-overlay">SAFETY</div></a>
-        <a href="/backpacking-south-africa-advice/#money" class="jump-card"><img src="/assets/advice_graphics_money.png" class="jump-card-img" alt=""><div class="jump-card-overlay">MONEY</div></a>
-        <a href="/backpacking-south-africa-advice/#medical" class="jump-card"><img src="/assets/advice_graphics_medical.png" class="jump-card-img" alt=""><div class="jump-card-overlay">MEDICAL</div></a>
-        <a href="/backpacking-south-africa-advice/#embassies" class="jump-card"><img src="/assets/advice_graphics_embassies.png" class="jump-card-img" alt=""><div class="jump-card-overlay">EMBASSIES</div></a>
-        <a href="/backpacking-south-africa-advice/#cannabis" class="jump-card"><img src="/assets/advice_graphics_cannabis.png" class="jump-card-img" alt=""><div class="jump-card-overlay">CANNABIS</div></a>
-        <a href="/backpacking-south-africa-advice/#apps" class="jump-card"><img src="/assets/advice_graphics_useful_apps.png" class="jump-card-img" alt=""><div class="jump-card-overlay">USEFUL APPS</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#emergencies" class="jump-card"><img src="/assets/advice_graphics_emergencies.png" class="jump-card-img" alt=""><div class="jump-card-overlay">EMERGENCIES</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#transport" class="jump-card"><img src="/assets/advice_graphics_transport.png" class="jump-card-img" alt=""><div class="jump-card-overlay">TRANSPORT</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#food-and-drink" class="jump-card"><img src="/assets/advice_graphics_food_drink.png" class="jump-card-img" alt=""><div class="jump-card-overlay">FOOD &amp; DRINK</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#language" class="jump-card"><img src="/assets/advice_graphics_language.png" class="jump-card-img" alt=""><div class="jump-card-overlay">LANGUAGE</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#etiquette" class="jump-card"><img src="/assets/advice_graphics_etiquette.png" class="jump-card-img" alt=""><div class="jump-card-overlay">ETIQUETTE</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#games" class="jump-card"><img src="/assets/advice_graphics_fun_and_games.png" class="jump-card-img" alt=""><div class="jump-card-overlay">FUN &amp; GAMES</div></a>
-        <a href="/backpacking-south-africa-advice/in-country#onward-travel" class="jump-card"><img src="/assets/advice_graphics_onward_travel.png" class="jump-card-img" alt=""><div class="jump-card-overlay">ONWARD TRAVEL</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#festivals" class="jump-card"><img src="/assets/advice_graphics_festivals.png" class="jump-card-img" alt=""><div class="jump-card-overlay">FESTIVALS</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#surfing" class="jump-card"><img src="/assets/advice_graphics_surfing.png" class="jump-card-img" alt=""><div class="jump-card-overlay">SURFING</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#digital-nomads" class="jump-card"><img src="/assets/advice_graphics_digital_nomads.png" class="jump-card-img" alt=""><div class="jump-card-overlay">DIGITAL NOMADS</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#overlanding" class="jump-card"><img src="/assets/advice_graphics_overlanding.png" class="jump-card-img" alt=""><div class="jump-card-overlay">OVERLANDING</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#cycling" class="jump-card"><img src="/assets/advice_graphics_cycling.png" class="jump-card-img" alt=""><div class="jump-card-overlay">CYCLE TOURING</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#volunteering" class="jump-card"><img src="/assets/advice_graphics_volunteering.png" class="jump-card-img" alt=""><div class="jump-card-overlay">VOLUNTEERING</div></a>
-        <a href="/backpacking-south-africa-advice/specifics#language-schools" class="jump-card"><img src="/assets/advice_graphics_language_schools.png" class="jump-card-img" alt=""><div class="jump-card-overlay">LANGUAGE SCHOOLS</div></a>
+        <a href="/backpacking-south-africa-advice/#checklists" class="jump-card"><img src="/assets/advice_graphics_preflight.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">PREFLIGHT CHECKLIST</div></a>
+        <a href="/backpacking-south-africa-advice/#safety" class="jump-card"><img src="/assets/advice_graphics_safety.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SAFETY</div></a>
+        <a href="/backpacking-south-africa-advice/#money" class="jump-card"><img src="/assets/advice_graphics_money.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">MONEY</div></a>
+        <a href="/backpacking-south-africa-advice/#medical" class="jump-card"><img src="/assets/advice_graphics_medical.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">MEDICAL</div></a>
+        <a href="/backpacking-south-africa-advice/#embassies" class="jump-card"><img src="/assets/advice_graphics_embassies.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">EMBASSIES</div></a>
+        <a href="/backpacking-south-africa-advice/#cannabis" class="jump-card"><img src="/assets/advice_graphics_cannabis.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">CANNABIS</div></a>
+        <a href="/backpacking-south-africa-advice/#apps" class="jump-card"><img src="/assets/advice_graphics_useful_apps.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">USEFUL APPS</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#emergencies" class="jump-card"><img src="/assets/advice_graphics_emergencies.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">EMERGENCIES</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#transport" class="jump-card"><img src="/assets/advice_graphics_transport.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">TRANSPORT</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#food-and-drink" class="jump-card"><img src="/assets/advice_graphics_food_drink.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">FOOD &amp; DRINK</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#language" class="jump-card"><img src="/assets/advice_graphics_language.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">LANGUAGE</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#etiquette" class="jump-card"><img src="/assets/advice_graphics_etiquette.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ETIQUETTE</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#games" class="jump-card"><img src="/assets/advice_graphics_fun_and_games.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="1024" height="1024"><div class="jump-card-overlay">FUN &amp; GAMES</div></a>
+        <a href="/backpacking-south-africa-advice/in-country#onward-travel" class="jump-card"><img src="/assets/advice_graphics_onward_travel.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ONWARD TRAVEL</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#festivals" class="jump-card"><img src="/assets/advice_graphics_festivals.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">FESTIVALS</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#surfing" class="jump-card"><img src="/assets/advice_graphics_surfing.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SURFING</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#digital-nomads" class="jump-card"><img src="/assets/advice_graphics_digital_nomads.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">DIGITAL NOMADS</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#overlanding" class="jump-card"><img src="/assets/advice_graphics_overlanding.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">OVERLANDING</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#cycling" class="jump-card"><img src="/assets/advice_graphics_cycling.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">CYCLE TOURING</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#volunteering" class="jump-card"><img src="/assets/advice_graphics_volunteering.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">VOLUNTEERING</div></a>
+        <a href="/backpacking-south-africa-advice/specifics#language-schools" class="jump-card"><img src="/assets/advice_graphics_language_schools.png" class="jump-card-img" alt="" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">LANGUAGE SCHOOLS</div></a>
     </nav>
 </section>
 
@@ -1263,6 +1264,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
         <a href="/">Home</a>
         <a href="/" aria-current="page">South Africa</a>
         <a href="/spain/en/">Spain</a>
+        <a href="/australia/en/">Australia</a>
     </div>
 
     <!-- Nav links -->
@@ -1954,15 +1956,6 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
   ]
 }
 </script>
-
-<!-- Statcounter -->
-<script type="text/javascript">
-var sc_project=13225228;
-var sc_invisible=1;
-var sc_security="687dc53c";
-</script>
-
-<noscript><div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank"><img class="statcounter" src="https://c.statcounter.com/13225228/0/687dc53c/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 
 <script src="/js/pwa.js?v=3" defer></script>
 </body>
