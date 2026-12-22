@@ -800,4 +800,14 @@
     <ns0:lastmod>2026-12-21</ns0:lastmod>
     <ns0:priority>1.0</ns0:priority>
   </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://www.backpackersbible.com/australia/en/regions/new-south-wales</ns0:loc>
+    <ns0:lastmod>2026-12-21</ns0:lastmod>
+    <ns0:priority>1.0</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://www.backpackersbible.com/australia/en/regions/sydney</ns0:loc>
+    <ns0:lastmod>2026-12-21</ns0:lastmod>
+    <ns0:priority>1.0</ns0:priority>
+  </ns0:url>
 </ns0:urlset>
