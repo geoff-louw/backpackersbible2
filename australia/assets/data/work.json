@@ -1,0 +1,119 @@
+[
+  {
+    "id": "sample-farm",
+    "name": "Sample Farm",
+    "type": "farm",
+    "town": "Bundaberg",
+    "state": "QLD",
+    "lat": -24.87,
+    "lng": 152.35,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "phone": "",
+    "email": "",
+    "website": "https://example.com",
+    "checked": "",
+    "sample": true
+  },
+  {
+    "id": "sample-hostel",
+    "name": "Sample Working Hostel",
+    "type": "hostel",
+    "town": "Mildura",
+    "state": "VIC",
+    "lat": -34.19,
+    "lng": 142.16,
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "phone": "",
+    "email": "",
+    "website": "https://example.com",
+    "checked": "",
+    "sample": true
+  },
+  {
+    "id": "sample-labour",
+    "name": "Sample Labour Hire",
+    "type": "labour",
+    "town": "Gatton",
+    "state": "QLD",
+    "lat": -27.56,
+    "lng": 152.28,
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "phone": "",
+    "email": "",
+    "website": "https://example.com",
+    "checked": "",
+    "sample": true
+  },
+  {
+    "id": "sample-hospitality",
+    "name": "Sample Roadhouse",
+    "type": "hospitality",
+    "town": "Coober Pedy",
+    "state": "SA",
+    "lat": -29.01,
+    "lng": 134.75,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "phone": "",
+    "email": "",
+    "website": "https://example.com",
+    "checked": "",
+    "sample": true
+  },
+  {
+    "id": "sample-resort",
+    "name": "Sample Snow Resort",
+    "type": "resort",
+    "town": "Jindabyne",
+    "state": "NSW",
+    "lat": -36.41,
+    "lng": 148.62,
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "phone": "",
+    "email": "",
+    "website": "https://example.com",
+    "checked": "",
+    "sample": true
+  }
+]
