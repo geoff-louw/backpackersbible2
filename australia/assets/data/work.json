@@ -6,6 +6,232 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.955,
+          -42.74
+        ]
+      },
+      "properties": {
+        "id": "reid-fruits",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Reid Fruits",
+        "info": "Reid Fruits grows and packs cherries in southern Tasmania, with orchards at Plenty, Jericho and in the Huon Valley. Seasonal jobs include picking in the orchards and sorting and packing in the sheds, usually from early December to about mid-February, depending on the weather and the crop. The company asks people to apply through its own website, so start there and apply early. Before you go, ask which site you would work at, how you would get there, where you could stay and whether the role is paid hourly or by piece rate. This pin is near Plenty; the Huon Valley sites are elsewhere.",
+        "phone": "",
+        "email": "",
+        "website": "www.reidfruits.com/employment",
+        "tags": [
+          "farm",
+          "st-TAS",
+          "m12",
+          "m1",
+          "m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.29,
+          -34.36
+        ]
+      },
+      "properties": {
+        "id": "valley-fresh-cherries-stone-fruits",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Valley Fresh Cherries & Stone Fruits",
+        "info": "Valley Fresh grows cherries and stone fruit on the Olympic Highway at Young, in the New South Wales Hilltops. Harvest roles are applied for with a form on its website, and it says it can only reply to successful applicants. You will need your bank, tax file number, superannuation and visa details ready, and some roles ask for a driver’s licence. Positions can fill well ahead of the season, so check whether applications are open before you travel. Ask about accommodation, transport, start dates and whether pay is hourly or piece rate. Cherry work is short and weather can change the dates.",
+        "phone": "",
+        "email": "admin@valleyfreshcherries.com.au",
+        "website": "www.valleyfreshcherries.com.au/work-with-us.html",
+        "tags": [
+          "farm",
+          "st-NSW",
+          "m11",
+          "m12"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.012,
+          -35.778
+        ]
+      },
+      "properties": {
+        "id": "jolly-berries",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Jolly Berries",
+        "info": "Jolly Berries is listed as a berry farm on Tumbarumba Road at Tumbarumba, a cool-climate town on the western side of the New South Wales Snowy Mountains. The listing gives an email address for employment enquiries. We have not confirmed that the farm is currently hiring, so write first with your dates, visa type, experience and whether you have a car. Ask which months they pick, how pay is worked out, where workers usually stay and how far that is from the farm. Berry picking is careful, repetitive work, often starting early, and new pickers usually take a while to get fast.",
+        "phone": "",
+        "email": "employment@jollyberries.com.au",
+        "website": "",
+        "tags": [
+          "farm",
+          "st-NSW"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.277,
+          -28.813
+        ]
+      },
+      "properties": {
+        "id": "agrimac-macadamias",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Agrimac Macadamias",
+        "info": "Agrimac Macadamias is listed near Lismore, in the green, subtropical Northern Rivers of New South Wales, not far inland from Byron Bay. Macadamias are a big crop here. An older listing suggests getting in touch about harvesting work from about November to March, but we have not confirmed current vacancies or dates. Phone or check the employment page before you travel. Ask what the jobs involve, whether they are in the orchard or a processing plant, what the hourly rate is, how you would get to work and whether the role counts towards your visa. Flooding can disrupt this region.",
+        "phone": "02 6624 3900",
+        "email": "info@mpcmacs.com.au",
+        "website": "mpcmacs.com.au/about-us/employment-and-training",
+        "tags": [
+          "farm",
+          "st-NSW",
+          "m11",
+          "m12",
+          "m1",
+          "m2",
+          "m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.025,
+          -27.47
+        ]
+      },
+      "properties": {
+        "id": "agri-labour-australia",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Agri Labour Australia",
+        "info": "Agri Labour Australia is a recruitment firm that says it places thousands of people in harvest jobs around the country each year. Its website lists seasonal harvests by state, including Queensland, Victoria, South Australia, Tasmania, Western Australia and the Northern Territory, and lets you register your interest. The pin marks Queensland only, not an office, so do not turn up there. Before accepting a placement, ask which farm you will work for, who pays you, the hourly or piece rate, what housing and transport cost and whether deductions apply. Where a state requires labour hire licences, check the register first.",
+        "phone": "+61 427 538 235",
+        "email": "",
+        "website": "www.agrilabour.com.au/candidates/seasonal-harvest-listings",
+        "tags": [
+          "labour",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.158,
+          -34.188
+        ]
+      },
+      "properties": {
+        "id": "madec-harvest-office-mildura",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "MADEC Harvest Office Mildura",
+        "info": "MADEC has run a harvest labour office on Deakin Avenue in Mildura, helping people find horticulture work in the Sunraysia region on both sides of the Murray. Grapes, citrus and other crops keep the district busy at different times of year. These contact details come from an archived page, so ring before you visit to check that the office and service still operate. Take your passport, visa details, tax file number and bank details. Ask which growers are hiring now, what the work is, how you would get there, what it pays and whether there is accommodation nearby.",
+        "phone": "03 5022 1797",
+        "email": "harvestmildura@madec.edu.au",
+        "website": "www.madec.edu.au",
+        "tags": [
+          "labour",
+          "st-VIC"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.351,
+          -24.868
+        ]
+      },
+      "properties": {
+        "id": "madec-harvest-office-bundaberg",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "MADEC Harvest Office Bundaberg",
+        "info": "MADEC has run a harvest office on Electra Street in Bundaberg to help people find farm work around Wide Bay, one of Queensland’s major fruit and vegetable areas. These contact details come from an archived page, so phone first to confirm that the office and service still operate. If they do, ask which crops are being picked, which employers are looking for people, what transport you need and what you can expect to earn. Have your passport, visa details, tax file number and bank details ready. Check any labour hire firm you are offered against the Queensland licence register.",
+        "phone": "07 4339 3100",
+        "email": "harvestbundaberg@madec.edu.au",
+        "website": "www.madec.edu.au",
+        "tags": [
+          "labour",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.446,
+          -27.546
+        ]
+      },
+      "properties": {
+        "id": "the-pink-roadhouse",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "The Pink Roadhouse",
+        "info": "The Pink Roadhouse is a famous, brightly painted stop on the Oodnadatta Track in outback South Australia, offering fuel, a store, meals, a post office and accommodation. It has advertised for all-rounders to help with the counter, cooking, stock and housekeeping, but we have not confirmed that any job is open now. Email or phone before making the long trip, much of it on unsealed road. Ask about the length of contract, staff housing, meals, roster and pay. Remote roadhouse life is friendly, busy and a long way from nightlife, which makes it a good place to save.",
+        "phone": "08 8670 7822",
+        "email": "info@pinkroadhouse.com.au",
+        "website": "pinkroadhouse.com.au",
+        "tags": [
+          "hospitality",
+          "st-SA"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.897,
+          -31.451
+        ]
+      },
+      "properties": {
+        "id": "nullarbor-roadhouse",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Nullarbor Roadhouse",
+        "info": "Nullarbor Roadhouse sits on the Eyre Highway in remote South Australia, near the Head of Bight and the Bunda Cliffs, with fuel, motel rooms and dining for travellers crossing the plain. Its operator has advertised jobs and asks applicants to email a CV. The advert we saw was for an experienced maintenance attendant, so ask what hospitality or all-round roles are open. Find out about staff housing, meals, roster, minimum stay and how you would get there. Days off can bring whale watching in season and enormous night skies, but shops, nightlife and neighbours are a very long way off.",
+        "phone": "",
+        "email": "hr@nullarborholdings.com.au",
+        "website": "",
+        "tags": [
+          "hospitality",
+          "st-SA"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           152.349,
           -24.866
         ]
