@@ -509,11 +509,92 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <main id="main-content">
 
-<div class="yellow-menu-backdrop"></div>
+<!-- Map description -->
+<div class="map-description" id="work-map-description">
+  <span class="map-description__text"><strong>WORK FINDER:</strong> Find places where backpackers work in Australia. Filter by state, month and type of work, then tap a pin for contact details. A listing is not a job offer or a recommendation, so ring ahead and check pay and conditions.</span>
+</div>
+
+<h2 class="sr-only">Search Australian working holiday jobs</h2>
+
+<div class="map-filter-bar">
+    <div class="map-filter-bar__scroll">
+        <div class="map-filter-bar__row" role="toolbar" aria-label="Filter places to work" id="wm-types">
+            <select id="wm-state" aria-label="State" class="map-filter-btn" style="background-color: #ffd400; color: #000000; font-family: inherit; border: 0; cursor: pointer;"><option value="">All States</option><option value="NSW">NSW</option><option value="VIC">VIC</option><option value="QLD">QLD</option><option value="WA">WA</option><option value="SA">SA</option><option value="TAS">TAS</option><option value="NT">NT</option><option value="ACT">ACT</option></select>
+            <select id="wm-month" aria-label="Month" class="map-filter-btn" style="background-color: #ffd400; color: #000000; font-family: inherit; border: 0; cursor: pointer;"><option value="">Any Month</option></select>
+        </div>
+    </div>
+</div>
+
+<!-- ░░ WORK MAP ░░ -->
+<section class="sa-hostel-map-shell" id="work-map" aria-describedby="work-map-description">
+<picture class="sa-hostel-map-poster" id="wm-poster">
+  <source media="(max-width: 767px)" srcset="/australia/assets/images/australia_backpackers_map_mobile.webp">
+  <img src="/australia/assets/images/australia_backpackers_map.webp" alt="Interactive map of places where backpackers work in Australia" loading="eager" fetchpriority="high" decoding="async" style="cursor:pointer">
+</picture>
+  <button type="button" class="sr-only" id="wm-load">Load the interactive work map</button>
+  <div id="wm-map" class="sa-hostel-map-iframe" hidden></div>
+  <div class="map-overlay-circle" id="wm-circle" aria-hidden="true">Work hard,<br>travel harder!<br>Click the pins for info.</div>
+</section>
+<!-- ░░ END WORK MAP ░░ -->
+<!-- Horizontal regional menu -->
+
+<section class="jump-menu-section">
+<nav class="jump-menu-container" id="top-jump" aria-label="Regions jump menu">
+
+    <a href="/australia/en/" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map.webp"><img src="/australia/assets/images/australia_backpacking_flag.webp" alt="Backpacking Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">AUSTRALIA</div></a>
+
+    <a href="/australia/en/work/" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map.webp"><img src="/australia/assets/images/australia_working_holidays.webp" alt="Working in Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WORKING HOLIDAYS</div></a>
+
+    <a href="/australia/en/east-coast" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_east_coast.webp"><img src="/australia/assets/images/australia_backpacking_east_coast.webp" alt="Backpacking Australia's East Coast" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">EAST COAST</div></a>
+
+    <a href="/australia/en/regions/new-south-wales" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_nsw.webp"><img src="/australia/assets/images/australia_backpacking_nsw.webp" alt="Backpacking New South Wales" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NEW SOUTH WALES</div></a>
+
+    <a href="/australia/en/regions/sydney" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_sydney.webp"><img src="/australia/assets/images/australia_backpacking_sydney.webp" alt="Backpacking Sydney" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SYDNEY</div></a>
+
+    <a href="/australia/en/regions/victoria" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_victoria.webp"><img src="/australia/assets/images/australia_backpacking_victoria.webp" alt="Backpacking Victoria" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">VICTORIA</div></a>
+
+    <a href="/australia/en/regions/melbourne" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_melbourne.webp"><img src="/australia/assets/images/australia_backpacking_melbourne.webp" alt="Backpacking Melbourne" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">MELBOURNE</div></a>
+
+    <a href="/australia/en/regions/queensland" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_queensland.webp"><img src="/australia/assets/images/australia_backpacking_queensland.webp" alt="Backpacking Queensland" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">QUEENSLAND</div></a>
+
+    <a href="/australia/en/regions/brisbane" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_brisbane.webp"><img src="/australia/assets/images/australia_backpacking_brisbane.webp" alt="Backpacking Brisbane" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">BRISBANE</div></a>
+
+    <a href="/australia/en/regions/western-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_western_australia.webp"><img src="/australia/assets/images/australia_backpacking_western_australia.webp" alt="Backpacking Western Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">WESTERN AUSTRALIA</div></a>
+
+    <a href="/australia/en/regions/perth" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_perth.webp"><img src="/australia/assets/images/australia_backpacking_perth.webp" alt="Backpacking Perth" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">PERTH</div></a>
+
+    <a href="/australia/en/regions/south-australia" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_south_australia.webp"><img src="/australia/assets/images/australia_backpacking_south_australia.webp" alt="Backpacking South Australia" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">SOUTH AUSTRALIA</div></a>
+
+    <a href="/australia/en/regions/adelaide" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_adelaide.webp"><img src="/australia/assets/images/australia_backpacking_adelaide.webp" alt="Backpacking Adelaide" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">ADELAIDE</div></a>
+
+    <a href="/australia/en/regions/tasmania" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_tasmania.webp"><img src="/australia/assets/images/australia_backpacking_tasmania.webp" alt="Backpacking Tasmania" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">TASMANIA</div></a>
+
+    <a href="/australia/en/regions/northern-territory" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_northern_territory.webp"><img src="/australia/assets/images/australia_backpacking_northern_territory.webp" alt="Backpacking Northern Territory" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">NORTHERN TERRITORY</div></a>
+
+    <a href="/australia/en/regions/darwin-top-end" class="jump-card" data-photo="/australia/assets/images/australia_backpacking_map_darwin.webp"><img src="/australia/assets/images/australia_backpacking_darwin.webp" alt="Backpacking Darwin and Top End map" class="jump-card-img" loading="lazy" decoding="async" fetchpriority="low" width="150" height="150"><div class="jump-card-overlay">DARWIN &AMP; TOP END</div></a>
+
+</nav>
+    <div class="site-header__strip site-header__strip--black"  aria-hidden="true"></div>
+</section>
+
+<!-- Tour guide initial -->
+
+<div id="ma">
+    <img loading="lazy" decoding="async" id="ma-img" src="/assets/_god_6.png" alt="">
+    <div id="ma-bubble">
+        <div id="t-out"></div>
+        <div id="t-in"></div>
+        <p id="ma-text">G'day! Looking for work?</p>
+        <a id="ma-link" href="#steps">Discover more</a>
+    </div>
+</div>
+
+     <div class="yellow-menu-backdrop"></div>
 
 <nav id="quick-jump-menu" aria-label="Quick jump menu">
     <a href="#steps">Steps</a>
     <a href="#work-map">Work Map</a>
+    <a href="#places">Places</a>
     <a href="#questions">FAQs</a>
 </nav>
 
@@ -531,6 +612,13 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 <p class="intro-p">Here's how to do it, one step at a time. The rules <strong>changed in November 2026 and change again on 1 March 2027</strong>, so read this before you trust advice from an old blog, or from a mate who did it last year.</p>
 </section>
 
+<div class="cartouche-container">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/australia/assets/images/cartouche_backpacking_australia_mobile.webp" width="400" height="400">
+    <img loading="lazy" decoding="async" src="/australia/assets/images/cartouche_backpacking_australia.webp" alt="Backpacking Australia crest with two backpackers and famous sights" width="800" height="800">
+  </picture>
+</div>
+
 <div id="tip2"></div>
 
 <div class="parallax-window"
@@ -543,7 +631,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 <h2 class="area-hero-title" id="steps">Your Working Holiday, Step By Step</h2>
 <h3 class="section-heading-desktop" id="visa" style="scroll-margin-top: 175px;">1. Get Your Visa</h3>
 
-<p class="intro-p">There are two: the Working Holiday visa (subclass 417) and the Work and Holiday visa (subclass 462). Your passport decides which one you can apply for.</p>
+<p class="intro-p">There are two: the Working Holiday visa (subclass 417) and the Work and Holiday visa (subclass 462). Your passport decides which one you can apply for. Start with Home Affairs: <a href="https://immi.homeaffairs.gov.au/what-we-do/whm-program/overview" class="blue-link" target="_blank" rel="noopener">the working holiday programme</a>.</p>
 
 <p class="intro-p"><strong>Age:</strong> 18 to 30, or up to 35 for some 417 passports, including the UK, Ireland, Canada, France, Italy, Denmark, Germany, Finland, Cyprus and South Korea. Apply before your next birthday takes you over the limit.</p>
 
@@ -553,23 +641,23 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <h3 class="section-heading-desktop" id="second-year" style="scroll-margin-top: 175px;">2. Want A Second Year? Read This Now</h3>
 
-<p class="intro-p"><strong>Ballot:</strong> Except for UK passport holders, a second or third visa now involves a ballot, costing A$25 to register.</p>
+<p class="intro-p"><strong>Ballot:</strong> Except for UK passport holders, a second or third visa now involves a ballot, costing A$25 to register. See <a href="https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms" class="blue-link" target="_blank" rel="noopener">how the ballot works</a>.</p>
 
 <p class="intro-p"><strong>Work:</strong> From 1 March 2027 a second visa needs 120 days of specified work, up from 88. A third visa needs 179 days.</p>
 
 <p class="intro-p"><strong>Timing:</strong> There are transition rules for applications made by 28 February 2027. UK passport holders don't need specified work or the ballot.</p>
 
-<p class="intro-p">Only certain work in certain places counts. Check your own case on the Department of Home Affairs website before accepting a job for visa days.</p>
+<p class="intro-p">Only certain work in certain places counts. Check your own case against the <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" class="blue-link" target="_blank" rel="noopener">list of specified work</a> before accepting a job for visa days.</p>
 
 <h3 class="section-heading-desktop" id="paperwork" style="scroll-margin-top: 175px;">3. Sort Your Paperwork</h3>
 
-<p class="intro-p"><strong>Tax File Number:</strong> Apply free from the Tax Office after you arrive.</p>
+<p class="intro-p"><strong>Tax File Number:</strong> Apply free to the <a href="https://ato.gov.au/Individuals/Tax-file-number/Apply-for-a-TFN/Foreign-passport-holders,-permanent-migrants-and-temporary-visitors---TFN-application" class="blue-link" target="_blank" rel="noopener">Australian Taxation Office</a> after you arrive.</p>
 
 <p class="intro-p"><strong>Bank account:</strong> Open one early, so you can be paid.</p>
 
-<p class="intro-p"><strong>Super:</strong> Choose a fund. Your employer pays 12% on top of your wages, and you can usually claim it back, less tax, after you leave.</p>
+<p class="intro-p"><strong>Super (superannuation, a retirement savings fund):</strong> Choose a fund. Your employer pays 12% on top of your wages, and you can usually <a href="https://ato.gov.au/DASP" class="blue-link" target="_blank" rel="noopener">claim it back</a>, less tax, after you leave.</p>
 
-<p class="intro-p"><strong>Tickets:</strong> RSA to serve alcohol, White Card for building sites. Rules differ by state.</p>
+<p class="intro-p"><strong>Tickets:</strong> RSA (Responsible Service of Alcohol) to serve alcohol, White Card for building sites. Rules differ by state.</p>
 
 <p class="intro-p"><strong>Phone and CV:</strong> An Australian number and a one-page CV listing your visa, dates and any transport.</p>
 
@@ -589,13 +677,13 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <p class="intro-p">You have the same workplace rights as Australians. From 1 July 2026 the national minimum wage is A$26.44 an hour, and at least A$33.05 for casuals on it. Awards set different rates: a casual adult picking fruit on an hourly rate should get at least A$32.18.</p>
 
-<p class="intro-p"><strong>Piece rates:</strong> Pickers paid by the amount picked are still guaranteed a minimum for the hours worked each day.</p>
+<p class="intro-p"><strong>Piece rates:</strong> Pickers paid by the amount picked are still guaranteed a minimum for the hours worked each day. See <a href="https://horticulture.fairwork.gov.au/how-to-use-piece-rates" class="blue-link" target="_blank" rel="noopener">how piece rates work</a>.</p>
 
-<p class="intro-p"><strong>Tax:</strong> With a registered employer, working holiday makers usually pay 15% on the first A$45,000.</p>
+<p class="intro-p"><strong>Tax:</strong> With a registered employer, working holiday makers usually pay 15% on the first A$45,000. See <a href="https://ato.gov.au/whm" class="blue-link" target="_blank" rel="noopener">tax for working holiday makers</a>.</p>
 
 <p class="intro-p"><strong>Records:</strong> Note your hours, keep payslips and save messages. You'll need them for disputes and visa claims.</p>
 
-<p class="intro-p"><strong>Help:</strong> The Fair Work Ombudsman is free and helps visa holders too.</p>
+<p class="intro-p"><strong>Help:</strong> The <a href="https://www.fairwork.gov.au" class="blue-link" target="_blank" rel="noopener">Fair Work Ombudsman</a> is free and helps visa holders too.</p>
 
 <h3 class="section-heading-desktop" id="scams" style="scroll-margin-top: 175px;">6. Dodge The Traps</h3>
 
@@ -619,23 +707,116 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <div id="tip3"></div>
 
-<!-- ░░ WORK MAP ░░ -->
-<section id="work-map" style="scroll-margin-top:175px">
-<div class="container-wide">
-<h2 class="area-hero-title">Where Backpackers Work</h2>
-<p class="intro-p">Filter by state, type of work and month. A listing is not a recommendation or a job offer: ring ahead and check the pay and conditions yourself.</p>
-<div class="map-filter-bar"><div class="map-filter-bar__scroll"><div class="map-filter-bar__row" role="toolbar" aria-label="Filter by type of work" id="wm-types"></div></div></div>
-<p class="intro-p">
-    <label>State <select id="wm-state" style="font:inherit;padding:6px"><option value="">All</option><option>NSW</option><option>VIC</option><option>QLD</option><option>WA</option><option>SA</option><option>TAS</option><option>NT</option><option>ACT</option></select></label>
-    <label>Month <select id="wm-month" style="font:inherit;padding:6px"><option value="">Any</option></select></label>
-</p>
-<div id="wm-map" style="height:70vh;min-height:360px;max-height:640px;background:#005F8A;display:flex;align-items:center;justify-content:center">
-    <button type="button" id="wm-load" class="download-btn">Load The Work Map</button>
-</div>
+<section class="hostel-list-section" id="places">
+    <div class="container-wide">
+<h2 class="area-hero-title">Places To Work</h2>
 <p class="intro-p" id="wm-count" aria-live="polite"></p>
 <div id="wm-list"></div>
-</div>
+    </div>
 </section>
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/australia/assets/images/uluru-ayers-rock.webp');
+            --bg-mobile: url('/australia/assets/images/uluru-ayers-rock_mobile.webp');">
+</div>
+
+<section class="text-section--after-parallax" id="content-section-3">
+    <div class="container-wide">
+<h2 class="area-hero-title area-hero-title--section-gap" id="questions">Working Holiday FAQs</h2>
+<h4 class="sub-heading-desktop">Can I apply once I'm in Australia?</h4>
+
+<p class="intro-p">It depends on the visa and the application. Check <a href="https://immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/work-conditions.aspx" class="blue-link" target="_blank" rel="noopener">Home Affairs</a> before you travel or let your current visa run down.</p>
+
+<h4 class="sub-heading-desktop">How much money should I arrive with?</h4>
+
+<p class="intro-p">You're generally expected to show around A$5,000, plus a fare onwards. Arriving with more buys you time to find a good job.</p>
+
+<h4 class="sub-heading-desktop">How long does it take to find work?</h4>
+
+<p class="intro-p">Anything from a day to several weeks, depending on season, location and whether you have transport.</p>
+
+<h4 class="sub-heading-desktop">When is harvest season?</h4>
+
+<p class="intro-p">There's always something somewhere, but dates shift with weather and crop. Ring ahead before you travel.</p>
+
+<h4 class="sub-heading-desktop">Do I need a car?</h4>
+
+<p class="intro-p">Not in cities. For farm work it widens your options enormously.</p>
+
+<h4 class="sub-heading-desktop">Do I need experience?</h4>
+
+<p class="intro-p">Often not for picking, packing or kitchen work. Reliability counts for a lot.</p>
+
+<h4 class="sub-heading-desktop">Is picking fruit good money?</h4>
+
+<p class="intro-p">It can be, for fast pickers in a good season. Early days are often slow.</p>
+
+<h4 class="sub-heading-desktop">What is a working hostel?</h4>
+
+<p class="intro-p">A hostel that helps guests find local jobs. Read recent reviews, and ask about rent and work before paying.</p>
+
+<h4 class="sub-heading-desktop">Is labour hire safe?</h4>
+
+<p class="intro-p">Many firms are fine. In Queensland, Victoria, South Australia and the ACT, check the licence registers for <a href="https://ols.oir.qld.gov.au/licence-register/" class="blue-link" target="_blank" rel="noopener">Queensland</a>, <a href="https://www.labourhireauthority.vic.gov.au/check" class="blue-link" target="_blank" rel="noopener">Victoria</a> or <a href="https://www.sa.gov.au/topics/business-and-trade/licensing/labour-hire/check-if-a-labour-hire-provider-is-licensed" class="blue-link" target="_blank" rel="noopener">South Australia</a>.</p>
+
+<h4 class="sub-heading-desktop">Should I get paid in cash?</h4>
+
+<p class="intro-p">Cash is legal if tax is paid and you get a payslip. No payslip is a warning sign.</p>
+
+<h4 class="sub-heading-desktop">Do I need an ABN (Australian Business Number)?</h4>
+
+<p class="intro-p">Not if you are an employee, and you are not entitled to one for that work. Be careful if a boss insists on it. Check <a href="https://www.abr.gov.au/business-super-funds-charities/applying-abn/abn-entitlement" class="blue-link" target="_blank" rel="noopener">who can have an ABN</a>.</p>
+
+<h4 class="sub-heading-desktop">Do I need to lodge a tax return?</h4>
+
+<p class="intro-p">Often yes, after 30 June or before you leave. Check with the <a href="https://ato.gov.au/whm" class="blue-link" target="_blank" rel="noopener">Australian Taxation Office</a>.</p>
+
+<h4 class="sub-heading-desktop">Am I covered if I get hurt at work?</h4>
+
+<p class="intro-p">Employees are generally covered by workers' compensation. Report injuries at once, contact your <a href="https://safeworkaustralia.gov.au/contact-us" class="blue-link" target="_blank" rel="noopener">state workers’ compensation authority</a>, and keep your own travel insurance too.</p>
+
+<h4 class="sub-heading-desktop">Can I claim my super (superannuation) back?</h4>
+
+<p class="intro-p">Usually, after you leave and your visa ends. The tax on it is 65% for working holiday makers. Here is <a href="https://ato.gov.au/DASP" class="blue-link" target="_blank" rel="noopener">how to claim</a>.</p>
+
+<h4 class="sub-heading-desktop">Can I change jobs?</h4>
+
+<p class="intro-p">Yes. Give the notice your award or contract requires.</p>
+
+<h4 class="sub-heading-desktop">What if I'm underpaid?</h4>
+
+<p class="intro-p">Keep your records and contact the <a href="https://www.fairwork.gov.au" class="blue-link" target="_blank" rel="noopener">Fair Work Ombudsman</a>, even if you've left the job.</p>
+
+<h4 class="sub-heading-desktop">Can I work from a hostel as a digital nomad?</h4>
+
+<p class="intro-p">Australia has no special digital nomad visa, and what you can do depends on your visa conditions. Check <a href="https://immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/work-conditions.aspx" class="blue-link" target="_blank" rel="noopener">working holiday work conditions</a> first.</p>
+
+<h4 class="sub-heading-desktop">Does volunteering count for a second visa?</h4>
+
+<p class="intro-p">Generally not: specified work must be properly paid, with limited exceptions such as some disaster recovery work.</p>
+
+<h4 class="sub-heading-desktop">Where is work easiest to find?</h4>
+
+<p class="intro-p">It changes by season. Follow the harvests, the tourist peaks and the snow.</p>
+
+<h4 class="sub-heading-desktop">Is it worth it?</h4>
+
+<p class="intro-p">If you go in with your eyes open, few things beat it.</p>
+    </div>
+<div class="cartouche-container">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/australia/assets/images/backpacking-australia-cartoon_mobile.webp" width="400" height="400">
+    <img loading="lazy" decoding="async" src="/australia/assets/images/backpacking-australia-cartoon.webp" alt="Cartoon of our travel guru backpacking Australia" width="800" height="800">
+  </picture>
+</div>
+<div class="hostel-grid-spacer"></div>
+</section>
+
+<div class="parallax-window"
+     style="--bg-desktop: url('/australia/assets/images/koala.webp');
+            --bg-mobile: url('/australia/assets/images/koala_mobile.webp');">
+</div>
+
 <script>
 (function () {
   var DATA = '/australia/assets/data/work.json';
@@ -645,7 +826,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
   var TYPES = { '': 'All', farm: 'Farms', hostel: 'Working Hostels', labour: 'Labour Hire', hospitality: 'Pubs & Roadhouses', resort: 'Ski & Resorts' };
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var $ = function (id) { return document.getElementById(id); };
-  var all = [], type = '', map = null, markers = [];
+  var all = [], type = '', map = null, loading = false, markers = [];
 
   function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function link(href, text) { var a = el('a', text, 'blue-link'); a.href = href; if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener nofollow'; } return a; }
@@ -683,12 +864,13 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
   }
 
   Object.keys(TYPES).forEach(function (k) {
-    var b = el('button', TYPES[k], 'map-filter-btn' + (k ? '' : ' map-filter-btn--active'));
-    b.type = 'button'; b.style.cssText = 'background-color:#ffd400;color:#000';
+    var b = el('a', TYPES[k], 'map-filter-btn' + (k ? '' : ' map-filter-btn--active'));
+    b.href = '#'; b.setAttribute('role', 'button'); b.style.cssText = 'background-color:#ffd400;color:#000';
     b.setAttribute('aria-pressed', String(!k));
-    b.onclick = function () {
+    b.onclick = function (e) {
+      e.preventDefault(); load();
       type = k;
-      Array.prototype.forEach.call($('wm-types').children, function (x) {
+      Array.prototype.forEach.call($('wm-types').querySelectorAll('a'), function (x) {
         x.classList.toggle('map-filter-btn--active', x === b); x.setAttribute('aria-pressed', String(x === b));
       });
       draw();
@@ -696,125 +878,31 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
     $('wm-types').appendChild(b);
   });
   MONTHS.forEach(function (m, i) { var o = el('option', m); o.value = i + 1; $('wm-month').appendChild(o); });
-  $('wm-state').onchange = $('wm-month').onchange = draw;
+  $('wm-state').onchange = $('wm-month').onchange = function () { load(); draw(); };
 
-  $('wm-load').onclick = function () {
-    var btn = this; btn.disabled = true; btn.textContent = 'Loading…';
+  function load() {
+    if (map || loading) return;
+    loading = true;
     var css = el('link'); css.rel = 'stylesheet'; css.href = LIB + '.css'; document.head.appendChild(css);
     var js = el('script'); js.src = LIB + '.js';
     js.onload = function () {
-      $('wm-map').replaceChildren(); $('wm-map').style.display = 'block';
-      map = new maplibregl.Map({ container: 'wm-map', style: STYLE, center: [134, -27], zoom: window.innerWidth < 768 ? 2.4 : 3.4, cooperativeGestures: true });
+      var box = $('wm-map');
+      box.hidden = false; box.style.cssText = 'position:absolute;inset:0;width:100%;height:100%';
+      $('wm-poster').hidden = true; $('wm-poster').style.display = 'none'; $('wm-circle').style.display = 'none';
+      map = new maplibregl.Map({ container: box, style: STYLE, center: [134, -27], zoom: window.innerWidth < 768 ? 2.6 : 3.4, cooperativeGestures: true });
       map.addControl(new maplibregl.NavigationControl());
       draw();
     };
-    js.onerror = function () { btn.disabled = false; btn.textContent = 'Map failed to load. Try again'; js.remove(); };
+    js.onerror = function () { loading = false; js.remove(); $('wm-count').textContent = 'The map failed to load. Tap it to try again.'; };
     document.head.appendChild(js);
-  };
+  }
+  $('wm-load').onclick = $('wm-poster').onclick = load;
 
   fetch(DATA).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) { all = d; draw(); })
     .catch(function () { $('wm-count').textContent = 'The work listings could not be loaded.'; });
 })();
 </script>
-
-
-<div class="parallax-window"
-     style="--bg-desktop: url('/australia/assets/images/uluru-ayers-rock.webp');
-            --bg-mobile: url('/australia/assets/images/uluru-ayers-rock_mobile.webp');">
-</div>
-
-<section class="text-section--after-parallax" id="content-section-3">
-    <div class="container-wide">
-<h2 class="area-hero-title area-hero-title--section-gap" id="questions">Working Holiday FAQs</h2>
-<h4 class="sub-heading-desktop">Can I apply once I'm in Australia?</h4>
-
-<p class="intro-p">It depends on the visa and the application. Check Home Affairs before you travel or let your current visa run down.</p>
-
-<h4 class="sub-heading-desktop">How much money should I arrive with?</h4>
-
-<p class="intro-p">You're generally expected to show around A$5,000, plus a fare onwards. Arriving with more buys you time to find a good job.</p>
-
-<h4 class="sub-heading-desktop">How long does it take to find work?</h4>
-
-<p class="intro-p">Anything from a day to several weeks, depending on season, location and whether you have transport.</p>
-
-<h4 class="sub-heading-desktop">When is harvest season?</h4>
-
-<p class="intro-p">There's always something somewhere, but dates shift with weather and crop. Ring ahead before you travel.</p>
-
-<h4 class="sub-heading-desktop">Do I need a car?</h4>
-
-<p class="intro-p">Not in cities. For farm work it widens your options enormously.</p>
-
-<h4 class="sub-heading-desktop">Do I need experience?</h4>
-
-<p class="intro-p">Often not for picking, packing or kitchen work. Reliability counts for a lot.</p>
-
-<h4 class="sub-heading-desktop">Is picking fruit good money?</h4>
-
-<p class="intro-p">It can be, for fast pickers in a good season. Early days are often slow.</p>
-
-<h4 class="sub-heading-desktop">What is a working hostel?</h4>
-
-<p class="intro-p">A hostel that helps guests find local jobs. Read recent reviews, and ask about rent and work before paying.</p>
-
-<h4 class="sub-heading-desktop">Is labour hire safe?</h4>
-
-<p class="intro-p">Many firms are fine. In Queensland, Victoria, South Australia and the ACT, check the firm on the licence register.</p>
-
-<h4 class="sub-heading-desktop">Should I get paid in cash?</h4>
-
-<p class="intro-p">Cash is legal if tax is paid and you get a payslip. No payslip is a warning sign.</p>
-
-<h4 class="sub-heading-desktop">Do I need an ABN?</h4>
-
-<p class="intro-p">Usually not as an employee. Be careful if a boss insists you invoice as a contractor for ordinary work.</p>
-
-<h4 class="sub-heading-desktop">Do I need to lodge a tax return?</h4>
-
-<p class="intro-p">Often yes, after 30 June or before you leave. Check with the Tax Office.</p>
-
-<h4 class="sub-heading-desktop">Am I covered if I get hurt at work?</h4>
-
-<p class="intro-p">Employees are generally covered by workers' compensation. Report injuries at once, and keep your own travel insurance too.</p>
-
-<h4 class="sub-heading-desktop">Can I claim my super back?</h4>
-
-<p class="intro-p">Usually, after you leave and your visa ends. Working holiday makers pay a high tax rate on it.</p>
-
-<h4 class="sub-heading-desktop">Can I change jobs?</h4>
-
-<p class="intro-p">Yes. Give the notice your award or contract requires.</p>
-
-<h4 class="sub-heading-desktop">What if I'm underpaid?</h4>
-
-<p class="intro-p">Keep your records and contact the Fair Work Ombudsman, even if you've left the job.</p>
-
-<h4 class="sub-heading-desktop">Can I work from a hostel as a digital nomad?</h4>
-
-<p class="intro-p">Visa conditions on remote work depend on your circumstances, so check them first.</p>
-
-<h4 class="sub-heading-desktop">Does volunteering count for a second visa?</h4>
-
-<p class="intro-p">Generally not: specified work must be properly paid, with limited exceptions such as some disaster recovery work.</p>
-
-<h4 class="sub-heading-desktop">Where is work easiest to find?</h4>
-
-<p class="intro-p">It changes by season. Follow the harvests, the tourist peaks and the snow.</p>
-
-<h4 class="sub-heading-desktop">Is it worth it?</h4>
-
-<p class="intro-p">If you go in with your eyes open, few things beat it.</p>
-    </div>
-<div class="hostel-grid-spacer"></div>
-</section>
-
-<div class="parallax-window"
-     style="--bg-desktop: url('/australia/assets/images/koala.webp');
-            --bg-mobile: url('/australia/assets/images/koala_mobile.webp');">
-</div>
-
 <!-- Footer -->
 
 <footer role="contentinfo">
@@ -1259,7 +1347,7 @@ window.BB_TIPS = [
      "name": "Is labour hire safe?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Many firms are fine. In Queensland, Victoria, South Australia and the ACT, check the firm on the licence register."
+      "text": "Many firms are fine. In Queensland, Victoria, South Australia and the ACT, check the licence registers for Queensland, Victoria or South Australia."
      }
     },
     {
@@ -1272,10 +1360,10 @@ window.BB_TIPS = [
     },
     {
      "@type": "Question",
-     "name": "Do I need an ABN?",
+     "name": "Do I need an ABN (Australian Business Number)?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Usually not as an employee. Be careful if a boss insists you invoice as a contractor for ordinary work."
+      "text": "Not if you are an employee, and you are not entitled to one for that work. Be careful if a boss insists on it. Check who can have an ABN."
      }
     },
     {
@@ -1283,7 +1371,7 @@ window.BB_TIPS = [
      "name": "Do I need to lodge a tax return?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Often yes, after 30 June or before you leave. Check with the Tax Office."
+      "text": "Often yes, after 30 June or before you leave. Check with the Australian Taxation Office."
      }
     },
     {
@@ -1291,15 +1379,15 @@ window.BB_TIPS = [
      "name": "Am I covered if I get hurt at work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Employees are generally covered by workers' compensation. Report injuries at once, and keep your own travel insurance too."
+      "text": "Employees are generally covered by workers' compensation. Report injuries at once, contact your state workers’ compensation authority, and keep your own travel insurance too."
      }
     },
     {
      "@type": "Question",
-     "name": "Can I claim my super back?",
+     "name": "Can I claim my super (superannuation) back?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Usually, after you leave and your visa ends. Working holiday makers pay a high tax rate on it."
+      "text": "Usually, after you leave and your visa ends. The tax on it is 65% for working holiday makers. Here is how to claim."
      }
     },
     {
@@ -1323,7 +1411,7 @@ window.BB_TIPS = [
      "name": "Can I work from a hostel as a digital nomad?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Visa conditions on remote work depend on your circumstances, so check them first."
+      "text": "Australia has no special digital nomad visa, and what you can do depends on your visa conditions. Check working holiday work conditions first."
      }
     },
     {
