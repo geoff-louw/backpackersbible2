@@ -898,6 +898,23 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
   }
   $('wm-load').onclick = $('wm-poster').onclick = load;
 
+  // Desktop: same trigger as bb-map-loader.js (map near the viewport AND the visitor has moved, scrolled or typed)
+  if (window.innerWidth >= 1024 && 'IntersectionObserver' in window) {
+    var near = false, acted = false, started = false;
+    var EVENTS = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart', 'scroll'];
+    var start = function () {
+      if (started || !near || !acted) return;
+      started = true; io.disconnect();
+      EVENTS.forEach(function (ev) { window.removeEventListener(ev, act, true); });
+      if ('requestIdleCallback' in window) window.requestIdleCallback(load, { timeout: 1500 });
+      else setTimeout(load, 200);
+    };
+    var act = function () { acted = true; start(); };
+    var io = new IntersectionObserver(function (e) { near = e[e.length - 1].isIntersecting; start(); }, { rootMargin: '300px' });
+    EVENTS.forEach(function (ev) { window.addEventListener(ev, act, { capture: true, passive: true }); });
+    io.observe($('work-map'));
+  }
+
   fetch(DATA).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) { all = d; draw(); })
     .catch(function () { $('wm-count').textContent = 'The work listings could not be loaded.'; });
