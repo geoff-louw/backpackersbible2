@@ -1,298 +1,476 @@
-[
-  {
-    "id": "dingo-blue-backpackers",
-    "name": "Dingo Blue Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.866,
-    "lng": 152.349,
-    "months": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "phone": "07 4152 0100",
-    "email": "info@dingobluebackpackers.com",
-    "website": "https://www.dingobluebackpackers.com/",
-    "checked": ""
-  },
-  {
-    "id": "grosvenor-backpackers",
-    "name": "Grosvenor Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.87397,
-    "lng": 152.3497,
-    "months": [],
-    "phone": "07 4151 5820",
-    "email": "grosvenorbp@outlook.com",
-    "website": "https://grosvenorbackpackers.com.au",
-    "checked": ""
-  },
-  {
-    "id": "cellblock-backpackers",
-    "name": "Cellblock Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.85965,
-    "lng": 152.35387,
-    "months": [],
-    "phone": "07 4152 2212",
-    "email": "cellblock4670@gmail.com",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "mildura-international-backpackers",
-    "name": "Mildura International Backpackers",
-    "type": "hostel",
-    "town": "Mildura",
-    "state": "VIC",
-    "lat": -34.185,
-    "lng": 142.162,
-    "months": [],
-    "phone": "0408 210 132",
-    "email": "",
-    "website": "https://mildurabackpackers.com.au/",
-    "checked": ""
-  },
-  {
-    "id": "perisher",
-    "name": "Perisher",
-    "type": "resort",
-    "town": "Perisher Valley",
-    "state": "NSW",
-    "lat": -36.405,
-    "lng": 148.411,
-    "months": [
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "phone": "",
-    "email": "",
-    "website": "https://www.perisher.com.au/perisher-jobs",
-    "checked": ""
-  },
-  {
-    "id": "thredbo",
-    "name": "Thredbo",
-    "type": "resort",
-    "town": "Thredbo",
-    "state": "NSW",
-    "lat": -36.505,
-    "lng": 148.306,
-    "months": [],
-    "phone": "",
-    "email": "",
-    "website": "https://www.thredbo.com.au/about-thredbo/jobs/",
-    "checked": ""
-  },
-  {
-    "id": "falls-creek",
-    "name": "Falls Creek",
-    "type": "resort",
-    "town": "Falls Creek",
-    "state": "VIC",
-    "lat": -36.866,
-    "lng": 147.277,
-    "months": [
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "phone": "",
-    "email": "",
-    "website": "https://www.skifalls.com.au/employment",
-    "checked": ""
-  },
-  {
-    "id": "mt-hotham",
-    "name": "Mt Hotham",
-    "type": "resort",
-    "town": "Mount Hotham",
-    "state": "VIC",
-    "lat": -36.985,
-    "lng": 147.135,
-    "months": [
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "phone": "",
-    "email": "",
-    "website": "https://www.mthotham.com.au/jobs",
-    "checked": ""
-  },
-  {
-    "id": "north-bundaberg-backpackers",
-    "name": "North Bundaberg Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.86739,
-    "lng": 152.34112,
-    "months": [],
-    "phone": "0427 795 276",
-    "email": "northbundy@yahoo.com.au",
-    "website": "https://northbundybackpackers.com.au",
-    "checked": ""
-  },
-  {
-    "id": "tomato-backpackers",
-    "name": "Tomato Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.87029,
-    "lng": 152.35575,
-    "months": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "phone": "0423 633 772",
-    "email": "candice@tomatobackpackers.com.au",
-    "website": "https://www.tomatobackpackers.com.au",
-    "checked": ""
-  },
-  {
-    "id": "east-bundy-backpackers",
-    "name": "East Bundy Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.85827,
-    "lng": 152.34692,
-    "months": [],
-    "phone": "07 4154 3700",
-    "email": "eastbundy@live.com.au",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "northside-backpackers",
-    "name": "Northside Backpackers",
-    "type": "hostel",
-    "town": "Bundaberg",
-    "state": "QLD",
-    "lat": -24.8731,
-    "lng": 152.34531,
-    "months": [],
-    "phone": "07 4154 1166",
-    "email": "",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "summit-backpackers",
-    "name": "Summit Backpackers",
-    "type": "hostel",
-    "town": "Stanthorpe",
-    "state": "QLD",
-    "lat": -28.657,
-    "lng": 151.932,
-    "months": [],
-    "phone": "07 4683 2044",
-    "email": "info@summitbackpackers.com",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "backpackers-of-queensland",
-    "name": "Backpackers of Queensland",
-    "type": "hostel",
-    "town": "Stanthorpe",
-    "state": "QLD",
-    "lat": -28.66497,
-    "lng": 151.9327,
-    "months": [],
-    "phone": "0429 810 998",
-    "email": "info@backpackersofqueensland.com.au",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "mildura-central-backpackers",
-    "name": "Mildura Central Backpackers",
-    "type": "hostel",
-    "town": "Mildura",
-    "state": "VIC",
-    "lat": -34.19297,
-    "lng": 142.1627,
-    "months": [],
-    "phone": "0408 353 132",
-    "email": "",
-    "website": "",
-    "checked": ""
-  },
-  {
-    "id": "sunraysia-backpackers",
-    "name": "Sunraysia Backpackers",
-    "type": "hostel",
-    "town": "Mildura",
-    "state": "VIC",
-    "lat": -34.17865,
-    "lng": 142.16687,
-    "months": [],
-    "phone": "0477 660 196",
-    "email": "info@sunraysiabackpackers.com.au",
-    "website": "https://www.sunraysiabackpackers.com.au/",
-    "checked": ""
-  },
-  {
-    "id": "mildura-oasis-backpackers",
-    "name": "Mildura Oasis Backpackers",
-    "type": "hostel",
-    "town": "Mildura",
-    "state": "VIC",
-    "lat": -34.18639,
-    "lng": 142.15412,
-    "months": [],
-    "phone": "0407 344 251",
-    "email": "",
-    "website": "https://www.milduraoasisbackpackers.com.au",
-    "checked": ""
-  },
-  {
-    "id": "backpackers-motel",
-    "name": "Backpackers Motel",
-    "type": "hostel",
-    "town": "Shepparton",
-    "state": "VIC",
-    "lat": -36.381,
-    "lng": 145.399,
-    "months": [],
-    "phone": "03 5831 6556",
-    "email": "",
-    "website": "",
-    "checked": ""
-  }
-]
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.349,
+          -24.866
+        ]
+      },
+      "properties": {
+        "id": "dingo-blue-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Dingo Blue Backpackers",
+        "info": "Dingo Blue Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4152 0100",
+        "email": "info@dingobluebackpackers.com",
+        "website": "www.dingobluebackpackers.com",
+        "tags": [
+          "hostel",
+          "st-QLD",
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10",
+          "m11",
+          "m12"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.3497,
+          -24.87397
+        ]
+      },
+      "properties": {
+        "id": "grosvenor-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Grosvenor Backpackers",
+        "info": "Grosvenor Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4151 5820",
+        "email": "grosvenorbp@outlook.com",
+        "website": "grosvenorbackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.35387,
+          -24.85965
+        ]
+      },
+      "properties": {
+        "id": "cellblock-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Cellblock Backpackers",
+        "info": "Cellblock Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4152 2212",
+        "email": "cellblock4670@gmail.com",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.162,
+          -34.185
+        ]
+      },
+      "properties": {
+        "id": "mildura-international-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Mildura International Backpackers",
+        "info": "Mildura International Backpackers is listed as a backpacker hostel in Mildura, VIC, for travellers looking for work. Mildura sits on the Murray River in sunny north-west Victoria, surrounded by vineyards, orchards and vegetable farms, with the busiest work usually around harvest time. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0408 210 132",
+        "email": "",
+        "website": "mildurabackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-VIC"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.411,
+          -36.405
+        ]
+      },
+      "properties": {
+        "id": "perisher",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Perisher",
+        "info": "Perisher, in the New South Wales Snowy Mountains, is a huge ski area that takes on a large seasonal team each winter. Think lift operations, ski and snowboard schools, hire shops, food and drink, guest services and resort maintenance. Staff get to live the mountain life, make friends fast and ride on their days off. Beds are limited and competition is real, so apply early and ask what accommodation, lift passes and training come with the job. Check the careers page for current openings, closing dates and visa requirements before you make plans or book any travel.",
+        "phone": "",
+        "email": "",
+        "website": "www.perisher.com.au/perisher-jobs",
+        "tags": [
+          "resort",
+          "st-NSW",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.306,
+          -36.505
+        ]
+      },
+      "properties": {
+        "id": "thredbo",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Thredbo",
+        "info": "Thredbo is a lively alpine village in the New South Wales Snowy Mountains, with skiing and snowboarding in winter and mountain biking and hiking in summer. That means seasonal work at two different times of year, in lifts, hire, snow school, hospitality, events and guest services. Many travellers come for one season and scheme to get back for another. Village accommodation is in high demand, so sort out a bed before you accept, and ask about staff passes and training. Check the jobs page for current openings, closing dates and the visa conditions that apply to each role.",
+        "phone": "",
+        "email": "",
+        "website": "www.thredbo.com.au/about-thredbo/jobs",
+        "tags": [
+          "resort",
+          "st-NSW"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.277,
+          -36.866
+        ]
+      },
+      "properties": {
+        "id": "falls-creek",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Falls Creek",
+        "info": "Falls Creek is a ski-in, ski-out village in Victoria’s High Country, popular with young staff who like having the slopes on the doorstep. Winter work can include lifts, snow school, hire, kitchens, bars, cleaning and guest services, with different businesses across the village doing their own hiring. It is friendly, sociable and busy. Accommodation on the mountain can be scarce and expensive, so ask what comes with the job before you accept it. Check the employment page for current openings, apply well before the snow arrives and confirm that your visa suits the role.",
+        "phone": "",
+        "email": "",
+        "website": "www.skifalls.com.au/employment",
+        "tags": [
+          "resort",
+          "st-VIC",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.135,
+          -36.985
+        ]
+      },
+      "properties": {
+        "id": "mt-hotham",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Mt Hotham",
+        "info": "Mt Hotham, in Victoria’s High Country, is known for steep terrain, big views and a keen winter crowd. Seasonal jobs can include lift operations, snow school, hire, retail, food and drink and resort services. The village is strung along a ridge near the summit, so expect real alpine weather and pack warm layers. It suits travellers who want to ski hard on days off and do not mind a mountain bubble. Ask about staff accommodation, lift passes and training, check the jobs page for current openings, and apply well before winter begins.",
+        "phone": "",
+        "email": "",
+        "website": "www.mthotham.com.au/jobs",
+        "tags": [
+          "resort",
+          "st-VIC",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.34112,
+          -24.86739
+        ]
+      },
+      "properties": {
+        "id": "north-bundaberg-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "North Bundaberg Backpackers",
+        "info": "North Bundaberg Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0427 795 276",
+        "email": "northbundy@yahoo.com.au",
+        "website": "northbundybackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.35575,
+          -24.87029
+        ]
+      },
+      "properties": {
+        "id": "tomato-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Tomato Backpackers",
+        "info": "Tomato Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0423 633 772",
+        "email": "candice@tomatobackpackers.com.au",
+        "website": "www.tomatobackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-QLD",
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10",
+          "m11",
+          "m12"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.34692,
+          -24.85827
+        ]
+      },
+      "properties": {
+        "id": "east-bundy-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "East Bundy Backpackers",
+        "info": "East Bundy Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4154 3700",
+        "email": "eastbundy@live.com.au",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.34531,
+          -24.8731
+        ]
+      },
+      "properties": {
+        "id": "northside-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Northside Backpackers",
+        "info": "Northside Backpackers is listed as a backpacker hostel in Bundaberg, QLD, for travellers looking for work. Bundaberg, about four hours north of Brisbane, is one of Queensland’s best-known harvest bases, with fruit and vegetable farms all around and beaches a short drive away. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4154 1166",
+        "email": "",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.932,
+          -28.657
+        ]
+      },
+      "properties": {
+        "id": "summit-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Summit Backpackers",
+        "info": "Summit Backpackers is listed as a backpacker hostel in Stanthorpe, QLD, for travellers looking for work. Stanthorpe is high in Queensland’s Granite Belt, known for orchards, vineyards, berries and vegetables. Summer and autumn are busiest, and nights get properly cold. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "07 4683 2044",
+        "email": "info@summitbackpackers.com",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.9327,
+          -28.66497
+        ]
+      },
+      "properties": {
+        "id": "backpackers-of-queensland",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Backpackers of Queensland",
+        "info": "Backpackers of Queensland is listed as a backpacker hostel in Stanthorpe, QLD, for travellers looking for work. Stanthorpe is high in Queensland’s Granite Belt, known for orchards, vineyards, berries and vegetables. Summer and autumn are busiest, and nights get properly cold. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0429 810 998",
+        "email": "info@backpackersofqueensland.com.au",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-QLD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.1627,
+          -34.19297
+        ]
+      },
+      "properties": {
+        "id": "mildura-central-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Mildura Central Backpackers",
+        "info": "Mildura Central Backpackers is listed as a backpacker hostel in Mildura, VIC, for travellers looking for work. Mildura sits on the Murray River in sunny north-west Victoria, surrounded by vineyards, orchards and vegetable farms, with the busiest work usually around harvest time. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0408 353 132",
+        "email": "",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-VIC"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.16687,
+          -34.17865
+        ]
+      },
+      "properties": {
+        "id": "sunraysia-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Sunraysia Backpackers",
+        "info": "Sunraysia Backpackers is listed as a backpacker hostel in Mildura, VIC, for travellers looking for work. Mildura sits on the Murray River in sunny north-west Victoria, surrounded by vineyards, orchards and vegetable farms, with the busiest work usually around harvest time. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0477 660 196",
+        "email": "info@sunraysiabackpackers.com.au",
+        "website": "www.sunraysiabackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-VIC"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.15412,
+          -34.18639
+        ]
+      },
+      "properties": {
+        "id": "mildura-oasis-backpackers",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Mildura Oasis Backpackers",
+        "info": "Mildura Oasis Backpackers is listed as a backpacker hostel in Mildura, VIC, for travellers looking for work. Mildura sits on the Murray River in sunny north-west Victoria, surrounded by vineyards, orchards and vegetable farms, with the busiest work usually around harvest time. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "0407 344 251",
+        "email": "",
+        "website": "www.milduraoasisbackpackers.com.au",
+        "tags": [
+          "hostel",
+          "st-VIC"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.399,
+          -36.381
+        ]
+      },
+      "properties": {
+        "id": "backpackers-motel",
+        "kind": "work",
+        "icon": "/assets/icons/work-pin.svg",
+        "name": "Backpackers Motel",
+        "info": "Backpackers Motel is listed as a backpacker hostel in Shepparton, VIC, for travellers looking for work. Shepparton is the hub of Victoria’s Goulburn Valley, a big fruit-growing district about two hours north of Melbourne, where picking and packing peak in summer and autumn. Get in touch before you travel: ask what jobs are available now, how long the wait is, what a bed costs each week, how you would get to work and whether any of it counts towards your visa. Read recent reviews, never pay just to be promised a job, and keep your own record of hours and pay.",
+        "phone": "03 5831 6556",
+        "email": "",
+        "website": "",
+        "tags": [
+          "hostel",
+          "st-VIC"
+        ]
+      }
+    }
+  ]
+}
