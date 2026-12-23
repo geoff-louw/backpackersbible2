@@ -530,6 +530,17 @@
   }
 
   function buildPopup(h, nbHref) {
+    // Work map (work.json sets kind:'work'): name, description and tap-to-dial contacts only
+    if (h.kind === 'work') {
+      const row = (label, html) => `<div class="bb-popup-field"><b>${label}:</b> ${html}</div>`;
+      return `<div class="bb-popup" role="region" aria-label="${h.name} work information" data-bb-hostel-id="${h.id}">
+        <h3>${h.name}</h3>
+        <div class="bb-popup-info">${h.info || ''}</div><hr>
+        ${h.phone ? row('Phone', `<a href="tel:${telDigits(h.phone)}">${h.phone}</a>`) : ''}
+        ${h.email ? row('Email', `<a href="mailto:${h.email}">${h.email}</a>`) : ''}
+        ${h.website ? row('Website', `<a href="https://${h.website}" target="_blank" rel="noopener noreferrer">${h.website}</a>`) : ''}
+      </div>`;
+    }
     const wa  = h.whatsapp  ? `<div class="bb-popup-field"><b>WhatsApp:</b> <a href="https://wa.me/${h.whatsapp.replace(/\D/g,'')}">${fmtPhone(h.whatsapp)}</a></div>` : '';
     const em  = h.email     ? `<div class="bb-popup-field"><b>Email:</b> <a href="mailto:${h.email}">${h.email}</a></div>` : '';
     const web = h.website   ? `<div class="bb-popup-field"><b>Website:</b> <a href="https://${h.website}" target="_blank" rel="noopener noreferrer">${h.website}</a></div>` : '';
@@ -2059,7 +2070,7 @@
           container.setAttribute('aria-label',`${h.name} — click for details`);
 
           const icon = document.createElement('img');
-          icon.src   = h.is_best_overall ? '/assets/icons/hostel-pin-best.svg' : '/assets/icons/hostel-pin.svg';
+          icon.src   = h.icon ? h.icon : h.is_best_overall ? '/assets/icons/hostel-pin-best.svg' : '/assets/icons/hostel-pin.svg';
           icon.className = 'bb-marker-icon';
           icon.alt   = '';
           icon.setAttribute('aria-hidden','true');
