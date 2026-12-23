@@ -393,33 +393,33 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                     <div class="site-nav__mega-menu" id="mega-advice" role="menu" aria-label="Advice sections">
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Preparation</h3>
-                            <a href="/australia/en/advice/#checklists" role="menuitem">Preflight Checklist</a>
-                            <a href="/australia/en/advice/#safety" role="menuitem">Staying Safe &amp; Travelling Well</a>
-                            <a href="/australia/en/advice/#money" role="menuitem">Money &amp; Budgeting</a>
-                            <a href="/australia/en/advice/#medical" role="menuitem">Medical</a>
-                            <a href="/australia/en/advice/#embassies" role="menuitem">Embassies</a>
-                            <a href="/australia/en/advice/#drinking" role="menuitem">Drinking &amp; Nightlife Laws</a>
-                            <a href="/australia/en/advice/#apps" role="menuitem">Useful Apps</a>
+                            <a data-off-href="/australia/en/advice/#checklists" role="menuitem">Preflight Checklist</a>
+                            <a data-off-href="/australia/en/advice/#safety" role="menuitem">Staying Safe &amp; Travelling Well</a>
+                            <a data-off-href="/australia/en/advice/#money" role="menuitem">Money &amp; Budgeting</a>
+                            <a data-off-href="/australia/en/advice/#medical" role="menuitem">Medical</a>
+                            <a data-off-href="/australia/en/advice/#embassies" role="menuitem">Embassies</a>
+                            <a data-off-href="/australia/en/advice/#drinking" role="menuitem">Drinking &amp; Nightlife Laws</a>
+                            <a data-off-href="/australia/en/advice/#apps" role="menuitem">Useful Apps</a>
                         </div>
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">In-Country</h3>
-                            <a href="/australia/en/advice/in-country#emergencies" role="menuitem">Emergencies</a>
-                            <a href="/australia/en/advice/in-country#transport" role="menuitem">Transport</a>
-                            <a href="/australia/en/advice/in-country#food-and-drink" role="menuitem">Food &amp; Drink</a>
-                            <a href="/australia/en/advice/in-country#language" role="menuitem">Language &amp; Slang</a>
-                            <a href="/australia/en/advice/in-country#etiquette" role="menuitem">Australian Etiquette</a>
-                            <a href="/australia/en/advice/in-country#games" role="menuitem">Fun &amp; Games</a>
-                            <a href="/australia/en/advice/in-country#onward-travel" role="menuitem">Onward Travel</a>
+                            <a data-off-href="/australia/en/advice/in-country#emergencies" role="menuitem">Emergencies</a>
+                            <a data-off-href="/australia/en/advice/in-country#transport" role="menuitem">Transport</a>
+                            <a data-off-href="/australia/en/advice/in-country#food-and-drink" role="menuitem">Food &amp; Drink</a>
+                            <a data-off-href="/australia/en/advice/in-country#language" role="menuitem">Language &amp; Slang</a>
+                            <a data-off-href="/australia/en/advice/in-country#etiquette" role="menuitem">Australian Etiquette</a>
+                            <a data-off-href="/australia/en/advice/in-country#games" role="menuitem">Fun &amp; Games</a>
+                            <a data-off-href="/australia/en/advice/in-country#onward-travel" role="menuitem">Onward Travel</a>
                         </div>
                         <div class="site-nav__mega-col">
                             <h3 class="site-nav__mega-heading">Specific Interests</h3>
-                            <a href="/australia/en/advice/specifics#festivals" role="menuitem">Festivals &amp; Events</a>
-                            <a href="/australia/en/advice/specifics#digital-nomads" role="menuitem">Digital Nomads</a>
-                            <a href="/australia/en/advice/specifics#working-holidays" role="menuitem">Working Holidays &amp; Farm Work</a>
-                            <a href="/australia/en/advice/specifics#surfing" role="menuitem">Surfing</a>
-                            <a href="/australia/en/advice/specifics#cycling" role="menuitem">Cycle Touring</a>
-                            <a href="/australia/en/advice/specifics#diving" role="menuitem">Diving &amp; the Reef</a>
-                            <a href="/australia/en/advice/specifics#accessible-travel" role="menuitem">Accessible Travel</a>
+                            <a data-off-href="/australia/en/advice/specifics#festivals" role="menuitem">Festivals &amp; Events</a>
+                            <a data-off-href="/australia/en/advice/specifics#digital-nomads" role="menuitem">Digital Nomads</a>
+                            <a data-off-href="/australia/en/advice/specifics#working-holidays" role="menuitem">Working Holidays &amp; Farm Work</a>
+                            <a data-off-href="/australia/en/advice/specifics#surfing" role="menuitem">Surfing</a>
+                            <a data-off-href="/australia/en/advice/specifics#cycling" role="menuitem">Cycle Touring</a>
+                            <a data-off-href="/australia/en/advice/specifics#diving" role="menuitem">Diving &amp; the Reef</a>
+                            <a data-off-href="/australia/en/advice/specifics#accessible-travel" role="menuitem">Accessible Travel</a>
                         </div>
                     </div>
                 </div>
@@ -521,19 +521,42 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
         <div class="map-filter-bar__row" role="toolbar" aria-label="Filter places to work" id="wm-types">
             <select id="wm-state" aria-label="State" class="map-filter-btn" style="background-color: #ffd400; color: #000000; font-family: inherit; border: 0; cursor: pointer;"><option value="">All States</option><option value="NSW">NSW</option><option value="VIC">VIC</option><option value="QLD">QLD</option><option value="WA">WA</option><option value="SA">SA</option><option value="TAS">TAS</option><option value="NT">NT</option><option value="ACT">ACT</option></select>
             <select id="wm-month" aria-label="Month" class="map-filter-btn" style="background-color: #ffd400; color: #000000; font-family: inherit; border: 0; cursor: pointer;"><option value="">Any Month</option></select>
+            <a href="#" class="map-filter-btn map-filter-btn--active" role="button" style="background-color: #ffd400; color: #000000;" data-filter="all" aria-pressed="true">★ All Work</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="farm" aria-pressed="false">Farms</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="hostel" aria-pressed="false">Working Hostels</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="labour" aria-pressed="false">Labour Hire</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="hospitality" aria-pressed="false">Pubs &amp; Roadhouses</a>
+            <a href="#" class="map-filter-btn" role="button" style="background-color: #ffd400; color: #000000;" data-filter="resort" aria-pressed="false">Ski &amp; Resorts</a>
         </div>
     </div>
 </div>
 
 <!-- ░░ WORK MAP ░░ -->
-<section class="sa-hostel-map-shell" id="work-map" aria-describedby="work-map-description">
-<picture class="sa-hostel-map-poster" id="wm-poster">
+<section class="sa-hostel-map-shell" id="hostel-map" aria-describedby="work-map-description"
+  data-bb-map
+  data-region="national"
+  data-country="Australia"
+  data-center="134,-26"
+  data-zoom="3.4"
+  data-mobile-zoom="2.6"
+  data-pitch="0"
+  data-bearing="0"
+  data-hostels-url="/australia/assets/data/work.json"
+  data-regions-url="data:application/json,{}"
+  data-map-script="/assets/js/hostel-map.js?v=6.6"
+  data-terrain=""
+  data-locate-bounds="112,-44,154,-9"
+  data-vibe-grow="off"
+  data-aria-label="Interactive map of places where backpackers work in Australia"
+  data-autoload="viewport">
+
+<picture class="sa-hostel-map-poster">
   <source media="(max-width: 767px)" srcset="/australia/assets/images/australia_backpackers_map_mobile.webp">
-  <img src="/australia/assets/images/australia_backpackers_map.webp" alt="Interactive map of places where backpackers work in Australia" loading="eager" fetchpriority="high" decoding="async" style="cursor:pointer">
+  <img src="/australia/assets/images/australia_backpackers_map.webp" alt="Interactive map of places where backpackers work in Australia" loading="eager" fetchpriority="high" decoding="async">
 </picture>
-  <button type="button" class="sr-only" id="wm-load">Load the interactive work map</button>
-  <div id="wm-map" class="sa-hostel-map-iframe" hidden></div>
-  <div class="map-overlay-circle" id="wm-circle" aria-hidden="true">Work hard,<br>travel harder!<br>Click the pins for info.</div>
+  <button type="button" class="sr-only" id="bb-map-load-btn">Load the interactive work map</button>
+  <div id="bb-map-wrap" class="sa-hostel-map-iframe" hidden></div>
+  <div class="map-overlay-circle" aria-hidden="true">Work hard,<br>travel harder!<br>Click the pins for info.</div>
 </section>
 <!-- ░░ END WORK MAP ░░ -->
 <!-- Horizontal regional menu -->
@@ -593,7 +616,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <nav id="quick-jump-menu" aria-label="Quick jump menu">
     <a href="#steps">Steps</a>
-    <a href="#work-map">Work Map</a>
+    <a href="#hostel-map">Work Map</a>
     <a href="#places">Places</a>
     <a href="#questions">FAQs</a>
 </nav>
@@ -819,104 +842,64 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <script>
 (function () {
-  var DATA = '/australia/assets/data/work.json';
-  var REPORT_EMAIL = ''; // add your address to show "Report a problem"
-  var STYLE = 'https://tiles.openfreemap.org/styles/liberty';
-  var LIB = 'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl';
-  var TYPES = { '': 'All', farm: 'Farms', hostel: 'Working Hostels', labour: 'Labour Hire', hospitality: 'Pubs & Roadhouses', resort: 'Ski & Resorts' };
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var $ = function (id) { return document.getElementById(id); };
-  var all = [], type = '', map = null, loading = false, markers = [];
-
+  var all = [], type = 'all', filterMap = null;
   function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
-  function link(href, text) { var a = el('a', text, 'blue-link'); a.href = href; if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener nofollow'; } return a; }
+  function link(href, text) { var a = el('a', text, 'blue-link'); a.href = href; return a; }
+  function extra() {
+    var k = [];
+    if ($('wm-state').value) k.push('st-' + $('wm-state').value);
+    if ($('wm-month').value) k.push('m' + $('wm-month').value);
+    return k;
+  }
+  function keys() { return (type === 'all' ? [] : [type]).concat(extra()); }
 
   function card(p) {
-    var d = el('div');
+    var d = el('div'), c = el('p', '', 'intro-p'), items = [];
     d.appendChild(el('h3', p.name, 'sub-heading-desktop'));
-    var months = (p.months || []).map(function (m) { return MONTHS[m - 1]; }).join(', ');
-    d.appendChild(el('p', [TYPES[p.type], p.town, p.state, months && 'Hires: ' + months].filter(Boolean).join(' · '), 'intro-p'));
-    var c = el('p', '', 'intro-p');
-    var items = [];
+    d.appendChild(el('p', p.info, 'intro-p'));
     if (p.phone) items.push(link('tel:' + p.phone.replace(/\s/g, ''), p.phone));
     if (p.email) items.push(link('mailto:' + p.email, p.email));
-    if (/^https?:\/\//.test(p.website || '')) items.push(link(p.website, 'Website'));
-    if (REPORT_EMAIL) items.push(link('mailto:' + REPORT_EMAIL + '?subject=' + encodeURIComponent('Work map: ' + p.name), 'Report a problem'));
+    if (p.website) items.push(link('https://' + p.website, 'Website'));
     items.forEach(function (a, i) { if (i) c.appendChild(document.createTextNode(' | ')); c.appendChild(a); });
     d.appendChild(c);
-    d.appendChild(el('p', p.sample ? 'SAMPLE ENTRY: not a real business' : 'Last checked: ' + (p.checked || 'not yet'), 'intro-p'));
     return d;
   }
-
-  function draw() {
-    var st = $('wm-state').value, mo = +$('wm-month').value;
-    var list = all.filter(function (p) {
-      return (!type || p.type === type) && (!st || p.state === st) && (!mo || (p.months || []).indexOf(mo) > -1);
-    });
-    $('wm-count').textContent = list.length + (list.length === 1 ? ' place' : ' places');
-    $('wm-list').replaceChildren.apply($('wm-list'), list.slice(0, 50).map(card));
-    if (!map) return;
-    markers.forEach(function (m) { m.remove(); });
-    markers = list.map(function (p) {
-      return new maplibregl.Marker({ color: '#bc1d23' }).setLngLat([p.lng, p.lat])
-        .setPopup(new maplibregl.Popup().setDOMContent(card(p))).addTo(map);
-    });
+  function list() {
+    var want = keys();
+    var found = all.filter(function (p) { return want.every(function (k) { return p.tags.indexOf(k) > -1; }); });
+    $('wm-count').textContent = found.length + (found.length === 1 ? ' place' : ' places');
+    $('wm-list').replaceChildren.apply($('wm-list'), found.map(card));
   }
 
-  Object.keys(TYPES).forEach(function (k) {
-    var b = el('a', TYPES[k], 'map-filter-btn' + (k ? '' : ' map-filter-btn--active'));
-    b.href = '#'; b.setAttribute('role', 'button'); b.style.cssText = 'background-color:#ffd400;color:#000';
-    b.setAttribute('aria-pressed', String(!k));
-    b.onclick = function (e) {
-      e.preventDefault(); load();
-      type = k;
-      Array.prototype.forEach.call($('wm-types').querySelectorAll('a'), function (x) {
-        x.classList.toggle('map-filter-btn--active', x === b); x.setAttribute('aria-pressed', String(x === b));
-      });
-      draw();
+  // The shared map loader handles the type buttons. This adds the state and month choices to its filtering.
+  window.addEventListener('message', function (e) {
+    if (e.source !== window || !e.data || e.data.type !== 'BB_MAP_READY' || !window.BB_MAP_API) return;
+    var original = window.BB_MAP_API.filter;
+    filterMap = function () { original(keys()); };
+    window.BB_MAP_API.filter = function (f) {
+      var base = [].concat(f || []).filter(function (k) { return k && k !== 'all'; });
+      return original(base.concat(extra()));
     };
-    $('wm-types').appendChild(b);
+    filterMap();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-filter]'), function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-filter');
+      type = (k === type) ? 'all' : k;
+      list();
+    });
   });
   MONTHS.forEach(function (m, i) { var o = el('option', m); o.value = i + 1; $('wm-month').appendChild(o); });
-  $('wm-state').onchange = $('wm-month').onchange = function () { load(); draw(); };
+  $('wm-state').onchange = $('wm-month').onchange = function () {
+    list();
+    if (filterMap) filterMap();
+    else if (window.BB_WakeUpMap) window.BB_WakeUpMap();
+  };
 
-  function load() {
-    if (map || loading) return;
-    loading = true;
-    var css = el('link'); css.rel = 'stylesheet'; css.href = LIB + '.css'; document.head.appendChild(css);
-    var js = el('script'); js.src = LIB + '.js';
-    js.onload = function () {
-      var box = $('wm-map');
-      box.hidden = false; box.style.cssText = 'position:absolute;inset:0;width:100%;height:100%';
-      $('wm-poster').hidden = true; $('wm-poster').style.display = 'none'; $('wm-circle').style.display = 'none';
-      map = new maplibregl.Map({ container: box, style: STYLE, center: [134, -27], zoom: window.innerWidth < 768 ? 2.6 : 3.4, cooperativeGestures: true });
-      map.addControl(new maplibregl.NavigationControl());
-      draw();
-    };
-    js.onerror = function () { loading = false; js.remove(); $('wm-count').textContent = 'The map failed to load. Tap it to try again.'; };
-    document.head.appendChild(js);
-  }
-  $('wm-load').onclick = $('wm-poster').onclick = load;
-
-  // Desktop: same trigger as bb-map-loader.js (map near the viewport AND the visitor has moved, scrolled or typed)
-  if (window.innerWidth >= 1024 && 'IntersectionObserver' in window) {
-    var near = false, acted = false, started = false;
-    var EVENTS = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart', 'scroll'];
-    var start = function () {
-      if (started || !near || !acted) return;
-      started = true; io.disconnect();
-      EVENTS.forEach(function (ev) { window.removeEventListener(ev, act, true); });
-      if ('requestIdleCallback' in window) window.requestIdleCallback(load, { timeout: 1500 });
-      else setTimeout(load, 200);
-    };
-    var act = function () { acted = true; start(); };
-    var io = new IntersectionObserver(function (e) { near = e[e.length - 1].isIntersecting; start(); }, { rootMargin: '300px' });
-    EVENTS.forEach(function (ev) { window.addEventListener(ev, act, { capture: true, passive: true }); });
-    io.observe($('work-map'));
-  }
-
-  fetch(DATA).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (d) { all = d; draw(); })
+  fetch('/australia/assets/data/work.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) { all = d.features.map(function (f) { return f.properties; }); list(); })
     .catch(function () { $('wm-count').textContent = 'The work listings could not be loaded.'; });
 })();
 </script>
@@ -1020,7 +1003,7 @@ window.BB_TIPS = [
     { trigger: 'tip1', side: 'left', img: '/assets/_god_1.png',
       text: 'If a job asks for your money before you have earned any, walk away.', href: '#scams' },
     { trigger: 'tip3', side: 'left', mobileSide: 'right', img: '/assets/_god_4.png',
-      text: 'Check the map, then ring ahead. Never ride a bus across the outback on a promise.', href: '#work-map' }
+      text: 'Check the map, then ring ahead. Never ride a bus across the outback on a promise.', href: '#hostel-map' }
 ];
 </script>
 
@@ -1170,29 +1153,29 @@ window.BB_TIPS = [
     <div class="panel" id="panel-advice" role="region" aria-label="Advice sections">
 
         <h3>Preparation</h3>
-        <a href="/australia/en/advice/#checklists">Preflight Checklist</a>
-        <a href="/australia/en/advice/#safety">Staying Safe &amp; Travelling Well</a>
-        <a href="/australia/en/advice/#money">Money &amp; Budgeting</a>
-        <a href="/australia/en/advice/#medical">Medical</a>
-        <a href="/australia/en/advice/#embassies">Embassies</a>
-        <a href="/australia/en/advice/#drinking">Drinking &amp; Nightlife Laws</a>
-        <a href="/australia/en/advice/#apps">Useful Apps</a>
+        <a data-off-href="/australia/en/advice/#checklists">Preflight Checklist</a>
+        <a data-off-href="/australia/en/advice/#safety">Staying Safe &amp; Travelling Well</a>
+        <a data-off-href="/australia/en/advice/#money">Money &amp; Budgeting</a>
+        <a data-off-href="/australia/en/advice/#medical">Medical</a>
+        <a data-off-href="/australia/en/advice/#embassies">Embassies</a>
+        <a data-off-href="/australia/en/advice/#drinking">Drinking &amp; Nightlife Laws</a>
+        <a data-off-href="/australia/en/advice/#apps">Useful Apps</a>
         <h3>In-Country</h3>
-        <a href="/australia/en/advice/in-country#emergencies">Emergencies</a>
-        <a href="/australia/en/advice/in-country#transport">Transport</a>
-        <a href="/australia/en/advice/in-country#food-and-drink">Food &amp; Drink</a>
-        <a href="/australia/en/advice/in-country#language">Language &amp; Slang</a>
-        <a href="/australia/en/advice/in-country#etiquette">Australian Etiquette</a>
-        <a href="/australia/en/advice/in-country#games">Fun &amp; Games</a>
-        <a href="/australia/en/advice/in-country#onward-travel">Onward Travel</a>
+        <a data-off-href="/australia/en/advice/in-country#emergencies">Emergencies</a>
+        <a data-off-href="/australia/en/advice/in-country#transport">Transport</a>
+        <a data-off-href="/australia/en/advice/in-country#food-and-drink">Food &amp; Drink</a>
+        <a data-off-href="/australia/en/advice/in-country#language">Language &amp; Slang</a>
+        <a data-off-href="/australia/en/advice/in-country#etiquette">Australian Etiquette</a>
+        <a data-off-href="/australia/en/advice/in-country#games">Fun &amp; Games</a>
+        <a data-off-href="/australia/en/advice/in-country#onward-travel">Onward Travel</a>
         <h3>Specific Interests</h3>
-        <a href="/australia/en/advice/specifics#festivals">Festivals &amp; Events</a>
-        <a href="/australia/en/advice/specifics#digital-nomads">Digital Nomads</a>
-        <a href="/australia/en/advice/specifics#working-holidays">Working Holidays &amp; Farm Work</a>
-        <a href="/australia/en/advice/specifics#surfing">Surfing</a>
-        <a href="/australia/en/advice/specifics#cycling">Cycle Touring</a>
-        <a href="/australia/en/advice/specifics#diving">Diving &amp; the Reef</a>
-        <a href="/australia/en/advice/specifics#accessible-travel">Accessible Travel</a>
+        <a data-off-href="/australia/en/advice/specifics#festivals">Festivals &amp; Events</a>
+        <a data-off-href="/australia/en/advice/specifics#digital-nomads">Digital Nomads</a>
+        <a data-off-href="/australia/en/advice/specifics#working-holidays">Working Holidays &amp; Farm Work</a>
+        <a data-off-href="/australia/en/advice/specifics#surfing">Surfing</a>
+        <a data-off-href="/australia/en/advice/specifics#cycling">Cycle Touring</a>
+        <a data-off-href="/australia/en/advice/specifics#diving">Diving &amp; the Reef</a>
+        <a data-off-href="/australia/en/advice/specifics#accessible-travel">Accessible Travel</a>
 
     </div>
 
