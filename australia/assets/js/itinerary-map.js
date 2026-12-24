@@ -1,48 +1,169 @@
 (function(){
 var B='/australia/assets/data/',maps=[],ready;
 function el(t,a){var e=document.createElement(t);for(var k in a)e[k]=a[k];return e}
+var BRAND_RED='#bc1d23';
+document.head.appendChild(el('style',{textContent:"\n    .bb-marker { display:flex;align-items:center;cursor:pointer;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.15)); }\n    .bb-marker-icon { width:32px;height:32px;display:block;flex-shrink:0; }\n    /* The name sits beside the pin without taking any room of its own (position:absolute), so the pin's clickable and hoverable\n       area is the icon alone; the name shows on mouse-over of the icon and can never be clicked or block a neighbouring pin. */\n    .bb-marker-label {\n      position:absolute;left:100%;top:50%;transform:translateY(-50%);\n      margin-left:8px;background:#fff;padding:2px 8px;border-radius:4px;\n      border:1px solid #FFD700;font-family:'Century Gothic',sans-serif;\n      font-size:11px;font-weight:bold;color:#333;white-space:nowrap;\n      box-shadow:2px 2px 5px rgba(0,0,0,0.1);\n      opacity:0;pointer-events:none;transition:opacity 0.25s ease-in-out;\n    }\n    .bb-marker:hover .bb-marker-label,\n    .bb-marker:focus-within .bb-marker-label { opacity:1; }\n    .bb-region-marker {\n      display:none;align-items:center;cursor:pointer;gap:8px;\n      filter:drop-shadow(0 3px 4px rgba(0,0,0,0.3));\n    }\n    .bb-region-marker.is-visible { display:flex; }\n    .bb-region-marker-dot {\n      width:22px;height:22px;border-radius:50%;flex-shrink:0;\n      background:#bc1d23;border:3px solid #fff;box-sizing:border-box;\n      transition:background 0.15s,border-color 0.15s;\n    }\n    .bb-region-marker.is-selected .bb-region-marker-dot,\n    .bb-region-marker.is-current .bb-region-marker-dot { background:#bc1d23; }\n    .bb-region-marker:not(.is-selected):not(.is-current) .bb-region-marker-dot { background:#666; }\n    .bb-region-marker-label {\n      background:#fff;padding:2px 8px;border-radius:4px;\n      border:1px solid #FFD700;font-family:'Century Gothic',sans-serif;\n      font-size:11px;font-weight:bold;color:#333;white-space:nowrap;\n      box-shadow:2px 2px 5px rgba(0,0,0,0.1);\n    }\n    .bb-region-marker:hover .bb-region-marker-dot,\n    .bb-region-marker:focus-visible .bb-region-marker-dot { outline:3px solid #FFD700;outline-offset:1px; }\n    .bb-route-stage {\n      width:26px;height:26px;border-radius:50%;\n      background:#bc1d23;color:#fff;border:2px solid #fff;\n      display:flex;align-items:center;justify-content:center;\n      font-family:'Century Gothic',sans-serif;font-size:13px;font-weight:bold;\n      cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,0.4);\n    }\n    .bb-route-stage:hover,\n    .bb-route-stage:focus { outline:3px solid #FFD700;outline-offset:1px; }\n    .maplibregl-popup { opacity:0;transition:opacity 0.4s ease-in-out;pointer-events:none; }\n    .maplibregl-popup.bb-fade-in { opacity:1;pointer-events:auto; }\n    .bb-popup { width:320px;font-family:'Century Gothic',sans-serif;font-size:13px;color:#333;overflow-wrap:break-word;word-break:break-word;box-sizing:border-box; }\n    .bb-popup h3 { margin:0 0 8px;font-size:16px;color:#bc1d23;border-bottom:1px solid #eee;padding-bottom:6px;line-height:1.3; }\n    .bb-popup-field { margin:3px 0;line-height:1.5; }\n    .bb-popup-field b { color:#555; }\n    .bb-popup-field a { color:#333;text-decoration:none; }\n    .bb-popup-field a:hover { text-decoration:underline; }\n    .bb-popup hr { border:none;border-top:1px solid #eee;margin:6px 0; }\n    .bb-popup-info { margin:4px 0;line-height:1.5;color:#444; }\n    .bb-popup-more { color:#bc1d23;font-weight:bold;text-decoration:none; }\n    .bb-popup-more:hover { text-decoration:underline; }\n    .bb-popup-btns { display:flex;flex-direction:column;gap:5px;margin-top:8px; }\n    .bb-popup-btn { display:block;width:100%;text-align:center;text-decoration:none;padding:8px 6px;border-radius:4px;font-family:'Century Gothic',sans-serif;font-size:13px;font-weight:bold;color:#fff;box-sizing:border-box; }\n    .bb-popup-btn:hover { opacity:0.88; }\n    .bb-btn-booking { background:#003580; }\n    .bb-btn-hostelworld { background:#f37022; }\n    .bb-region-tags { display:flex;flex-wrap:wrap;gap:5px;margin:6px 0; }\n    .bb-region-tag {\n      background:#FFD700;color:#333;font-weight:bold;font-size:10px;\n      padding:3px 8px;border-radius:10px;line-height:1.3;white-space:nowrap;\n    }\n    #bb-map-toggle:hover, #bb-map-sat:hover, #bb-map-nearby:hover { background:#fff9d6; }\n    #bb-map-nearby[aria-pressed=\"true\"] { background:#fff9d6; }\n    #bb-map-sat, #bb-map-sat:disabled { color:#333 !important;-webkit-text-fill-color:#333;opacity:1 !important; }\n    #bb-map-sat:disabled { cursor:not-allowed; }\n    #bb-map-sat[aria-pressed=\"true\"] { background:#fff9d6; }\n    .bbr-map:focus { outline:3px solid #FFD700;outline-offset:2px; }\n    #bb-map-zoom-hint {\n      position:absolute;top:50%;left:50%;z-index:20;\n      transform:translate(-50%,-50%);\n      display:flex;flex-direction:column;align-items:center;gap:6px;\n      box-sizing:border-box;max-width:calc(100% - 32px);padding:15px 20px;\n      border-radius:6px;background:rgba(25,25,25,0.88);color:#fff;\n      font-family:'Century Gothic',sans-serif;text-align:center;\n      box-shadow:0 2px 12px rgba(0,0,0,0.3);\n      opacity:0;visibility:hidden;pointer-events:none;\n      transition:opacity 0.2s ease,visibility 0.2s ease;\n    }\n    #bb-map-zoom-hint.bb-zoom-hint-visible { opacity:1;visibility:visible; }\n    #bb-map-zoom-hint strong { font-size:13px;font-weight:bold; }\n    #bb-map-zoom-hint span { color:#FFD700;font-size:16px;font-weight:bold;white-space:nowrap; }\n    #bb-map-zoom-hint small { font-size:11px;color:#ddd; }\n    @media (prefers-reduced-motion:reduce) { #bb-map-zoom-hint { transition:none; } }\n\n    /* v3 — a hovered / focused / selected pin rises above its neighbours so its name is never hidden */\n    .maplibregl-marker.bb-marker:hover,\n    .maplibregl-marker.bb-marker:focus-within,\n    .maplibregl-marker.bb-marker.bb-marker--active { z-index:1000 !important; }\n    .maplibregl-popup { z-index:1100; }\n    .bb-popup { max-height:var(--bb-popup-max,420px);overflow-y:auto;overscroll-behavior:contain;padding-right:4px; }\n    /* Desktop popups are square (height = width, set by --bb-pop-side) and the write-up scrolls inside them. */\n    .maplibregl-popup-content { box-sizing:border-box;width:var(--bb-pop-side,340px);height:var(--bb-pop-side,340px);overflow:hidden; }\n    .maplibregl-popup-content .bb-popup { width:auto;height:100%;max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b5b5b5 #eeeeee; }\n    .maplibregl-popup-content .bb-popup::-webkit-scrollbar { width:8px; }\n    .maplibregl-popup-content .bb-popup::-webkit-scrollbar-track { background:#eeeeee;border-radius:4px; }\n    .maplibregl-popup-content .bb-popup::-webkit-scrollbar-thumb { background:#b5b5b5;border-radius:4px; }\n    .bb-popup-btns { margin:8px 0 6px; }\n\n    /* v3 — mobile bottom sheets (replace popups at <= 768px). Several can be open at once: the newest sits at\n       the bottom and earlier ones peek out above it as 44px strips; together they fill the lower half of the screen. */\n    .bb-sheet {\n      position:fixed;left:0;right:0;bottom:0;z-index:10000;box-sizing:border-box;\n      height:calc(50vh - var(--bb-strips,0) * 44px);height:calc(50dvh - var(--bb-strips,0) * 44px);\n      display:flex;flex-direction:column;background:#fff;border-radius:16px 16px 0 0;\n      box-shadow:0 -6px 22px rgba(0,0,0,0.30);font-family:'Century Gothic',sans-serif;color:#333;\n      transform:translateY(110%);visibility:hidden;\n      transition:transform 0.6s cubic-bezier(0.22,0.61,0.36,1),bottom 0.5s ease,height 0.5s ease,visibility 0s linear 0.6s;\n    }\n    .bb-sheet.is-open { transform:translateY(0);visibility:visible;transition:transform 0.6s cubic-bezier(0.22,0.61,0.36,1),bottom 0.5s ease,height 0.5s ease,visibility 0s; }\n    .bb-sheet:focus { outline:none; }\n    .bb-sheet-head { flex:0 0 44px;height:44px;position:relative;display:flex;align-items:center;gap:4px;padding:0 2px 0 14px;touch-action:none; }\n    .bb-sheet-grip { position:absolute;top:6px;left:50%;margin-left:-22px;width:44px;height:5px;border-radius:3px;background:#ccc; }\n    .bb-sheet-title {\n      flex:1 1 auto;min-width:0;border:0;background:transparent;text-align:left;cursor:pointer;\n      font:700 14px 'Century Gothic',sans-serif;color:#670000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;\n      padding:0;height:44px;visibility:hidden;\n    }\n    .bb-sheet-closeall {\n      display:none;border:0;background:transparent;cursor:pointer;height:44px;padding:8px 8px 0;\n      font:700 13px 'Century Gothic',sans-serif;color:#005F8A;\n    }\n    .bb-sheet-close {\n      flex:0 0 44px;width:44px;height:44px;border:0;background:transparent;\n      font-size:30px;line-height:1;color:#555;cursor:pointer;padding:0;\n    }\n    .bb-sheet-close:focus-visible,.bb-sheet-closeall:focus-visible,.bb-sheet-title:focus-visible { outline:3px solid #FFD700;outline-offset:-3px; }\n    .bb-sheet.is-front.has-others .bb-sheet-closeall { display:block; }\n    .bb-sheet:not(.is-front) .bb-sheet-title { visibility:visible; }\n    .bb-sheet:not(.is-front) .bb-sheet-grip { display:none; }\n    .bb-sheet:not(.is-front) .bb-sheet-head { border-bottom:1px solid #eee; }\n    .bb-sheet:not(.is-front) .bb-sheet-body { visibility:hidden; }\n    .bb-sheet-body {\n      flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;\n      padding:0 18px calc(18px + env(safe-area-inset-bottom,0px));\n    }\n    .bb-sheet .bb-popup { width:auto;max-width:none;max-height:none;overflow:visible;font-size:15px;padding:0; }\n    .bb-sheet .bb-popup h3 { font-size:20px;margin-top:0; }\n    .bb-sheet .bb-popup-field { margin:6px 0; }\n    .bb-sheet .bb-popup-field a { display:inline-block;padding:3px 0; }\n    .bb-sheet .bb-popup-btns { gap:8px; }\n    .bb-sheet .bb-popup-btn { font-size:15px;padding:13px 6px; }\n    .bb-sheet .bb-popup-more { display:inline-block;padding:4px 0; }\n    @media (prefers-reduced-motion:reduce) { .bb-sheet,.bb-sheet.is-open { transition:none; } }\n\n    /* v4 — full-screen map on touch devices (the wrapper itself goes fixed; the page's filter bar is pinned above it) */\n    html.bb-map-locked, html.bb-map-locked body { overflow:hidden !important; overscroll-behavior:none; }\n    .bbr-map.bb-map--full {\n      position:fixed !important;left:0 !important;right:0 !important;bottom:0 !important;\n      width:auto !important;height:auto !important;max-height:none !important;min-height:0 !important;\n      margin:0 !important;border-radius:0 !important;z-index:9990 !important;\n    }\n    html.bb-map-locked .map-filter-bar {\n      position:fixed !important;top:0 !important;left:0 !important;right:0 !important;\n      width:auto !important;max-width:none !important;margin:0 !important;z-index:9999 !important;\n      box-sizing:border-box;border-top:env(safe-area-inset-top,0px) solid #000;\n      box-shadow:0 2px 8px rgba(0,0,0,0.35);\n    }\n    /* the map shell is its own stacking context (isolation:isolate) and the site header is z-index 9999, so the shell\n       must be lifted above the header while open; sheets (10000+) still sit above the map */\n    html.bb-map-locked .sa-hostel-map-shell { z-index:9999 !important; }\n    html.bb-map-locked #site-header { visibility:hidden; }\n    #bb-map-close { display:none; }\n    .bbr-map.bb-map--full #bb-map-close {\n      display:flex;align-items:center;justify-content:center;position:absolute;top:10px;right:10px;z-index:10;\n      width:36px;height:36px;padding:0;background:#fff;border:0;border-radius:50%;\n      font-size:0;line-height:0;color:#333;cursor:pointer;box-shadow:0 0 0 2px rgba(0,0,0,0.1);\n    }\n    /* the x is drawn as two bars (not a text glyph), so it is centred exactly whatever the font does */\n    .bbr-map.bb-map--full #bb-map-close::before,\n    .bbr-map.bb-map--full #bb-map-close::after {\n      content:\"\";position:absolute;left:50%;top:50%;width:16px;height:2px;margin:-1px 0 0 -8px;\n      background:#333;border-radius:1px;\n    }\n    .bbr-map.bb-map--full #bb-map-close::before { transform:rotate(45deg); }\n    .bbr-map.bb-map--full #bb-map-close::after  { transform:rotate(-45deg); }\n    #bb-map-close:focus-visible { outline:3px solid #ffd400;outline-offset:2px; }\n    .bbr-map.bb-map--full .maplibregl-ctrl-top-right { top:44px; }\n\n    /* v5.7 — pins from neighbouring regions: present from the start but invisible and untouchable until revealed */\n    .maplibregl-marker.bb-marker { z-index:1; }\n    .maplibregl-marker.bb-marker.bb-marker--nb { z-index:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 0.45s ease,visibility 0s linear 0.45s; }\n    .maplibregl-marker.bb-marker.bb-marker--nb.bb-nb-on { opacity:1;visibility:visible;pointer-events:auto;transition:opacity 0.45s ease,visibility 0s; }\n    @media (prefers-reduced-motion:reduce) { .maplibregl-marker.bb-marker.bb-marker--nb,.maplibregl-marker.bb-marker.bb-marker--nb.bb-nb-on { transition:none; } }\n\n    /* v3 — pins whose details have been opened turn sky blue and show a small tick */\n    .bb-marker--viewed::after {\n      content:\"\";position:absolute;left:20px;top:-4px;width:11px;height:11px;border-radius:50%;\n      background:#2FA4E7 url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2 4-4.4' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\") center/9px no-repeat;\n      border:2px solid #fff;pointer-events:none;\n    }\n  .bb-locate-dot {\n            width: 18px; height: 18px;\n            border-radius: 50%;\n            background: #2979ff;\n            border: 2px solid #ffffff;\n            box-shadow: 0 0 0 rgba(41,121,255,0.5);\n            animation: bb-locate-pulse 2s ease-out infinite;\n          }.bbr-map .bb-popup-field a,.bb-popup a{cursor:pointer}.bbr-day{width:32px;height:32px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35);font:700 13px \"Century Gothic\",sans-serif;cursor:pointer;padding:0;background:#bc1d23;color:#fff}.bbr-day--rest{background:#FFD700;color:#000}"}));
+function telDigits(p) {
+    const d = (p || '').replace(/\D/g, '');
+    return ((p || '').trim().startsWith('+') || d.length >= 11) ? '+' + d : d;
+  }
+function fmtPhone(p) {
+    if (!p) return '';
+    const d = p.replace(/\D/g,'');
+    if (d.startsWith('27')  && d.length===11) return `+${d.slice(0,2)} ${d.slice(2,4)} ${d.slice(4,7)} ${d.slice(7)}`;
+    if (d.startsWith('268') && d.length===11) return `+${d.slice(0,3)} ${d.slice(3,7)} ${d.slice(7)}`;
+    if (d.startsWith('266') && d.length===11) return `+${d.slice(0,3)} ${d.slice(3,7)} ${d.slice(7)}`;
+    if (d.startsWith('34')  && d.length===11) return `+${d.slice(0,2)} ${d.slice(2,5)} ${d.slice(5,7)} ${d.slice(7,9)} ${d.slice(9)}`;
+    return p;
+  }
+function isThisPage(url) {
+    try {
+      const norm = p => p.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/\/+$/, '');
+      return norm(new URL(url, window.location.href).pathname) === norm(window.location.pathname);
+    } catch (e) { return false; }
+  }
+function buildPopup(h, nbHref) {
+    // Work map (work.json sets kind:'work'): name, description and tap-to-dial contacts only
+    if (h.kind === 'work') {
+      const row = (label, html) => `<div class="bb-popup-field"><b>${label}:</b> ${html}</div>`;
+      return `<div class="bb-popup" role="region" aria-label="${h.name} work information" data-bb-hostel-id="${h.id}">
+        <h3>${h.name}</h3>
+        <div class="bb-popup-info">${h.info || ''}</div><hr>
+        ${h.phone ? row('Phone', `<a href="tel:${telDigits(h.phone)}">${h.phone}</a>`) : ''}
+        ${h.email ? row('Email', `<a href="mailto:${h.email}">${h.email}</a>`) : ''}
+        ${h.website ? row('Website', `<a href="https://${h.website}" target="_blank" rel="noopener noreferrer">${h.website}</a>`) : ''}
+      </div>`;
+    }
+    const wa  = h.whatsapp  ? `<div class="bb-popup-field"><b>WhatsApp:</b> <a href="https://wa.me/${h.whatsapp.replace(/\D/g,'')}">${fmtPhone(h.whatsapp)}</a></div>` : '';
+    const em  = h.email     ? `<div class="bb-popup-field"><b>Email:</b> <a href="mailto:${h.email}">${h.email}</a></div>` : '';
+    const web = h.website   ? `<div class="bb-popup-field"><b>Website:</b> <a href="https://${h.website}" target="_blank" rel="noopener noreferrer">${h.website}</a></div>` : '';
+    const gr  = h.googleRating  ? `<div class="bb-popup-field"><b>Google Rating:</b> ${h.googleRating}</div>` : '';
+    const br  = h.bookingRating ? `<div class="bb-popup-field"><b>Booking.com Rating:</b> ${h.bookingRating}</div>` : '';
+    const hwr = h.hwRating      ? `<div class="bb-popup-field"><b>Hostelworld Rating:</b> ${h.hwRating}</div>` : '';
+    const ratings = (gr||br||hwr) ? `<hr>${gr}${br}${hwr}` : '';
+    const anchor  = h.anchor || '';
+    const pageSlug = anchor.includes('#') ? '#'+anchor.split('#')[1] : anchor;
+    // On national map the anchor is a full path eg /backpacking-south-africa/cape-town#slug
+    // so we navigate to it. On regional pages the target is on the same page so we smooth-scroll.
+    // v5.8: a full path that points at the page we are already on scrolls to the write-up instead of reloading the page
+    const isExternalAnchor = anchor.includes('/') && anchor.includes('#') && !isThisPage(anchor.split('#')[0]);
+    const moreClick = isExternalAnchor
+      ? `onclick="window.top.location.href='${anchor}';event.preventDefault();"`
+      : (pageSlug ? `onclick="event.preventDefault();var t=document.querySelector('${pageSlug}');if(t){t.scrollIntoView({behavior:'smooth'});}else{window.top.location.href='${anchor}';}"` : '');
+    // v5.7: a hostel from a neighbouring region (nbHref given) always goes to that region's page; it never scrolls this one
+    const more = (nbHref !== undefined)
+      ? (nbHref ? ` <a href="${nbHref}" class="bb-popup-more" onclick="window.top.location.href='${nbHref}';event.preventDefault();" aria-label="More info about ${h.name}">More info ›</a>` : '')
+      : (anchor ? ` <a href="${anchor}" class="bb-popup-more" ${moreClick} aria-label="More info about ${h.name}">More info ›</a>` : '');
+    const btns = (h.booking||h.hostelworld) ? `
+      <div class="bb-popup-btns">
+        ${h.booking     ? `<a href="${h.booking}"     target="_blank" rel="noopener sponsored" class="bb-popup-btn bb-btn-booking">Book on Booking.com</a>` : ''}
+        ${h.hostelworld ? `<a href="${h.hostelworld}" target="_blank" rel="noopener sponsored" class="bb-popup-btn bb-btn-hostelworld">Book on Hostelworld</a>` : ''}
+      </div>` : '';
+    return `
+      <div class="bb-popup" role="region" aria-label="${h.name} hostel information" data-bb-hostel-id="${h.id}">
+        <h3>${h.name}</h3>
+        <div class="bb-popup-field"><b>Address:</b> ${h.address||''}</div>
+        ${btns}
+        <div class="bb-popup-field"><b>Phone:</b> <a href="tel:${telDigits(h.phone)}">${fmtPhone(h.phone)}</a></div>
+        ${wa}${em}${web}${ratings}<hr>
+        <div class="bb-popup-info">${h.info||''}${more}</div>
+      </div>`;
+  }
+function phone(){return matchMedia('(max-width:767px)').matches}
 function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
 function load(){return ready||(ready=new Promise(function(ok,no){
  document.head.appendChild(el('link',{rel:'stylesheet',href:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css'}));
  var s=el('script',{src:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js',onload:ok,onerror:no});document.head.appendChild(s)
-}).then(function(){return Promise.all(['itineraries.json','hostels.json'].map(function(f){return fetch(B+f).then(function(r){return r.json()})}))}))}
-function pop(m,c,h){if(m.p)m.p.remove();m.p=new maplibregl.Popup({maxWidth:'300px'}).setLngLat(c).setHTML(h).addTo(m.map)}
-function hostel(p){
- var h='<h3>'+esc(p.name)+'</h3><p>'+esc(p.address)+'</p><p>'+esc(p.info)+'</p>';
- if(p.googleRating)h+='<p>Google: '+esc(p.googleRating)+'</p>';
- if(p.phone)h+='<p><a href="tel:'+esc(p.phone)+'">'+esc(p.phone)+'</a></p>';
- [['website','Website'],['booking','Booking.com'],['hostelworld','Hostelworld'],['anchor','Full listing']].forEach(function(x){var u=p[x[0]];if(u){if(!/^(https?:|\/)/.test(u))u='https://'+u;h+='<p><a href="'+esc(u)+'" target="_blank" rel="noopener">'+x[1]+'</a></p>'}});return h}
+}).then(function(){return Promise.all(['itineraries.json','hostels.json','regions.json'].map(function(f){return fetch(B+f).then(function(r){return r.json()})}))}))}
+function close(m){if(m.p){m.p.remove();m.p=null}if(m.sheet){m.sheet.remove();m.sheet=null}}
+function pop(m,c,h){(m.ends||[]).forEach(function(p){p.remove()});close(m);
+ if(h.indexOf('class="bb-popup"')<0)h='<div class="bb-popup">'+h+'</div>';
+ if(phone()){var s=el('div',{className:'bb-sheet is-front'});s.setAttribute('role','dialog');
+  s.innerHTML='<div class="bb-sheet-head"><div class="bb-sheet-grip" aria-hidden="true"></div><span style="flex:1"></span><button type="button" class="bb-sheet-close" aria-label="Close">&times;</button></div><div class="bb-sheet-body">'+h+'</div>';
+  s.querySelector('.bb-sheet-close').onclick=function(){close(m)};
+  var y=null,head=s.firstChild;head.addEventListener('touchstart',function(ev){y=ev.touches[0].clientY},{passive:true});head.addEventListener('touchend',function(ev){if(y!==null&&ev.changedTouches[0].clientY-y>80)close(m);y=null});
+  m.box.appendChild(s);m.sheet=s;requestAnimationFrame(function(){requestAnimationFrame(function(){s.classList.add('is-open')})});return}
+ m.box.style.setProperty('--bb-popup-max','420px');
+ m.p=new maplibregl.Popup({offset:18,closeButton:false,maxWidth:'none',className:'bb-fade-in'}).setLngLat(c).setHTML(h).addTo(m.map);
+ setTimeout(function(){var r=m.p&&m.p.getElement();if(!r)return;var a=r.getBoundingClientRect(),w=m.map.getContainer().getBoundingClientRect(),dy=a.top<w.top+8?a.top-w.top-8:a.bottom>w.bottom-8?a.bottom-w.bottom+8:0,dx=a.left<w.left+8?a.left-w.left-8:a.right>w.right-8?a.right-w.right+8:0;if(dx||dy)m.map.panBy([dx,dy])},60)}
+function hostel(p){return buildPopup(p)}
+function controls(m){
+ var css="position:absolute;left:10px;z-index:10;background:#fff;border:0;border-radius:4px;padding:8.5px 12px;font-family:'Century Gothic',sans-serif;font-size:11px;font-weight:bold;color:#333;cursor:pointer;box-shadow:0 0 0 2px rgba(0,0,0,0.1);";
+ function btn(t,top,label){var x=el('button',{type:'button',textContent:t});x.style.cssText=css+'top:'+top+'px';x.setAttribute('aria-label',label);m.box.appendChild(x);return x}
+ var touch=matchMedia('(pointer:coarse)').matches,me;
+ if(touch&&navigator.geolocation){var l=btn('My Location',10,'Show my location on the map');l.onclick=function(){l.textContent='Locating…';l.disabled=true;
+  var done=function(){l.textContent='My Location';l.disabled=false};
+  navigator.geolocation.getCurrentPosition(function(p){var c=[p.coords.longitude,p.coords.latitude];if(me)me.remove();var d=el('div',{className:'bb-locate-dot'});d.setAttribute('aria-label','Your location');me=new maplibregl.Marker({element:d}).setLngLat(c).addTo(m.map);
+   if(c[0]>112&&c[0]<154&&c[1]>-44&&c[1]<-10)m.map.flyTo({center:c,zoom:Math.max(m.map.getZoom(),10)});done()},function(err){done();if(err.code!==1)alert('Could not get your location. Please check your device settings.')},{timeout:10000,maximumAge:60000})}}
+ var sat=btn('Satellite',touch?46:10,'Switch map to satellite imagery'),on=false,changed=[];sat.setAttribute('aria-pressed','false');
+ var base=m.map.getStyle().layers.filter(function(y){return !m.routes.some(function(r){return r.id===y.id})&&y.id.indexOf('rg-')});
+ sat.onclick=function(){on=!on;sat.setAttribute('aria-pressed',on);sat.style.background=on?'#fff9d6':'#fff';
+  if(on){m.map.addSource('esri',{type:'raster',tileSize:256,maxzoom:19,attribution:'Tiles © Esri',tiles:['https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}?token=AAPTamFHVrEf9zxt8n1GPoheQBg..bZv3-QfiJifUiQeQyM3pXO47eztKbb95jfxtBtNJzl319gr4-Qv_NmXKOOXFf8ChUYYi4lQviyIz1wk3Rpa69Pb2iltlAFf1MU5_iDbiqXIeRP7sUB3raC3mivce3axukBeoiuKssKI2rvflMzNf5GK47nOPgPlwsKPoEPYZZlLUCxOBw3k9nZFYiHkv57Dm7SRYAlRm612dJDve7isWPk6eJ77s5fU1wtpNRtsaTzRbbT4lgsEsG2ElAT1_TZLPnMqZ']});
+   var f=base.find(function(y){return y.type==='line'||y.type==='symbol'});m.map.addLayer({id:'esri',type:'raster',source:'esri'},f&&f.id);
+   base.forEach(function(y){var p=y.type==='fill'?'fill-opacity':y.type==='background'?'background-opacity':y.type==='line'&&m.map.getPaintProperty(y.id,'line-dasharray')?'line-opacity':0;if(p){changed.push([y.id,p,m.map.getPaintProperty(y.id,p)]);m.map.setPaintProperty(y.id,p,0)}})}
+  else{m.map.removeLayer('esri');m.map.removeSource('esri');while(changed.length){var c=changed.pop();m.map.setPaintProperty(c[0],c[1],c[2])}}}}
 function title(r){return '<h3><a class="blue-link" href="#'+r.id+'" data-go="'+r.id+'">'+esc(r.name)+' (zoom in)</a></h3>'}
-function day(r,d){return title(r)+'<p><strong>Day '+d.n+': '+esc(d.place)+'</strong></p><p>'+esc(d.act)+'</p><p>'+esc(d.about)+'</p><p>Distance: '+d.km+' km<br>Cost before transport: A$'+d.cost+' (€'+Math.round(d.cost*.6)+'), running A$'+d.run+' (€'+Math.round(d.run*.6)+')<br>Stay: '+(d.h?'<a href="#route-map" data-hostel="'+d.h+'">hostel in '+esc(d.place)+'</a>':'campsite or motel')+'</p>'}
+function top2(m,d){var f=function(x){return parseFloat(x.properties.googleRating||x.properties.rating)||0};
+ var l=m.hostels.filter(function(x){var c=x.geometry.coordinates;return f(x)&&Math.hypot(c[0]-d.c[0],c[1]-d.c[1])<.15}).sort(function(a,b){return f(b)-f(a)}).slice(0,2);
+ return (l.length?'Top rated: '+l.map(function(x){return '<a href="#route-map" data-hostel="'+x.properties.id+'">'+esc(x.properties.name)+'</a> ('+f(x)+'/5)'}).join(' and ')+', or ':'')+'<a href="#route-map" data-hostel="'+d.h+'">find hostel on map</a>'}
+function segment(r,p){var best=r.days[0],from=best.place,min=1e9,k=Math.cos(p.lat*Math.PI/180);
+ for(var i=1;i<r.days.length;i++){var a=r.days[i-1].c,b=r.days[i].c,x=(b[0]-a[0])*k,y=b[1]-a[1],l=x*x+y*y;if(!l)continue;
+  var t=Math.max(0,Math.min(1,((p.lng-a[0])*k*x+(p.lat-a[1])*y)/l)),q=Math.hypot((p.lng-a[0])*k-t*x,p.lat-a[1]-t*y);if(q<min){min=q;best=r.days[i];from=r.days[i-1].place}}
+ return [best,from]}
+function day(r,d,m,from){return title(r)+'<p><strong>Day '+d.n+': '+(from&&from!==d.place?esc(from)+' to ':'')+esc(d.place)+'</strong></p><p>'+esc(d.act)+'</p><p>'+esc(d.about)+'</p><p>Distance: '+d.km+' km<br>Cost before transport: A$'+d.cost+' (€'+Math.round(d.cost*.6)+'), running A$'+d.run+' (€'+Math.round(d.run*.6)+')<br>Stay: '+(d.h?(r.id==='accessible-australia'?'<a href="#route-map" data-hostel="'+d.h+'">find hostel on map</a>':top2(m,d)):'campsite or motel')+'</p>'}
+var STATES=['new-south-wales','victoria','queensland','south-australia','western-australia','tasmania','northern-territory','east-coast'];
+function inside(p,poly){for(var i=0,k=poly.length-1,c=false;i<poly.length;k=i++){var a=poly[i],b=poly[k];if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c}
+function through(r,g){var flies=/^(accessible-australia|flashpacker|road-less-travelled)$/.test(r.id),pts=[];
+ r.days.forEach(function(d,i){pts.push(d.c);var a=i&&r.days[i-1].c;if(a&&!flies)for(var t=1;t<20;t++)pts.push([a[0]+(d.c[0]-a[0])*t/20,a[1]+(d.c[1]-a[1])*t/20])});
+ return pts.some(function(p){return g.geom==='LineString'?g.polygon.some(function(q){return Math.hypot(q[0]-p[0],q[1]-p[1])<.3}):inside(p,g.polygon)||g.polygon.some(function(q){return Math.hypot(q[0]-p[0],q[1]-p[1])<.25})})}
+function regions(m,all){m.regions=Object.keys(all).filter(function(k){var g=all[k];return STATES.indexOf(k)<0&&g.polygon&&g.polygon.length>1}).map(function(k){
+ var g=all[k],line=g.geom==='LineString',pts=g.polygon.slice(),ids=['rg-line-'+k,'rg-name-'+k],col=g.lineColor||g.color||'#bc1d23',mid=pts[pts.length>>1];
+ if(!line){pts.push(pts[0]);mid=[0,1].map(function(i){return g.polygon.reduce(function(s,p){return s+p[i]},0)/g.polygon.length})}
+ m.map.addSource('rg-'+k,{type:'geojson',data:{type:'Feature',geometry:line?{type:'LineString',coordinates:g.polygon}:{type:'Polygon',coordinates:[pts]}}});
+ if(!line){ids.push('rg-fill-'+k);m.map.addLayer({id:'rg-fill-'+k,type:'fill',source:'rg-'+k,paint:{'fill-color':g.color||col,'fill-opacity':g.fillOpacity===undefined?.25:g.fillOpacity}})}
+ m.map.addLayer({id:ids[0],type:'line',source:'rg-'+k,paint:{'line-color':col,'line-width':line?4:2,'line-opacity':.8}});
+ m.map.addSource('rg-at-'+k,{type:'geojson',data:{type:'Feature',geometry:{type:'Point',coordinates:mid}}});
+ m.map.addLayer({id:ids[1],type:'symbol',source:'rg-at-'+k,layout:{'text-field':g.name,'text-font':['Noto Sans Bold'],'text-size':12,'text-max-width':8},paint:{'text-color':'#fff','text-halo-color':'rgba(0,0,0,0.65)','text-halo-width':2}});
+ return {g:g,ids:ids}})}
 function show(m,id){
- m.marks.forEach(function(x){x.remove()});m.marks=[];if(m.p)m.p.remove();
+ m.sel=id;(m.ends||[]).forEach(function(p){p.remove()});m.ends=[];
+ m.marks.forEach(function(x){x.remove()});m.marks=[];close(m);
  var sel=m.routes.filter(function(r){return id==='all'||r.id===id}),b=new maplibregl.LngLatBounds();
+ m.regions.forEach(function(x){var on=id==='all'||through(sel[0],x.g);x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility',on?'visible':'none')})});
  m.routes.forEach(function(r){m.map.setLayoutProperty(r.id,'visibility',sel.indexOf(r)<0?'none':'visible')});
- function mark(c,cls,txt,label,col,html,off){var e=el('button',{type:'button',className:'bbr-dot '+cls,textContent:txt});e.setAttribute('aria-label',label);if(col)e.style.background=col;e.onclick=function(ev){ev.stopPropagation();pop(m,c,html)};m.marks.push(new maplibregl.Marker({element:e,offset:off||[0,0]}).setLngLat(c).addTo(m.map))}
- m.hostels.forEach(function(f){var c=f.geometry.coordinates;if(id!=='all'&&!sel[0].days.some(function(d){return Math.hypot(d.c[0]-c[0],d.c[1]-c[1])<.15}))return;mark(c,'bbr-h','',f.properties.name,null,hostel(f.properties))});
- sel.forEach(function(r){var prev,i=0;r.days.forEach(function(d){b.extend(d.c);var c=d.c,off;if(d.spot){}else if(d.km&&prev)c=[(prev[0]+d.c[0])/2,(prev[1]+d.c[1])/2];else{off=[22*(i%4)-33,-22-22*Math.floor(i/4)];i++}
-  if(d.km)i=0;prev=d.c;if(id!=='all')mark(c,'',d.n,'Day '+d.n+', '+d.place,r.color,day(r,d),off)})});
+ function put(e,c,label,html,opt){e.setAttribute('aria-label',label);e.onclick=function(ev){ev.stopPropagation();pop(m,c,html)};opt.element=e;m.marks.push(new maplibregl.Marker(opt).setLngLat(c).addTo(m.map))}
+ function mark(c,txt,label,rest,html,off){put(el('button',{type:'button',className:'bbr-day'+(rest?' bbr-day--rest':''),textContent:txt}),c,label,html,{offset:off||[0,0]})}
+ m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties;if(id!=='all'&&!sel[0].days.some(function(d){return Math.hypot(d.c[0]-c[0],d.c[1]-c[1])<.15}))return;
+  var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:32,height:32});
+  box.setAttribute('role','button');box.tabIndex=0;box.appendChild(img);box.appendChild(el('div',{className:'bb-marker-label',textContent:p.name}));put(box,c,p.name+', click for details',hostel(p),{anchor:'left'})});
+ sel.forEach(function(r){var prev,i=0;r.days.forEach(function(d){b.extend(d.c);var c=d.c,off;if(d.spot){}else if(d.km&&prev)c=[(prev[0]+d.c[0])/2,(prev[1]+d.c[1])/2];else{off=[36*(i%4)-54,-34-36*Math.floor(i/4)];i++}
+  if(d.km)i=0;prev=d.c;if(id!=='all')mark(c,d.n,'Day '+d.n+', '+d.place,!d.km&&d.n>1,day(r,d,m),off)})});
+ if(id!=='all'){var a=sel[0].days[0],z=sel[0].days[sel[0].days.length-1],same=a.place===z.place;
+  (same?[[a,'Start and finish']]:[[a,'Start'],[z,'Finish']]).forEach(function(e){m.ends.push(new maplibregl.Popup({closeOnClick:false,focusAfterOpen:false,offset:22,className:'bb-fade-in'}).setLngLat(e[0].c).setHTML('<strong>'+e[1]+'</strong><br>'+esc(e[0].place)).addTo(m.map))})}
  m.map.fitBounds(b,{padding:60,maxZoom:13,duration:0})}
 function make(box){
  if(box.m)return box.m;
  return box.m=load().then(function(res){return new Promise(function(ok){
   var d=el('div',{className:'bbr-live'});d.setAttribute('role','region');d.setAttribute('aria-label','Interactive itinerary map of Australia with daily distances, costs, activities and hostels. The routes are also written out on this page.');box.innerHTML='';box.appendChild(d);
-  var m={box:box,routes:res[0],hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:true})};
+  var m={box:box,routes:res[0],hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:matchMedia('(pointer:coarse)').matches})};
+  m.map.scrollZoom.setWheelZoomRate(1/120);m.map.scrollZoom.setZoomRate(1/40);
+  var tip=el('div',{textContent:'Hold Ctrl and scroll'}),timer;tip.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.75);color:#fff;padding:10px 16px;border-radius:8px;z-index:5;pointer-events:none;display:none';box.appendChild(tip);
+  d.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey){tip.style.display='none';return}if(!(e.deltaMode===1||(!e.deltaX&&Number.isInteger(e.deltaY)&&Math.abs(e.deltaY)>=40))){e.stopPropagation();tip.style.display='block';clearTimeout(timer);timer=setTimeout(function(){tip.style.display='none'},1500)}},{capture:true,passive:true});
   m.map.addControl(new maplibregl.NavigationControl());
-  m.map.on('load',function(){m.routes.forEach(function(r){m.map.addSource(r.id,{type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:r.line}}});m.map.addLayer({id:r.id,type:'line',source:r.id,paint:{'line-color':r.color,'line-width':5},layout:{'line-cap':'round','line-join':'round'}});
-    m.map.on('click',r.id,function(e){pop(m,e.lngLat,title(r)+''+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+' (€'+Math.round(x.cost*.6)+') '+esc(x.about)+'</p>'}).join(''))})});
-   show(m,box.dataset.route);ok(m)})})})}
+  m.map.on('load',function(){regions(m,res[2]);m.routes.forEach(function(r){m.map.addSource(r.id,{type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:r.line}}});m.map.addLayer({id:r.id,type:'line',source:r.id,paint:{'line-color':r.color,'line-width':5},layout:{'line-cap':'round','line-join':'round'}});
+    m.map.on('click',r.id,function(e){if(m.sel!=='all'){var s=segment(r,e.lngLat);return pop(m,e.lngLat,day(r,s[0],m,s[1]))}pop(m,e.lngLat,title(r)+''+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+' (€'+Math.round(x.cost*.6)+') '+esc(x.about)+'</p>'}).join(''))})});
+   controls(m);show(m,box.dataset.route);ok(m)})})})}
 var hero=document.querySelector('[data-auto]');
+function press(id){document.querySelectorAll('[data-r]').forEach(function(x){var on=x.dataset.r===id;x.classList.toggle('map-filter-btn--active',on);x.setAttribute('aria-pressed',on)})}
 document.addEventListener('click',function(e){
  var t=e.target.closest('.load-map-btn,[data-r],[data-hostel],[data-go]');if(!t)return;
  if(t.matches('.load-map-btn'))return make(t.parentNode);
  e.preventDefault();
- if(t.dataset.go){var box=document.querySelector('.bbr-map[data-route="'+t.dataset.go+'"]');box.scrollIntoView({block:'center'});return make(box).then(function(m){if(m.p)m.p.remove();m.map.resize();show(m,t.dataset.go)})}
- hero.scrollIntoView();
- make(hero).then(function(m){
-  if(t.dataset.r){show(m,t.dataset.r);document.querySelectorAll('[data-r]').forEach(function(b){var on=b===t;b.classList.toggle('map-filter-btn--active',on);b.setAttribute('aria-pressed',on)})}
-  else{var f=m.hostels.find(function(x){return x.properties.id===t.dataset.hostel});if(f){m.map.jumpTo({center:f.geometry.coordinates,zoom:12});pop(m,f.geometry.coordinates,hostel(f.properties))}}})});
-
+ var box=t.closest('.bbr-map')||hero;
+ if(t.dataset.hostel&&!t.closest('.bbr-map'))hero.scrollIntoView();
+ make(box).then(function(m){
+  if(t.dataset.hostel){var f=m.hostels.find(function(x){return x.properties.id===t.dataset.hostel});if(f){close(m);m.map.jumpTo({center:f.geometry.coordinates,zoom:12});pop(m,f.geometry.coordinates,hostel(f.properties))}return}
+  var id=t.dataset.r||t.dataset.go;show(m,id);if(box===hero)press(id)})});
 if(window.innerWidth>=1024&&'IntersectionObserver' in window){
  var ev=['pointermove','pointerdown','wheel','keydown','touchstart','scroll'],seen=[],go=false;
  var run=function(){if(go)seen.splice(0).forEach(function(b){io.unobserve(b);make(b)})};
