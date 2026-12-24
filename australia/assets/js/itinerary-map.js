@@ -12,7 +12,7 @@ function hostel(p){
  if(p.googleRating)h+='<p>Google: '+esc(p.googleRating)+'</p>';
  if(p.phone)h+='<p><a href="tel:'+esc(p.phone)+'">'+esc(p.phone)+'</a></p>';
  [['website','Website'],['booking','Booking.com'],['hostelworld','Hostelworld'],['anchor','Full listing']].forEach(function(x){var u=p[x[0]];if(u){if(!/^(https?:|\/)/.test(u))u='https://'+u;h+='<p><a href="'+esc(u)+'" target="_blank" rel="noopener">'+x[1]+'</a></p>'}});return h}
-function day(r,d){return '<h3>'+esc(r.name)+'</h3><p><strong>Day '+d.n+': '+esc(d.place)+'</strong></p><p>'+esc(d.act)+'</p><p>Distance: '+d.km+' km<br>Cost: A$'+d.cost+' (running A$'+d.run+')<br>Stay: '+(d.h?'<a href="#route-map" data-hostel="'+d.h+'">hostel in '+esc(d.place)+'</a>':'campsite or motel')+'</p>'}
+function day(r,d){return '<h3>'+esc(r.name)+'</h3><p><strong>Day '+d.n+': '+esc(d.place)+'</strong></p><p>'+esc(d.act)+'</p><p>'+esc(d.about)+'</p><p>Distance: '+d.km+' km<br>Cost before transport: A$'+d.cost+' (€'+Math.round(d.cost*.6)+'), running A$'+d.run+' (€'+Math.round(d.run*.6)+')<br>Stay: '+(d.h?'<a href="#route-map" data-hostel="'+d.h+'">hostel in '+esc(d.place)+'</a>':'campsite or motel')+'</p>'}
 function show(m,id){
  m.marks.forEach(function(x){x.remove()});m.marks=[];if(m.p)m.p.remove();
  var sel=m.routes.filter(function(r){return id==='all'||r.id===id}),b=new maplibregl.LngLatBounds();
@@ -29,7 +29,7 @@ function make(box){
   var m={box:box,routes:res[0],hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:true})};
   m.map.addControl(new maplibregl.NavigationControl());
   m.map.on('load',function(){m.routes.forEach(function(r){m.map.addSource(r.id,{type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:r.line}}});m.map.addLayer({id:r.id,type:'line',source:r.id,paint:{'line-color':r.color,'line-width':5},layout:{'line-cap':'round','line-join':'round'}});
-    m.map.on('click',r.id,function(e){pop(m,e.lngLat,'<h3>'+esc(r.name)+'</h3>'+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+'</p>'}).join(''))})});
+    m.map.on('click',r.id,function(e){pop(m,e.lngLat,'<h3>'+esc(r.name)+'</h3>'+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+' (€'+Math.round(x.cost*.6)+') '+esc(x.about)+'</p>'}).join(''))})});
    show(m,box.dataset.route);ok(m)})})})}
 var hero=document.querySelector('[data-auto]');
 document.addEventListener('click',function(e){
