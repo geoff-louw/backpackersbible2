@@ -735,6 +735,9 @@
       // Only fall back if the map never managed to load AND the browser is
       // genuinely offline. A single failed tile (status 0) on a slow or flaky
       // connection must not replace a working map with the fallback image.
+      // Faster mouse-wheel and Ctrl + scroll zoom
+      map.scrollZoom.setWheelZoomRate(1 / 120);
+      map.scrollZoom.setZoomRate(1 / 40);
       let mapHasLoaded = false;
       map.on('load', () => { mapHasLoaded = true; });
       // v6.1: the downloaded offline app can draw this map with no signal, so one early error (for example a tile
