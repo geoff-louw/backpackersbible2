@@ -39,4 +39,13 @@ document.addEventListener('click',function(e){
  make(hero).then(function(m){
   if(t.dataset.r){show(m,t.dataset.r);document.querySelectorAll('[data-r]').forEach(function(b){var on=b===t;b.classList.toggle('map-filter-btn--active',on);b.setAttribute('aria-pressed',on)})}
   else{var f=m.hostels.find(function(x){return x.properties.id===t.dataset.hostel});if(f){m.map.jumpTo({center:f.geometry.coordinates,zoom:12});pop(m,f.geometry.coordinates,hostel(f.properties))}}})});
+
+if(window.innerWidth>=1024&&'IntersectionObserver' in window){
+ var ev=['pointermove','pointerdown','wheel','keydown','touchstart','scroll'],seen=[],go=false;
+ var run=function(){if(go)seen.splice(0).forEach(function(b){io.unobserve(b);make(b)})};
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){var i=seen.indexOf(x.target);if(x.isIntersecting&&i<0)seen.push(x.target);if(!x.isIntersecting&&i>-1)seen.splice(i,1)});run()},{rootMargin:'200px'});
+ var first=function(){go=true;ev.forEach(function(n){window.removeEventListener(n,first)});run()};
+ ev.forEach(function(n){window.addEventListener(n,first,{passive:true})});
+ document.querySelectorAll('.bbr-map').forEach(function(b){io.observe(b)});
+}
 })();
