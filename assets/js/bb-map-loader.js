@@ -300,7 +300,7 @@
       window.addEventListener('message', onMsg);
 
       var s = document.createElement('script');
-      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.5';
+      s.src = ds.mapScript || '/assets/js/hostel-map.js?v=6.7';
       s.onerror = function () {
         window.removeEventListener('message', onMsg);
         // Put the poster back so the visitor still sees a map image
@@ -494,6 +494,6 @@
 /* Australia only: Itineraries and Working holidays buttons in the map filter row */
 if (/^\/australia\/en\//.test(location.pathname)) {
   var bbModes = document.createElement('script');
-  bbModes.src = '/australia/assets/js/australia-modes.js?v=2';
+  bbModes.src = '/australia/assets/js/australia-modes.js?v=4';
   document.head.appendChild(bbModes);
 }
