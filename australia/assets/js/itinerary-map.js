@@ -139,8 +139,11 @@ function showWork(m,id){var tag=id.split(':')[1];close(m);if(m.panel){m.panel.re
  var b=new maplibregl.LngLatBounds();m.work.forEach(function(f){var p=f.properties,c=f.geometry.coordinates;if(tag&&(p.tags||[]).indexOf(tag)<0)return;b.extend(c);
   var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||'/assets/icons/work-pin.svg',className:'bb-marker-icon',alt:'',width:24,height:24});box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);
   box.onclick=function(ev){ev.stopPropagation();pop(m,c,buildPopup(p))};m.marks.push(new maplibregl.Marker({element:(box.classList.add('bbr-mine'),box)}).setLngLat(c).addTo(m.map))});
- if(m.marks.length)m.map.fitBounds(b,{padding:60,maxZoom:9,duration:0})}
+ if(m.marks.length)m.map.fitBounds(b,{padding:60,maxZoom:9,duration:700})}
 function show(m,id){
+ if(id==='hosts'){show(m,'none');m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties,box=el('div',{className:'bb-marker bbr-mine'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:24,height:24});
+  box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);box.onclick=function(ev){ev.stopPropagation();pop(m,c,hostel(p))};m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))});
+  m.sel='hosts';if(m.box.hasAttribute('data-auto'))m.map.easeTo({center:[134,-27],zoom:phone()?2.6:3.4,duration:800});return}
  if(id==='none'){close(m);if(m.panel){m.panel.remove();m.panel=null}m.marks.forEach(function(x){x.remove()});m.marks=[];
   m.routes.forEach(function(r){m.map.setLayoutProperty(r.id,'visibility','none')});m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','none')})});return}
  if(id.indexOf('work')===0)return showWork(m,id);
@@ -152,7 +155,7 @@ function show(m,id){
  m.routes.forEach(function(r){m.map.setLayoutProperty(r.id,'visibility',sel.indexOf(r)<0?'none':'visible')});
  function put(e,c,label,html,opt){e.setAttribute('aria-label',label);e.onclick=function(ev){ev.stopPropagation();pop(m,c,html)};e.classList.add('bbr-mine');opt.element=e;m.marks.push(new maplibregl.Marker(opt).setLngLat(c).addTo(m.map))}
  function mark(c,txt,label,rest,html,off){put(el('button',{type:'button',className:'bbr-day'+(rest?' bbr-day--rest':''),textContent:txt}),c,label,html,{offset:off||[0,0]})}
- m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties;if(id!=='all'&&!sel[0].days.some(function(d){return Math.hypot(d.c[0]-c[0],d.c[1]-c[1])<.15}))return;
+ m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties;if(id==='all'||!sel[0].days.some(function(d){return Math.hypot(d.c[0]-c[0],d.c[1]-c[1])<.15}))return;
   var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:32,height:32});
   box.setAttribute('role','button');box.tabIndex=0;box.appendChild(img);box.appendChild(el('div',{className:'bb-marker-label',textContent:p.name}));put(box,c,p.name+', click for details',hostel(p),{anchor:'left'})});
  var pinOff={};sel.forEach(function(r){var prev,i=0;if(r.kml)r.line.forEach(function(l){l.forEach(function(q){b.extend(q)})});r.days.forEach(function(d){b.extend(d.c);var c=d.c,off;if(d.spot){}else if(d.km&&prev)c=d.at||[(prev[0]+d.c[0])/2,(prev[1]+d.c[1])/2];else{off=[28*(i%4)-42,-28-28*Math.floor(i/4)];i++}
@@ -164,7 +167,7 @@ function show(m,id){
   t.html+=id==='all'?'<p><strong>'+e[1]+': '+esc(d.place)+'</strong> '+title(r)+r.days.length+' days</p>':day(r,d,m)})});
  Object.keys(tags).forEach(function(k){var t=tags[k],w=t.words.join(' · ');put(el('button',{type:'button',className:'bbr-tag',textContent:w}),t.c,w+' of route, click for details',t.html,{offset:t.off,anchor:'top'})});
  if(id!=='all')m.panel=panel(m,sel[0]);
- m.map.fitBounds(b,{padding:{top:60,right:60,left:id!=='all'&&!phone()?340:60,bottom:id!=='all'&&phone()?250:60},maxZoom:13,duration:0})}
+ m.map.fitBounds(b,{padding:{top:60,right:60,left:id!=='all'&&!phone()?340:60,bottom:id!=='all'&&phone()?250:60},maxZoom:13,duration:700})}
 function draw(m,res){regions(m,res[2]);m.routes.slice().sort(function(x,y){return y.days.length-x.days.length}).forEach(function(r){m.map.addSource(r.id,{type:'geojson',data:{type:'Feature',geometry:r.kml?{type:'MultiLineString',coordinates:r.line}:{type:'LineString',coordinates:r.line}}});m.map.addLayer({id:r.id,type:'line',source:r.id,paint:{'line-color':r.color,'line-width':5},layout:{'line-cap':'round','line-join':'round'}});
     m.map.on('click',r.id,function(e){var s=segment(r,e.lngLat);return pop(m,e.lngLat,day(r,s[0],m,s[1]));pop(m,e.lngLat,title(r)+''+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+' (€'+Math.round(x.cost*.6)+') '+esc(x.about)+'</p>'}).join(''))})});
    }
