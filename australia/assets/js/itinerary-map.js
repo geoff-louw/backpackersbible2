@@ -73,8 +73,8 @@ function phone(){return matchMedia('(max-width:767px)').matches}
 function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
 function load(){return ready||(ready=new Promise(function(ok,no){
  document.head.appendChild(el('link',{rel:'stylesheet',href:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css'}));
- var s=el('script',{src:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js',onload:ok,onerror:no});document.head.appendChild(s)
-}).then(function(){return Promise.all(['itineraries.json','hostels.json','regions.json'].map(function(f){return fetch(B+f).then(function(r){return r.json()})}))}))}
+ if(window.maplibregl)return ok();var s=el('script',{src:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js',onload:ok,onerror:no});document.head.appendChild(s)
+}).then(function(){return Promise.all(['itineraries.json','hostels.json','regions.json','work.json'].map(function(f){return fetch(B+f).then(function(r){return r.json()})}))}))}
 function close(m){if(m.p){m.p.remove();m.p=null}if(m.sheet){m.sheet.remove();m.sheet=null}}
 function pop(m,c,h){close(m);if(m.panel)m.panel.set(false);
  if(h.indexOf('class="bb-popup"')<0)h='<div class="bb-popup">'+h+'</div>';
@@ -133,7 +133,15 @@ function panel(m,r){
  var p=el('div',{className:'bbr-panel'}),b=el('button',{type:'button',className:'bbr-panel-head'}),body=el('div',{className:'bbr-panel-body',innerHTML:r.info});
  p.set=function(open){body.hidden=!open;b.setAttribute('aria-expanded',open);b.textContent=r.name+': start '+(open?'▾':'▸')};
  b.onclick=function(){if(body.hidden)close(m);p.set(body.hidden)};p.appendChild(b);p.appendChild(body);p.set(true);m.box.appendChild(p);return p}
+function showWork(m,id){var tag=id.split(':')[1];close(m);if(m.panel){m.panel.remove();m.panel=null}
+ m.marks.forEach(function(x){x.remove()});m.marks=[];m.sel=id;
+ m.routes.forEach(function(r){m.map.setLayoutProperty(r.id,'visibility','none')});m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','none')})});
+ var b=new maplibregl.LngLatBounds();m.work.forEach(function(f){var p=f.properties,c=f.geometry.coordinates;if(tag&&(p.tags||[]).indexOf(tag)<0)return;b.extend(c);
+  var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||'/assets/icons/work-pin.svg',className:'bb-marker-icon',alt:'',width:24,height:24});box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);
+  box.onclick=function(ev){ev.stopPropagation();pop(m,c,buildPopup(p))};m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))});
+ if(m.marks.length)m.map.fitBounds(b,{padding:60,maxZoom:9,duration:0})}
 function show(m,id){
+ if(id.indexOf('work')===0)return showWork(m,id);
  if(m.panel){m.panel.remove();m.panel=null}
  m.sel=id;(m.ends||[]).forEach(function(p){p.remove()});m.ends=[];
  m.marks.forEach(function(x){x.remove()});m.marks=[];close(m);
@@ -159,7 +167,7 @@ function make(box){
  if(box.m)return box.m;
  return box.m=load().then(function(res){return new Promise(function(ok){
   var d=el('div',{className:'bbr-live'});d.setAttribute('role','region');d.setAttribute('aria-label','Interactive itinerary map of Australia with daily distances, costs, activities and hostels. The routes are also written out on this page.');box.innerHTML='';box.appendChild(d);
-  var m={box:box,routes:res[0],hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:matchMedia('(pointer:coarse)').matches})};
+  var m={box:box,routes:res[0],work:res[3].features,hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:matchMedia('(pointer:coarse)').matches})};
   m.map.scrollZoom.setWheelZoomRate(1/120);m.map.scrollZoom.setZoomRate(1/40);
   var tip=el('div',{textContent:'Hold Ctrl and scroll'}),timer;tip.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.75);color:#fff;padding:10px 16px;border-radius:8px;z-index:5;pointer-events:none;display:none';box.appendChild(tip);
   d.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey){tip.style.display='none';return}if(!(e.deltaMode===1||(!e.deltaX&&Number.isInteger(e.deltaY)&&Math.abs(e.deltaY)>=40))){e.stopPropagation();tip.style.display='block';clearTimeout(timer);timer=setTimeout(function(){tip.style.display='none'},1500)}},{capture:true,passive:true});
@@ -168,9 +176,10 @@ function make(box){
     m.map.on('click',r.id,function(e){var s=segment(r,e.lngLat);return pop(m,e.lngLat,day(r,s[0],m,s[1]));pop(m,e.lngLat,title(r)+''+r.info+r.days.map(function(x){return '<p>Day '+x.n+': '+esc(x.place)+', '+x.km+' km. '+esc(x.act)+'. A$'+x.cost+' (€'+Math.round(x.cost*.6)+') '+esc(x.about)+'</p>'}).join(''))})});
    controls(m);show(m,box.dataset.route);ok(m)})})})}
 var hero=document.querySelector('[data-auto]');
+window.BBR={make:make,show:show};
 function press(id){document.querySelectorAll('[data-r]').forEach(function(x){var on=x.dataset.r===id;x.classList.toggle('map-filter-btn--active',on);x.setAttribute('aria-pressed',on)})}
 document.addEventListener('click',function(e){
- var t=e.target.closest('.load-map-btn,[data-r],[data-hostel],[data-go]');if(!t)return;
+ var t=e.target.closest('.load-map-btn,[data-r],[data-hostel],[data-go]');if(!t||(!hero&&!t.closest('.bbr-map')))return;
  if(t.matches('.load-map-btn'))return make(t.parentNode);
  e.preventDefault();
  var box=t.closest('.bbr-map')||hero;
