@@ -18,7 +18,7 @@ function start(){
  var bIt=btn('Itineraries','#6A1B9A','#fff'),bWork=btn('Work','#00796B','#fff'),bHost=btn('Hostels','#ffd400','#000');
  var bar=row.closest('.map-filter-bar'),pins=document.createElement('div');pins.className='bbr-modes';pins.setAttribute('role','group');pins.setAttribute('aria-label','Choose what the map shows');
  [bHost,bIt,bWork].forEach(function(b){pins.appendChild(b)});bar.insertBefore(pins,bar.firstChild);bar.classList.add('bbr-bar');
- function load(){return lib||(lib=new Promise(function(ok,no){if(window.BBR)return ok();var s=document.createElement('script');s.src='/australia/assets/js/itinerary-map.js?v=21';s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
+ function load(){return lib||(lib=new Promise(function(ok,no){if(window.BBR)return ok();var s=document.createElement('script');s.src='/australia/assets/js/itinerary-map.js?v=22';s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
  var wrap=document.getElementById('bb-map-wrap'),hidden=[];
  function hostMap(){return new Promise(function(ok){if(window.BB_MAP)return ok(window.BB_MAP);var b=document.getElementById('bb-map-load-btn');if(b)b.click();var t=setInterval(function(){if(window.BB_MAP){clearInterval(t);ok(window.BB_MAP)}},150)})}
  function tidy(map,on){wrap.classList.toggle('bbr-modes-on',on);
