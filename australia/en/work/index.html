@@ -104,7 +104,7 @@
 <!-- bb-map-hints:start (written by optimise-map-loading.mjs - safe to re-run) -->
 <link rel="preconnect" href="https://unpkg.com">
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
-<link rel="preload" href="/assets/js/hostel-map.js?v=6.4" as="script" media="(min-width: 1024px)" fetchpriority="low">
+<link rel="preload" href="/assets/js/hostel-map.js?v=6.7" as="script" media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.js" as="script" media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css" as="style" media="(min-width: 1024px)" fetchpriority="low">
 <link rel="preload" href="/australia/assets/data/hostels.json" as="fetch" crossorigin media="(min-width: 1024px)" fetchpriority="low">
@@ -511,7 +511,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 
 <!-- Map description -->
 <div class="map-description" id="work-map-description">
-  <span class="map-description__text"><strong>WORK FINDER:</strong> Find places where backpackers work in Australia. Filter by state, month and type of work, then tap a pin for contact details. A listing is not a job offer or a recommendation, so ring ahead and check pay and conditions.</span>
+  <span class="map-description__text"><strong>WORK FINDER:</strong> Find places where backpackers work in Australia on our interactive map. Tap a pin for job details and contacts, and check the pay. Use the buttons to choose work, or switch to Hostels for beds, or Itineraries for routes.</span>
 </div>
 
 <h2 class="sr-only">Search Australian working holiday jobs</h2>
@@ -543,7 +543,7 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
   data-bearing="0"
   data-hostels-url="/australia/assets/data/work.json"
   data-regions-url="data:application/json,{}"
-  data-map-script="/assets/js/hostel-map.js?v=6.6"
+  data-map-script="/assets/js/hostel-map.js?v=6.7"
   data-terrain=""
   data-locate-bounds="112,-44,154,-9"
   data-vibe-grow="off"
@@ -1499,5 +1499,6 @@ document.addEventListener('keydown', function (e) {
   }
 });
 </script>
+<script src="/australia/assets/js/australia-modes.js?v=3" defer></script>
 </body>
 </html>
