@@ -738,6 +738,7 @@
       // Faster mouse-wheel and Ctrl + scroll zoom
       map.scrollZoom.setWheelZoomRate(1 / 120);
       map.scrollZoom.setZoomRate(1 / 40);
+      window.BB_MAP = map; // shared with the Itineraries and Working holidays modes
       let mapHasLoaded = false;
       map.on('load', () => { mapHasLoaded = true; });
       // v6.1: the downloaded offline app can draw this map with no signal, so one early error (for example a tile
