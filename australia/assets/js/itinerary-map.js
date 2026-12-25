@@ -69,7 +69,32 @@ function buildPopup(h, nbHref) {
         <div class="bb-popup-info">${h.info||''}${more}</div>
       </div>`;
   }
-function phone(){return matchMedia('(max-width:767px)').matches}
+const FILTER_THRESHOLD = 7;
+        // Button names that differ from the names used in hostels.json: 'surfers' button = 'surf' tag, and so on.
+        // The earlier guest-review ratings use a 1-10 scale on which 5 or more is already a genuine party hostel
+        // (the 8.5s are the big Barcelona party hostels) and only a handful of hostels in Spain reach 7. So these
+        // three filters have their own cut-offs; every other score-based filter still uses the threshold above.
+        const FILTER_THRESHOLDS = { party: 5, activities: 4, solo_women: 5 };
+        const FILTER_ALIASES = { surfers: ['surf'], digital_nomad: ['digital_nomads'], digital_nomads: ['digital_nomad'], flashpackers: ['flashpacker'] };
+        function featureMatches(p, key) {
+          if (!key || key === 'all') return true;
+          if (p[key] === true) return true;
+          const base = String(key).replace(/^is_/, '');
+          const names = [base].concat(FILTER_ALIASES[base] || []);
+          return names.some(function (n) {
+            if (p['is_' + n] === true) return true;
+            if (p.priceBand === n) return true;
+            if (Array.isArray(p.tags) && p.tags.indexOf(n) !== -1) return true;
+            const s = p.scores && p.scores[n];
+            const cut = FILTER_THRESHOLDS[n] !== undefined ? FILTER_THRESHOLDS[n] : FILTER_THRESHOLD;
+            return typeof s === 'number' && s >= cut;
+          });
+        }
+
+        // Several filters can be active at once and a hostel must match ALL of them
+        // (e.g. 'party' + 'surfers' = party hostels that are also good for surfers).
+        // Accepts an array, a comma-separated string ('party,surfers'), 'all' or empty.
+        function phone(){return matchMedia('(max-width:767px)').matches}
 function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
 function load(){return ready||(ready=new Promise(function(ok,no){
  document.head.appendChild(el('link',{rel:'stylesheet',href:'https://unpkg.com/maplibre-gl@4.1.3/dist/maplibre-gl.css'}));
@@ -133,15 +158,15 @@ function panel(m,r){
  var p=el('div',{className:'bbr-panel'}),b=el('button',{type:'button',className:'bbr-panel-head'}),body=el('div',{className:'bbr-panel-body',innerHTML:r.info});
  p.set=function(open){body.hidden=!open;b.setAttribute('aria-expanded',open);b.textContent=r.name+': start '+(open?'▾':'▸')};
  b.onclick=function(){if(body.hidden)close(m);p.set(body.hidden)};p.appendChild(b);p.appendChild(body);p.set(true);m.box.appendChild(p);return p}
-function showWork(m,id){var tag=id.split(':')[1];close(m);if(m.panel){m.panel.remove();m.panel=null}
+function showWork(m,id){var tags=(id.split(':')[1]||'').split(',').filter(Boolean);close(m);if(m.panel){m.panel.remove();m.panel=null}
  m.marks.forEach(function(x){x.remove()});m.marks=[];m.sel=id;
  m.routes.forEach(function(r){m.map.setLayoutProperty(r.id,'visibility','none')});m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','none')})});
- var b=new maplibregl.LngLatBounds();m.work.forEach(function(f){var p=f.properties,c=f.geometry.coordinates;if(tag&&(p.tags||[]).indexOf(tag)<0)return;b.extend(c);
+ var b=new maplibregl.LngLatBounds();m.work.forEach(function(f){var p=f.properties,c=f.geometry.coordinates;if(!tags.every(function(t){return (p.tags||[]).indexOf(t)>-1}))return;b.extend(c);
   var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||'/assets/icons/work-pin.svg',className:'bb-marker-icon',alt:'',width:24,height:24});box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);
   box.onclick=function(ev){ev.stopPropagation();pop(m,c,buildPopup(p))};m.marks.push(new maplibregl.Marker({element:(box.classList.add('bbr-mine'),box)}).setLngLat(c).addTo(m.map))});
  if(m.marks.length)m.map.fitBounds(b,{padding:60,maxZoom:9,duration:700})}
 function show(m,id){
- if(id==='hosts'){show(m,'none');m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties,box=el('div',{className:'bb-marker bbr-mine'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:24,height:24});
+ if(id.indexOf('hosts')===0){var keys=(id.split(':')[1]||'').split(',').filter(Boolean);show(m,'none');m.hostels.filter(function(f){return keys.every(function(k){return featureMatches(f.properties,k)})}).forEach(function(f){var c=f.geometry.coordinates,p=f.properties,box=el('div',{className:'bb-marker bbr-mine'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:24,height:24});
   box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);box.onclick=function(ev){ev.stopPropagation();pop(m,c,hostel(p))};m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))});
   m.sel='hosts';if(m.box.hasAttribute('data-auto'))m.map.easeTo({center:[134,-27],zoom:phone()?2.6:3.4,duration:800});return}
  if(id==='none'){close(m);if(m.panel){m.panel.remove();m.panel=null}m.marks.forEach(function(x){x.remove()});m.marks=[];
