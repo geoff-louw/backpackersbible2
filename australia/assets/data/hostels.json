@@ -2247,7 +2247,7 @@
         "address": "6 Khalick St, East Side NT 0870, Australia",
         "phone": "+61889528686",
         "website": "www.asecret.com.au",
-        "info": "A quirky green pocket in the desert, a little way out from the centre of Alice Springs. There's a pool, a garden with hammocks, a well-equipped shared kitchen and some wonderfully odd places to sleep, including a converted bus. Guests keep coming back to the same two points: the friendly, helpful staff and how clean it is for the money. The tour desk can sort out Uluru and the West MacDonnells. Choose it for calm evenings rather than big ones.",
+        "info": "",
         "anchor": "/australia/en/hostels/red-centre#alices-secret-travellers-inn",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/80548/alice-s-secret-travellers-inn/",
@@ -2255,27 +2255,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [
-          "guest_kitchen",
-          "best_value",
-          "peaceful"
-        ],
-        "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html",
-        "is_best_overall": true,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": true,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": true,
-        "is_ethical": false,
-        "is_adventure": true,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html"
       }
     },
     {
@@ -2294,7 +2275,7 @@
         "address": "50 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61415611398",
         "website": "comfortinndarwin.com",
-        "info": "More motel than backpackers, this small property on Mitchell Street suits anyone who wants a private room and bathroom without leaving the action. There's an outdoor pool, and the shops and bars are close by. Check where reception is before you arrive, as check-in may be around the corner on Smith Street.",
+        "info": "",
         "anchor": "/australia/en/hostels/darwin-top-end#comfort-inn-darwin",
         "googleRating": "2.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323161/comfort-inn-darwin/",
@@ -2303,22 +2284,7 @@
           "darwin-top-end"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/dch-on-mitchell.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "booking": "https://www.booking.com/hotel/au/dch-on-mitchell.html"
       }
     },
     {
@@ -2337,7 +2303,7 @@
         "address": "88 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61423263114",
         "website": "www.darwinhostel.com",
-        "info": "A no-frills option on Mitchell Street with a pool, barbecue area, laundry and tour desk. The central spot is its strongest card. Reviews are mixed, especially about tidiness in the shared areas, so read the recent ones before committing to a long stay.",
+        "info": "",
         "anchor": "/australia/en/hostels/darwin-top-end#darwin-hostel",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305542/darwin-hostel/",
@@ -2345,25 +2311,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [
-          "guest_kitchen"
-        ],
-        "booking": "https://www.booking.com/hotel/au/darwin-hostel.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/darwin-hostel.html"
       }
     },
     {
@@ -2382,7 +2331,7 @@
         "address": "Unit 7/52 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61889892979",
         "website": "momdarwin.net.au",
-        "info": "Subtlety isn't the point here. MOM is an adults-only party hostel with two pools, an onsite bar and café and a crowd that's easy to fall in with. Mitchell Street is on the doorstep, so you can be out in moments. Staff score well and the location even better. Light sleepers should be warned: noise is part of the package, and you may hear it long after midnight. If you want Darwin loud and sociable, start here.",
+        "info": "",
         "anchor": "/australia/en/hostels/darwin-top-end#mom-darwin",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/309993/mom-darwin/",
@@ -2390,26 +2339,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [
-          "guest_kitchen",
-          "activities"
-        ],
-        "booking": "https://www.booking.com/hotel/au/mom-darwin.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": true,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mom-darwin.html"
       }
     },
     {
@@ -2428,7 +2359,7 @@
         "address": "Ayers Rock Resort, 317 Yulara Dr, Yulara NT 0872, Australia",
         "phone": "+611300134044",
         "website": "www.ayersrockresort.com.au",
-        "info": "Sleeping near Uluru is rarely cheap, and this part of Ayers Rock Resort is one of the more affordable ways to do it, with lodge dorms as well as hotel rooms. You get an outdoor pool, a cook-your-own barbecue bar with live entertainment, self-catering facilities and free airport transfers. The resort's free activities help fill the hours between sunrise and sunset trips. Book well ahead in the cooler months, and don't expect city hostel prices.",
+        "info": "",
         "anchor": "/australia/en/hostels/red-centre#outback-hotel",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/332513/outback-lodge-ayers-rock-resort/",
@@ -2436,26 +2367,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [
-          "guest_kitchen",
-          "activities"
-        ],
-        "booking": "https://www.booking.com/hotel/au/outback-pioneer.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": true,
-        "is_nature": true,
-        "is_cultural": true,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/outback-pioneer.html"
       }
     },
     {
@@ -2474,7 +2387,7 @@
         "address": "26 Parsons St, Alice Springs NT 0870, Australia",
         "phone": "+61889528855",
         "website": "redrockhostel.com.au",
-        "info": "You may know this one as the old Alice Springs YHA. It sits a short stroll from Todd Mall, with an outdoor pool for the afternoon heat, barbecues, a garden, a games room and bikes to hire. It's a practical, central base before or after a Red Centre tour.",
+        "info": "",
         "anchor": "/australia/en/hostels/red-centre#red-rock-hostel",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16567/red-rock-hostel/",
@@ -2482,26 +2395,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [
-          "guest_kitchen",
-          "best_value"
-        ],
-        "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html",
-        "is_best_overall": false,
-        "is_value": true,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": true,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html"
       }
     },
     {
@@ -2520,7 +2415,7 @@
         "address": "4 Harriet Pl, Darwin City NT 0800, Australia",
         "phone": "+61423263114",
         "website": "www.thecozydarwin.com",
-        "info": "Set on Harriet Place, about ten minutes' walk from the centre and a step back from the Mitchell Street racket. There's a shared kitchen, lounge, garden and free bikes, and it's aimed at younger backpackers. Budget travellers may like the price, but opinions on the bathrooms differ sharply.",
+        "info": "",
         "anchor": "/australia/en/hostels/darwin-top-end#the-cozy-hostel",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/312775/the-cozy-hostel/",
@@ -2528,26 +2423,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [
-          "guest_kitchen",
-          "budget"
-        ],
-        "booking": "https://www.booking.com/hotel/au/the-cozy-hostel.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": false,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": true,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-cozy-hostel.html"
       }
     },
     {
@@ -2566,7 +2443,7 @@
         "address": "69 Mitchell St, Darwin City NT 0810, Australia",
         "phone": "+61889815221",
         "website": "www.youthshack.com.au",
-        "info": "Youth Shack puts you right on Mitchell Street, in the thick of Darwin's nightlife. Expect a pool, a bar with music, free breakfast, a communal kitchen, a tour desk and plenty of people ready to go out. The catch is cleanliness, which guests score poorly. Come for the company and the location, not for a polished room or an early night.",
+        "info": "",
         "anchor": "/australia/en/hostels/darwin-top-end#youth-shack",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305812/youth-shack-backpackers/",
@@ -2574,25 +2451,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [
-          "guest_kitchen"
-        ],
-        "booking": "https://www.booking.com/hotel/au/youth-shack.html",
-        "is_best_overall": false,
-        "is_value": false,
-        "is_party": true,
-        "is_chill": false,
-        "is_solo_women": false,
-        "is_digital_nomad": false,
-        "is_surfer": false,
-        "is_safety": false,
-        "is_amenities": false,
-        "is_ethical": false,
-        "is_adventure": false,
-        "is_nature": false,
-        "is_cultural": false,
-        "is_cheapest": false,
-        "is_camping": false
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/youth-shack.html"
       }
     },
     {
@@ -4923,8 +4783,7 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen",
-          "budget"
+          "guest_kitchen"
         ],
         "is_best_overall": false,
         "is_value": false,
@@ -4968,8 +4827,7 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen",
-          "budget"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/adelaide-travellers-inn-backpackers-hostel.html",
         "is_best_overall": false,
@@ -5014,8 +4872,7 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html",
         "is_best_overall": false,
@@ -5189,10 +5046,7 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [
-          "best_value",
-          "activities"
-        ],
+        "tags": [],
         "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html",
         "is_best_overall": false,
         "is_value": true,
@@ -5236,10 +5090,7 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value",
-          "peaceful",
-          "eco"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html",
         "is_best_overall": true,
@@ -5283,12 +5134,7 @@
           "south-australia"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value",
-          "peaceful",
-          "eco",
-          "surfers",
-          "activities"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html",
         "is_best_overall": true,
@@ -5332,10 +5178,7 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value",
-          "peaceful",
-          "activities"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html",
         "is_best_overall": true,
@@ -5378,9 +5221,7 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [
-          "best_value"
-        ],
+        "tags": [],
         "booking": "https://www.booking.com/hotel/au/pod-inn.html",
         "is_best_overall": false,
         "is_value": true,
@@ -5422,10 +5263,7 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [
-          "best_value",
-          "peaceful"
-        ],
+        "tags": [],
         "booking": "https://www.booking.com/hotel/au/alabama-hobart.html",
         "is_best_overall": true,
         "is_value": true,
@@ -5512,9 +5350,7 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen",
-          "budget",
-          "activities"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/the-pickled-frog-hobart.html",
         "is_best_overall": false,
@@ -5600,9 +5436,7 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen",
-          "eco",
-          "activities"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/montgomerys-private.html",
         "is_best_overall": false,
