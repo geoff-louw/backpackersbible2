@@ -61,5 +61,86 @@
     "activities": 6.5,
     "value": 8.0,
     "friendliness": 10
+  },
+  "adelaide-backpackers-and-travellers-inn": {
+    "name": "ADELAIDE BACKPACKERS AND TRAVELLERS INN",
+    "location": 8.0,
+    "partyness": 3,
+    "cleanliness": 5.0,
+    "activities": 2,
+    "value": 6.0,
+    "friendliness": 6.0
+  },
+  "adelaide-travellers-inn-backpackers-hostel": {
+    "name": "ADELAIDE TRAVELLERS INN BACKPACKERS HOSTEL",
+    "location": 7.0,
+    "partyness": 4,
+    "cleanliness": 5.8,
+    "activities": 3,
+    "value": 6.5,
+    "friendliness": 6.8
+  },
+  "base-camp-hostel": {
+    "name": "BASE CAMP HOSTEL",
+    "location": 8.5,
+    "partyness": 4,
+    "cleanliness": 8.0,
+    "activities": 3,
+    "value": 8.0,
+    "friendliness": 8.8
+  },
+  "econo-lodge-east-adelaide": {
+    "name": "ECONO LODGE EAST ADELAIDE",
+    "location": 8.5,
+    "partyness": 1,
+    "cleanliness": 8.0,
+    "activities": 1.5,
+    "value": 8.0,
+    "friendliness": 8.2
+  },
+  "port-adelaide-backpackers": {
+    "name": "PORT ADELAIDE BACKPACKERS",
+    "location": 6.0,
+    "partyness": 3,
+    "cleanliness": 6.8,
+    "activities": 2,
+    "value": 6.5,
+    "friendliness": 6.8
+  },
+  "shingos-backpackers": {
+    "name": "SHINGO'S BACKPACKERS",
+    "location": 7.5,
+    "partyness": 3,
+    "cleanliness": 6.0,
+    "activities": 2,
+    "value": 7.0,
+    "friendliness": 6.5
+  },
+  "tequila-sunrise-hostel-adelaide": {
+    "name": "TEQUILA SUNRISE HOSTEL ADELAIDE",
+    "location": 9.0,
+    "partyness": 7.5,
+    "cleanliness": 7.5,
+    "activities": 7,
+    "value": 8.2,
+    "friendliness": 8.2
+  },
+  "yha-adelaide-central": {
+    "name": "YHA ADELAIDE CENTRAL",
+    "location": 9.4,
+    "partyness": 4,
+    "cleanliness": 8.8,
+    "activities": 6,
+    "value": 8.8,
+    "friendliness": 9.0
+  },
+  "yha-port-elliot-beach-house": {
+    "name": "YHA PORT ELLIOT BEACH HOUSE",
+    "location": 9.6,
+    "partyness": 2.5,
+    "cleanliness": 9.6,
+    "activities": 7.5,
+    "value": 9.0,
+    "friendliness": 9.6
   }
 }

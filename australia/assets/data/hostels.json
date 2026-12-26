@@ -4782,7 +4782,24 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [
+          "guest_kitchen"
+        ],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": true,
+        "is_camping": false
       }
     },
     {
@@ -4809,8 +4826,25 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/adelaide-travellers-inn-backpackers-hostel.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/adelaide-travellers-inn-backpackers-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": true,
+        "is_camping": false
       }
     },
     {
@@ -4837,8 +4871,25 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4866,7 +4917,22 @@
           "adelaide"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/econo-lodge-east-adelaide.html"
+        "booking": "https://www.booking.com/hotel/au/econo-lodge-east-adelaide.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4893,8 +4959,25 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/port-adelaide-backpackers.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/port-adelaide-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4921,7 +5004,22 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4949,7 +5047,22 @@
           "adelaide"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4976,8 +5089,25 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5003,8 +5133,25 @@
         "regions": [
           "south-australia"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": true,
+        "is_adventure": true,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
