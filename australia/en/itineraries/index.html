@@ -489,10 +489,36 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
 <div class="header-spacer" aria-hidden="true"></div>
 
 <main id="main-content">
+
 <style>@media(min-width:1024px){.bbr-map .load-map-btn{display:none!important}}.bbr-map{position:relative;min-height:420px}.bbr-map picture img{width:100%;height:570px;object-fit:cover;display:block}.bbr-live{height:570px}</style>
+
 <div class="map-description" id="itinerary-map-description"><span class="map-description__text"><strong>BACKPACKER MAP:</strong> Explore our interactive map to find the best hostels in Australia, scored by fellow travellers, with contact details. Plan an itinerary or find work.</span></div>
-<div class="map-filter-bar"><div class="map-filter-bar__scroll"><div class="map-filter-bar__row" role="toolbar" aria-label="Choose a route"><button type="button" class="map-filter-btn map-filter-btn--active" style="background:#ffd400;color:#000" data-r="all" aria-pressed="true">★ All routes</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="sydney-5-days" aria-pressed="false">5 Days: Sydney City Stay</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="melbourne-5-days" aria-pressed="false">5 Days: Melbourne</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="whitsundays-to-cairns" aria-pressed="false">10 Days: Whitsundays to Cairns</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="sydney-to-cairns" aria-pressed="false">3 Weeks: Sydney to Cairns</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="melbourne-to-adelaide" aria-pressed="false">10 Days: Melbourne to Adelaide</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="perth-to-broome" aria-pressed="false">4 Weeks: Perth to Broome</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="red-centre" aria-pressed="false">7 Days: Uluru and the Red Centre</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="party-tour" aria-pressed="false">2 Weeks: The Party Hostel Tour</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="shoestring" aria-pressed="false">2 Weeks: The Shoestring Tour</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="accessible-australia" aria-pressed="false">8 Days: Accessible Australia</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="flashpacker" aria-pressed="false">2 Weeks: The Flashpacker’s Australia</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="big-lap" aria-pressed="false">3 Months: The Big Lap</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="road-less-travelled" aria-pressed="false">20 Days: The Road Less Travelled</button></div></div></div>
-<section id="route-map"><div class="bbr-map" data-route="all" data-auto><picture><source media="(max-width:767px)" srcset="/australia/assets/images/australia_backpackers_map_mobile.webp"><img src="/australia/assets/images/australia_backpackers_map.webp" alt=""></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
+
+<div class="map-filter-bar">
+<div class="map-filter-bar__scroll">
+<div class="map-filter-bar__row" role="toolbar" aria-label="Choose a route">
+
+<button type="button" class="map-filter-btn map-filter-btn--active" style="background:#ffd400;color:#000" data-r="all" aria-pressed="true">★ All routes</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="sydney-5-days" aria-pressed="false">5 Days: Sydney City Stay</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="melbourne-5-days" aria-pressed="false">5 Days: Melbourne</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="whitsundays-to-cairns" aria-pressed="false">10 Days: Whitsundays to Cairns</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="sydney-to-cairns" aria-pressed="false">3 Weeks: Sydney to Cairns</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="melbourne-to-adelaide" aria-pressed="false">10 Days: Melbourne to Adelaide</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="perth-to-broome" aria-pressed="false">4 Weeks: Perth to Broome</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="red-centre" aria-pressed="false">7 Days: Uluru and the Red Centre</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="party-tour" aria-pressed="false">2 Weeks: The Party Hostel Tour</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="shoestring" aria-pressed="false">2 Weeks: The Shoestring Tour</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="accessible-australia" aria-pressed="false">8 Days: Accessible Australia</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="flashpacker" aria-pressed="false">2 Weeks: The Flashpacker’s Australia</button>
+
+<button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="big-lap" aria-pressed="false">3 Months: The Big Lap</button><button type="button" class="map-filter-btn" style="background:#ffd400;color:#000" data-r="road-less-travelled" aria-pressed="false">20 Days: The Road Less Travelled</button>
+
+</div>
+</div>
+</div>
+
+<section id="route-map"><div class="bbr-map" data-route="all" data-auto><picture><source media="(max-width:767px)" srcset="/australia/assets/images/australia_backpackers_map_mobile.webp"><img src="/australia/assets/images/australia_backpackers_map.webp" alt="">
+
+</picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
 
 <!-- ░░ BUILD YOUR OWN ITINERARY ░░ -->
 
@@ -554,159 +580,823 @@ Build your own itinerary
 <!-- ░░ END BUILD YOUR OWN ITINERARY ░░ -->
 
 <section class="area-hero-container" style="padding-top:40px"><h1 class="area-hero-title">Australia Backpacking Itineraries</h1></section>
+
 <p class="intro-p">Thirteen routes, written for people who have never been here. Read the one that appeals, then tap its line or a day on the map.</p>
+
 <p class="intro-p">Australia is very big, a long way from Europe and easier to travel than it looks. Backpacking is well established here: there are hostels in most places you will want to see, coaches along the busy coasts and plenty of people doing the same thing as you. The hard part is choosing, because nobody sees it all in one trip. These routes do the first round of choosing for you.</p>
 <p class="intro-p">Each one gives you the days, distances, rough costs, things to do and places to sleep. Start with how long you have, then pick the scenery you dream about: surf and reef in the east, red rock in the middle, empty beaches in the west. Borrow a whole route or just a week of it. Seasons run opposite to Europe’s, and the tropical north has a hot, wet summer, so check when to go before you book flights.</p>
 <p class="intro-p">Want something of your own? Our itinerary planner, just below the map, is being built to shape a trip around what you want to see, do and spend. It is not switched on yet: it arrives once our hostel directory is finished. Until then, use these routes as your starting point and mix them as you like.</p>
+
 <h2 class="section-heading-desktop">Getting around Australia</h2>
+
 <p class="intro-p">First, forget European distances. Australia is nearly twice the size of the European Union: towns can be hours apart and trains will not take you up most of these coasts. You have three realistic choices. <a class="blue-link" href="/australia/en/advice/in-country#transport"><strong>Buses</strong></a> are best for solo travellers, especially Sydney to Cairns: no licence, no parking, and you meet people. <a class="blue-link" href="/australia/en/advice/in-country#transport"><strong>A hire car</strong></a> with hostel beds suits two or more who want to stop where they like. <strong>A campervan</strong> is your bed and kitchen too, and pays off on remote roads, but costs more to run and you may not sleep just anywhere. Australians drive on the left. If your licence is not in English, bring an International Driving Permit or official translation. Flying between cities is often worth pricing as well.</p>
+
 <p class="intro-p">Prices are shown in Australian dollars and euros at A$1 = €0.60 (December 2026). They are planning estimates: a dorm bed A$45, camping about A$20 to A$30, food A$35 a day, plus activities; assumed car hire A$70 a day, campervan A$100 a day, shared by two, with fuel on top. Insurance extras, one-way drop fees and international flights are not included, and summer holiday rates run higher.</p>
 
+
 <section id="sydney-5-days" class="itinerary-map-section" style="margin-top:60px" aria-label="5 Days: Sydney City Stay route map">
-<div class="bbr-map" data-route="sydney-5-days"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_cape_loop_mobile.webp"><img src="/assets/fallback_map_itinerary_cape_loop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">5 Days: Sydney City Stay</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Five days is enough to fall for Sydney without rushing. You sleep in one bed, unpack once and get about by train, bus and harbour ferry. It suits a first stop after the long flight from Europe: the first days are easy walking while your body clock catches up, and the big day trip comes later. Seasons are reversed, so December is beach weather and July calls for a jacket. Buy nothing fancy for transport: tap a bank card on trains, buses and ferries. Carry water and sunscreen, because the sun is far fiercer than in Europe, even on a cloudy day. If you only have energy for one thing on your first afternoon, walk from the Opera House round to the Botanic Garden and sit down.</p><p style="margin:28px 0"><strong>5 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Public transport:</strong> about A$75 (€45) for trains, trams or ferries and an airport transfer, A$560 (€336) all in.</li><li><strong>Car or campervan:</strong> not worth it in the city. Parking is dear and you will not need one.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$485 (€291). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Sydney</strong><br>Opera House, Harbour Bridge and The Rocks on foot.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
+<div class="bbr-map" data-route="sydney-5-days">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_sydney_5_days_mobile.webp"><img src="/australia/assets/images/itinerary_map_sydney_5_days.webp" alt="" loading="lazy">
+
+</picture><button type="button" class="load-map-btn">Open Interactive Map</button></div>
+
+</section>
+
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">5 Days: Sydney City Stay</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Five days is enough to fall for Sydney without rushing. You sleep in one bed, unpack once and get about by train, bus and harbour ferry. It suits a first stop after the long flight from Europe: the first days are easy walking while your body clock catches up, and the big day trip comes later. Seasons are reversed, so December is beach weather and July calls for a jacket. Buy nothing fancy for transport: tap a bank card on trains, buses and ferries. Carry water and sunscreen, because the sun is far fiercer than in Europe, even on a cloudy day. If you only have energy for one thing on your first afternoon, walk from the Opera House round to the Botanic Garden and sit down.</p>
+
+<p style="margin:28px 0"><strong>5 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li>
+
+<strong>Public transport:</strong> about A$75 (€45) for trains, trams or ferries and an airport transfer, A$560 (€336) all in.
+
+</li>
+
+<li><strong>Car or campervan:</strong> not worth it in the city. Parking is dear and you will not need one.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p>
+
+<p>Beds, food and activities alone: A$485 (€291). All figures are per person.</p>
+
+</div>
+
+<details><summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Sydney</strong><br>Opera House, Harbour Bridge and The Rocks on foot.
+<br>
+0 km. Cost before transport: A$80 (€48).
+<br>
+<em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
+<p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
 <p class="intro-p"><strong>Day 2: Sydney</strong><br>Bondi to Coogee coast walk, swimming on the way.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Sydney</strong><br>Ferry to Manly for the beach and headland.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 4: Sydney</strong><br>Train to the Blue Mountains: the Three Sisters cliffs and eucalyptus valleys.<br>0 km. Cost before transport: A$110 (€66).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 5: Sydney</strong><br>Newtown’s cafés, op shops and pubs.<br>0 km. Cost before transport: A$105 (€63).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Five days only scratches Sydney. If you leave wanting more, that is the right way to leave. The East Coast starts just up the road.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 5: Sydney</strong><br>Newtown’s cafés, op shops and pubs.<br>0 km. Cost before transport: A$105 (€63).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Five days only scratches Sydney. If you leave wanting more, that is the right way to leave. The East Coast starts just up the road.</p>
+
+</div></details>
+
+</section>
+
 <section id="melbourne-5-days" class="itinerary-map-section" style="margin-top:60px" aria-label="5 Days: Melbourne route map">
-<div class="bbr-map" data-route="melbourne-5-days"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_whistle-stop_mobile.webp"><img src="/assets/fallback_map_itinerary_whistle-stop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">5 Days: Melbourne</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Melbourne shows its charms slowly: in coffee bars down alleys, at the football and in neighbourhoods a tram ride apart. Spend three days in the city and two on trips out, to vineyards and to the penguins. Bring layers, whatever the season, because a warm morning can turn cold by lunch. Book the two tours a few days ahead in summer. The airport is a coach ride from the centre, and most of what you want is walkable or a tram stop away. Ask at the hostel desk about free walking tours and cheap dinner nights. Spend one evening doing nothing but follow your nose through the lanes; that is when the city tends to win people over.</p><p style="margin:28px 0"><strong>5 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Public transport:</strong> about A$75 (€45) for trains, trams or ferries and an airport transfer, A$820 (€492) all in.</li><li><strong>Car or campervan:</strong> not worth it in the city. Parking is dear and you will not need one.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$745 (€447). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Melbourne</strong><br>Laneway street art and Queen Victoria Market.<br>0 km. Cost before transport: A$95 (€57).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p><p class="intro-p">Australia’s coffee-and-culture city: street art in narrow laneways, huge sporting crowds and weather that can change several times in a day. Browse Queen Victoria Market for cheap lunches, ride the free city-centre trams and look for little penguins at St Kilda at dusk. The hostel is in the city centre.</p>
+
+<div class="bbr-map" data-route="melbourne-5-days">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_melbourne_5_days_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_melbourne_5_days.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">5 Days: Melbourne</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p">
+
+<p>
+
+Melbourne shows its charms slowly: in coffee bars down alleys, at the football and in neighbourhoods a tram ride apart. Spend three days in the city and two on trips out, to vineyards and to the penguins. Bring layers, whatever the season, because a warm morning can turn cold by lunch. Book the two tours a few days ahead in summer. The airport is a coach ride from the centre, and most of what you want is walkable or a tram stop away. Ask at the hostel desk about free walking tours and cheap dinner nights. Spend one evening doing nothing but follow your nose through the lanes; that is when the city tends to win people over.
+
+</p>
+
+<p style="margin:28px 0"><strong>5 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Public transport:</strong> about A$75 (€45) for trains, trams or ferries and an airport transfer, A$820 (€492) all in.</li>
+
+<li><strong>Car or campervan:</strong> not worth it in the city. Parking is dear and you will not need one.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p>
+
+<p>Beds, food and activities alone: A$745 (€447). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p">
+
+<strong>Day 1: Melbourne</strong>
+
+<br>
+
+Laneway street art and Queen Victoria Market.<br>0 km. Cost before transport: A$95 (€57).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p><p class="intro-p">Australia’s coffee-and-culture city: street art in narrow laneways, huge sporting crowds and weather that can change several times in a day. Browse Queen Victoria Market for cheap lunches, ride the free city-centre trams and look for little penguins at St Kilda at dusk. The hostel is in the city centre.</p>
+
+
 <p class="intro-p"><strong>Day 2: Melbourne</strong><br>St Kilda beach and the little penguins at dusk.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p>
+
+
 <p class="intro-p"><strong>Day 3: Melbourne</strong><br>Fitzroy’s vintage shops, galleries and live music.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p>
+
+
 <p class="intro-p"><strong>Day 4: Melbourne</strong><br>Yarra Valley wine tour.<br>0 km. Cost before transport: A$230 (€138).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 5: Melbourne</strong><br>Phillip Island penguin parade tour.<br>0 km. Cost before transport: A$230 (€138).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> By day five you will probably have a favourite café and a tram route you know by heart. From here the Great Ocean Road is the natural next step.</p></div></details></section>
+
+
+<p class="intro-p"><strong>Day 5: Melbourne</strong><br>Phillip Island penguin parade tour.<br>0 km. Cost before transport: A$230 (€138).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> By day five you will probably have a favourite café and a tram route you know by heart. From here the Great Ocean Road is the natural next step.</p>
+
+</div>
+
+</details>
+
+</section>
+
+
 <section id="sydney-to-cairns" class="itinerary-map-section" style="margin-top:60px" aria-label="3 Weeks: Sydney to Cairns route map">
-<div class="bbr-map" data-route="sydney-to-cairns"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_cape_loop_mobile.webp"><img src="/assets/fallback_map_itinerary_cape_loop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">3 Weeks: Sydney to Cairns</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>This is the route most first-time backpackers take, and for good reason: it is well served by coaches, full of hostels and hard to get lonely on. You start in a big harbour city and finish in the tropics, with surf towns, a sand island, a night on a boat and the Great Barrier Reef between. The distances will surprise you: it is roughly like going from London to Moscow. Expect some long days or night buses. May to October is the most comfortable time in the north. Book the big-ticket trips, the sail, the island tour and the reef, a week or so ahead, and leave the rest loose. You will change your plans when you meet people, and that is half the point. Travel with the grain of the backpacker trail and you will keep bumping into the same faces all the way north.</p><p style="margin:28px 0"><strong>21 days, about 2,810 km.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> A$489 (€293) transport, A$3,964 (€2,378) all in. That is Greyhound’s 30-day East Coast pass, plus ferries bought separately. The easiest route in Australia to do without a car.</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$988 (€593) each for car and fuel, A$4,463 (€2,678) all in.</li><li><strong>Campervan, two sharing:</strong> about A$862 (€517) each for van and fuel after swapping dorm beds for campsites, A$4,337 (€2,602) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$3,475 (€2,085). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Sydney</strong><br>Harbour Bridge walk and The Rocks.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
+<div class="bbr-map" data-route="sydney-to-cairns">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_sydney_to_cairns_3_weeks_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_sydney_to_cairns_3_weeks.webp" alt="" loading="lazy">
+
+</picture><button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">3 Weeks: Sydney to Cairns</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p">
+<p>
+This is the route most first-time backpackers take, and for good reason: it is well served by coaches, full of hostels and hard to get lonely on. You start in a big harbour city and finish in the tropics, with surf towns, a sand island, a night on a boat and the Great Barrier Reef between. The distances will surprise you: it is roughly like going from London to Moscow. Expect some long days or night buses. May to October is the most comfortable time in the north. Book the big-ticket trips, the sail, the island tour and the reef, a week or so ahead, and leave the rest loose. You will change your plans when you meet people, and that is half the point. Travel with the grain of the backpacker trail and you will keep bumping into the same faces all the way north.</p>
+
+<p style="margin:28px 0"><strong>21 days, about 2,810 km.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> A$489 (€293) transport, A$3,964 (€2,378) all in. That is Greyhound’s 30-day East Coast pass, plus ferries bought separately. The easiest route in Australia to do without a car.
+
+</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$988 (€593) each for car and fuel, A$4,463 (€2,678) all in.</li>
+
+<li><strong>Campervan, two sharing:</strong> about A$862 (€517) each for van and fuel after swapping dorm beds for campsites, A$4,337 (€2,602) all in.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$3,475 (€2,085). All figures are per person.</p>
+
+</div>
+
+<details>
+<summary>Read the day-by-day route</summary>
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Sydney</strong><br>Harbour Bridge walk and The Rocks.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
+<p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
 <p class="intro-p"><strong>Day 2: Sydney</strong><br>Bondi to Coogee coast walk.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Newcastle</strong><br>Ocean baths and Bathers Way.<br>160 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">BACKPACKERS NEWCASTLE</a> (4.2/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">find hostel on map</a>.</p><p class="intro-p">A former steel city that has turned into an easy-going surf town. The ocean baths are seawater pools cut into the shore, free to swim in, and the Bathers Way follows the coast past them. The hostel is in Hamilton East, a short ride from the beach, and makes a calm first stop after Sydney.</p>
+
 <p class="intro-p"><strong>Day 4: Byron Bay</strong><br>Settle in, sunset at Main Beach.<br>610 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p><p class="intro-p">Australia’s most easterly point and its best-known backpacker town: barefoot, musical and busy. Walk up to the lighthouse early to watch for dolphins (and humpback whales from about May to November). Nimbin, inland, is a hippie village in green hills. Book your bed well ahead for December and January.</p>
+
 <p class="intro-p"><strong>Day 5: Byron Bay</strong><br>Lighthouse walk at sunrise.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 6: Byron Bay</strong><br>Surf lesson or Nimbin day trip.<br>0 km. Cost before transport: A$155 (€93).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 7: Surfers Paradise</strong><br>Beach and night out.<br>95 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-surfers-paradise">BOUNCE SURFERS PARADISE</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-surfers-paradise">TEQUILA SUNRISE HOSTEL SURFERS PARADISE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-surfers-paradise">find hostel on map</a>.</p><p class="intro-p">High-rise towers along a very long beach: brash, loud and unashamed of it. Come for a night out, then take a local bus to Burleigh Heads, where a short headland walk gives you the coast without the neon. Two nights is plenty for most people.</p>
+
 <p class="intro-p"><strong>Day 8: Surfers Paradise</strong><br>Burleigh Head walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-surfers-paradise">BOUNCE SURFERS PARADISE</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-surfers-paradise">TEQUILA SUNRISE HOSTEL SURFERS PARADISE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-surfers-paradise">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 9: Brisbane</strong><br>South Bank and river ferry.<br>80 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-podstel-brisbane">TEQUILA SUNRISE PODSTEL BRISBANE</a> (4.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="roamer-brisbane">ROAMER BRISBANE</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-brisbane">find hostel on map</a>.</p><p class="intro-p">Queensland’s river capital is warm, relaxed and often skipped, which is a pity. South Bank has a free man-made beach lagoon, galleries and riverside paths. The hostel is in Fortitude Valley, the nightlife district, so bring earplugs if you want an early night.</p>
+
 <p class="intro-p"><strong>Day 10: Noosa</strong><br>Noosa National Park coast track.<br>140 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">BOUNCE NOOSA</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="halse-lodge-noosa-heads">HALSE LODGE NOOSA HEADS</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">find hostel on map</a>.</p><p class="intro-p">The smart end of the Sunshine Coast. The national park track runs from the main beach past quiet coves, and koalas are sometimes seen in the trees. The Everglades are still, dark river waters that mirror the forest. You will be staying in Noosaville, on the river.</p>
+
 <p class="intro-p"><strong>Day 11: Noosa</strong><br>Everglades canoe trip.<br>0 km. Cost before transport: A$200 (€120).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">BOUNCE NOOSA</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="halse-lodge-noosa-heads">HALSE LODGE NOOSA HEADS</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 12: Rainbow Beach</strong><br>Carlo Sand Blow at sunset.<br>140 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="pippies-beachhouse-backpackers">PIPPIES BEACHHOUSE BACKPACKERS</a> (3.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="freedom-rainbow-beach">FREEDOM RAINBOW BEACH</a> (3.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="freedom-rainbow-beach">find hostel on map</a>.</p><p class="intro-p">A small town under coloured sand cliffs, and a jumping-off point for K’gari (Fraser Island), the largest sand island on Earth: rainforest growing on sand, clear freshwater lakes and wild dingoes. Keep your distance from the dingoes and never feed them. Go with a licensed tour unless you know 4WD sand driving.</p>
+
 <p class="intro-p"><strong>Day 13: Rainbow Beach</strong><br>K’gari 4WD day tour.<br>0 km. Cost before transport: A$310 (€186).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="pippies-beachhouse-backpackers">PIPPIES BEACHHOUSE BACKPACKERS</a> (3.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="freedom-rainbow-beach">FREEDOM RAINBOW BEACH</a> (3.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="freedom-rainbow-beach">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 14: Agnes Water / 1770</strong><br>Beginner surf lesson.<br>350 km. Cost before transport: A$110 (€66).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="backpackers-1770">BACKPACKERS @ 1770</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="1770-beachside-backpackers">1770 BEACHSIDE BACKPACKERS</a> (4.4/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="backpackers-1770">find hostel on map</a>.</p><p class="intro-p">Two sleepy neighbouring villages, one named after the year Captain Cook landed nearby. The surf here is gentle enough for a first lesson. Lady Musgrave Island is a coral cay at the southern end of the Great Barrier Reef, with turtles in a clear blue lagoon.</p>
+
 <p class="intro-p"><strong>Day 15: Agnes Water / 1770</strong><br>Lady Musgrave Island reef trip.<br>0 km. Cost before transport: A$320 (€192).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="backpackers-1770">BACKPACKERS @ 1770</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="1770-beachside-backpackers">1770 BEACHSIDE BACKPACKERS</a> (4.4/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="backpackers-1770">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 16: Airlie Beach</strong><br>Airlie lagoon and recovery.<br>610 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p><p class="intro-p">The gateway to the 74 Whitsunday Islands, with a free swimming lagoon on the foreshore. An overnight sail is the thing to do: you sleep on deck or in a small bunk, snorkel off the boat and walk on Whitehaven’s white silica sand. From about November to May, wear a stinger suit against jellyfish.</p>
 <p class="intro-p"><strong>Day 17: Airlie Beach</strong><br>Whitsundays overnight sail, day one.<br>0 km. Cost before transport: A$630 (€378).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 18: Airlie Beach</strong><br>Sail back via Whitehaven Beach.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 19: Magnetic Island</strong><br>Ferry from Townsville, Forts Walk koalas.<br>275 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="summer-house-magnetic-island">SUMMER HOUSE MAGNETIC ISLAND</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">BOUNCE MAGNETIC ISLAND</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">find hostel on map</a>.</p><p class="intro-p">A short ferry from Townsville to granite boulders, small bays and wild koalas. The Forts Walk climbs past Second World War gun emplacements; go late in the afternoon and look up into the gum trees. The hostel is at Horseshoe Bay, the quiet, pretty end of the island.</p>
+
 <p class="intro-p"><strong>Day 20: Cairns</strong><br>Great Barrier Reef snorkel trip.<br>350 km. Cost before transport: A$330 (€198).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p">Tropical, humid and full of travellers. The reef is offshore and the Daintree, a very old rainforest, is up the coast. Gilligan’s is a big, lively hostel, good for meeting people and poor for sleep. Never swim in rivers or mangroves up here: saltwater crocodiles live in them.</p>
-<p class="intro-p"><strong>Day 21: Cairns</strong><br>Daintree and Cape Tribulation tour.<br>0 km. Cost before transport: A$280 (€168).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Three weeks and one very long coastline later, you will have friends from several countries and a much better idea of how big this place is. Keep a spare day or two for the stop you do not want to leave.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 21: Cairns</strong><br>Daintree and Cape Tribulation tour.<br>0 km. Cost before transport: A$280 (€168).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Three weeks and one very long coastline later, you will have friends from several countries and a much better idea of how big this place is. Keep a spare day or two for the stop you do not want to leave.</p>
+
+</div>
+</details>
+
+</section>
+
 <section id="melbourne-to-adelaide" class="itinerary-map-section" style="margin-top:60px" aria-label="10 Days: Melbourne to Adelaide route map">
-<div class="bbr-map" data-route="melbourne-to-adelaide"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_whistle-stop_mobile.webp"><img src="/assets/fallback_map_itinerary_whistle-stop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">10 Days: Melbourne to Adelaide</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>A shorter, gentler trip for anyone with ten days who prefers cliffs, wildlife, food and wine to party towns. You follow the Great Ocean Road west from Melbourne, cross into South Australia past volcanic lakes and finish in easy-going Adelaide. The southern coast can be cold and windy even in summer, and the sea is bracing, so pack a warm layer. December to April is the pleasant stretch. Two stops have no listed hostel. Drive it if you can, because the best moments are the lookouts and small beaches you stop at on a whim. Keep left, especially when pulling out of a car park, and do not stop on the road for photographs. Fuel is easy to find, though shops in the smaller places close early in the evening.</p><p style="margin:28px 0"><strong>10 days, about 1,045 km.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> A$150 (€90) transport, A$1,125 (€675) all in. That is a mix of regional trains and coaches (our estimate). Services west of Apollo Bay are thin, so check every connection; hiring a car is far easier.</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$444 (€266) each for car and fuel, A$1,419 (€851) all in.</li><li><strong>Campervan, two sharing:</strong> about A$425 (€255) each for van and fuel after swapping dorm beds for campsites, A$1,400 (€840) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$975 (€585). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Melbourne</strong><br>Laneways and Queen Victoria Market.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p><p class="intro-p">Australia’s coffee-and-culture city: street art in narrow laneways, huge sporting crowds and weather that can change several times in a day. Browse Queen Victoria Market for cheap lunches, ride the free city-centre trams and look for little penguins at St Kilda at dusk. The hostel is in the city centre.</p>
+
+<div class="bbr-map" data-route="melbourne-to-adelaide">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_melbourne_to_adelaide_10_days_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_melbourne_to_adelaide_10_days.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">10 Days: Melbourne to Adelaide</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p"><p>A shorter, gentler trip for anyone with ten days who prefers cliffs, wildlife, food and wine to party towns. You follow the Great Ocean Road west from Melbourne, cross into South Australia past volcanic lakes and finish in easy-going Adelaide. The southern coast can be cold and windy even in summer, and the sea is bracing, so pack a warm layer. December to April is the pleasant stretch. Two stops have no listed hostel. Drive it if you can, because the best moments are the lookouts and small beaches you stop at on a whim. Keep left, especially when pulling out of a car park, and do not stop on the road for photographs. Fuel is easy to find, though shops in the smaller places close early in the evening.</p><p style="margin:28px 0"><strong>10 days, about 1,045 km.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> A$150 (€90) transport, A$1,125 (€675) all in. That is a mix of regional trains and coaches (our estimate). Services west of Apollo Bay are thin, so check every connection; hiring a car is far easier.</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$444 (€266) each for car and fuel, A$1,419 (€851) all in.</li>
+
+<li><strong>Campervan, two sharing:</strong> about A$425 (€255) each for van and fuel after swapping dorm beds for campsites, A$1,400 (€840) all in.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$975 (€585). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Melbourne</strong><br>Laneways and Queen Victoria Market.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p>
+
+<p class="intro-p">Australia’s coffee-and-culture city: street art in narrow laneways, huge sporting crowds and weather that can change several times in a day. Browse Queen Victoria Market for cheap lunches, ride the free city-centre trams and look for little penguins at St Kilda at dusk. The hostel is in the city centre.</p>
+
 <p class="intro-p"><strong>Day 2: Melbourne</strong><br>St Kilda and the penguins.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="brunsi-hostel">BRUNSI HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-melbourne">MAD MONKEY MELBOURNE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="little-drifter-melbourne">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 3: Apollo Bay</strong><br>Great Ocean Road drive, Bells Beach.<br>190 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">YHA APOLLO BAY ECO</a> (4.4/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">find hostel on map</a>.</p><p class="intro-p">A fishing town where the Otway Ranges meet the sea, reached by the Great Ocean Road, which was built by returned soldiers as a war memorial. Spot koalas in the gums and walk under giant tree ferns. The YHA is a purpose-built eco hostel a short walk from the beach.</p>
+
+<p class="intro-p"><strong>Day 3: Apollo Bay</strong><br>Great Ocean Road drive, Bells Beach.<br>190 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">YHA APOLLO BAY ECO</a> (4.4/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">find hostel on map</a>.</p>
+
+<p class="intro-p">A fishing town where the Otway Ranges meet the sea, reached by the Great Ocean Road, which was built by returned soldiers as a war memorial. Spot koalas in the gums and walk under giant tree ferns. The YHA is a purpose-built eco hostel a short walk from the beach.</p>
+
 <p class="intro-p"><strong>Day 4: Apollo Bay</strong><br>Otway rainforest and koalas.<br>0 km. Cost before transport: A$110 (€66).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">YHA APOLLO BAY ECO</a> (4.4/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-apollo-bay-eco">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 5: Port Fairy</strong><br>Twelve Apostles and Loch Ard Gorge.<br>190 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">On the way you pass the Twelve Apostles, limestone stacks standing in the surf, and Loch Ard Gorge, named after a shipwreck. Port Fairy itself is a handsome old whaling port with stone cottages. No hostel is listed, so book a campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 6: Mount Gambier</strong><br>Blue Lake and sinkhole gardens.<br>185 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">A town built on an old volcano. The Blue Lake fills a crater and turns a vivid blue in summer, and the Umpherston Sinkhole is a collapsed cave planted as a sunken garden. No hostel is listed here.</p>
+
 <p class="intro-p"><strong>Day 7: Port Elliot</strong><br>Coorong drive.<br>400 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="yha-port-elliot-beach-house">YHA PORT ELLIOT BEACH HOUSE</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-port-elliot-beach-house">find hostel on map</a>.</p><p class="intro-p">The Coorong is a long ribbon of lagoons and dunes, full of pelicans. Port Elliot is a small surf village with a sheltered horseshoe bay, and the YHA beach house looks towards the sea. Next door Victor Harbor has a causeway to Granite Island.</p>
+
 <p class="intro-p"><strong>Day 8: Port Elliot</strong><br>Victor Harbor and Granite Island.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="yha-port-elliot-beach-house">YHA PORT ELLIOT BEACH HOUSE</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-port-elliot-beach-house">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 9: Adelaide</strong><br>Central Market and Glenelg.<br>80 km. Cost before transport: A$95 (€57).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="base-camp-hostel">BASE CAMP HOSTEL</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-adelaide">TEQUILA SUNRISE HOSTEL ADELAIDE</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-adelaide-central">find hostel on map</a>.</p><p class="intro-p">A calm, walkable city ringed by parkland. Graze at the Central Market, take the tram to the beach at Glenelg and give a day to McLaren Vale, where vineyards run down towards the sea. If you are tasting, take a tour and leave the driving to someone else.</p>
-<p class="intro-p"><strong>Day 10: Adelaide</strong><br>McLaren Vale tastings tour.<br>0 km. Cost before transport: A$200 (€120).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="base-camp-hostel">BASE CAMP HOSTEL</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-adelaide">TEQUILA SUNRISE HOSTEL ADELAIDE</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-adelaide-central">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Adelaide is a gentle place to finish. Fly on from here, or catch your breath before heading into the outback.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 10: Adelaide</strong><br>McLaren Vale tastings tour.<br>0 km. Cost before transport: A$200 (€120).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="base-camp-hostel">BASE CAMP HOSTEL</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-adelaide">TEQUILA SUNRISE HOSTEL ADELAIDE</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-adelaide-central">find hostel on map</a>.</p>
+
+<p class="intro-p"><strong>Journey’s end.</strong> Adelaide is a gentle place to finish. Fly on from here, or catch your breath before heading into the outback.</p>
+
+</div></details></section>
+
 <section id="whitsundays-to-cairns" class="itinerary-map-section" style="margin-top:60px" aria-label="10 Days: Whitsundays to Cairns route map">
-<div class="bbr-map" data-route="whitsundays-to-cairns"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_wild_north_mobile.webp"><img src="/assets/fallback_map_itinerary_wild_north.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">10 Days: Whitsundays to Cairns</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>The tropical end of the East Coast in ten days, for travellers short on time who want the reef, the islands and the rainforest without the long haul from Sydney. Fly into Proserpine or Hamilton Island for Airlie Beach and fly home from Cairns. May to October is best; summer is very hot and wet, with cyclones possible and stinger suits needed in the sea. The order is easy: islands first, a quieter island second, and the biggest town last, where you can do laundry and swap stories. Sailing trips fill up, so reserve a berth before you arrive. Allow a day between your last dive and your flight home, as flying too soon after diving is dangerous.</p><p style="margin:28px 0"><strong>10 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$2,209 (€1,325) all in.</li><li><strong>Hire car, two sharing:</strong> about A$406 (€244) each, A$2,256 (€1,354) all in.</li><li><strong>Campervan, two sharing:</strong> about A$325 (€195) each after swapping dorms for campsites, A$2,175 (€1,305) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$1,850 (€1,110). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Airlie Beach</strong><br>Arrive and swim in the lagoon.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p><p class="intro-p">The gateway to the 74 Whitsunday Islands, with a free swimming lagoon on the foreshore. An overnight sail is the thing to do: you sleep on deck or in a small bunk, snorkel off the boat and walk on Whitehaven’s white silica sand. From about November to May, wear a stinger suit against jellyfish.</p>
+
+<div class="bbr-map" data-route="whitsundays-to-cairns">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_whitsundays_to_cairns_10_days_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_whitsundays_to_cairns_10_days.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button></div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">10 Days: Whitsundays to Cairns</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p"><p>The tropical end of the East Coast in ten days, for travellers short on time who want the reef, the islands and the rainforest without the long haul from Sydney. Fly into Proserpine or Hamilton Island for Airlie Beach and fly home from Cairns. May to October is best; summer is very hot and wet, with cyclones possible and stinger suits needed in the sea. The order is easy: islands first, a quieter island second, and the biggest town last, where you can do laundry and swap stories. Sailing trips fill up, so reserve a berth before you arrive. Allow a day between your last dive and your flight home, as flying too soon after diving is dangerous.</p>
+
+<p style="margin:28px 0"><strong>10 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$2,209 (€1,325) all in.</li><li><strong>Hire car, two sharing:</strong> about A$406 (€244) each, A$2,256 (€1,354) all in.</li>
+
+<li><strong>Campervan, two sharing:</strong> about A$325 (€195) each after swapping dorms for campsites, A$2,175 (€1,305) all in.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p>
+
+<p>Beds, food and activities alone: A$1,850 (€1,110). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Airlie Beach</strong><br>Arrive and swim in the lagoon.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
+<p class="intro-p">The gateway to the 74 Whitsunday Islands, with a free swimming lagoon on the foreshore. An overnight sail is the thing to do: you sleep on deck or in a small bunk, snorkel off the boat and walk on Whitehaven’s white silica sand. From about November to May, wear a stinger suit against jellyfish.</p>
+
 <p class="intro-p"><strong>Day 2: Airlie Beach</strong><br>Whitsundays overnight sail, day one.<br>0 km. Cost before transport: A$630 (€378).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Airlie Beach</strong><br>Sail back via Whitehaven Beach.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 4: Airlie Beach</strong><br>Conway National Park walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 5: Magnetic Island</strong><br>Coach to Townsville and ferry across.<br>275 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="summer-house-magnetic-island">SUMMER HOUSE MAGNETIC ISLAND</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">BOUNCE MAGNETIC ISLAND</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">find hostel on map</a>.</p><p class="intro-p">A short ferry from Townsville to granite boulders, small bays and wild koalas. The Forts Walk climbs past Second World War gun emplacements; go late in the afternoon and look up into the gum trees. The hostel is at Horseshoe Bay, the quiet, pretty end of the island.</p>
+
+<p class="intro-p"><strong>Day 5: Magnetic Island</strong><br>Coach to Townsville and ferry across.<br>275 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="summer-house-magnetic-island">SUMMER HOUSE MAGNETIC ISLAND</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">BOUNCE MAGNETIC ISLAND</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">find hostel on map</a>.</p>
+
+<p class="intro-p">A short ferry from Townsville to granite boulders, small bays and wild koalas. The Forts Walk climbs past Second World War gun emplacements; go late in the afternoon and look up into the gum trees. The hostel is at Horseshoe Bay, the quiet, pretty end of the island.</p>
+
 <p class="intro-p"><strong>Day 6: Magnetic Island</strong><br>Forts Walk and wild koalas.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="summer-house-magnetic-island">SUMMER HOUSE MAGNETIC ISLAND</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">BOUNCE MAGNETIC ISLAND</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 7: Magnetic Island</strong><br>Snorkel and laze at the northern bays.<br>0 km. Cost before transport: A$110 (€66).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="summer-house-magnetic-island">SUMMER HOUSE MAGNETIC ISLAND</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">BOUNCE MAGNETIC ISLAND</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-magnetic-island">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 8: Cairns</strong><br>Travel north and explore the Esplanade.<br>350 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p">Tropical, humid and full of travellers. The reef is offshore and the Daintree, a very old rainforest, is up the coast. Gilligan’s is a big, lively hostel, good for meeting people and poor for sleep. Never swim in rivers or mangroves up here: saltwater crocodiles live in them.</p>
+
 <p class="intro-p"><strong>Day 9: Cairns</strong><br>Great Barrier Reef snorkel trip.<br>0 km. Cost before transport: A$330 (€198).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 10: Cairns</strong><br>Daintree and Cape Tribulation tour.<br>0 km. Cost before transport: A$280 (€168).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> You end in Cairns with salt in your hair and reef photographs to bore people with. If you have time left, head inland to the Atherton Tablelands to cool off.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 10: Cairns</strong><br>Daintree and Cape Tribulation tour.<br>0 km. Cost before transport: A$280 (€168).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> You end in Cairns with salt in your hair and reef photographs to bore people with. If you have time left, head inland to the Atherton Tablelands to cool off.</p>
+
+</div></details></section>
+
 <section id="perth-to-broome" class="itinerary-map-section" style="margin-top:60px" aria-label="4 Weeks: Perth to Broome route map">
-<div class="bbr-map" data-route="perth-to-broome"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_wild_north_mobile.webp"><img src="/assets/fallback_map_itinerary_wild_north.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">4 Weeks: Perth to Broome</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>This is the big empty one. For four weeks you head north up the Indian Ocean coast, where towns are hours apart, the earth turns red and the reef starts at the beach. It is extraordinary and it needs planning: beds are scarce, phone signal drops out, and heat and cyclones make the northern summer a poor time to go. Aim for May to September. Fill up with fuel and water whenever you can, and avoid driving at dawn, dusk or night because of animals on the road. Tell someone your plan before each long leg, download maps for offline use and keep more water in the van than you think you need. In return you get beaches with nobody on them, night skies thick with stars and the sort of distances that make Europe feel very small indeed when you get home.</p><p style="margin:28px 0"><strong>28 days, about 3,170 km.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> A$600 (€360) transport, A$4,038 (€2,423) all in. That is Integrity Coach Lines hop-on hop-off (our estimate; express Perth to Broome fares are about A$340 to A$490). Coaches run only about twice a week, often at night, and some stops need extra shuttles or tours, so the day plan will shift.</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$1,265 (€759) each for car and fuel, A$4,703 (€2,822) all in.</li><li><strong>Campervan, two sharing:</strong> about A$1,405 (€843) each for van and fuel after swapping dorm beds for campsites, A$4,843 (€2,906) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$3,438 (€2,063). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Perth</strong><br>Kings Park.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="spin-off-hostel">SPIN OFF HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="spinners-backpackers">SPINNERS BACKPACKERS</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="hostel-g">find hostel on map</a>.</p><p class="intro-p">One of the most isolated big cities anywhere, and one of the sunniest. Kings Park looks over the Swan River, Cottesloe does sunsets, and Rottnest Island has quiet roads for cycling and quokkas, small grinning marsupials. Do not touch or feed them. The hostel is central, close to Northbridge’s bars.</p>
+
+<div class="bbr-map" data-route="perth-to-broome">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_perth_to_broome_4_weeks_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_perth_to_broome_4_weeks.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">4 Weeks: Perth to Broome</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p">
+
+<p>This is the big empty one. For four weeks you head north up the Indian Ocean coast, where towns are hours apart, the earth turns red and the reef starts at the beach. It is extraordinary and it needs planning: beds are scarce, phone signal drops out, and heat and cyclones make the northern summer a poor time to go. Aim for May to September. Fill up with fuel and water whenever you can, and avoid driving at dawn, dusk or night because of animals on the road. Tell someone your plan before each long leg, download maps for offline use and keep more water in the van than you think you need. In return you get beaches with nobody on them, night skies thick with stars and the sort of distances that make Europe feel very small indeed when you get home.</p>
+
+<p style="margin:28px 0"><strong>28 days, about 3,170 km.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li>
+
+<strong>Bus:</strong> A$600 (€360) transport, A$4,038 (€2,423) all in. That is Integrity Coach Lines hop-on hop-off (our estimate; express Perth to Broome fares are about A$340 to A$490). Coaches run only about twice a week, often at night, and some stops need extra shuttles or tours, so the day plan will shift.</li><li><strong>Hire car, two sharing, hostel beds:</strong> about A$1,265 (€759) each for car and fuel, A$4,703 (€2,822) all in.</li><li><strong>Campervan, two sharing:</strong> about A$1,405 (€843) each for van and fuel after swapping dorm beds for campsites, A$4,843 (€2,906) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$3,438 (€2,063). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Perth</strong><br>Kings Park.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="spin-off-hostel">SPIN OFF HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="spinners-backpackers">SPINNERS BACKPACKERS</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="hostel-g">find hostel on map</a>.</p><p class="intro-p">One of the most isolated big cities anywhere, and one of the sunniest. Kings Park looks over the Swan River, Cottesloe does sunsets, and Rottnest Island has quiet roads for cycling and quokkas, small grinning marsupials. Do not touch or feed them. The hostel is central, close to Northbridge’s bars.</p>
+
 <p class="intro-p"><strong>Day 2: Perth</strong><br>Cottesloe Beach.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="spin-off-hostel">SPIN OFF HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="spinners-backpackers">SPINNERS BACKPACKERS</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="hostel-g">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Perth</strong><br>Northbridge night out.<br>0 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="spin-off-hostel">SPIN OFF HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="spinners-backpackers">SPINNERS BACKPACKERS</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="hostel-g">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 4: Perth</strong><br>Rottnest Island and quokkas.<br>0 km. Cost before transport: A$170 (€102).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="spin-off-hostel">SPIN OFF HOSTEL</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="spinners-backpackers">SPINNERS BACKPACKERS</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="hostel-g">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 5: Fremantle</strong><br>Fremantle Markets.<br>20 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="sundancer-backpackers-fremantle">SUNDANCER BACKPACKERS FREMANTLE</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">YHA FREMANTLE PRISON</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">find hostel on map</a>.</p><p class="intro-p">Perth’s port is all old limestone, markets and buskers. You can sleep in a former prison at the YHA and tour the cells of this World Heritage convict site. Use these days to buy food, water and camping gear: shops get fewer and dearer from here north.</p>
+
+<p class="intro-p"><strong>Day 5: Fremantle</strong><br>Fremantle Markets.<br>20 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="sundancer-backpackers-fremantle">SUNDANCER BACKPACKERS FREMANTLE</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">YHA FREMANTLE PRISON</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">find hostel on map</a>.</p>
+
+<p class="intro-p">Perth’s port is all old limestone, markets and buskers. You can sleep in a former prison at the YHA and tour the cells of this World Heritage convict site. Use these days to buy food, water and camping gear: shops get fewer and dearer from here north.</p>
+
 <p class="intro-p"><strong>Day 6: Fremantle</strong><br>Prison tour.<br>0 km. Cost before transport: A$105 (€63).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="sundancer-backpackers-fremantle">SUNDANCER BACKPACKERS FREMANTLE</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">YHA FREMANTLE PRISON</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 7: Fremantle</strong><br>Stock the van and service check.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="sundancer-backpackers-fremantle">SUNDANCER BACKPACKERS FREMANTLE</a> (4.6/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">YHA FREMANTLE PRISON</a> (4.5/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="yha-fremantle-prison">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 8: Geraldton</strong><br>Pinnacles on the way north.<br>420 km. Cost before transport: A$82 (€49).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">Stop at the Pinnacles, thousands of limestone pillars standing in yellow desert, then continue to this working port. The HMAS Sydney II Memorial honours the 645 crew lost in 1941 and is quietly moving. Book a campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 9: Geraldton</strong><br>HMAS Sydney II Memorial.<br>0 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p>
-<p class="intro-p"><strong>Day 10: Kalbarri</strong><br>Coastal cliffs.<br>150 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">Where the Murchison River has cut deep red gorges and the coast drops away in banded cliffs. The Skywalk juts out over the gorge. Walk early, carry plenty of water and expect flies, which are a fact of outback life. No hostel is listed.</p>
+
+<p class="intro-p"><strong>Day 10: Kalbarri</strong><br>Coastal cliffs.<br>150 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p>
+
+<p class="intro-p">Where the Murchison River has cut deep red gorges and the coast drops away in banded cliffs. The Skywalk juts out over the gorge. Walk early, carry plenty of water and expect flies, which are a fact of outback life. No hostel is listed.</p>
+
 <p class="intro-p"><strong>Day 11: Kalbarri</strong><br>Kalbarri Skywalk.<br>0 km. Cost before transport: A$82 (€49).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 12: Kalbarri</strong><br>Murchison Gorge walk.<br>0 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 13: Monkey Mia</strong><br>Shell Beach stop.<br>390 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">Shark Bay is a World Heritage area of red land meeting turquoise water. Wild dolphins often come to the shallows in the morning, under ranger supervision. Shell Beach is made of tiny white shells, and Francois Peron National Park needs a 4WD or a tour.</p>
+
 <p class="intro-p"><strong>Day 14: Monkey Mia</strong><br>Dolphin morning.<br>0 km. Cost before transport: A$85 (€51).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 15: Monkey Mia</strong><br>Francois Peron 4WD tour.<br>0 km. Cost before transport: A$285 (€171).<br><em>Accommodation:</em> Campsite or motel.</p>
-<p class="intro-p"><strong>Day 16: Coral Bay</strong><br>Arrive and swim.<br>550 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p><p class="intro-p">A tiny settlement where Ningaloo Reef starts just off the sand, so you can snorkel without a boat. Manta rays are here all year. Beds are few: book early, especially in the April to October high season. There is little to do at night except look at the stars.</p>
+
+<p class="intro-p"><strong>Day 16: Coral Bay</strong><br>Arrive and swim.<br>550 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p>
+
+<p class="intro-p">A tiny settlement where Ningaloo Reef starts just off the sand, so you can snorkel without a boat. Manta rays are here all year. Beds are few: book early, especially in the April to October high season. There is little to do at night except look at the stars.</p>
+
 <p class="intro-p"><strong>Day 17: Coral Bay</strong><br>Snorkel the reef from the beach.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 18: Coral Bay</strong><br>Manta ray swim.<br>0 km. Cost before transport: A$300 (€180).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 19: Coral Bay</strong><br>Quad bike tour.<br>0 km. Cost before transport: A$200 (€120).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 20: Coral Bay</strong><br>Rest day.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">NINGALOO CORAL BAY BACKPACKERS</a> (3.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="ningaloo-coral-bay-backpackers">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 21: Exmouth</strong><br>Cape Range drive.<br>150 km. Cost before transport: A$82 (€49).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">The base for Cape Range National Park, where dry gorges meet the reef. At Turquoise Bay the current carries you over the coral; read the signs first, as it can be strong. Whale sharks, the biggest fish in the sea, visit from about March.</p>
+
 <p class="intro-p"><strong>Day 22: Exmouth</strong><br>Turquoise Bay drift snorkel.<br>0 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 23: Exmouth</strong><br>Whale shark swim, March to July.<br>0 km. Cost before transport: A$515 (€309).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 24: Karijini</strong><br>Dales Gorge and Fortescue Falls.<br>640 km. Cost before transport: A$82 (€49).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">Far inland, narrow red gorges hide cool pools and waterfalls. It is ancient, remote and very hot: from October to April heat can make walking dangerous, and storms can flood gorges quickly. Fuel up, carry spare water and check park alerts. Camp here.</p>
+
 <p class="intro-p"><strong>Day 25: Karijini</strong><br>Hancock and Weano gorges.<br>0 km. Cost before transport: A$65 (€39).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 26: Broome</strong><br>Arrive, Cable Beach sunset.<br>850 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">CABLE BEACH BACKPACKERS</a> (4.1/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="kimberley-travellers-lodge">KIMBERLEY TRAVELLERS LODGE</a> (4.1/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">find hostel on map</a>.</p><p class="intro-p">The end of the road: a pearling town where red cliffs meet white sand and milky turquoise sea. Watch camels walk Cable Beach at sunset and look for dinosaur footprints at low tide at Gantheaume Point. From November to April it is hot, wet and stormy.</p>
+
 <p class="intro-p"><strong>Day 27: Broome</strong><br>Gantheaume Point dinosaur prints.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">CABLE BEACH BACKPACKERS</a> (4.1/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="kimberley-travellers-lodge">KIMBERLEY TRAVELLERS LODGE</a> (4.1/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 28: Broome</strong><br>Sunset camel ride.<br>0 km. Cost before transport: A$180 (€108).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">CABLE BEACH BACKPACKERS</a> (4.1/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="kimberley-travellers-lodge">KIMBERLEY TRAVELLERS LODGE</a> (4.1/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Broome is a long way from anywhere, which is the point. Fly out from here, or carry on into the Kimberley in the dry season.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 28: Broome</strong><br>Sunset camel ride.<br>0 km. Cost before transport: A$180 (€108).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">CABLE BEACH BACKPACKERS</a> (4.1/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="kimberley-travellers-lodge">KIMBERLEY TRAVELLERS LODGE</a> (4.1/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="cable-beach-backpackers">find hostel on map</a>.</p>
+
+<p class="intro-p"><strong>Journey’s end.</strong> Broome is a long way from anywhere, which is the point. Fly out from here, or carry on into the Kimberley in the dry season.</p>
+
+</div>
+
+</details>
+
+</section>
+
 <section id="red-centre" class="itinerary-map-section" style="margin-top:60px" aria-label="7 Days: Uluru and the Red Centre route map">
-<div class="bbr-map" data-route="red-centre"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_wild_north_mobile.webp"><img src="/assets/fallback_map_itinerary_wild_north.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">7 Days: Uluru and the Red Centre</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>This is the Australia of the postcards: red sand, enormous skies and rock older than you can picture. Fly into Alice Springs, sleep a night in town, then take a camping tour or hire a car. Distances are large and services few. Come between May and September; summer regularly passes 40°C. Uluru is sacred to its Anangu owners and climbing it is banned. Walk around it instead. Days are bright and nights can drop close to freezing in winter, so bring a warm layer for sleeping out. A tour is the easy choice if you are alone: someone else drives, cooks and knows the tracks, and you will have company around the fire. Ask before photographing people, and obey signs at sacred sites.</p><p style="margin:28px 0"><strong>7 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> scheduled buses will not get you around these sights. Take a 3-day camping tour, about A$650 (€390) on top of hostel nights (our estimate).</li><li><strong>Hire car, two sharing:</strong> about A$449 (€270) each, A$1,047 (€628) all in. Check the kilometre limit and do not drive after dark.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$598 (€359). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Alice Springs</strong><br>Arrive, climb Anzac Hill for sunset.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">ALICE'S SECRET TRAVELLERS INN</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="red-rock-hostel">RED ROCK HOSTEL</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">find hostel on map</a>.</p><p class="intro-p">A desert town ringed by the MacDonnell Ranges and an important centre of Aboriginal art. Stock up here and buy art from galleries that can tell you who painted it.</p>
-<p class="intro-p"><strong>Day 2: Kings Canyon</strong><br>Drive out to Kings Canyon.<br>470 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">A sheer sandstone gorge with a rim walk past beehive-shaped domes. Start at dawn, carry at least three litres of water and obey the heat closures.</p>
+
+<div class="bbr-map" data-route="red-centre">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_uluru_red_centre_7_days_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_uluru_red_centre_7_days.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">7 Days: Uluru and the Red Centre</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p"><p>This is the Australia of the postcards: red sand, enormous skies and rock older than you can picture. Fly into Alice Springs, sleep a night in town, then take a camping tour or hire a car. Distances are large and services few. Come between May and September; summer regularly passes 40°C. Uluru is sacred to its Anangu owners and climbing it is banned. Walk around it instead. Days are bright and nights can drop close to freezing in winter, so bring a warm layer for sleeping out. A tour is the easy choice if you are alone: someone else drives, cooks and knows the tracks, and you will have company around the fire. Ask before photographing people, and obey signs at sacred sites.</p><p style="margin:28px 0"><strong>7 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> scheduled buses will not get you around these sights. Take a 3-day camping tour, about A$650 (€390) on top of hostel nights (our estimate).</li>
+
+<li><strong>Hire car, two sharing:</strong> about A$449 (€270) each, A$1,047 (€628) all in. Check the kilometre limit and do not drive after dark.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$598 (€359). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Alice Springs</strong><br>Arrive, climb Anzac Hill for sunset.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">ALICE'S SECRET TRAVELLERS INN</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="red-rock-hostel">RED ROCK HOSTEL</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">find hostel on map</a>.</p>
+
+<p class="intro-p">A desert town ringed by the MacDonnell Ranges and an important centre of Aboriginal art. Stock up here and buy art from galleries that can tell you who painted it.</p>
+
+<p class="intro-p"><strong>Day 2: Kings Canyon</strong><br>Drive out to Kings Canyon.<br>470 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Campsite or motel.</p>
+
+<p class="intro-p">A sheer sandstone gorge with a rim walk past beehive-shaped domes. Start at dawn, carry at least three litres of water and obey the heat closures.</p>
+
 <p class="intro-p"><strong>Day 3: Kings Canyon</strong><br>Rim walk at sunrise.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 4: Uluru</strong><br>Drive to Uluru, sunset viewing with park pass.<br>300 km. Cost before transport: A$118 (€71).<br><em>Accommodation:</em> Campsite or motel.</p><p class="intro-p">One huge rock that changes colour through the day, with waterholes and rock art at its foot. The nearby domes of Kata Tjuta are just as fine. Flies are fierce, so bring a head net.</p>
+
 <p class="intro-p"><strong>Day 5: Uluru</strong><br>Base walk and Cultural Centre.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Campsite or motel.</p>
+
 <p class="intro-p"><strong>Day 6: Uluru</strong><br>Kata Tjuta and the Valley of the Winds.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Campsite or motel.</p>
-<p class="intro-p"><strong>Day 7: Alice Springs</strong><br>Drive back and swap stories in town.<br>450 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">ALICE'S SECRET TRAVELLERS INN</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="red-rock-hostel">RED ROCK HOSTEL</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Most people fly home from Alice Springs a little quieter than they arrived. Shake the red dust out of your boots; some of it will stay.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 7: Alice Springs</strong><br>Drive back and swap stories in town.<br>450 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">ALICE'S SECRET TRAVELLERS INN</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="red-rock-hostel">RED ROCK HOSTEL</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="alices-secret-travellers-inn">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Most people fly home from Alice Springs a little quieter than they arrived. Shake the red dust out of your boots; some of it will stay.</p>
+
+</div>
+
+</details>
+
+</section>
+
 <section id="party-tour" class="itinerary-map-section" style="margin-top:60px" aria-label="2 Weeks: The Party Hostel Tour route map">
-<div class="bbr-map" data-route="party-tour"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_cape_loop_mobile.webp"><img src="/assets/fallback_map_itinerary_cape_loop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">2 Weeks: The Party Hostel Tour</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Two weeks for people who want to meet people. You move up the East Coast between its liveliest hostels, with beaches by day to recover. Expect dorms where nobody sleeps early. Look after each other: watch your drink, agree how you are getting home and never swim after drinking. A long overnight coach, or a cheap flight, gets you from the Gold Coast to the Whitsundays. Hostels on this route run their own quizzes, barbecues and nights out, which makes it an easy trip to start alone. Set a daily spending limit, because rounds add up quickly. Carry photo identification, as you must be eighteen to drink and door staff do check. Keep one morning in three clear for sleep.</p><p style="margin:28px 0"><strong>14 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$2,629 (€1,577) all in.</li><li><strong>Hire car, two sharing:</strong> about A$732 (€439) each, A$3,002 (€1,801) all in.</li><li><strong>Campervan, two sharing:</strong> about A$672 (€403) each after swapping dorms for campsites, A$2,942 (€1,765) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$2,270 (€1,362). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Sydney</strong><br>Harbour walk and first night out.<br>0 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
+<div class="bbr-map" data-route="party-tour">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_australia_party_tour_2_weeks_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_australia_party_tour_2_weeks.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">2 Weeks: The Party Hostel Tour</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p">
+
+<p>
+
+Two weeks for people who want to meet people. You move up the East Coast between its liveliest hostels, with beaches by day to recover. Expect dorms where nobody sleeps early. Look after each other: watch your drink, agree how you are getting home and never swim after drinking. A long overnight coach, or a cheap flight, gets you from the Gold Coast to the Whitsundays. Hostels on this route run their own quizzes, barbecues and nights out, which makes it an easy trip to start alone. Set a daily spending limit, because rounds add up quickly. Carry photo identification, as you must be eighteen to drink and door staff do check. Keep one morning in three clear for sleep.</p>
+
+<p style="margin:28px 0"><strong>14 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$2,629 (€1,577) all in.</li>
+
+<li><strong>Hire car, two sharing:</strong> about A$732 (€439) each, A$3,002 (€1,801) all in.</li>
+
+<li><strong>Campervan, two sharing:</strong> about A$672 (€403) each after swapping dorms for campsites, A$2,942 (€1,765) all in.</li>
+
+</ul>
+
+<p>
+
+<a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p>
+
+<p>Beds, food and activities alone: A$2,270 (€1,362). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Sydney</strong><br>Harbour walk and first night out.<br>0 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
+<p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
 <p class="intro-p"><strong>Day 2: Sydney</strong><br>Bondi Beach day.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Sydney</strong><br>Newtown pubs and live music.<br>0 km. Cost before transport: A$120 (€72).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 4: Byron Bay</strong><br>Arrive and join the hostel night.<br>770 km. Cost before transport: A$110 (€66).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p><p class="intro-p">Australia’s most easterly point and its best-known backpacker town: barefoot, musical and busy. Walk up to the lighthouse early to watch for dolphins (and humpback whales from about May to November). Nimbin, inland, is a hippie village in green hills. Book your bed well ahead for December and January.</p>
+
 <p class="intro-p"><strong>Day 5: Byron Bay</strong><br>Lighthouse walk and beach.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 6: Byron Bay</strong><br>Surf lesson and live music.<br>0 km. Cost before transport: A$180 (€108).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 7: Surfers Paradise</strong><br>Beach and pool.<br>95 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-surfers-paradise">BOUNCE SURFERS PARADISE</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-surfers-paradise">TEQUILA SUNRISE HOSTEL SURFERS PARADISE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-surfers-paradise">find hostel on map</a>.</p><p class="intro-p">High-rise towers along a very long beach: brash, loud and unashamed of it. Come for a night out, then take a local bus to Burleigh Heads, where a short headland walk gives you the coast without the neon. Two nights is plenty for most people.</p>
+
 <p class="intro-p"><strong>Day 8: Surfers Paradise</strong><br>Organised club crawl.<br>0 km. Cost before transport: A$140 (€84).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-surfers-paradise">BOUNCE SURFERS PARADISE</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-surfers-paradise">TEQUILA SUNRISE HOSTEL SURFERS PARADISE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-surfers-paradise">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 9: Surfers Paradise</strong><br>Burleigh Head recovery walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-surfers-paradise">BOUNCE SURFERS PARADISE</a> (5/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-hostel-surfers-paradise">TEQUILA SUNRISE HOSTEL SURFERS PARADISE</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-surfers-paradise">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 10: Airlie Beach</strong><br>Travel up and swim in the lagoon.<br>1200 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p><p class="intro-p">The gateway to the 74 Whitsunday Islands, with a free swimming lagoon on the foreshore. An overnight sail is the thing to do: you sleep on deck or in a small bunk, snorkel off the boat and walk on Whitehaven’s white silica sand. From about November to May, wear a stinger suit against jellyfish.</p>
 <p class="intro-p"><strong>Day 11: Airlie Beach</strong><br>Whitsundays party sail, day one.<br>0 km. Cost before transport: A$630 (€378).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 12: Airlie Beach</strong><br>Sail back via Whitehaven.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-airlie-beach">BOUNCE AIRLIE BEACH</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="magnums-accommodation-airlie-beach">MAGNUMS ACCOMMODATION AIRLIE BEACH</a> (4.3/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="nomads-airlie-beach-hostel">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 13: Cairns</strong><br>Pool day and big night at Gilligan’s.<br>620 km. Cost before transport: A$130 (€78).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p">Tropical, humid and full of travellers. The reef is offshore and the Daintree, a very old rainforest, is up the coast. Gilligan’s is a big, lively hostel, good for meeting people and poor for sleep. Never swim in rivers or mangroves up here: saltwater crocodiles live in them.</p>
-<p class="intro-p"><strong>Day 14: Cairns</strong><br>Reef snorkel trip, then farewells.<br>0 km. Cost before transport: A$330 (€198).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> Finish in Cairns, sleep for a day and drink plenty of water. You have earned a quiet week.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 14: Cairns</strong><br>Reef snorkel trip, then farewells.<br>0 km. Cost before transport: A$330 (€198).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="travellers-oasis">TRAVELLERS OASIS</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="dreamtime-hostel">DREAMTIME HOSTEL</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="gilligans-hotel-and-resort">find hostel on map</a>.</p>
+
+<p class="intro-p"><strong>Journey’s end.</strong> Finish in Cairns, sleep for a day and drink plenty of water. You have earned a quiet week.</p>
+
+</div>
+
+</details>
+
+</section>
+
 <section id="shoestring" class="itinerary-map-section" style="margin-top:60px" aria-label="2 Weeks: The Shoestring Tour route map">
-<div class="bbr-map" data-route="shoestring"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_whistle-stop_mobile.webp"><img src="/assets/fallback_map_itinerary_whistle-stop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">2 Weeks: The Shoestring Tour</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Australia is not cheap, but much of the best of it is free: beaches, coast walks, national park tracks, markets and public galleries. This route keeps moves short, leans on the free things and assumes you cook in the hostel kitchen. Refill a bottle from the tap, which is safe in the cities, and ask your hostel about free meal nights. Travel midweek where you can, compare coach fares early and look at the free-food shelf before you shop. Big supermarkets are far cheaper than corner shops. Pack a towel, a water bottle and a lunch box and you will save something every single day. Some hostels offer a bed in exchange for a few hours of work.</p><p style="margin:28px 0"><strong>14 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$1,519 (€911) all in.</li><li><strong>Hire car, two sharing:</strong> about A$587 (€352) each, A$1,747 (€1,048) all in.</li><li><strong>Campervan, two sharing:</strong> about A$479 (€287) each after swapping dorms for campsites, A$1,639 (€983) all in.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$1,160 (€696). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Sydney</strong><br>The Rocks and Harbour Bridge on foot.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p><p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
+<div class="bbr-map" data-route="shoestring">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_australia_shoestring_tour_2_weeks_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_australia_shoestring_tour_2_weeks.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">2 Weeks: The Shoestring Tour</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p"><p>Australia is not cheap, but much of the best of it is free: beaches, coast walks, national park tracks, markets and public galleries. This route keeps moves short, leans on the free things and assumes you cook in the hostel kitchen. Refill a bottle from the tap, which is safe in the cities, and ask your hostel about free meal nights. Travel midweek where you can, compare coach fares early and look at the free-food shelf before you shop. Big supermarkets are far cheaper than corner shops. Pack a towel, a water bottle and a lunch box and you will save something every single day. Some hostels offer a bed in exchange for a few hours of work.</p>
+
+<p style="margin:28px 0"><strong>14 days.</strong></p>
+
+<h2 class="section-heading-desktop">Getting around and what it costs</h2>
+
+<ul>
+
+<li><strong>Bus:</strong> about A$359 (€215) for a short East Coast pass and ferries, A$1,519 (€911) all in.</li>
+
+<li><strong>Hire car, two sharing:</strong> about A$587 (€352) each, A$1,747 (€1,048) all in.</li>
+
+<li><strong>Campervan, two sharing:</strong> about A$479 (€287) each after swapping dorms for campsites, A$1,639 (€983) all in.</li>
+
+</ul>
+
+<p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p>
+
+<p>Beds, food and activities alone: A$1,160 (€696). All figures are per person.</p>
+
+</div>
+
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p">
+
+<strong>Day 1: Sydney</strong><br>The Rocks and Harbour Bridge on foot.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
+<p class="intro-p">Sydney wraps around one of the world’s great harbours, with ocean beaches twenty minutes from the office towers. Walk from the Opera House under the bridge to The Rocks, ride the Manly ferry instead of a tour boat, and swim between the red and yellow flags: they mark where lifesavers are watching. Sleep centrally, near Central station, so the airport train and coaches are easy.</p>
+
 <p class="intro-p"><strong>Day 2: Sydney</strong><br>Bondi to Coogee walk.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 3: Sydney</strong><br>Art Gallery of New South Wales and Botanic Garden.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 4: Sydney</strong><br>Ferry to Manly.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bondi-beach-backpackers">BONDI BEACH BACKPACKERS</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="mad-monkey-downtown">MAD MONKEY DOWNTOWN</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-sydney">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 5: Newcastle</strong><br>Ocean baths.<br>160 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">BACKPACKERS NEWCASTLE</a> (4.2/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">find hostel on map</a>.</p><p class="intro-p">A former steel city that has turned into an easy-going surf town. The ocean baths are seawater pools cut into the shore, free to swim in, and the Bathers Way follows the coast past them. The hostel is in Hamilton East, a short ride from the beach, and makes a calm first stop after Sydney.</p>
+
 <p class="intro-p"><strong>Day 6: Newcastle</strong><br>Bathers Way coast walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">BACKPACKERS NEWCASTLE</a> (4.2/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="backpackers-newcastle">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 7: Byron Bay</strong><br>Main Beach sunset.<br>610 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p><p class="intro-p">Australia’s most easterly point and its best-known backpacker town: barefoot, musical and busy. Walk up to the lighthouse early to watch for dolphins (and humpback whales from about May to November). Nimbin, inland, is a hippie village in green hills. Book your bed well ahead for December and January.</p>
+
 <p class="intro-p"><strong>Day 8: Byron Bay</strong><br>Lighthouse walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 9: Byron Bay</strong><br>Free beach day.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="drifter-byron-bay">DRIFTER BYRON BAY</a> (4.7/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">WAKE UP! BYRON BAY</a> (4.7/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="wake-up-byron-bay">find hostel on map</a>.</p>
-<p class="intro-p"><strong>Day 10: Brisbane</strong><br>South Bank lagoon.<br>165 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-podstel-brisbane">TEQUILA SUNRISE PODSTEL BRISBANE</a> (4.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="roamer-brisbane">ROAMER BRISBANE</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-brisbane">find hostel on map</a>.</p><p class="intro-p">Queensland’s river capital is warm, relaxed and often skipped, which is a pity. South Bank has a free man-made beach lagoon, galleries and riverside paths. The hostel is in Fortitude Valley, the nightlife district, so bring earplugs if you want an early night.</p>
+
+<p class="intro-p"><strong>Day 10: Brisbane</strong><br>South Bank lagoon.<br>165 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-podstel-brisbane">TEQUILA SUNRISE PODSTEL BRISBANE</a> (4.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="roamer-brisbane">ROAMER BRISBANE</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-brisbane">find hostel on map</a>.</p>
+
+<p class="intro-p">Queensland’s river capital is warm, relaxed and often skipped, which is a pity. South Bank has a free man-made beach lagoon, galleries and riverside paths. The hostel is in Fortitude Valley, the nightlife district, so bring earplugs if you want an early night.</p>
+
 <p class="intro-p"><strong>Day 11: Brisbane</strong><br>Gallery of Modern Art.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-podstel-brisbane">TEQUILA SUNRISE PODSTEL BRISBANE</a> (4.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="roamer-brisbane">ROAMER BRISBANE</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-brisbane">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 12: Brisbane</strong><br>Botanic gardens and river walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="tequila-sunrise-podstel-brisbane">TEQUILA SUNRISE PODSTEL BRISBANE</a> (4.9/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="roamer-brisbane">ROAMER BRISBANE</a> (4.6/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bunk-brisbane">find hostel on map</a>.</p>
+
 <p class="intro-p"><strong>Day 13: Noosa</strong><br>National park coast track.<br>140 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">BOUNCE NOOSA</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="halse-lodge-noosa-heads">HALSE LODGE NOOSA HEADS</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">find hostel on map</a>.</p><p class="intro-p">The smart end of the Sunshine Coast. The national park track runs from the main beach past quiet coves, and koalas are sometimes seen in the trees. The Everglades are still, dark river waters that mirror the forest. You will be staying in Noosaville, on the river.</p>
-<p class="intro-p"><strong>Day 14: Noosa</strong><br>Beach and farewell barbecue.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">BOUNCE NOOSA</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="halse-lodge-noosa-heads">HALSE LODGE NOOSA HEADS</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> You have seen a good slice of the East Coast without spending much on anything but beds and food. Put what you saved towards a reef trip.</p></div></details></section>
+
+<p class="intro-p"><strong>Day 14: Noosa</strong><br>Beach and farewell barbecue.<br>0 km. Cost before transport: A$90 (€54).<br><em>Accommodation:</em> Top rated: <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">BOUNCE NOOSA</a> (4.8/5 on Google) and <a class="blue-link" href="#route-map" data-hostel="halse-lodge-noosa-heads">HALSE LODGE NOOSA HEADS</a> (4.8/5 on Google), or <a class="blue-link" href="#route-map" data-hostel="bounce-noosa">find hostel on map</a>.</p><p class="intro-p"><strong>Journey’s end.</strong> You have seen a good slice of the East Coast without spending much on anything but beds and food. Put what you saved towards a reef trip.</p>
+
+</div>
+
+</details>
+
+</section>
+
 <section id="accessible-australia" class="itinerary-map-section" style="margin-top:60px" aria-label="8 Days: Accessible Australia route map">
-<div class="bbr-map" data-route="accessible-australia"><picture><source media="(max-width:767px)" srcset="/assets/fallback_map_itinerary_cape_loop_mobile.webp"><img src="/assets/fallback_map_itinerary_cape_loop.webp" alt="" loading="lazy"></picture><button type="button" class="load-map-btn">Open Interactive Map</button></div></section>
-<section class="region-header-section" style="padding-bottom:70px"><h2 class="section-heading-desktop">8 Days: Accessible Australia</h2><p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p><div class="intro-p"><p>Three cities, flights between them and hostels that say they have wheelchair access. Access claims vary in what they mean, so before booking, email each hostel and tour with your chair’s width and weight, ask about the bathroom, bed height and door widths, and get the answer in writing. Tell airlines about your chair when you book. We have not inspected any of these places ourselves. Flying keeps the long distances comfortable and lets you spend your energy in the cities. Plan a quiet day after each flight, check your chair on arrival and report any damage before leaving the airport. Summer heat in Cairns can be tiring, so the cooler months from May to September are a kinder time to travel.</p><p style="margin:28px 0"><strong>8 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Flights:</strong> two domestic legs, about A$450 (€270) in total (our estimate), A$1,830 (€1,098) all in.</li><li><strong>Transfers:</strong> accessible taxis and tours cost more and book up, so reserve early. Allow extra on top of these figures.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$1,380 (€828). All figures are per person.</p></div>
-<details><summary>Read the day-by-day route</summary><div class="expanded-text"><p class="intro-p"><strong>Day 1: Sydney</strong><br>Circular Quay and the Opera House forecourt.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> <a class="blue-link" href="#route-map" data-hostel="yha-sydney-harbour-the-rocks">find hostel on map</a>.</p><p class="intro-p">This YHA in The Rocks is reported to have accessible rooms with an adapted bathroom. The area around it is hilly, so ask about the flattest way in and consider an accessible taxi for the first arrival.</p>
+
+<div class="bbr-map" data-route="accessible-australia">
+
+<picture>
+
+<source media="(max-width:767px)" srcset="/australia/assets/images/itinerary_map_accessible_australia_8_days_mobile.webp">
+
+<img src="/australia/assets/images/itinerary_map_accessible_australia_8_days.webp" alt="" loading="lazy">
+
+</picture>
+
+<button type="button" class="load-map-btn">Open Interactive Map</button>
+
+</div>
+
+</section>
+
+<section class="region-header-section" style="padding-bottom:70px">
+
+<h2 class="section-heading-desktop">8 Days: Accessible Australia</h2>
+
+<p class="intro-p"><strong>Tip:</strong> the map is the easiest way to see how this route works. Tap the line for the whole trip, or choose the route in the buttons on the top map to see each numbered day and where you will sleep.</p>
+
+<div class="intro-p">
+
+<p>
+
+Three cities, flights between them and hostels that say they have wheelchair access. Access claims vary in what they mean, so before booking, email each hostel and tour with your chair’s width and weight, ask about the bathroom, bed height and door widths, and get the answer in writing. Tell airlines about your chair when you book. We have not inspected any of these places ourselves. Flying keeps the long distances comfortable and lets you spend your energy in the cities. Plan a quiet day after each flight, check your chair on arrival and report any damage before leaving the airport. Summer heat in Cairns can be tiring, so the cooler months from May to September are a kinder time to travel.</p><p style="margin:28px 0"><strong>8 days.</strong></p><h2 class="section-heading-desktop">Getting around and what it costs</h2><ul><li><strong>Flights:</strong> two domestic legs, about A$450 (€270) in total (our estimate), A$1,830 (€1,098) all in.</li><li><strong>Transfers:</strong> accessible taxis and tours cost more and book up, so reserve early. Allow extra on top of these figures.</li></ul><p><a class="blue-link" href="/australia/en/advice/in-country#transport">Where to buy bus tickets and hire a car</a>.</p><p>Beds, food and activities alone: A$1,380 (€828). All figures are per person.</p>
+
+</div>
+
+<details>
+
+<summary>Read the day-by-day route</summary>
+
+<div class="expanded-text">
+
+<p class="intro-p"><strong>Day 1: Sydney</strong><br>Circular Quay and the Opera House forecourt.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> <a class="blue-link" href="#route-map" data-hostel="yha-sydney-harbour-the-rocks">find hostel on map</a>.</p>
+
+<p class="intro-p">This YHA in The Rocks is reported to have accessible rooms with an adapted bathroom. The area around it is hilly, so ask about the flattest way in and consider an accessible taxi for the first arrival.</p>
 <p class="intro-p"><strong>Day 2: Sydney</strong><br>Ferry to Manly and the promenade.<br>0 km. Cost before transport: A$100 (€60).<br><em>Accommodation:</em> <a class="blue-link" href="#route-map" data-hostel="yha-sydney-harbour-the-rocks">find hostel on map</a>.</p>
 <p class="intro-p"><strong>Day 3: Sydney</strong><br>Blue Mountains: Three Sisters walk and Scenic World, by accessible tour.<br>0 km. Cost before transport: A$260 (€156).<br><em>Accommodation:</em> <a class="blue-link" href="#route-map" data-hostel="yha-sydney-harbour-the-rocks">find hostel on map</a>.</p>
 <p class="intro-p"><strong>Day 4: Melbourne</strong><br>Fly from Sydney, then Southbank river walk.<br>0 km. Cost before transport: A$80 (€48).<br><em>Accommodation:</em> <a class="blue-link" href="#route-map" data-hostel="yha-melbourne-central">find hostel on map</a>.</p><p class="intro-p">YHA Melbourne Central lists a lift, a step-free path and accessible bathrooms in selected rooms only, so reserve one by name. The city centre is largely flat. Not every tram stop has level boarding, so check before you ride.</p>
@@ -1206,7 +1896,7 @@ document.addEventListener('keydown', function (e) {
   }
 });
 </script>
-<script src="/australia/assets/js/itinerary-map.js?v=26" defer></script>
-<script src="/australia/assets/js/australia-modes.js?v=13" defer></script>
+<script src="/australia/assets/js/itinerary-map.js?v=17" defer></script>
+<script src="/australia/assets/js/australia-modes.js?v=11" defer></script>
 </body>
 </html>
