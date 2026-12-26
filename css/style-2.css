@@ -6716,3 +6716,15 @@ select#wm-month option {
         padding-bottom: 8px;
     }
 }
+
+/* >>> bb-menus:start */
+@media (max-width: 1100px) and (scripting: enabled) {
+    html:not(.bb-menus-on) #quick-jump-menu:not(:focus-within) {
+        transform: translateY(100%);
+        box-shadow: none;
+    }
+    html:not(.bb-menus-on) body:has(#quick-jump-menu) .jump-menu-section:not(:focus-within) {
+        transform: translateY(calc(100% + 55px));
+    }
+}
+/* <<< bb-menus:end */

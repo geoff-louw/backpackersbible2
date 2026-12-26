@@ -2265,3 +2265,20 @@ document.addEventListener('click', function (event) {
   btn.replaceWith(iframe);
 
 });
+
+/* >>> bb-menus:start */
+(function () {
+    var bar = document.getElementById('quick-jump-menu');
+    if (!bar) return;
+    function on() { document.documentElement.classList.add('bb-menus-on'); }
+    // The bar gets .is-hidden on scroll down. Both menus are then off screen,
+    // so releasing the hold causes no jump, and they slide in on scroll up.
+    new MutationObserver(function (m, obs) {
+        if (bar.classList.contains('is-hidden')) { on(); obs.disconnect(); }
+    }).observe(bar, { attributes: true, attributeFilter: ['class'] });
+    // A page too short to scroll must still show its menus
+    window.addEventListener('load', function () {
+        if (document.documentElement.scrollHeight - window.innerHeight < 200) on();
+    });
+})();
+/* <<< bb-menus:end */
