@@ -142,5 +142,77 @@
     "activities": 7.5,
     "value": 9.0,
     "friendliness": 9.6
+  },
+  "alices-secret-travellers-inn": {
+    "name": "ALICE'S SECRET TRAVELLERS INN",
+    "location": 8.7,
+    "partyness": 3.5,
+    "cleanliness": 8.6,
+    "activities": 5,
+    "value": 9.1,
+    "friendliness": 9.5
+  },
+  "comfort-inn-darwin": {
+    "name": "COMFORT INN DARWIN",
+    "location": 8.0,
+    "partyness": 2,
+    "cleanliness": 7.0,
+    "activities": 1.5,
+    "value": 7.0,
+    "friendliness": 7.7
+  },
+  "darwin-hostel": {
+    "name": "DARWIN HOSTEL",
+    "location": 8.4,
+    "partyness": 5,
+    "cleanliness": 6.7,
+    "activities": 4,
+    "value": 6.9,
+    "friendliness": 7.2
+  },
+  "mom-darwin": {
+    "name": "MOM DARWIN",
+    "location": 8.9,
+    "partyness": 9.5,
+    "cleanliness": 6.8,
+    "activities": 7,
+    "value": 7.3,
+    "friendliness": 8.2
+  },
+  "outback-hotel": {
+    "name": "OUTBACK HOTEL",
+    "location": 8.2,
+    "partyness": 5,
+    "cleanliness": 7.8,
+    "activities": 7,
+    "value": 6.5,
+    "friendliness": 8.6
+  },
+  "red-rock-hostel": {
+    "name": "RED ROCK HOSTEL",
+    "location": 8.5,
+    "partyness": 3.5,
+    "cleanliness": 7.9,
+    "activities": 5,
+    "value": 8.5,
+    "friendliness": 8.4
+  },
+  "the-cozy-hostel": {
+    "name": "THE COZY HOSTEL",
+    "location": 8.0,
+    "partyness": 5,
+    "cleanliness": 7.4,
+    "activities": 4,
+    "value": 7.9,
+    "friendliness": 7.5
+  },
+  "youth-shack": {
+    "name": "YOUTH SHACK",
+    "location": 8.4,
+    "partyness": 8.5,
+    "cleanliness": 5.4,
+    "activities": 5,
+    "value": 6.5,
+    "friendliness": 7.3
   }
 }
