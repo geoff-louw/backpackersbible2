@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="12.739177mm"
+   height="12.739177mm"
+   viewBox="0 0 12.739177 12.739177"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter151"
+       x="-0.18767217"
+       y="-0.18767217"
+       width="1.4282947"
+       height="1.4282947">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood149" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="2.000000"
+         id="feGaussianBlur149" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="2.000000"
+         dy="2.000000"
+         id="feOffset149" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite150" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite151" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-177.00623,-220.39792)">
+    <g
+       id="g133-5"
+       transform="matrix(0.23613591,0,0,0.23613591,-102.81556,211.61366)"
+       style="display:inline;filter:url(#filter151)">
+      <g
+         id="g42-3-3-1-6-4"
+         transform="translate(1755,-761.00001)">
+        <circle
+           style="fill:#cc0000;fill-opacity:1;stroke:#ffffff;stroke-width:4.57723;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+           id="path18-78-7-06-2-7-8-1-4"
+           cx="-544.02264"
+           cy="824.17426"
+           r="18.885632" />
+      </g>
+      <g
+         id="g132-0"
+         transform="matrix(0.15969553,0,0,0.15969553,843.2354,37.375051)">
+        <path
+           style="fill:#fff9ff;fill-opacity:1;stroke:#ffffff;stroke-width:113.386;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+           d="m 2266.3602,166.44135 h 72.8181"
+           id="path127-8" />
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:218.533;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+           id="path128-2"
+           cx="2302.7693"
+           cy="112.19929"
+           rx="32.446156"
+           ry="26.997183" />
+        <g
+           id="g131-9"
+           transform="matrix(1.08,0,0,1.08,-184.20171,-13.632338)">
+          <circle
+             style="fill:#cc0000;fill-opacity:1;stroke:none;stroke-width:181.418;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+             id="path129-02"
+             cx="2302.5215"
+             cy="170.40424"
+             r="49.536118" />
+          <circle
+             style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:152.391;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+             id="path129-7-5"
+             cx="2302.5215"
+             cy="170.40424"
+             r="41.61034" />
+          <circle
+             style="fill:#cc0000;fill-opacity:1;stroke:none;stroke-width:94.3373;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+             id="path129-7-9-87"
+             cx="2302.5215"
+             cy="170.40424"
+             r="25.758783" />
+        </g>
+        <ellipse
+           style="fill:#cc0000;fill-opacity:1;stroke:none;stroke-width:113.386;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+           id="path130-8"
+           cx="2243.3259"
+           cy="131.51839"
+           rx="9.1641817"
+           ry="4.7059312" />
+        <circle
+           style="fill:#cc0000;fill-opacity:1;stroke:none;stroke-width:113.386;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+           id="path131-3"
+           cx="2354.5344"
+           cy="130.77534"
+           r="4.9536114" />
+      </g>
+    </g>
+  </g>
+</svg>

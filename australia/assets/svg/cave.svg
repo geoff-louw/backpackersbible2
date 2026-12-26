@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="12.739177mm"
+   height="12.739177mm"
+   viewBox="0 0 12.739177 12.739177"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="filter147"
+       x="-0.18767217"
+       y="-0.18767217"
+       width="1.4282947"
+       height="1.4282947">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood145" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="2.000000"
+         id="feGaussianBlur145" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="2.000000"
+         dy="2.000000"
+         id="feOffset145" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite146" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite147" />
+    </filter>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-168.01042,-198.17292)">
+    <g
+       id="g71"
+       transform="matrix(0.23613591,0,0,0.23613591,444.28871,-7.7848275)"
+       style="display:inline;filter:url(#filter147)">
+      <circle
+         style="fill:#cc0000;fill-opacity:1;stroke:#ffffff;stroke-width:4.57723;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+         id="path18-8-0-8-8-9-5-4-0-6-7"
+         cx="-1144.0227"
+         cy="898.17426"
+         r="18.885632" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.111013;stroke-linecap:round;stroke-dasharray:0.222026, 0.222026;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+         d="m -1148.2784,907.50963 c 0,0 -0.2065,-1.71911 0.3437,-3.23192 0.5502,-1.5128 0.6877,-3.98832 3.9196,-3.91957 3.2319,0.0689 4.4009,5.63868 4.2634,6.9452 0.1375,0.41259 1.7191,0.55011 2.2692,0.41259 0.5501,-0.13752 2.8881,-0.13752 4.2634,-0.13752 1.3752,0 1.0314,-1.58159 0.9627,-2.54428 -0.069,-0.96269 -0.7564,-9.62698 -1.5815,-11.48364 -0.8252,-1.85662 -3.3008,-3.9883 -4.8136,-2.33797 -0.894,-1.92539 -1.444,-4.19461 -3.0944,-5.36361 -1.6504,-1.16898 -4.4697,-1.03146 -5.5699,1.44407 -1.1002,2.4755 -1.1002,2.68178 -1.1002,2.68178 0,0 -2.2693,-2.40674 -4.4009,-0.55011 -2.1317,1.85663 -3.4382,10.17711 -3.6445,13.0652 -0.2064,2.88811 -0.069,3.36945 -0.069,4.05708 0,0.68766 0,1.169 1.1003,1.169 1.1001,0 7.1514,-0.2064 7.1514,-0.2064 z"
+         id="path71" />
+    </g>
+  </g>
+</svg>
