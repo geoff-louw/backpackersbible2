@@ -494,6 +494,6 @@
 /* Australia only: Itineraries and Working holidays buttons in the map filter row */
 if (/^\/australia\/en\//.test(location.pathname)) {
   var bbModes = document.createElement('script');
-  bbModes.src = '/australia/assets/js/australia-modes.js?v=9';
+  bbModes.src = '/australia/assets/js/australia-modes.js?v=11';
   document.head.appendChild(bbModes);
 }
