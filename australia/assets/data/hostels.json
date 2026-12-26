@@ -2247,7 +2247,7 @@
         "address": "6 Khalick St, East Side NT 0870, Australia",
         "phone": "+61889528686",
         "website": "www.asecret.com.au",
-        "info": "",
+        "info": "A quirky green pocket in the desert, a little way out from the centre of Alice Springs. There's a pool, a garden with hammocks, a well-equipped shared kitchen and some wonderfully odd places to sleep, including a converted bus. Guests keep coming back to the same two points: the friendly, helpful staff and how clean it is for the money. The tour desk can sort out Uluru and the West MacDonnells. Choose it for calm evenings rather than big ones.",
         "anchor": "/australia/en/hostels/red-centre#alices-secret-travellers-inn",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/80548/alice-s-secret-travellers-inn/",
@@ -2255,8 +2255,27 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value",
+          "peaceful"
+        ],
+        "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": true,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2275,7 +2294,7 @@
         "address": "50 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61415611398",
         "website": "comfortinndarwin.com",
-        "info": "",
+        "info": "More motel than backpackers, this small property on Mitchell Street suits anyone who wants a private room and bathroom without leaving the action. There's an outdoor pool, and the shops and bars are close by. Check where reception is before you arrive, as check-in may be around the corner on Smith Street.",
         "anchor": "/australia/en/hostels/darwin-top-end#comfort-inn-darwin",
         "googleRating": "2.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323161/comfort-inn-darwin/",
@@ -2284,7 +2303,22 @@
           "darwin-top-end"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/dch-on-mitchell.html"
+        "booking": "https://www.booking.com/hotel/au/dch-on-mitchell.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2303,7 +2337,7 @@
         "address": "88 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61423263114",
         "website": "www.darwinhostel.com",
-        "info": "",
+        "info": "A no-frills option on Mitchell Street with a pool, barbecue area, laundry and tour desk. The central spot is its strongest card. Reviews are mixed, especially about tidiness in the shared areas, so read the recent ones before committing to a long stay.",
         "anchor": "/australia/en/hostels/darwin-top-end#darwin-hostel",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305542/darwin-hostel/",
@@ -2311,8 +2345,25 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/darwin-hostel.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/darwin-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2331,7 +2382,7 @@
         "address": "Unit 7/52 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61889892979",
         "website": "momdarwin.net.au",
-        "info": "",
+        "info": "Subtlety isn't the point here. MOM is an adults-only party hostel with two pools, an onsite bar and café and a crowd that's easy to fall in with. Mitchell Street is on the doorstep, so you can be out in moments. Staff score well and the location even better. Light sleepers should be warned: noise is part of the package, and you may hear it long after midnight. If you want Darwin loud and sociable, start here.",
         "anchor": "/australia/en/hostels/darwin-top-end#mom-darwin",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/309993/mom-darwin/",
@@ -2339,8 +2390,26 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mom-darwin.html"
+        "tags": [
+          "guest_kitchen",
+          "activities"
+        ],
+        "booking": "https://www.booking.com/hotel/au/mom-darwin.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2359,7 +2428,7 @@
         "address": "Ayers Rock Resort, 317 Yulara Dr, Yulara NT 0872, Australia",
         "phone": "+611300134044",
         "website": "www.ayersrockresort.com.au",
-        "info": "",
+        "info": "Sleeping near Uluru is rarely cheap, and this part of Ayers Rock Resort is one of the more affordable ways to do it, with lodge dorms as well as hotel rooms. You get an outdoor pool, a cook-your-own barbecue bar with live entertainment, self-catering facilities and free airport transfers. The resort's free activities help fill the hours between sunrise and sunset trips. Book well ahead in the cooler months, and don't expect city hostel prices.",
         "anchor": "/australia/en/hostels/red-centre#outback-hotel",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/332513/outback-lodge-ayers-rock-resort/",
@@ -2367,8 +2436,26 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/outback-pioneer.html"
+        "tags": [
+          "guest_kitchen",
+          "activities"
+        ],
+        "booking": "https://www.booking.com/hotel/au/outback-pioneer.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": true,
+        "is_nature": true,
+        "is_cultural": true,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2387,7 +2474,7 @@
         "address": "26 Parsons St, Alice Springs NT 0870, Australia",
         "phone": "+61889528855",
         "website": "redrockhostel.com.au",
-        "info": "",
+        "info": "You may know this one as the old Alice Springs YHA. It sits a short stroll from Todd Mall, with an outdoor pool for the afternoon heat, barbecues, a garden, a games room and bikes to hire. It's a practical, central base before or after a Red Centre tour.",
         "anchor": "/australia/en/hostels/red-centre#red-rock-hostel",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16567/red-rock-hostel/",
@@ -2395,8 +2482,26 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2415,7 +2520,7 @@
         "address": "4 Harriet Pl, Darwin City NT 0800, Australia",
         "phone": "+61423263114",
         "website": "www.thecozydarwin.com",
-        "info": "",
+        "info": "Set on Harriet Place, about ten minutes' walk from the centre and a step back from the Mitchell Street racket. There's a shared kitchen, lounge, garden and free bikes, and it's aimed at younger backpackers. Budget travellers may like the price, but opinions on the bathrooms differ sharply.",
         "anchor": "/australia/en/hostels/darwin-top-end#the-cozy-hostel",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/312775/the-cozy-hostel/",
@@ -2423,8 +2528,26 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-cozy-hostel.html"
+        "tags": [
+          "guest_kitchen",
+          "budget"
+        ],
+        "booking": "https://www.booking.com/hotel/au/the-cozy-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": true,
+        "is_camping": false
       }
     },
     {
@@ -2443,7 +2566,7 @@
         "address": "69 Mitchell St, Darwin City NT 0810, Australia",
         "phone": "+61889815221",
         "website": "www.youthshack.com.au",
-        "info": "",
+        "info": "Youth Shack puts you right on Mitchell Street, in the thick of Darwin's nightlife. Expect a pool, a bar with music, free breakfast, a communal kitchen, a tour desk and plenty of people ready to go out. The catch is cleanliness, which guests score poorly. Come for the company and the location, not for a polished room or an early night.",
         "anchor": "/australia/en/hostels/darwin-top-end#youth-shack",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305812/youth-shack-backpackers/",
@@ -2451,8 +2574,25 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/youth-shack.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/youth-shack.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4774,7 +4914,7 @@
         "address": "268 Hindley St, Adelaide SA 5000, Australia",
         "phone": "+61882319524",
         "website": "www.adelaidebackpackers.com.au",
-        "info": "",
+        "info": "Hindley Street puts you close to Adelaide's late-night action at a low price. The trade-off is comfort. Reviews are weak, particularly about the kitchen's cleanliness, so look before you commit to a week.",
         "anchor": "/australia/en/hostels/adelaide#adelaide-backpackers-and-travellers-inn",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/321580/adelaide-backpackers-and-travellers-inn/",
@@ -4783,7 +4923,8 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "budget"
         ],
         "is_best_overall": false,
         "is_value": false,
@@ -4818,7 +4959,7 @@
         "address": "220 Hutt St, Adelaide SA 5000, Australia",
         "phone": "+61882240753",
         "website": "www.adelaidebackpackers.com.au",
-        "info": "",
+        "info": "A cheap bed on Hutt Street, with a shared kitchen. Price is the main draw: cleanliness gets poor marks, so check recent reviews and keep your expectations modest.",
         "anchor": "/australia/en/hostels/adelaide#adelaide-travellers-inn-backpackers-hostel",
         "googleRating": "3.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/2489/adelaide-travellers-inn/",
@@ -4827,7 +4968,8 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "budget"
         ],
         "booking": "https://www.booking.com/hotel/au/adelaide-travellers-inn-backpackers-hostel.html",
         "is_best_overall": false,
@@ -4863,7 +5005,7 @@
         "address": "237/239 Franklin St, Adelaide SA 5000, Australia",
         "phone": "+61408263962",
         "website": "www.basecamphostel.com.au",
-        "info": "",
+        "info": "Free breakfast is a good start to any day. Base Camp, on Franklin Street, is a relaxed, central hostel where the staff are a highlight and there's a female pod dorm. It's more easy chat than big night.",
         "anchor": "/australia/en/hostels/adelaide#base-camp-hostel",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323239/base-camp-hostel/",
@@ -4872,7 +5014,8 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html",
         "is_best_overall": false,
@@ -4908,7 +5051,7 @@
         "address": "27 Dequetteville Terrace, Kent Town SA 5067, Australia",
         "phone": "+61871845981",
         "website": "www.choicehotels.com",
-        "info": "",
+        "info": "More hotel than hostel, the Econo Lodge on Dequetteville Terrace offers private, quiet rooms a short way east of the city centre. It suits couples or anyone who has had enough of dorm life for a few nights.",
         "anchor": "/australia/en/hostels/adelaide#econo-lodge-east-adelaide",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/331233/econo-lodge-east-adelaide/",
@@ -4951,7 +5094,7 @@
         "address": "24 Nile St, Port Adelaide SA 5015, Australia",
         "phone": "+61483966395",
         "website": "www.portadelaidebackpacker.com.au",
-        "info": "",
+        "info": "Out in Port Adelaide, well away from the city centre, this is a basic base with a shared kitchen. Reviews are lukewarm, so it makes most sense if you have a reason to be near the port.",
         "anchor": "/australia/en/hostels/adelaide#port-adelaide-backpackers",
         "googleRating": "3.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/82879/port-adelaide-backpackers/",
@@ -4996,7 +5139,7 @@
         "address": "118 Carrington St, Adelaide SA 5000, Australia",
         "phone": "+61882323234",
         "website": "shingosbackpackers.com.au",
-        "info": "",
+        "info": "A small budget option on Carrington Street, within reach of the city centre. Ratings are middling and there isn't much detail to go on, so read the newest reviews first.",
         "anchor": "/australia/en/hostels/adelaide#shingos-backpackers",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/101429/shingo-s-backpackers/",
@@ -5038,7 +5181,7 @@
         "address": "123 Waymouth St, Adelaide SA 5000, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "The name is a fair clue. This adults-only hostel on Waymouth Street is the livelier option in central Adelaide, with plenty of chances to meet people and head out together. The position is excellent and the price reasonable. Cleanliness is decent rather than dazzling.",
         "anchor": "/australia/en/hostels/adelaide#tequila-sunrise-hostel-adelaide",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/289660/tequila-sunrise-hostel/",
@@ -5046,7 +5189,10 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": [],
+        "tags": [
+          "best_value",
+          "activities"
+        ],
         "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html",
         "is_best_overall": false,
         "is_value": true,
@@ -5081,7 +5227,7 @@
         "address": "135 Waymouth St, Adelaide SA 5000, Australia",
         "phone": "+61884143010",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A dependable all-rounder in the city centre, with a large shared kitchen, a games room, a library and a laundry. Guests like the staff and the clean rooms, and female dorms are available. The hostel holds an eco certification. It scheduled a major refurbishment for 2026, so older reviews may not reflect what you'll find. Pick it for comfort and good value with a friendly, unforced social side.",
         "anchor": "/australia/en/hostels/adelaide#yha-adelaide-central",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16578/yha-adelaide-central/",
@@ -5090,7 +5236,10 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "best_value",
+          "peaceful",
+          "eco"
         ],
         "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html",
         "is_best_overall": true,
@@ -5126,7 +5275,7 @@
         "address": "13 The Strand, Port Elliot SA 5212, Australia",
         "phone": "+61885541885",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "Come for the sea. This beach house at Port Elliot, south of Adelaide, puts surfing, cycling and coastal walks on the doorstep, and guests rate its cleanliness, staff and setting exceptionally highly. There's a shared kitchen for cooking up after a day outdoors, and the hostel holds an eco certification. Nights are peaceful, so it's ideal for slowing down, catching a few waves and going to bed pleasantly tired.",
         "anchor": "/australia/en/hostels/south-australia#yha-port-elliot-beach-house",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/40720/yha-port-elliot-beach-house/",
@@ -5134,7 +5283,12 @@
           "south-australia"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "best_value",
+          "peaceful",
+          "eco",
+          "surfers",
+          "activities"
         ],
         "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html",
         "is_best_overall": true,
@@ -5170,7 +5324,7 @@
         "address": "1 Stowell Ave, Battery Point TAS 7004, Australia",
         "phone": "+61362120474",
         "website": "montacute.com.au",
-        "info": "",
+        "info": "Quiet, spotless and exceptionally well run, the Montacute is the sort of place people extend their stay. Guests rate the staff and cleanliness very highly indeed. There's a big kitchen, comfortable lounges, a log fire, a deck with a barbecue, a laundry, bikes to hire and fast wifi for anyone working on the road. Solo women can book a female-only bunkroom. Evenings here are about conversation rather than pub crawls.",
         "anchor": "/australia/en/hostels/tasmania#montacute-boutique-bunkhouse",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/84089/montacute-boutique-bunkhouse/",
@@ -5178,7 +5332,10 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "best_value",
+          "peaceful",
+          "activities"
         ],
         "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html",
         "is_best_overall": true,
@@ -5214,14 +5371,16 @@
         "address": "17/19 Wellington St, Launceston TAS 7250, Australia",
         "phone": "+61363111519",
         "website": "www.podinn.com.au",
-        "info": "",
+        "info": "Privacy matters here: think pods and a kitchenette rather than big common rooms and group nights out. The location and value score well.",
         "anchor": "/australia/en/hostels/tasmania#pod-inn",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/293003/pod-inn/",
         "regions": [
           "tasmania"
         ],
-        "tags": [],
+        "tags": [
+          "best_value"
+        ],
         "booking": "https://www.booking.com/hotel/au/pod-inn.html",
         "is_best_overall": false,
         "is_value": true,
@@ -5256,14 +5415,17 @@
         "address": "72 Liverpool St, Hobart TAS 7000, Australia",
         "phone": "+61499987698",
         "website": "www.alabamahobart.com.au",
-        "info": "",
+        "info": "A small art hotel with budget prices and a great central position. Guests praise the friendly welcome and the cleanliness, and nights are calm. Choose it when you want somewhere with character and a decent sleep.",
         "anchor": "/australia/en/hostels/tasmania#the-alabama-hotel",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/324179/alabama-hotel-hobart/",
         "regions": [
           "tasmania"
         ],
-        "tags": [],
+        "tags": [
+          "best_value",
+          "peaceful"
+        ],
         "booking": "https://www.booking.com/hotel/au/alabama-hobart.html",
         "is_best_overall": true,
         "is_value": true,
@@ -5298,7 +5460,7 @@
         "address": "20 Lindsay St, Invermay TAS 7248, Australia",
         "phone": "+61363491038",
         "website": "www.thefenway.com.au",
-        "info": "",
+        "info": "Over in Invermay, Launceston, the Fenway is a low-key stop with a shared kitchen and female dorms. Don't count on much of a social scene, as common space is limited. It has only a handful of reviews on some sites, so read the latest before booking.",
         "anchor": "/australia/en/hostels/tasmania#the-fenway-hostel",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/337721/the-fenway-hostel/",
@@ -5342,7 +5504,7 @@
         "address": "281 Liverpool St, Hobart TAS 7000, Australia",
         "phone": "+61478650199",
         "website": "www.thepickledfrog.com",
-        "info": "",
+        "info": "Hobart's sociable choice, and one of its cheapest. The Pickled Frog has its own bar, a busy events calendar, a run club and a tour desk, so meeting people takes very little effort. Staff are a real strength and the location is handy. Cleanliness scores noticeably lower than the rest, which is worth knowing. Book it for company and value, and pack earplugs.",
         "anchor": "/australia/en/hostels/tasmania#the-pickled-frog",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/214/the-pickled-frog/",
@@ -5350,7 +5512,9 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "budget",
+          "activities"
         ],
         "booking": "https://www.booking.com/hotel/au/the-pickled-frog-hobart.html",
         "is_best_overall": false,
@@ -5386,7 +5550,7 @@
         "address": "153 Risdon Rd, Lutana TAS 7008, Australia",
         "phone": "+61362284748",
         "website": "www.waterfrontlodgemotel.com.au",
-        "info": "",
+        "info": "This one is a motel out at Lutana, a few kilometres from central Hobart, rather than a backpackers. Rooms have their own kitchenettes, and it suits travellers with a car who would sooner have peace than company.",
         "anchor": "/australia/en/hostels/tasmania#waterfront-lodge-motel",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/86337/waterfront-lodge-motel/",
@@ -5428,7 +5592,7 @@
         "address": "9 Argyle St, Hobart TAS 7000, Australia",
         "phone": "+61362312660",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "Right in the middle of town, opposite the museum, this YHA makes exploring Hobart on foot easy. Staff are warmly rated and can help with tours. There are regular activities, though the kitchen is on the small side, and the hostel holds a sustainability certification. A sound, sensible base.",
         "anchor": "/australia/en/hostels/tasmania#yha-hobart-central",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16576/yha-hobart-central/",
@@ -5436,7 +5600,9 @@
           "tasmania"
         ],
         "tags": [
-          "guest_kitchen"
+          "guest_kitchen",
+          "eco",
+          "activities"
         ],
         "booking": "https://www.booking.com/hotel/au/montgomerys-private.html",
         "is_best_overall": false,
@@ -6783,7 +6949,7 @@
         "address": "18 Phillimore St, Fremantle WA 6160, Australia",
         "phone": "+61894305454",
         "website": "oldfirestation.com.au",
-        "info": "",
+        "info": "A converted, heritage-listed fire station that has housed backpackers since 1986. There's a bar, a garden, three communal kitchens, pool and table tennis, and a crowd that likes company. Recent reviews raise real concerns about cleanliness and noise, so come for the atmosphere and go in with your eyes open.",
         "anchor": "/australia/en/hostels/perth#fremantle-old-fire-station-hostel",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/13751/fremantle-old-fire-station-hostel/",
@@ -6792,8 +6958,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/old-fire-station-backpackers.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/old-fire-station-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7156,7 +7339,7 @@
         "address": "80 High St, Fremantle WA 6160, Australia",
         "phone": "+61893366080",
         "website": "www.sundancerbackpackers.com",
-        "info": "",
+        "info": "Bright, sociable and right on High Street, Sundancer occupies a restored heritage building with a big kitchen, a bar, a seasonal pool and free bikes. Location and staff score especially well. It's a good place to meet people without committing to a full-on party hostel, though some guests mention noise and long-term residents.",
         "anchor": "/australia/en/hostels/perth#sundancer-backpackers-fremantle",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/1720/sundancer-backpackers-resort/",
@@ -7165,8 +7348,26 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sundancer-backpackers-hostel.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/sundancer-backpackers-hostel.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7185,7 +7386,7 @@
         "address": "15 Pakenham St, Fremantle WA 6160, Australia",
         "phone": "+61894306001",
         "website": "www.fremantlehostel.com.au",
-        "info": "",
+        "info": "A simple option in the thick of Fremantle. The location is its best feature, while cleanliness earns modest marks, so read recent reviews before you book.",
         "anchor": "/australia/en/hostels/perth#the-fremantle-hostel-backpackers",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/93477/fremantle-hostel/",
@@ -7194,7 +7395,22 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7299,7 +7515,7 @@
         "address": "6A The Terrace, Fremantle WA 6160, Australia",
         "phone": "+61894334305",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "Few hostels can offer you a night in a former prison. This YHA sits within a World Heritage-listed site, with basic rooms, a big kitchen, a garden, a games room and a quiet library. Guests score the staff and cleanliness very highly. Fremantle's markets, cafés and station are within walking distance. It's a calm place, so look elsewhere for wild nights, but for character it's very hard to beat.",
         "anchor": "/australia/en/hostels/perth#yha-fremantle-prison",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/97347/yha-fremantle-prison/",
@@ -7308,8 +7524,27 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/fremantle-prison-yha.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value",
+          "peaceful"
+        ],
+        "booking": "https://www.booking.com/hotel/au/fremantle-prison-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": true,
+        "is_cheapest": false,
+        "is_camping": false
       }
     }
   ]
