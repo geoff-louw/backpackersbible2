@@ -6993,7 +6993,7 @@
         "address": "57/59 Bennett St, East Perth WA 6004, Australia",
         "phone": "+61495033469",
         "website": "www.perthbackpacker.com",
-        "info": "",
+        "info": "A low-key East Perth hostel near Langley Park and the Perth Mint, with laundry, a shared kitchen and a self-serve breakfast listed. It's a walk to the shops, and reviews are mixed and few, so read the latest.",
         "anchor": "/australia/en/hostels/perth#downtown-backpackers-hostel",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/327377/downtown-backpackers-hostel-perth/",
@@ -7002,8 +7002,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/downtown-backpackers-hostel-perth.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/downtown-backpackers-hostel-perth.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7022,7 +7039,7 @@
         "address": "238 Beaufort St, Perth WA 6000, Australia",
         "phone": "+61495033469",
         "website": "emubackpackersperth.com",
-        "info": "",
+        "info": "On Beaufort Street, within walking distance of Northbridge and Perth station. There's a shared kitchen, a garden, laundry and a light breakfast. Think of it as a basic, central bed: the location is the main draw.",
         "anchor": "/australia/en/hostels/perth#emu-backpackers-perth",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/327379/emu-backpackers-perth/",
@@ -7031,8 +7048,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/emu-backpackers-perth.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/emu-backpackers-perth.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7097,7 +7131,7 @@
         "address": "42 Francis St, Northbridge WA 6003, Australia",
         "phone": "+61411771881",
         "website": "us2.cloudbeds.com",
-        "info": "",
+        "info": "Haus sits in Northbridge, close to the museum and a short walk from the city's shopping streets. You get shared kitchens, a garden, a terrace, a library and daily housekeeping. It suits travellers who want to be central without needing a party laid on.",
         "anchor": "/australia/en/hostels/perth#haus-accommodation",
         "googleRating": "3.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/77765/haus-accommodation/",
@@ -7106,8 +7140,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/haus-accommodation.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/haus-accommodation.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {

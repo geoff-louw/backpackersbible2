@@ -340,5 +340,32 @@
     "activities": 3,
     "value": 9.1,
     "friendliness": 9.4
+  },
+  "downtown-backpackers-hostel": {
+    "name": "DOWNTOWN BACKPACKERS HOSTEL",
+    "location": 8.8,
+    "partyness": 2.5,
+    "cleanliness": 7.5,
+    "activities": 2,
+    "value": 7.5,
+    "friendliness": 8.0
+  },
+  "emu-backpackers-perth": {
+    "name": "EMU BACKPACKERS PERTH",
+    "location": 8.3,
+    "partyness": 3,
+    "cleanliness": 7.0,
+    "activities": 2,
+    "value": 7.0,
+    "friendliness": 7.5
+  },
+  "haus-accommodation": {
+    "name": "HAUS ACCOMMODATION",
+    "location": 8.8,
+    "partyness": 2.5,
+    "cleanliness": 7.5,
+    "activities": 2,
+    "value": 8.0,
+    "friendliness": 8.0
   }
 }
