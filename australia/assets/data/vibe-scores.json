@@ -1,0 +1,65 @@
+{
+  "montacute-boutique-bunkhouse": {
+    "name": "MONTACUTE BOUTIQUE BUNKHOUSE",
+    "location": 9.4,
+    "partyness": 4,
+    "cleanliness": 9.3,
+    "activities": 6.5,
+    "value": 9.3,
+    "friendliness": 9.8
+  },
+  "pod-inn": {
+    "name": "POD INN",
+    "location": 9.0,
+    "partyness": 3,
+    "cleanliness": 8.0,
+    "activities": 3,
+    "value": 8.7,
+    "friendliness": 8.0
+  },
+  "the-alabama-hotel": {
+    "name": "THE ALABAMA HOTEL",
+    "location": 9.7,
+    "partyness": 3.5,
+    "cleanliness": 9.0,
+    "activities": 4,
+    "value": 9.0,
+    "friendliness": 9.5
+  },
+  "the-fenway-hostel": {
+    "name": "THE FENWAY HOSTEL",
+    "location": 8.0,
+    "partyness": 3,
+    "cleanliness": 9.5,
+    "activities": 3,
+    "value": 7.5,
+    "friendliness": 8.0
+  },
+  "the-pickled-frog": {
+    "name": "THE PICKLED FROG",
+    "location": 8.8,
+    "partyness": 8,
+    "cleanliness": 6.4,
+    "activities": 8.5,
+    "value": 7.6,
+    "friendliness": 9.1
+  },
+  "waterfront-lodge-motel": {
+    "name": "WATERFRONT LODGE MOTEL",
+    "location": 6.5,
+    "partyness": 1.5,
+    "cleanliness": 8.4,
+    "activities": 2,
+    "value": 7.5,
+    "friendliness": 8.2
+  },
+  "yha-hobart-central": {
+    "name": "YHA HOBART CENTRAL",
+    "location": 9.7,
+    "partyness": 4,
+    "cleanliness": 8.3,
+    "activities": 6.5,
+    "value": 8.0,
+    "friendliness": 10
+  }
+}

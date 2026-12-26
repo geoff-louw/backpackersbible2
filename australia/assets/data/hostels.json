@@ -5030,8 +5030,25 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": true,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5058,7 +5075,22 @@
           "tasmania"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/pod-inn.html"
+        "booking": "https://www.booking.com/hotel/au/pod-inn.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5085,7 +5117,22 @@
           "tasmania"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/alabama-hobart.html"
+        "booking": "https://www.booking.com/hotel/au/alabama-hobart.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": true,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5111,8 +5158,25 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-fenway.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/the-fenway.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5138,8 +5202,25 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-pickled-frog-hobart.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/the-pickled-frog-hobart.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": true,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": true,
+        "is_camping": false
       }
     },
     {
@@ -5166,7 +5247,22 @@
           "tasmania"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/leisure-inn-waterfront-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/leisure-inn-waterfront-lodge.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5192,8 +5288,25 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/montgomerys-private.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/montgomerys-private.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": true,
+        "is_adventure": true,
+        "is_nature": false,
+        "is_cultural": true,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
