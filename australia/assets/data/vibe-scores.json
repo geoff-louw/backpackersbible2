@@ -277,5 +277,68 @@
     "activities": 4,
     "value": 7.0,
     "friendliness": 8.0
+  },
+  "1849-backpackers": {
+    "name": "1849 BACKPACKERS",
+    "location": 9.2,
+    "partyness": 4,
+    "cleanliness": 7.4,
+    "activities": 3,
+    "value": 7.5,
+    "friendliness": 8.6
+  },
+  "albany-bayview-lodge": {
+    "name": "ALBANY BAYVIEW LODGE",
+    "location": 8.5,
+    "partyness": 2.5,
+    "cleanliness": 6.8,
+    "activities": 2,
+    "value": 7.0,
+    "friendliness": 6.8
+  },
+  "ningaloo-coral-bay-backpackers": {
+    "name": "NINGALOO CORAL BAY BACKPACKERS",
+    "location": 9.2,
+    "partyness": 5.5,
+    "cleanliness": 7.3,
+    "activities": 6,
+    "value": 7.0,
+    "friendliness": 8.2
+  },
+  "billabong-backpackers-resort-hostel": {
+    "name": "BILLABONG BACKPACKERS RESORT HOSTEL",
+    "location": 7.0,
+    "partyness": 5,
+    "cleanliness": 6.8,
+    "activities": 3,
+    "value": 7.5,
+    "friendliness": 7.6
+  },
+  "britannia-on-william": {
+    "name": "BRITANNIA ON WILLIAM",
+    "location": 8.0,
+    "partyness": 4,
+    "cleanliness": 7.2,
+    "activities": 3,
+    "value": 7.5,
+    "friendliness": 8.2
+  },
+  "capsule-hostel-perth": {
+    "name": "CAPSULE HOSTEL PERTH",
+    "location": 8.9,
+    "partyness": 4.5,
+    "cleanliness": 7.9,
+    "activities": 3,
+    "value": 8.0,
+    "friendliness": 8.7
+  },
+  "spinners-backpackers": {
+    "name": "SPINNERS BACKPACKERS",
+    "location": 8.9,
+    "partyness": 4,
+    "cleanliness": 9.3,
+    "activities": 3,
+    "value": 9.1,
+    "friendliness": 9.4
   }
 }
