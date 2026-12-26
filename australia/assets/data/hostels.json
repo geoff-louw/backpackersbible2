@@ -26,7 +26,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/on-george-backpackers.html"
       }
     },
     {
@@ -54,7 +55,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/aquarius-backpackers-resort.html"
       }
     },
     {
@@ -82,7 +84,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/arts-factory-lodge.html"
       }
     },
     {
@@ -110,7 +113,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/venus-surry-hills.html"
       }
     },
     {
@@ -138,7 +142,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/chateau-de-venus.html"
       }
     },
     {
@@ -166,7 +171,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/venus-potts-point-sydney.html"
       }
     },
     {
@@ -193,7 +199,8 @@
           "new-south-wales",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/backpackers-newcastle.html"
       }
     },
     {
@@ -219,7 +226,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/belgravia-mountain-guest-house.html"
       }
     },
     {
@@ -247,7 +255,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/big.html"
       }
     },
     {
@@ -274,7 +283,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bluetongue-hideout.html"
       }
     },
     {
@@ -302,7 +312,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/boardrider-backpackers-and-budget-motel.html"
       }
     },
     {
@@ -330,7 +341,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/surfside-bondi-beach.html"
       }
     },
     {
@@ -358,7 +370,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cambridge-lodge.html"
       }
     },
     {
@@ -386,7 +399,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/central-private.html"
       }
     },
     {
@@ -414,7 +428,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/coogee-beach-house.html"
       }
     },
     {
@@ -442,7 +457,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/coogee-beachside-budget-accommodation.html"
       }
     },
     {
@@ -470,7 +486,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cozy-m-hostel.html"
       }
     },
     {
@@ -498,7 +515,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/drifter-byron-bay.html"
       }
     },
     {
@@ -526,7 +544,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/vla-glebe.html"
       }
     },
     {
@@ -579,7 +598,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/katoomba-mountain-lodge.html"
       }
     },
     {
@@ -595,14 +615,19 @@
         "region": "new-south-wales",
         "id": "keiraleagh-house",
         "name": "KEIRALEAGH HOUSE",
-        "address": "",
+        "address": "60 Kembla St, Wollongong NSW 2500, Australia",
         "info": "",
         "anchor": "/australia/en/hostels/east-coast#keiraleagh-house",
         "regions": [
           "new-south-wales",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "website": "www.backpack.net.au",
+        "phone": "+61242286765",
+        "googleRating": "4.1 / 5",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/34324/wollongong-backpackers-keiraleagh/",
+        "booking": "https://www.booking.com/hotel/au/keiraleagh-house.html"
       }
     },
     {
@@ -628,7 +653,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/la-maison-boutique.html"
       }
     },
     {
@@ -656,7 +682,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/litte-hotel-coogee.html"
       }
     },
     {
@@ -684,7 +711,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-bondi.html"
       }
     },
     {
@@ -710,7 +738,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-canberra.html"
       }
     },
     {
@@ -738,7 +767,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-glebe.html"
       }
     },
     {
@@ -766,7 +796,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-surry-hills.html"
       }
     },
     {
@@ -794,7 +825,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/london-gate-backpackers-hostel.html"
       }
     },
     {
@@ -821,7 +853,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/lord-wolseley.html"
       }
     },
     {
@@ -849,7 +882,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-bayswater.html"
       }
     },
     {
@@ -877,7 +911,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-backpackers-on-broadway.html"
       }
     },
     {
@@ -905,7 +940,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-downtown.html"
       }
     },
     {
@@ -933,7 +969,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-east-side.html"
       }
     },
     {
@@ -961,7 +998,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/surfside-coogee-beach.html"
       }
     },
     {
@@ -989,7 +1027,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-kings-cross.html"
       }
     },
     {
@@ -1017,7 +1056,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-potts-point.html"
       }
     },
     {
@@ -1045,7 +1085,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/manly-bunkhouse.html"
       }
     },
     {
@@ -1073,7 +1114,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/maze-backpackers.html"
       }
     },
     {
@@ -1100,7 +1142,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/boomerang-backpackers.html"
       }
     },
     {
@@ -1128,7 +1171,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/newtown-backpackers.html"
       }
     },
     {
@@ -1156,7 +1200,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/australian-sunrise-lodge.html"
       }
     },
     {
@@ -1182,7 +1227,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/no14.html"
       }
     },
     {
@@ -1210,7 +1256,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/base-sydney.html"
       }
     },
     {
@@ -1238,7 +1285,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/original-backpackers.html"
       }
     },
     {
@@ -1266,7 +1314,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-pacific-house.html"
       }
     },
     {
@@ -1294,7 +1343,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/pad-hostel.html"
       }
     },
     {
@@ -1320,7 +1370,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/royal-capertee.html"
       }
     },
     {
@@ -1375,7 +1426,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/secret-garden-backpackers-sydney.html"
       }
     },
     {
@@ -1402,7 +1454,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/serene-hostel-potts-point.html"
       }
     },
     {
@@ -1430,7 +1483,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/space-q-capsule.et.html"
       }
     },
     {
@@ -1458,7 +1512,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/manly-backpackers.html"
       }
     },
     {
@@ -1474,14 +1529,17 @@
         "region": "new-south-wales",
         "id": "strathavon",
         "name": "STRATHAVON",
-        "address": "",
+        "address": "31 Boyce Ave, Wyong NSW 2259, Australia",
         "info": "",
         "anchor": "/australia/en/hostels/east-coast#strathavon",
         "regions": [
           "new-south-wales",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "website": "www.strathavon.com.au",
+        "phone": "+61243521161",
+        "googleRating": "3.0 / 5"
       }
     },
     {
@@ -1509,7 +1567,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/summer-house-backpackers.html"
       }
     },
     {
@@ -1537,7 +1596,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-backpackers.html"
       }
     },
     {
@@ -1565,7 +1625,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-central-hostel.html"
       }
     },
     {
@@ -1593,7 +1654,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-sydney.html"
       }
     },
     {
@@ -1621,7 +1683,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-central-backpackers.html"
       }
     },
     {
@@ -1649,7 +1712,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-capsule.html"
       }
     },
     {
@@ -1665,14 +1729,19 @@
         "region": "new-south-wales",
         "id": "the-entrance-backpackers",
         "name": "THE ENTRANCE BACKPACKERS",
-        "address": "",
+        "address": "2/56 The Entrance Rd, The Entrance NSW 2261, Australia",
         "info": "",
         "anchor": "/australia/en/hostels/east-coast#the-entrance-backpackers",
         "regions": [
           "new-south-wales",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "website": "www.theentrancebackpackers.com",
+        "phone": "+61243343147",
+        "googleRating": "4.0 / 5",
+        "hostelworld": "https://www.hostelworld.com/hostels/p/68874/the-entrance-backpackers/",
+        "booking": "https://www.booking.com/hotel/au/the-entrance-backpackers.html"
       }
     },
     {
@@ -1698,7 +1767,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/flying-fox-backpackers.html"
       }
     },
     {
@@ -1726,7 +1796,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-lansdowne-hotel.html"
       }
     },
     {
@@ -1754,7 +1825,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-pod-sydney.html"
       }
     },
     {
@@ -1782,7 +1854,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/morgans-of-sydney.html"
       }
     },
     {
@@ -1810,7 +1883,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/byron-bay-beach-hostel.html"
       }
     },
     {
@@ -1838,7 +1912,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/urban-nomad-sydney.ca.html"
       }
     },
     {
@@ -1864,7 +1939,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-darling-harbour-pyrmont.html"
       }
     },
     {
@@ -1892,7 +1968,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bondi-backpackers.html"
       }
     },
     {
@@ -1920,7 +1997,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/wake-up-byron-bay.html"
       }
     },
     {
@@ -1948,7 +2026,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/wake-up-sydney-central.html"
       }
     },
     {
@@ -1974,7 +2053,8 @@
         "regions": [
           "new-south-wales"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/blue-mountains-yha.html"
       }
     },
     {
@@ -2002,7 +2082,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/byron-bay-yha.html"
       }
     },
     {
@@ -2030,7 +2111,8 @@
           "east-coast",
           "byron-bay"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cape-byron-hostel-yha.html"
       }
     },
     {
@@ -2058,7 +2140,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/pittwater-yha.html"
       }
     },
     {
@@ -2086,7 +2169,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-central-yha.html"
       }
     },
     {
@@ -2114,7 +2198,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sydney-harbour-yha.html"
       }
     },
     {
@@ -2142,7 +2227,8 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/zen-harmony-house-sydney.html"
       }
     },
     {
@@ -2169,7 +2255,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html"
       }
     },
     {
@@ -2196,7 +2283,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/dch-on-mitchell.html"
       }
     },
     {
@@ -2223,7 +2311,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/darwin-hostel.html"
       }
     },
     {
@@ -2250,7 +2339,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mom-darwin.html"
       }
     },
     {
@@ -2277,7 +2367,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/outback-pioneer.html"
       }
     },
     {
@@ -2304,7 +2395,8 @@
           "northern-territory",
           "red-centre"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html"
       }
     },
     {
@@ -2331,7 +2423,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-cozy-hostel.html"
       }
     },
     {
@@ -2358,7 +2451,8 @@
           "northern-territory",
           "darwin-top-end"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/youth-shack.html"
       }
     },
     {
@@ -2385,7 +2479,8 @@
           "queensland",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/1770-beachside.html"
       }
     },
     {
@@ -2413,7 +2508,8 @@
           "east-coast",
           "townsville-magnetic-island"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/hotel-arcadia.html"
       }
     },
     {
@@ -2441,7 +2537,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/aspect-central.html"
       }
     },
     {
@@ -2467,7 +2564,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/aztec-mixed-share-accommodation-mcdowall.html"
       }
     },
     {
@@ -2494,7 +2592,8 @@
           "queensland",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/backpackers-at-1770.html"
       }
     },
     {
@@ -2522,7 +2621,8 @@
           "east-coast",
           "whitsundays"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/backpackers-by-the-bay.html"
       }
     },
     {
@@ -2550,7 +2650,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/backpackers-in-paradise.html"
       }
     },
     {
@@ -2578,7 +2679,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/banana-backpackers.html"
       }
     },
     {
@@ -2606,7 +2708,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/behome.html"
       }
     },
     {
@@ -2634,7 +2737,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/behome-boulevard.html"
       }
     },
     {
@@ -2662,7 +2766,8 @@
           "east-coast",
           "whitsundays"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bounce-airlie-beach.html"
       }
     },
     {
@@ -2690,7 +2795,8 @@
           "east-coast",
           "townsville-magnetic-island"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/selina-magnetic-island-horseshoe-bay.html"
       }
     },
     {
@@ -2718,7 +2824,8 @@
           "east-coast",
           "sunshine-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bounce-noosa.html"
       }
     },
     {
@@ -2746,7 +2853,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bounce-surfers.html"
       }
     },
     {
@@ -2774,7 +2882,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/breeze-lodge.html"
       }
     },
     {
@@ -2802,7 +2911,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/brisbane-quarters.html"
       }
     },
     {
@@ -2830,7 +2940,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bunk-brisbane.html"
       }
     },
     {
@@ -2858,7 +2969,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bunk-surfers-paradise.html"
       }
     },
     {
@@ -2886,7 +2998,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cairns-city-backpackers-hostel.html"
       }
     },
     {
@@ -2914,7 +3027,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/capsuleaccom-hostel.html"
       }
     },
     {
@@ -2942,7 +3056,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/caravella149.html"
       }
     },
     {
@@ -2998,7 +3113,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/chill-backpackers.html"
       }
     },
     {
@@ -3026,7 +3142,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/brisbane-city-backpackers.html"
       }
     },
     {
@@ -3053,7 +3170,8 @@
           "queensland",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cool-bananas-backpackers.html"
       }
     },
     {
@@ -3081,7 +3199,8 @@
           "east-coast",
           "townsville-magnetic-island"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cstay.html"
       }
     },
     {
@@ -3109,7 +3228,8 @@
           "east-coast",
           "sunshine-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/dolphins-beach-house.html"
       }
     },
     {
@@ -3137,7 +3257,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/dreamtime-travellers-rest.html"
       }
     },
     {
@@ -3165,7 +3286,8 @@
           "east-coast",
           "sunshine-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/noosa-flashpackers.html"
       }
     },
     {
@@ -3193,7 +3315,8 @@
           "east-coast",
           "kgari-fraser-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/frasers-on-rainbow-rainbow-beach.html"
       }
     },
     {
@@ -3221,7 +3344,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/gilligans-backpacker-resort.html"
       }
     },
     {
@@ -3248,7 +3372,8 @@
           "queensland",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/gladstone-backpackers-gladstone.html"
       }
     },
     {
@@ -3276,7 +3401,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/global-backpackers-waterfront.html"
       }
     },
     {
@@ -3303,7 +3429,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/habitat-backpackers.html"
       }
     },
     {
@@ -3331,7 +3458,8 @@
           "east-coast",
           "sunshine-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/halse-lodge.html"
       }
     },
     {
@@ -3359,7 +3487,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/hides.html"
       }
     },
     {
@@ -3387,7 +3516,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/k2-brisbane-spring-hill.html"
       }
     },
     {
@@ -3415,7 +3545,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cairns-queens-court.html"
       }
     },
     {
@@ -3442,7 +3573,8 @@
           "queensland",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/kangarooms-noosa-everglades-yha.html"
       }
     },
     {
@@ -3470,7 +3602,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/lakecentral-cairns.html"
       }
     },
     {
@@ -3498,7 +3631,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-cairns.html"
       }
     },
     {
@@ -3526,7 +3660,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/limes-pty-ltd.html"
       }
     },
     {
@@ -3582,7 +3717,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-central.html"
       }
     },
     {
@@ -3610,7 +3746,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-jungle.html"
       }
     },
     {
@@ -3638,7 +3775,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-village.html"
       }
     },
     {
@@ -3666,7 +3804,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-backpackers-waterfront.html"
       }
     },
     {
@@ -3694,7 +3833,8 @@
           "east-coast",
           "whitsundays"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/airlie-beach-magnums.html"
       }
     },
     {
@@ -3722,7 +3862,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/surfers-paradise-backpackers-resort.html"
       }
     },
     {
@@ -3750,7 +3891,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/maze-backpackers-gold-coast.html"
       }
     },
     {
@@ -3778,7 +3920,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/minto-accommodation-brisbane.is.html"
       }
     },
     {
@@ -3833,7 +3976,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mumma-39-s-hostel-cairns.html"
       }
     },
     {
@@ -3889,7 +4033,8 @@
           "east-coast",
           "whitsundays"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/nomads-airlie-beach.html"
       }
     },
     {
@@ -3917,7 +4062,8 @@
           "east-coast",
           "townsville-magnetic-island"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/base-backpackers-magnetic-island.html"
       }
     },
     {
@@ -3945,7 +4091,8 @@
           "east-coast",
           "sunshine-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/nomads-noosa.html"
       }
     },
     {
@@ -3972,7 +4119,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/palm-hamilton-backpacker.html"
       }
     },
     {
@@ -3998,7 +4146,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/palm-hostel-girls-wing.html"
       }
     },
     {
@@ -4026,7 +4175,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/paradise-pods.html"
       }
     },
     {
@@ -4054,7 +4204,8 @@
           "east-coast",
           "kgari-fraser-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/pippies-beachhouse.html"
       }
     },
     {
@@ -4082,7 +4233,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/roamer-brisbane.html"
       }
     },
     {
@@ -4110,7 +4262,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/somewheretostay-backpackers.html"
       }
     },
     {
@@ -4138,7 +4291,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sopo-backpackers.html"
       }
     },
     {
@@ -4166,7 +4320,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cloud-9-backpackers.html"
       }
     },
     {
@@ -4194,7 +4349,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/summer-house-backpackers-cairns.html"
       }
     },
     {
@@ -4222,7 +4378,8 @@
           "east-coast",
           "townsville-magnetic-island"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/summer-house-magnetic-island.html"
       }
     },
     {
@@ -4250,7 +4407,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/surf-inn-hostel.html"
       }
     },
     {
@@ -4277,7 +4435,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/temple-backpackers.tl.html"
       }
     },
     {
@@ -4305,7 +4464,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-surfers-paradise.html"
       }
     },
     {
@@ -4333,7 +4493,8 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel.html"
       }
     },
     {
@@ -4361,7 +4522,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel-brisbane.html"
       }
     },
     {
@@ -4389,7 +4551,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cairns-waterfront-haven-cairns.html"
       }
     },
     {
@@ -4417,7 +4580,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-jack-motel-and-backpackers.html"
       }
     },
     {
@@ -4445,7 +4609,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/travellers-oasis.html"
       }
     },
     {
@@ -4473,7 +4638,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/geckos-backpackers.html"
       }
     },
     {
@@ -4501,7 +4667,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/wanna-stay.html"
       }
     },
     {
@@ -4558,7 +4725,8 @@
           "brisbane",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/brisbane-city-yha.html"
       }
     },
     {
@@ -4586,7 +4754,8 @@
           "east-coast",
           "cairns"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cairns-central-yha.html"
       }
     },
     {
@@ -4640,7 +4809,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/adelaide-travellers-inn-backpackers-hostel.html"
       }
     },
     {
@@ -4667,7 +4837,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html"
       }
     },
     {
@@ -4694,7 +4865,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/econo-lodge-east-adelaide.html"
       }
     },
     {
@@ -4721,7 +4893,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/port-adelaide-backpackers.html"
       }
     },
     {
@@ -4775,7 +4948,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html"
       }
     },
     {
@@ -4802,7 +4976,8 @@
           "south-australia",
           "adelaide"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html"
       }
     },
     {
@@ -4828,7 +5003,8 @@
         "regions": [
           "south-australia"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html"
       }
     },
     {
@@ -4854,7 +5030,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html"
       }
     },
     {
@@ -4880,7 +5057,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/pod-inn.html"
       }
     },
     {
@@ -4906,7 +5084,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alabama-hobart.html"
       }
     },
     {
@@ -4932,7 +5111,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-fenway.html"
       }
     },
     {
@@ -4958,7 +5138,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-pickled-frog-hobart.html"
       }
     },
     {
@@ -4984,7 +5165,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/leisure-inn-waterfront-lodge.html"
       }
     },
     {
@@ -5010,7 +5192,8 @@
         "regions": [
           "tasmania"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/montgomerys-private.html"
       }
     },
     {
@@ -5036,7 +5219,8 @@
         "regions": [
           "victoria"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/alpine-warburton.html"
       }
     },
     {
@@ -5063,7 +5247,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/barkly-backpackers-melbourne.html"
       }
     },
     {
@@ -5090,7 +5275,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/bayside-house-st-kilda.html"
       }
     },
     {
@@ -5143,7 +5329,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/roamer-melbourne.html"
       }
     },
     {
@@ -5170,7 +5357,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/brunsi-hostel.html"
       }
     },
     {
@@ -5197,7 +5385,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/carrichouse.html"
       }
     },
     {
@@ -5224,7 +5413,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/city-centre-budget.html"
       }
     },
     {
@@ -5250,7 +5440,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/como-court-by-crest.html"
       }
     },
     {
@@ -5277,7 +5468,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/elizabath-hostel.html"
       }
     },
     {
@@ -5304,7 +5496,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/europa-melbourne.html"
       }
     },
     {
@@ -5358,7 +5551,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/flinders-backpackers.html"
       }
     },
     {
@@ -5385,7 +5579,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/georgian-court-b.html"
       }
     },
     {
@@ -5412,7 +5607,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sophia.html"
       }
     },
     {
@@ -5439,7 +5635,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/landing-pads-brunswick.html"
       }
     },
     {
@@ -5460,7 +5657,7 @@
         "info": "",
         "anchor": "/australia/en/hostels/melbourne#lili-hostel",
         "googleRating": "3.7 / 5",
-        "booking": "www.booking.com",
+        "booking": "https://www.booking.com/hotel/au/lilihostel-essendon.html",
         "hostelworld": "https://www.hostelworld.com/hostels/p/340937/lilihostel/",
         "regions": [
           "victoria",
@@ -5493,7 +5690,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-melbourne.html"
       }
     },
     {
@@ -5520,7 +5718,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/little-drifter-north-melbourne.html"
       }
     },
     {
@@ -5547,7 +5746,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-melbourne.html"
       }
     },
     {
@@ -5574,7 +5774,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/king-st-backpackers.html"
       }
     },
     {
@@ -5601,7 +5802,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/base-backpackers-st-kilda.html"
       }
     },
     {
@@ -5628,7 +5830,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/vibe-carlton.html"
       }
     },
     {
@@ -5655,7 +5858,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/pint-on-punt.html"
       }
     },
     {
@@ -5682,7 +5886,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/queen-victoria-hostel.html"
       }
     },
     {
@@ -5709,7 +5914,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/ritz-for-backpackers.html"
       }
     },
     {
@@ -5736,7 +5942,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/roamer-stkilda.html"
       }
     },
     {
@@ -5762,7 +5969,8 @@
         "regions": [
           "victoria"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sorrento-lodge-sorrento1.html"
       }
     },
     {
@@ -5817,7 +6025,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/space-melbourne.html"
       }
     },
     {
@@ -5843,7 +6052,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/st-kilda-accommodation.html"
       }
     },
     {
@@ -5870,7 +6080,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/barkly.html"
       }
     },
     {
@@ -5897,7 +6108,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/home-at-the-mansion.html"
       }
     },
     {
@@ -5924,7 +6136,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-nunnery-accommodation.html"
       }
     },
     {
@@ -6005,7 +6218,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-victoria-melbourne-an-all-seasons.html"
       }
     },
     {
@@ -6032,7 +6246,8 @@
           "victoria",
           "great-ocean-road"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/apollo-bay-eco-yha.html"
       }
     },
     {
@@ -6059,7 +6274,8 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/melbourne-central-yha.html"
       }
     },
     {
@@ -6086,7 +6302,8 @@
           "western-australia",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/1849-backpackers-albany.html"
       }
     },
     {
@@ -6113,7 +6330,8 @@
           "western-australia",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/albany-bayview-lodge.html"
       }
     },
     {
@@ -6141,7 +6359,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/billabong-resort.html"
       }
     },
     {
@@ -6169,7 +6388,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/britannia-on-william.html"
       }
     },
     {
@@ -6196,7 +6416,8 @@
           "western-australia",
           "broome-kimberley"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/cable-beach-backpackers.html"
       }
     },
     {
@@ -6224,7 +6445,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/capsule-hostel-perth.html"
       }
     },
     {
@@ -6252,7 +6474,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/downtown-backpackers-hostel-perth.html"
       }
     },
     {
@@ -6280,7 +6503,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/emu-backpackers-perth.html"
       }
     },
     {
@@ -6308,7 +6532,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/old-fire-station-backpackers.html"
       }
     },
     {
@@ -6336,7 +6561,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/haus-accommodation.html"
       }
     },
     {
@@ -6364,7 +6590,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/hostel-g-perth.html"
       }
     },
     {
@@ -6392,7 +6619,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/kangaroo-inn.html"
       }
     },
     {
@@ -6419,7 +6647,8 @@
           "western-australia",
           "broome-kimberley"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/kimberley-travellers-lodge.html"
       }
     },
     {
@@ -6446,7 +6675,8 @@
           "western-australia",
           "coral-coast"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/ningaloo-club.html"
       }
     },
     {
@@ -6474,7 +6704,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/koalas-perth-city-backpackers-hostel.html"
       }
     },
     {
@@ -6502,7 +6733,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/perth-5-backpacker-hostel-australia.html"
       }
     },
     {
@@ -6557,7 +6789,8 @@
           "western-australia",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/george-on-the-terrace.html"
       }
     },
     {
@@ -6585,7 +6818,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/spin-off-hostel.html"
       }
     },
     {
@@ -6613,7 +6847,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/spinners-backpackers.html"
       }
     },
     {
@@ -6641,7 +6876,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/spiral-backpackers-hostel-northbridge.en-gb.html"
       }
     },
     {
@@ -6669,7 +6905,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/sundancer-backpackers-hostel.html"
       }
     },
     {
@@ -6725,7 +6962,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-hive-hostel.html"
       }
     },
     {
@@ -6752,7 +6990,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/the-shiralee.html"
       }
     },
     {
@@ -6780,7 +7019,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/wallaby-backpackers-hostel-perth.html"
       }
     },
     {
@@ -6808,7 +7048,8 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": []
+        "tags": [],
+        "booking": "https://www.booking.com/hotel/au/fremantle-prison-yha.html"
       }
     }
   ]
