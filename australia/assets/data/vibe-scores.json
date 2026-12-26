@@ -250,5 +250,32 @@
     "activities": 5,
     "value": 8.8,
     "friendliness": 9.4
+  },
+  "cable-beach-backpackers": {
+    "name": "CABLE BEACH BACKPACKERS",
+    "location": 8.8,
+    "partyness": 5,
+    "cleanliness": 8.5,
+    "activities": 4,
+    "value": 8.7,
+    "friendliness": 9.2
+  },
+  "kimberley-travellers-lodge": {
+    "name": "KIMBERLEY TRAVELLERS LODGE",
+    "location": 9.0,
+    "partyness": 5,
+    "cleanliness": 7.6,
+    "activities": 6,
+    "value": 8.0,
+    "friendliness": 9.0
+  },
+  "roey-backpackers-and-party-bar": {
+    "name": "ROEY BACKPACKERS & PARTY BAR",
+    "location": 9.0,
+    "partyness": 9.5,
+    "cleanliness": 7.0,
+    "activities": 4,
+    "value": 7.0,
+    "friendliness": 8.0
   }
 }

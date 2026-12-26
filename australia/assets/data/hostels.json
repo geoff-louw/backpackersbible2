@@ -6834,7 +6834,7 @@
         "address": "12 Sanctuary Rd, Cable Beach WA 6726, Australia",
         "phone": "+611800655011",
         "website": "www.cablebeachbackpackers.com",
-        "info": "",
+        "info": "Ground-floor rooms around a garden and pool, a bar, a shared kitchen and Cable Beach a stroll away: this adults-only hostel makes slowing down very easy. Guests praise the staff above all, and many say they felt at home quickly. It's a few kilometres from central Broome, so allow for the bus or a taxi. Good for beach days and easy evenings with new friends.",
         "anchor": "/australia/en/hostels/broome-kimberley#cable-beach-backpackers",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/30757/cable-beach-backpackers/",
@@ -6842,8 +6842,27 @@
           "western-australia",
           "broome-kimberley"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cable-beach-backpackers.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value",
+          "peaceful"
+        ],
+        "booking": "https://www.booking.com/hotel/au/cable-beach-backpackers.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7082,7 +7101,7 @@
         "address": "The Kimberley Travellers Lodge, 9a Bagot St, Djugun WA 6725, Australia",
         "phone": "+61891919898",
         "website": "kimberleytravellerslodge.com.au",
-        "info": "",
+        "info": "A short walk from Chinatown and handy for the airport, this YHA lodge is a natural launch pad for Kimberley tours. There's a pool, a bar, a games room, a garden and a tour desk, and free breakfast has been listed. The staff are the standout.",
         "anchor": "/australia/en/hostels/broome-kimberley#kimberley-travellers-lodge",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/282354/kimberley-travellers-lodge-broome/",
@@ -7090,8 +7109,26 @@
           "western-australia",
           "broome-kimberley"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/kimberley-travellers-lodge.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/kimberley-travellers-lodge.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": true,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7196,7 +7233,7 @@
         "address": "31 Carnarvon St, Broome WA 6725, Australia",
         "phone": "+61891921221",
         "website": "roeybackpackers.traveleto.com",
-        "info": "",
+        "info": "Three bars, a nightclub and a pool, right in town: nobody books the Roey for the silence. This adults-only party hostel is for people who want the night on their doorstep. There are very few independent category reviews, so check the latest comments first.",
         "anchor": "/australia/en/hostels/broome-kimberley#roey-backpackers-and-party-bar",
         "googleRating": "3.8 / 5",
         "booking": "https://www.booking.com/hotel/au/roey-backpackers-and-party-bar.html",
@@ -7205,7 +7242,24 @@
           "western-australia",
           "broome-kimberley"
         ],
-        "tags": []
+        "tags": [
+          "guest_kitchen"
+        ],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
