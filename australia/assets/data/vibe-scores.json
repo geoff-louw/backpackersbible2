@@ -466,5 +466,122 @@
     "activities": 5,
     "value": 8.3,
     "friendliness": 9.1
+  },
+  "europa-melbourne": {
+    "name": "EUROPA MELBOURNE",
+    "location": 9.5,
+    "partyness": 5,
+    "cleanliness": 6.6,
+    "activities": 5,
+    "value": 7.5,
+    "friendliness": 8.6
+  },
+  "exford-hotel": {
+    "name": "EXFORD HOTEL",
+    "location": 9.4,
+    "partyness": 6,
+    "cleanliness": 8.2,
+    "activities": 4,
+    "value": 8.6,
+    "friendliness": 8.2
+  },
+  "melbourne-city-backpackers": {
+    "name": "MELBOURNE CITY BACKPACKERS",
+    "location": 9.6,
+    "partyness": 3,
+    "cleanliness": 7.8,
+    "activities": 3,
+    "value": 7.8,
+    "friendliness": 9.8
+  },
+  "summer-house-melbourne": {
+    "name": "SUMMER HOUSE MELBOURNE",
+    "location": 9.1,
+    "partyness": 7,
+    "cleanliness": 8.5,
+    "activities": 6,
+    "value": 8.7,
+    "friendliness": 8.7
+  },
+  "the-mansion-melbourne": {
+    "name": "THE MANSION MELBOURNE",
+    "location": 9.3,
+    "partyness": 4,
+    "cleanliness": 9.3,
+    "activities": 5,
+    "value": 9.2,
+    "friendliness": 9.9
+  },
+  "space-hotel": {
+    "name": "SPACE HOTEL",
+    "location": 9.7,
+    "partyness": 4,
+    "cleanliness": 8.8,
+    "activities": 6,
+    "value": 8.9,
+    "friendliness": 9.6
+  },
+  "the-nunnery-accommodation": {
+    "name": "THE NUNNERY ACCOMMODATION",
+    "location": 8.4,
+    "partyness": 5,
+    "cleanliness": 8.2,
+    "activities": 5,
+    "value": 8.4,
+    "friendliness": 8.0
+  },
+  "yha-melbourne-central": {
+    "name": "YHA MELBOURNE CENTRAL",
+    "location": 9.1,
+    "partyness": 4,
+    "cleanliness": 8.0,
+    "activities": 4,
+    "value": 8.1,
+    "friendliness": 8.9
+  },
+  "ritz-backpackers": {
+    "name": "RITZ BACKPACKERS",
+    "location": 9.1,
+    "partyness": 6,
+    "cleanliness": 8.4,
+    "activities": 5,
+    "value": 8.4,
+    "friendliness": 9.3
+  },
+  "nomads-st-kilda": {
+    "name": "NOMADS ST KILDA",
+    "location": 9.6,
+    "partyness": 8.5,
+    "cleanliness": 9.3,
+    "activities": 8,
+    "value": 9.7,
+    "friendliness": 9.9
+  },
+  "queen-victoria-hostel": {
+    "name": "QUEEN VICTORIA HOSTEL",
+    "location": 9.1,
+    "partyness": 4,
+    "cleanliness": 8.0,
+    "activities": 4,
+    "value": 8.1,
+    "friendliness": 8.6
+  },
+  "bayside-house": {
+    "name": "BAYSIDE HOUSE",
+    "location": 8.0,
+    "partyness": 6,
+    "cleanliness": 8.0,
+    "activities": 4,
+    "value": 7.7,
+    "friendliness": 8.7
+  },
+  "pint-on-punt-backpackers-st-kilda": {
+    "name": "PINT ON PUNT BACKPACKERS ST KILDA",
+    "location": 8.8,
+    "partyness": 7,
+    "cleanliness": 8.0,
+    "activities": 6,
+    "value": 9.3,
+    "friendliness": 9.8
   }
 }

@@ -5689,7 +5689,7 @@
         "address": "14/16 Punt Rd, St Kilda VIC 3182, Australia",
         "phone": "+61370645148",
         "website": "baysidehouse.com.au",
-        "info": "",
+        "info": "Bayside House is a St Kilda hostel on Punt Road, close to St Kilda Junction and its trams, with private rooms, mixed dorms and female dorms. There is a pool table, laundry and a sociable feel, and staff are often praised. Some guests mention noise or untidy shared areas, and the beach is a fair walk. Worth a look if you want company without being in the thick of it.",
         "anchor": "/australia/en/hostels/melbourne#bayside-house",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/313555/bayside-house/",
@@ -5698,7 +5698,9 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bayside-house-st-kilda.html"
+        "booking": "https://www.booking.com/hotel/au/bayside-house-st-kilda.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
@@ -5914,7 +5916,7 @@
         "address": "310-314 Queen St, Melbourne VIC 3000, Australia",
         "phone": "+61393272300",
         "website": "www.europamelbourne.com.au",
-        "info": "",
+        "info": "Europa puts you on Queen Street, a few minutes from Melbourne Central and Queen Victoria Market. This adults-only hostel has a rooftop terrace, a games room, a kitchen and laundry, and guests like the beds with privacy curtains. The central position and helpful staff earn the warmest praise. Cleanliness scores clearly lower, so take that into account. A practical pick if being in town matters most.",
         "anchor": "/australia/en/hostels/melbourne#europa-melbourne",
         "googleRating": "3.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/269429/europa-melbourne/",
@@ -5922,8 +5924,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/europa-melbourne.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/europa-melbourne.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
@@ -5942,7 +5948,7 @@
         "address": "199 Russell St, Melbourne VIC 3000, Australia",
         "phone": "+61396632697",
         "website": "www.exfordhotel.com.au",
-        "info": "",
+        "info": "Sleep above a pub in an 1854 heritage building on the edge of Chinatown, inside the free tram zone. There are dorms, twins and doubles, a large kitchen with a walk-in fridge, a television room and a twenty-four hour reception. Guests rate it good value and speak well of the staff. The downside of all that city on the doorstep is noise, so light sleepers should come prepared.",
         "anchor": "/australia/en/hostels/melbourne#exford-hotel",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/33317/exford-hotel/",
@@ -5950,7 +5956,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "is_best_overall": false,
+        "is_value": true
       }
     },
     {
@@ -6192,7 +6203,7 @@
         "address": "197-199 King St, Melbourne VIC 3000, Australia",
         "phone": "+61396701111",
         "website": "www.melbournecitybackpackers.com.au",
-        "info": "",
+        "info": "The people are the reason to choose Melbourne City Backpackers. Guests rate the staff exceptionally highly, and the King Street address is handy for transport and for seeing the centre on foot. Reviewers also mention clean bathrooms. Value and facilities score more modestly, so don't expect lots of extras. It suits travellers who want a friendly welcome and a central bed over a big, busy social scene.",
         "anchor": "/australia/en/hostels/melbourne#melbourne-city-backpackers",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/284253/melbourne-city-backpackers/",
@@ -6201,7 +6212,9 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/king-st-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/king-st-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
@@ -6220,7 +6233,7 @@
         "address": "17 Carlisle St, St Kilda VIC 3182, Australia",
         "phone": "+61385986200",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "If you came to Melbourne to meet people, start at Nomads St Kilda. There is a lively bar, nightly themes, games and parties, and every room has its own bathroom. The beach, Luna Park and trams into town are all close. Guests score the staff, value and location superbly. Some say rooms can be noisy and shared areas could be cleaner, so it suits night owls more than light sleepers.",
         "anchor": "/australia/en/hostels/melbourne#nomads-st-kilda",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/6651/nomads-st-kilda/",
@@ -6228,8 +6241,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/base-backpackers-st-kilda.html"
+        "tags": [
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/base-backpackers-st-kilda.html",
+        "is_best_overall": true,
+        "is_value": true
       }
     },
     {
@@ -6276,7 +6293,7 @@
         "address": "42 Punt Rd, St Kilda VIC 3181, Australia",
         "phone": "+61395103310",
         "website": "www.pintonpunt.com.au",
-        "info": "",
+        "info": "Pint on Punt lives upstairs from the Windsor Alehouse, so your first drink with your new friends is never far away. Expect cheap bar meals and drink deals, free breakfast, free tea and coffee, and staff that guests rate exceptionally highly. St Kilda and Chapel Street are within reach. Some recent reviewers found the bathrooms wanting and the beds uncomfortable. Strong value for sociable travellers.",
         "anchor": "/australia/en/hostels/melbourne#pint-on-punt-backpackers-st-kilda",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/55/pint-on-punt-backpackers/",
@@ -6284,8 +6301,13 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/pint-on-punt.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/pint-on-punt.html",
+        "is_best_overall": true,
+        "is_value": true
       }
     },
     {
@@ -6304,7 +6326,7 @@
         "address": "312 Victoria St, North Melbourne VIC 3051, Australia",
         "phone": "+61472506174",
         "website": "www.queenvichotel.com.au",
-        "info": "",
+        "info": "Wake up opposite Queen Victoria Market and you have breakfast, lunch and souvenirs sorted. Queen Victoria Hostel sits on Victoria Street inside the free tram zone, with a bar downstairs and the city centre close by. Guests speak well of the location and the friendly staff. The kitchen is on the small side, and one reviewer found the rooms cold. It suits travellers who want a calm, central base.",
         "anchor": "/australia/en/hostels/melbourne#queen-victoria-hostel",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/304404/queen-victoria-hostel/",
@@ -6313,7 +6335,9 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/queen-victoria-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/queen-victoria-hostel.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
@@ -6332,7 +6356,7 @@
         "address": "169B Fitzroy St, St Kilda VIC 3182, Australia",
         "phone": "+61395253501",
         "website": "www.ritzbackpackers.com",
-        "info": "",
+        "info": "Trams stop right out front at the Ritz, an adults-only hostel on Fitzroy Street with the beach and Albert Park within an easy walk. Guests talk about friendly staff and a relaxed but social mood, with a kitchen, free breakfast and pod-style dorm beds. Some recent reviewers praise the clean bathrooms, while others mention tired beds and messy shared spaces. A good St Kilda pick for solo travellers.",
         "anchor": "/australia/en/hostels/melbourne#ritz-backpackers",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/329847/ritz-backpackers/",
@@ -6340,8 +6364,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/ritz-for-backpackers.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/ritz-for-backpackers.html",
+        "is_best_overall": true,
+        "is_value": false
       }
     },
     {
@@ -6443,7 +6471,7 @@
         "address": "380 Russell St, Melbourne VIC 3000, Australia",
         "phone": "+61396623888",
         "website": "www.spacehotel.com.au",
-        "info": "",
+        "info": "Space Hotel on Russell Street sets a high bar for a city hostel. There is a rooftop with views, a cinema room, a gym and a free Sunday breakfast, with Melbourne Central a few minutes away on foot. Guests praise the friendly, helpful staff and rate the location and value highly. It feels polished rather than rowdy, a good choice if you want comforts along with company.",
         "anchor": "/australia/en/hostels/melbourne#space-hotel",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/1944/space-hotel/",
@@ -6451,8 +6479,14 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/space-melbourne.html"
+        "tags": [
+          "guest_kitchen",
+          "activities",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/space-melbourne.html",
+        "is_best_overall": true,
+        "is_value": true
       }
     },
     {
@@ -6498,7 +6532,7 @@
         "address": "109 Barkly St, St Kilda VIC 3182, Australia",
         "phone": "+61385088101",
         "website": "www.staysummerhouse.com",
-        "info": "",
+        "info": "Head to Barkly Street if you want your Melbourne stay to come with a beach and company. Summer House sits in St Kilda's backpacker patch, and guests describe a lively, sociable atmosphere with friendly staff. Location, security and value all score well. You're a few kilometres from the city centre, which is the trade for sea air. Good for solo travellers hoping to make friends quickly.",
         "anchor": "/australia/en/hostels/melbourne#summer-house-melbourne",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/18423/summer-house-melbourne/",
@@ -6506,8 +6540,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/barkly.html"
+        "tags": [
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/barkly.html",
+        "is_best_overall": false,
+        "is_value": true
       }
     },
     {
@@ -6526,7 +6564,7 @@
         "address": "80 Victoria Parade, East Melbourne VIC 3002, Australia",
         "phone": "+61396634212",
         "website": "www.themansionmelbourne.com.au",
-        "info": "",
+        "info": "Just off the city centre on Victoria Parade, The Mansion is one of the best reviewed hostels here. Trams are close and Fitzroy is within walking distance. Guests praise the friendly staff, comfortable beds and privacy curtains, and cleanliness and value score strongly too. Reviewers suggest it as a soft landing after a long flight. Book it when you want to meet people and still sleep properly.",
         "anchor": "/australia/en/hostels/melbourne#the-mansion-melbourne",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/41827/the-mansion-melbourne/",
@@ -6534,8 +6572,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/home-at-the-mansion.html"
+        "tags": [
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/home-at-the-mansion.html",
+        "is_best_overall": true,
+        "is_value": true
       }
     },
     {
@@ -6554,7 +6596,7 @@
         "address": "116 Nicholson St, Fitzroy VIC 3065, Australia",
         "phone": "+611800032635",
         "website": "www.nunnery.com.au",
-        "info": "",
+        "info": "Character is the draw at The Nunnery, a nineteenth century building on Nicholson Street in Fitzroy. You are close to street art, coffee, markets and historic gardens, and the city centre is about ten minutes away on foot. Many guests love the staff and the social feel. Others complain of late night noise, so bring earplugs. Choose it for atmosphere over modern polish.",
         "anchor": "/australia/en/hostels/melbourne#the-nunnery-accommodation",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/940/the-nunnery/",
@@ -6563,7 +6605,9 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-nunnery-accommodation.html"
+        "booking": "https://www.booking.com/hotel/au/the-nunnery-accommodation.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
@@ -6692,7 +6736,7 @@
         "address": "562 Flinders St, Melbourne VIC 3000, Australia",
         "phone": "+61396212523",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "Trains and trams are part of the scenery at YHA Melbourne Central on Flinders Street, a short walk from Southern Cross Station, the convention centre and the river. There is a round-the-clock front desk, a bar, a kitchen and laundry, and guests often single out the staff. Some find the area noisy and the facilities due for an update. A dependable, adults-only city base.",
         "anchor": "/australia/en/hostels/melbourne#yha-melbourne-central",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/33891/yha-melbourne-central/",
@@ -6701,7 +6745,9 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/melbourne-central-yha.html"
+        "booking": "https://www.booking.com/hotel/au/melbourne-central-yha.html",
+        "is_best_overall": false,
+        "is_value": false
       }
     },
     {
