@@ -367,5 +367,95 @@
     "activities": 2,
     "value": 8.0,
     "friendliness": 8.0
+  },
+  "hostel-g": {
+    "name": "HOSTEL G",
+    "location": 9.0,
+    "partyness": 4.5,
+    "cleanliness": 8.8,
+    "activities": 3,
+    "value": 8.5,
+    "friendliness": 8.6
+  },
+  "kangaroo-inn": {
+    "name": "KANGAROO INN",
+    "location": 8.8,
+    "partyness": 4,
+    "cleanliness": 8.0,
+    "activities": 3,
+    "value": 8.0,
+    "friendliness": 8.0
+  },
+  "perth-city-backpackers-hostel": {
+    "name": "PERTH CITY BACKPACKERS HOSTEL",
+    "location": 6.3,
+    "partyness": 3,
+    "cleanliness": 3.3,
+    "activities": 2.5,
+    "value": 4.3,
+    "friendliness": 4.0
+  },
+  "quokka-backpackers-hostel-perth": {
+    "name": "QUOKKA BACKPACKERS HOSTEL PERTH",
+    "location": 8.2,
+    "partyness": 3,
+    "cleanliness": 7.5,
+    "activities": 3,
+    "value": 7.3,
+    "friendliness": 8.6
+  },
+  "six-degrees-albany-cbd-boutique-hotel": {
+    "name": "SIX DEGREES ALBANY CBD BOUTIQUE HOTEL",
+    "location": 10.0,
+    "partyness": 4,
+    "cleanliness": 6.0,
+    "activities": 2,
+    "value": 8.0,
+    "friendliness": 10.0
+  },
+  "spin-off-hostel": {
+    "name": "SPIN OFF HOSTEL",
+    "location": 8.6,
+    "partyness": 3,
+    "cleanliness": 9.4,
+    "activities": 3.5,
+    "value": 8.9,
+    "friendliness": 9.5
+  },
+  "spiral-backpackers-hostel": {
+    "name": "SPIRAL BACKPACKERS HOSTEL",
+    "location": 8.5,
+    "partyness": 6,
+    "cleanliness": 5.0,
+    "activities": 4,
+    "value": 6.5,
+    "friendliness": 5.5
+  },
+  "the-hive-hostel": {
+    "name": "THE HIVE HOSTEL",
+    "location": 8.3,
+    "partyness": 6.5,
+    "cleanliness": 4.7,
+    "activities": 5,
+    "value": 5.1,
+    "friendliness": 7.2
+  },
+  "the-shiralee-backpackers": {
+    "name": "THE SHIRALEE BACKPACKERS",
+    "location": 8.5,
+    "partyness": 5,
+    "cleanliness": 7.6,
+    "activities": 4.5,
+    "value": 7.9,
+    "friendliness": 8.7
+  },
+  "wallaby-backpackers-hostel-perth": {
+    "name": "WALLABY BACKPACKERS HOSTEL PERTH",
+    "location": 8.9,
+    "partyness": 2,
+    "cleanliness": 6.6,
+    "activities": 2,
+    "value": 6.9,
+    "friendliness": 8.3
   }
 }

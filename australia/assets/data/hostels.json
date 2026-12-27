@@ -7177,7 +7177,7 @@
         "address": "Level 1/80 Stirling St, Perth WA 6000, Australia",
         "phone": "+61865593899",
         "website": "www.hostelgperth.com",
-        "info": "",
+        "info": "Modern, clean and very central, Hostel G on Stirling Street is a few minutes' walk from McIver station and close to Northbridge. Guests rate the cleanliness and location highly, and there's a bar, a café and a games room. Some miss having a proper kitchen or more organised socials, so it suits those happy to make their own fun.",
         "anchor": "/australia/en/hostels/perth#hostel-g",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/291949/hostel-g-perth/",
@@ -7186,8 +7186,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/hostel-g-perth.html"
+        "tags": [
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/hostel-g-perth.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7206,7 +7223,7 @@
         "address": "123 Murray St, Perth WA 6000, Australia",
         "phone": "+61893253508",
         "website": "www.kangarooinn.com.au",
-        "info": "",
+        "info": "You can hardly be more central than this: Murray Street's shops are a minute away. Kangaroo Inn has a library, billiards, arcade games, a terrace and a laundry. Most guests are satisfied, especially with the location and staff, though some recent reviews mention cleanliness in the kitchen and bathrooms.",
         "anchor": "/australia/en/hostels/perth#kangaroo-inn",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/69652/kangaroo-inn/",
@@ -7215,8 +7232,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/kangaroo-inn.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/kangaroo-inn.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7327,7 +7361,7 @@
         "address": "286 Hay St, East Perth WA 6004, Australia",
         "phone": "+61420118354",
         "website": "www.perthbackpacker.com.au",
-        "info": "",
+        "info": "A budget bed in East Perth, just around the corner from the Perth Mint, with a free Red CAT bus at the door, free breakfast, a pool table and on-site parking for a fee. Entry is for ages 18 to 35. Go in with low expectations: recent reviews are largely poor, with repeated complaints about dirty rooms and kitchens and unhelpful staff. Check the newest comments before booking, and think twice about a long stay.",
         "anchor": "/australia/en/hostels/perth#perth-city-backpackers-hostel",
         "googleRating": "3.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/297236/perth-city-backpackers-hostel/",
@@ -7336,8 +7370,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/koalas-perth-city-backpackers-hostel.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/koalas-perth-city-backpackers-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7356,7 +7407,7 @@
         "address": "5 Fitzgerald St, Northbridge WA 6003, Australia",
         "phone": "+61495033469",
         "website": "quokkabackpackershostel.com.au",
-        "info": "",
+        "info": "Think practical rather than lively. Quokka is a plain, central hostel on the edge of Northbridge, with a shared kitchen, a lounge, laundry and a simple free breakfast. Staff and location tend to score well, and many guests are working travellers settling in for a while, so don't expect a new crowd every night. Cleanliness reports vary from spotless to poor, and some mention dated rooms.",
         "anchor": "/australia/en/hostels/perth#quokka-backpackers-hostel-perth",
         "googleRating": "3.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/327378/quokka-backpackers-hostel-perth/",
@@ -7365,8 +7416,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/perth-5-backpacker-hostel-australia.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/perth-5-backpacker-hostel-australia.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7430,7 +7498,7 @@
         "address": "70 Stirling Terrace, Albany WA 6330, Australia",
         "phone": "+61861569281",
         "website": "sixdegreesalbany.com.au",
-        "info": "",
+        "info": "Sleep above a bar and restaurant on Stirling Terrace, right in the middle of old Albany, with views over the harbour and live bands at weekends. Bathrooms are shared and there's no guest kitchen, just tea and coffee on each floor. Guests score the location and staff superbly, though cleanliness less so. It feels more like a budget hotel than a hostel, so it suits road trippers after a bed rather than a new set of friends.",
         "anchor": "/australia/en/hostels/south-west-wa#six-degrees-albany-cbd-boutique-hotel",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/263543/six-degrees/",
@@ -7439,7 +7507,22 @@
           "south-west-wa"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/george-on-the-terrace.html"
+        "booking": "https://www.booking.com/hotel/au/george-on-the-terrace.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7458,7 +7541,7 @@
         "address": "121 Fitzgerald St, West Perth WA 6005, Australia",
         "phone": "+61894582849",
         "website": "www.spinoffhostel.com.au",
-        "info": "",
+        "info": "Spin Off is a modern, purpose-built hostel in West Perth that guests rave about for cleanliness. Expect comfortable beds with charging points, big lockers, air conditioning, a well-equipped kitchen, a lounge and an outdoor terrace. Staff are friendly and quiet hours are taken seriously. The city centre is a fifteen to twenty minute walk, which buys you calmer nights than the middle of Northbridge. A strong choice if sleep matters.",
         "anchor": "/australia/en/hostels/perth#spin-off-hostel",
         "googleRating": "5.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/330822/spin-off-hostel/",
@@ -7467,8 +7550,26 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/spin-off-hostel.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/spin-off-hostel.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7533,7 +7634,7 @@
         "address": "75 Aberdeen St, Northbridge WA 6003, Australia",
         "phone": "+61862757505",
         "website": "www.spiralhostelperth.com",
-        "info": "",
+        "info": "Small and on Aberdeen Street in Northbridge, Spiral has a large kitchen, table tennis and a location that puts the nightlife and station within easy reach. Fans talk about how easy it is to make friends. Others complain of dirt, smells and unhelpful staff, and rooms have skylights instead of windows. It's one to choose for position and price rather than polish, so check recent comments first.",
         "anchor": "/australia/en/hostels/perth#spiral-backpackers-hostel",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/302460/spiral-backpackers-hostel/",
@@ -7542,8 +7643,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/spiral-backpackers-hostel-northbridge.en-gb.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/spiral-backpackers-hostel-northbridge.en-gb.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7652,7 +7770,7 @@
         "address": "55-63 Stirling St, Perth WA 6000, Australia",
         "phone": "+61474721282",
         "website": "hotels.cloudbeds.com",
-        "info": "",
+        "info": "A big, cheap and busy backpackers near James Street, with a large outdoor area, a kitchen, games and plenty of long-stayers. The central position is its best card. Reviews are far weaker on everything else: many recent guests describe poor hygiene, including cockroaches and mould, noisy nights and unhelpful staff, and some say they felt unsafe, including as solo women. Read the latest reviews carefully before you book.",
         "anchor": "/australia/en/hostels/perth#the-hive-hostel",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/69976/the-hive-hostel/",
@@ -7661,8 +7779,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-hive-hostel.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/the-hive-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7680,7 +7815,7 @@
         "name": "THE SHIRALEE BACKPACKERS",
         "address": "107 Brisbane St, Perth WA 6000, Australia",
         "website": "theshiraleebackpackers.com",
-        "info": "",
+        "info": "Ask around for a friendly Perth base and the Shiralee is a fair answer. This hostel on Brisbane Street is known for helpful staff and a homely, easy-going feel, with a big kitchen, a large outdoor hangout, free breakfast, free food nights and female-only dorms. Entry is for ages 18 to 35. Several residents stay long term, and some recent guests mention clutter and mess in the dorms.",
         "anchor": "/australia/en/hostels/perth#the-shiralee-backpackers",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/83219/the-shiralee-hostel/",
@@ -7689,8 +7824,26 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-shiralee.html"
+        "tags": [
+          "guest_kitchen",
+          "best_value"
+        ],
+        "booking": "https://www.booking.com/hotel/au/the-shiralee.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -7709,7 +7862,7 @@
         "address": "379 Wellington St, Perth WA 6000, Australia",
         "phone": "+61495033469",
         "website": "www.wallabybackpackersperth.com",
-        "info": "",
+        "info": "Location is the whole point here: Wallaby sits on Wellington Street, a few minutes' walk from Perth Station and the shops. You'll find a shared kitchen, laundry, a basic breakfast and private rooms as well as dorms. The building is old, has no lift and draws complaints about maintenance and train noise. It's more workers' digs than party hostel, handy for a short, central stopover.",
         "anchor": "/australia/en/hostels/perth#wallaby-backpackers-hostel-perth",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/335711/wallaby-backpackers-hostel-perth/",
@@ -7718,8 +7871,25 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/wallaby-backpackers-hostel-perth.html"
+        "tags": [
+          "guest_kitchen"
+        ],
+        "booking": "https://www.booking.com/hotel/au/wallaby-backpackers-hostel-perth.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
