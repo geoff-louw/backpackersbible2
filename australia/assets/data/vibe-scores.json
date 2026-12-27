@@ -5,16 +5,16 @@
     "partyness": 4,
     "cleanliness": 9.3,
     "activities": 6.5,
-    "value": 9.3,
-    "friendliness": 9.8
+    "value": 9.1,
+    "friendliness": 9.7
   },
   "pod-inn": {
     "name": "POD INN",
-    "location": 9.0,
+    "location": 9.1,
     "partyness": 3,
-    "cleanliness": 8.0,
+    "cleanliness": 8.1,
     "activities": 3,
-    "value": 8.7,
+    "value": 8.4,
     "friendliness": 8.0
   },
   "the-alabama-hotel": {
@@ -37,30 +37,30 @@
   },
   "the-pickled-frog": {
     "name": "THE PICKLED FROG",
-    "location": 8.8,
+    "location": 9.4,
     "partyness": 8,
-    "cleanliness": 6.4,
+    "cleanliness": 7.4,
     "activities": 8.5,
-    "value": 7.6,
-    "friendliness": 9.1
+    "value": 8.3,
+    "friendliness": 9.4
   },
   "waterfront-lodge-motel": {
     "name": "WATERFRONT LODGE MOTEL",
-    "location": 6.5,
+    "location": 8.3,
     "partyness": 1.5,
-    "cleanliness": 8.4,
+    "cleanliness": 8.1,
     "activities": 2,
-    "value": 7.5,
-    "friendliness": 8.2
+    "value": 8.2,
+    "friendliness": 8.6
   },
   "yha-hobart-central": {
     "name": "YHA HOBART CENTRAL",
-    "location": 9.7,
+    "location": 9.5,
     "partyness": 4,
-    "cleanliness": 8.3,
+    "cleanliness": 8.0,
     "activities": 6.5,
-    "value": 8.0,
-    "friendliness": 10
+    "value": 7.8,
+    "friendliness": 9.5
   },
   "adelaide-backpackers-and-travellers-inn": {
     "name": "ADELAIDE BACKPACKERS AND TRAVELLERS INN",
@@ -145,12 +145,12 @@
   },
   "alices-secret-travellers-inn": {
     "name": "ALICE'S SECRET TRAVELLERS INN",
-    "location": 8.7,
+    "location": 9.6,
     "partyness": 3.5,
-    "cleanliness": 8.6,
+    "cleanliness": 9.2,
     "activities": 5,
-    "value": 9.1,
-    "friendliness": 9.5
+    "value": 9.8,
+    "friendliness": 10.0
   },
   "comfort-inn-darwin": {
     "name": "COMFORT INN DARWIN",
@@ -163,57 +163,57 @@
   },
   "darwin-hostel": {
     "name": "DARWIN HOSTEL",
-    "location": 8.4,
+    "location": 6.0,
     "partyness": 5,
-    "cleanliness": 6.7,
+    "cleanliness": 4.5,
     "activities": 4,
-    "value": 6.9,
-    "friendliness": 7.2
+    "value": 4.5,
+    "friendliness": 5.5
   },
   "mom-darwin": {
     "name": "MOM DARWIN",
-    "location": 8.9,
+    "location": 9.4,
     "partyness": 9.5,
-    "cleanliness": 6.8,
+    "cleanliness": 6.9,
     "activities": 7,
-    "value": 7.3,
-    "friendliness": 8.2
+    "value": 7.4,
+    "friendliness": 8.0
   },
   "outback-hotel": {
     "name": "OUTBACK HOTEL",
-    "location": 8.2,
+    "location": 9.3,
     "partyness": 5,
-    "cleanliness": 7.8,
+    "cleanliness": 7.7,
     "activities": 7,
-    "value": 6.5,
-    "friendliness": 8.6
+    "value": 8.3,
+    "friendliness": 8.9
   },
   "red-rock-hostel": {
     "name": "RED ROCK HOSTEL",
     "location": 8.5,
     "partyness": 3.5,
-    "cleanliness": 7.9,
+    "cleanliness": 7.3,
     "activities": 5,
-    "value": 8.5,
-    "friendliness": 8.4
+    "value": 7.8,
+    "friendliness": 8.8
   },
   "the-cozy-hostel": {
     "name": "THE COZY HOSTEL",
-    "location": 8.0,
+    "location": 9.1,
     "partyness": 5,
-    "cleanliness": 7.4,
+    "cleanliness": 7.3,
     "activities": 4,
-    "value": 7.9,
-    "friendliness": 7.5
+    "value": 7.6,
+    "friendliness": 7.6
   },
   "youth-shack": {
     "name": "YOUTH SHACK",
-    "location": 8.4,
+    "location": 9.1,
     "partyness": 8.5,
-    "cleanliness": 5.4,
+    "cleanliness": 7.3,
     "activities": 5,
-    "value": 6.5,
-    "friendliness": 7.3
+    "value": 7.3,
+    "friendliness": 7.1
   },
   "fremantle-old-fire-station-hostel": {
     "name": "FREMANTLE OLD FIRE STATION HOSTEL",

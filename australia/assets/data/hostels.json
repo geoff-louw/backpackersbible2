@@ -2257,8 +2257,8 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
-          "peaceful"
+          "peaceful",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/alice-s-secret-travellers-inn.html",
         "is_best_overall": true,
@@ -2337,7 +2337,7 @@
         "address": "88 Mitchell St, Darwin City NT 0800, Australia",
         "phone": "+61423263114",
         "website": "www.darwinhostel.com",
-        "info": "A no-frills option on Mitchell Street with a pool, barbecue area, laundry and tour desk. The central spot is its strongest card. Reviews are mixed, especially about tidiness in the shared areas, so read the recent ones before committing to a long stay.",
+        "info": "A no-frills option on Mitchell Street with a pool, barbecue area, laundry and tour desk. The central spot is its strongest card. Reviews are largely poor, especially about tidiness in the shared areas, so read the recent ones before you book.",
         "anchor": "/australia/en/hostels/darwin-top-end#darwin-hostel",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305542/darwin-hostel/",
@@ -2483,12 +2483,11 @@
           "red-centre"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/alice-aprings-yha.html",
         "is_best_overall": false,
-        "is_value": true,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -2566,7 +2565,7 @@
         "address": "69 Mitchell St, Darwin City NT 0810, Australia",
         "phone": "+61889815221",
         "website": "www.youthshack.com.au",
-        "info": "Youth Shack puts you right on Mitchell Street, in the thick of Darwin's nightlife. Expect a pool, a bar with music, free breakfast, a communal kitchen, a tour desk and plenty of people ready to go out. The catch is cleanliness, which guests score poorly. Come for the company and the location, not for a polished room or an early night.",
+        "info": "Youth Shack puts you right on Mitchell Street, in the thick of Darwin's nightlife. Expect a pool, a bar with music, free breakfast, a communal kitchen, a tour desk and plenty of people ready to go out. The rooms are basic and can feel cramped. Come for the company and the location, not for a polished room or an early night.",
         "anchor": "/australia/en/hostels/darwin-top-end#youth-shack",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/305812/youth-shack-backpackers/",
@@ -5332,9 +5331,9 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
           "peaceful",
-          "activities"
+          "activities",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/montacute-boutique-bunkhouse.html",
         "is_best_overall": true,
@@ -5377,12 +5376,10 @@
         "regions": [
           "tasmania"
         ],
-        "tags": [
-          "best_value"
-        ],
+        "tags": [],
         "booking": "https://www.booking.com/hotel/au/pod-inn.html",
         "is_best_overall": false,
-        "is_value": true,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -5422,8 +5419,8 @@
           "tasmania"
         ],
         "tags": [
-          "best_value",
-          "peaceful"
+          "peaceful",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/alabama-hobart.html",
         "is_best_overall": true,
