@@ -457,5 +457,14 @@
     "activities": 2,
     "value": 6.9,
     "friendliness": 8.3
+  },
+  "bounce-melbourne": {
+    "name": "BOUNCE MELBOURNE",
+    "location": 9.5,
+    "partyness": 5,
+    "cleanliness": 8.3,
+    "activities": 5,
+    "value": 8.3,
+    "friendliness": 9.1
   }
 }

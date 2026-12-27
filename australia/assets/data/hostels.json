@@ -5743,7 +5743,7 @@
         "address": "250 Flinders St, Melbourne VIC 3000, Australia",
         "phone": "+61422716090",
         "website": "staybounce.com",
-        "info": "",
+        "info": "Step off the train and you're practically there: Bounce sits on Flinders Street, a couple of minutes from the station and close to Federation Square. Guests score the location superbly and speak well of the staff. There's a big shared kitchen, a lounge, a bar downstairs, laundry and a round-the-clock front desk, with pod-style dorm beds and private rooms. A handy, sociable base for a first visit to Melbourne.",
         "anchor": "/australia/en/hostels/melbourne#bounce-melbourne",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/312364/bounce-melbourne/",
@@ -5751,8 +5751,12 @@
           "victoria",
           "melbourne"
         ],
-        "tags": [],
-        "booking": "https://www.booking.com/hotel/au/roamer-melbourne.html"
+        "tags": [
+          "guest_kitchen",
+          "activities"
+        ],
+        "booking": "https://www.booking.com/hotel/au/roamer-melbourne.html",
+        "is_best_overall": true
       }
     },
     {
