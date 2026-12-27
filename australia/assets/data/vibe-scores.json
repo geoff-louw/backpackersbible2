@@ -64,48 +64,48 @@
   },
   "adelaide-backpackers-and-travellers-inn": {
     "name": "ADELAIDE BACKPACKERS AND TRAVELLERS INN",
-    "location": 8.0,
+    "location": 7.8,
     "partyness": 3,
-    "cleanliness": 5.0,
+    "cleanliness": 5.6,
     "activities": 2,
-    "value": 6.0,
-    "friendliness": 6.0
+    "value": 6.6,
+    "friendliness": 6.8
   },
   "adelaide-travellers-inn-backpackers-hostel": {
     "name": "ADELAIDE TRAVELLERS INN BACKPACKERS HOSTEL",
-    "location": 7.0,
+    "location": 7.8,
     "partyness": 4,
-    "cleanliness": 5.8,
+    "cleanliness": 5.6,
     "activities": 3,
-    "value": 6.5,
-    "friendliness": 6.8
+    "value": 6.7,
+    "friendliness": 7.8
   },
   "base-camp-hostel": {
     "name": "BASE CAMP HOSTEL",
-    "location": 8.5,
+    "location": 7.6,
     "partyness": 4,
-    "cleanliness": 8.0,
+    "cleanliness": 6.9,
     "activities": 3,
-    "value": 8.0,
-    "friendliness": 8.8
+    "value": 6.9,
+    "friendliness": 7.8
   },
   "econo-lodge-east-adelaide": {
     "name": "ECONO LODGE EAST ADELAIDE",
-    "location": 8.5,
+    "location": 8.8,
     "partyness": 1,
-    "cleanliness": 8.0,
+    "cleanliness": 8.2,
     "activities": 1.5,
     "value": 8.0,
-    "friendliness": 8.2
+    "friendliness": 8.5
   },
   "port-adelaide-backpackers": {
     "name": "PORT ADELAIDE BACKPACKERS",
-    "location": 6.0,
+    "location": 6.9,
     "partyness": 3,
-    "cleanliness": 6.8,
+    "cleanliness": 5.9,
     "activities": 2,
-    "value": 6.5,
-    "friendliness": 6.8
+    "value": 6.7,
+    "friendliness": 6.7
   },
   "shingos-backpackers": {
     "name": "SHINGO'S BACKPACKERS",
@@ -118,21 +118,21 @@
   },
   "tequila-sunrise-hostel-adelaide": {
     "name": "TEQUILA SUNRISE HOSTEL ADELAIDE",
-    "location": 9.0,
+    "location": 9.3,
     "partyness": 7.5,
-    "cleanliness": 7.5,
+    "cleanliness": 8.9,
     "activities": 7,
-    "value": 8.2,
-    "friendliness": 8.2
+    "value": 8.8,
+    "friendliness": 8.8
   },
   "yha-adelaide-central": {
     "name": "YHA ADELAIDE CENTRAL",
-    "location": 9.4,
+    "location": 10.0,
     "partyness": 4,
-    "cleanliness": 8.8,
+    "cleanliness": 9.3,
     "activities": 6,
-    "value": 8.8,
-    "friendliness": 9.0
+    "value": 9.5,
+    "friendliness": 10.0
   },
   "yha-port-elliot-beach-house": {
     "name": "YHA PORT ELLIOT BEACH HOUSE",
@@ -219,73 +219,73 @@
     "name": "FREMANTLE OLD FIRE STATION HOSTEL",
     "location": 9.0,
     "partyness": 8,
-    "cleanliness": 5.5,
+    "cleanliness": 5.0,
     "activities": 5,
-    "value": 8.0,
-    "friendliness": 8.0
+    "value": 5.0,
+    "friendliness": 7.0
   },
   "sundancer-backpackers-fremantle": {
     "name": "SUNDANCER BACKPACKERS FREMANTLE",
-    "location": 9.4,
+    "location": 9.3,
     "partyness": 6,
-    "cleanliness": 8.0,
+    "cleanliness": 8.3,
     "activities": 5,
-    "value": 8.4,
-    "friendliness": 8.9
+    "value": 8.7,
+    "friendliness": 9.7
   },
   "the-fremantle-hostel-backpackers": {
     "name": "THE FREMANTLE HOSTEL BACKPACKERS",
-    "location": 8.8,
+    "location": 9.7,
     "partyness": 3,
-    "cleanliness": 6.8,
+    "cleanliness": 6.9,
     "activities": 2,
-    "value": 7.0,
-    "friendliness": 8.0
+    "value": 7.1,
+    "friendliness": 9.4
   },
   "yha-fremantle-prison": {
     "name": "YHA FREMANTLE PRISON",
-    "location": 9.2,
+    "location": 9.7,
     "partyness": 2.5,
-    "cleanliness": 9.0,
+    "cleanliness": 9.7,
     "activities": 5,
-    "value": 8.8,
-    "friendliness": 9.4
+    "value": 9.0,
+    "friendliness": 9.3
   },
   "cable-beach-backpackers": {
     "name": "CABLE BEACH BACKPACKERS",
-    "location": 8.8,
+    "location": 8.9,
     "partyness": 5,
-    "cleanliness": 8.5,
+    "cleanliness": 8.6,
     "activities": 4,
-    "value": 8.7,
-    "friendliness": 9.2
+    "value": 8.5,
+    "friendliness": 9.1
   },
   "kimberley-travellers-lodge": {
     "name": "KIMBERLEY TRAVELLERS LODGE",
-    "location": 9.0,
+    "location": 7.7,
     "partyness": 5,
-    "cleanliness": 7.6,
+    "cleanliness": 7.7,
     "activities": 6,
     "value": 8.0,
-    "friendliness": 9.0
+    "friendliness": 9.7
   },
   "roey-backpackers-and-party-bar": {
     "name": "ROEY BACKPACKERS & PARTY BAR",
-    "location": 9.0,
+    "location": 8.2,
     "partyness": 9.5,
-    "cleanliness": 7.0,
+    "cleanliness": 5.3,
     "activities": 4,
-    "value": 7.0,
-    "friendliness": 8.0
+    "value": 6.2,
+    "friendliness": 7.2
   },
   "1849-backpackers": {
     "name": "1849 BACKPACKERS",
-    "location": 9.2,
+    "location": 8.6,
     "partyness": 4,
-    "cleanliness": 7.4,
+    "cleanliness": 6.6,
     "activities": 3,
-    "value": 7.5,
-    "friendliness": 8.6
+    "value": 6.9,
+    "friendliness": 8.0
   },
   "albany-bayview-lodge": {
     "name": "ALBANY BAYVIEW LODGE",
@@ -298,12 +298,12 @@
   },
   "ningaloo-coral-bay-backpackers": {
     "name": "NINGALOO CORAL BAY BACKPACKERS",
-    "location": 9.2,
+    "location": 9.6,
     "partyness": 5.5,
-    "cleanliness": 7.3,
+    "cleanliness": 7.8,
     "activities": 6,
     "value": 7.0,
-    "friendliness": 8.2
+    "friendliness": 8.4
   },
   "billabong-backpackers-resort-hostel": {
     "name": "BILLABONG BACKPACKERS RESORT HOSTEL",
@@ -316,12 +316,12 @@
   },
   "britannia-on-william": {
     "name": "BRITANNIA ON WILLIAM",
-    "location": 8.0,
+    "location": 8.7,
     "partyness": 4,
-    "cleanliness": 7.2,
+    "cleanliness": 5.3,
     "activities": 3,
-    "value": 7.5,
-    "friendliness": 8.2
+    "value": 5.9,
+    "friendliness": 7.7
   },
   "capsule-hostel-perth": {
     "name": "CAPSULE HOSTEL PERTH",
@@ -334,12 +334,12 @@
   },
   "spinners-backpackers": {
     "name": "SPINNERS BACKPACKERS",
-    "location": 8.9,
+    "location": 9.0,
     "partyness": 4,
-    "cleanliness": 9.3,
+    "cleanliness": 9.6,
     "activities": 3,
-    "value": 9.1,
-    "friendliness": 9.4
+    "value": 9.4,
+    "friendliness": 10.0
   },
   "downtown-backpackers-hostel": {
     "name": "DOWNTOWN BACKPACKERS HOSTEL",
@@ -352,39 +352,39 @@
   },
   "emu-backpackers-perth": {
     "name": "EMU BACKPACKERS PERTH",
-    "location": 8.3,
+    "location": 8.2,
     "partyness": 3,
-    "cleanliness": 7.0,
+    "cleanliness": 6.9,
     "activities": 2,
-    "value": 7.0,
-    "friendliness": 7.5
+    "value": 6.9,
+    "friendliness": 8.0
   },
   "haus-accommodation": {
     "name": "HAUS ACCOMMODATION",
-    "location": 8.8,
+    "location": 8.0,
     "partyness": 2.5,
-    "cleanliness": 7.5,
+    "cleanliness": 7.3,
     "activities": 2,
-    "value": 8.0,
-    "friendliness": 8.0
+    "value": 6.7,
+    "friendliness": 8.7
   },
   "hostel-g": {
     "name": "HOSTEL G",
-    "location": 9.0,
+    "location": 8.5,
     "partyness": 4.5,
-    "cleanliness": 8.8,
+    "cleanliness": 8.2,
     "activities": 3,
-    "value": 8.5,
-    "friendliness": 8.6
+    "value": 7.5,
+    "friendliness": 8.0
   },
   "kangaroo-inn": {
     "name": "KANGAROO INN",
-    "location": 8.8,
+    "location": 8.6,
     "partyness": 4,
-    "cleanliness": 8.0,
+    "cleanliness": 7.4,
     "activities": 3,
     "value": 8.0,
-    "friendliness": 8.0
+    "friendliness": 7.4
   },
   "perth-city-backpackers-hostel": {
     "name": "PERTH CITY BACKPACKERS HOSTEL",
@@ -406,12 +406,12 @@
   },
   "six-degrees-albany-cbd-boutique-hotel": {
     "name": "SIX DEGREES ALBANY CBD BOUTIQUE HOTEL",
-    "location": 10.0,
+    "location": 9.1,
     "partyness": 4,
-    "cleanliness": 6.0,
+    "cleanliness": 7.6,
     "activities": 2,
-    "value": 8.0,
-    "friendliness": 10.0
+    "value": 7.8,
+    "friendliness": 8.5
   },
   "spin-off-hostel": {
     "name": "SPIN OFF HOSTEL",

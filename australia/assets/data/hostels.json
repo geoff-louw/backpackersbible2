@@ -5005,7 +5005,7 @@
         "address": "237/239 Franklin St, Adelaide SA 5000, Australia",
         "phone": "+61408263962",
         "website": "www.basecamphostel.com.au",
-        "info": "Free breakfast is a good start to any day. Base Camp, on Franklin Street, is a relaxed, central hostel where the staff are a highlight and there's a female pod dorm. It's more easy chat than big night.",
+        "info": "Free breakfast is a good start to any day. Base Camp, on Franklin Street, is a relaxed, central hostel with friendly, helpful staff and a female pod dorm. It's more easy chat than big night.",
         "anchor": "/australia/en/hostels/adelaide#base-camp-hostel",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323239/base-camp-hostel/",
@@ -5014,12 +5014,11 @@
           "adelaide"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/base-camp-hostel.html",
         "is_best_overall": false,
-        "is_value": true,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -5181,7 +5180,7 @@
         "address": "123 Waymouth St, Adelaide SA 5000, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "The name is a fair clue. This adults-only hostel on Waymouth Street is the livelier option in central Adelaide, with plenty of chances to meet people and head out together. The position is excellent and the price reasonable. Cleanliness is decent rather than dazzling.",
+        "info": "The name is a fair clue. This adults-only hostel on Waymouth Street is the livelier option in central Adelaide, with plenty of chances to meet people and head out together. The position is excellent and the price reasonable. Guests score its cleanliness and staff well too.",
         "anchor": "/australia/en/hostels/adelaide#tequila-sunrise-hostel-adelaide",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/289660/tequila-sunrise-hostel/",
@@ -5190,11 +5189,11 @@
           "adelaide"
         ],
         "tags": [
-          "best_value",
-          "activities"
+          "activities",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel.html",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": true,
         "is_chill": false,
@@ -5237,9 +5236,9 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
           "peaceful",
-          "eco"
+          "eco",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/adelaide-central-yha.html",
         "is_best_overall": true,
@@ -5284,11 +5283,11 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
           "peaceful",
           "eco",
           "surfers",
-          "activities"
+          "activities",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/port-elliot-beach-house-yha.html",
         "is_best_overall": true,
@@ -6912,8 +6911,8 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
-          "peaceful"
+          "peaceful",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/cable-beach-backpackers.html",
         "is_best_overall": false,
@@ -7186,12 +7185,10 @@
           "perth",
           "south-west-wa"
         ],
-        "tags": [
-          "best_value"
-        ],
+        "tags": [],
         "booking": "https://www.booking.com/hotel/au/hostel-g-perth.html",
-        "is_best_overall": true,
-        "is_value": true,
+        "is_best_overall": false,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -7278,12 +7275,11 @@
           "broome-kimberley"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/kimberley-travellers-lodge.html",
         "is_best_overall": false,
-        "is_value": true,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -7498,7 +7494,7 @@
         "address": "70 Stirling Terrace, Albany WA 6330, Australia",
         "phone": "+61861569281",
         "website": "sixdegreesalbany.com.au",
-        "info": "Sleep above a bar and restaurant on Stirling Terrace, right in the middle of old Albany, with views over the harbour and live bands at weekends. Bathrooms are shared and there's no guest kitchen, just tea and coffee on each floor. Guests score the location and staff superbly, though cleanliness less so. It feels more like a budget hotel than a hostel, so it suits road trippers after a bed rather than a new set of friends.",
+        "info": "Sleep above a bar and restaurant on Stirling Terrace, right in the middle of old Albany, with views over the harbour and live bands at weekends. Bathrooms are shared and there's no guest kitchen, just tea and coffee on each floor. Guests rate the location very highly and generally speak well of the staff. It feels more like a budget hotel than a hostel, so it suits road trippers after a bed rather than a new set of friends.",
         "anchor": "/australia/en/hostels/south-west-wa#six-degrees-albany-cbd-boutique-hotel",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/263543/six-degrees/",
@@ -7694,7 +7690,7 @@
           "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/sundancer-backpackers-hostel.html",
-        "is_best_overall": false,
+        "is_best_overall": true,
         "is_value": true,
         "is_party": false,
         "is_chill": false,
@@ -7825,12 +7821,11 @@
           "south-west-wa"
         ],
         "tags": [
-          "guest_kitchen",
-          "best_value"
+          "guest_kitchen"
         ],
         "booking": "https://www.booking.com/hotel/au/the-shiralee.html",
-        "is_best_overall": true,
-        "is_value": true,
+        "is_best_overall": false,
+        "is_value": false,
         "is_party": false,
         "is_chill": false,
         "is_solo_women": false,
@@ -7919,8 +7914,8 @@
         ],
         "tags": [
           "guest_kitchen",
-          "best_value",
-          "peaceful"
+          "peaceful",
+          "best_value"
         ],
         "booking": "https://www.booking.com/hotel/au/fremantle-prison-yha.html",
         "is_best_overall": true,
