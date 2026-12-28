@@ -188,23 +188,23 @@ function showWork(m,id){var tags=(id.split(':')[1]||'').split(',').filter(Boolea
   var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||'/assets/icons/work-pin.svg',className:'bb-marker-icon',alt:'',width:24,height:24});box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);
   box.onclick=function(ev){ev.stopPropagation();pop(m,c,buildPopup(p))};m.marks.push(new maplibregl.Marker({element:(box.classList.add('bbr-mine'),box)}).setLngLat(c).addTo(m.map))});
  if(m.marks.length)m.map.fitBounds(b,{padding:60,maxZoom:9,duration:700})}
+var TI={surfing:'M17 2C9 6 5 13 5 20c7-1 12-8 12-18zM3 21h18v2H3z',hiking:'M13 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 7h4l2 4 3 1v2l-5-1-1-2-1 4 3 3v5h-2v-4l-4-3-2 7H5l3-13z','horse riding':'M6 3a9 11 0 0 0 2 18h2v-4H9C6 12 7 7 12 7s6 5 3 10h-1v4h2A9 11 0 0 0 18 3z','ocean tours':'M11 2v13H3zM13 6l7 9h-7zM2 17h20l-3 4H5z',beach:'M3 11a9 9 0 0 1 18 0zM11 11h2v8h-2zM4 20h16v2H4z',viewpoint:'M2 20 9 7l4 7 2-3 7 9z',waterfall:'M5 3h14v3H5zM7 7h2v11H7zM11 7h2v14h-2zM15 7h2v11h-2z',museum:'M12 2 2 8h20zM4 10h3v8H4zM10 10h4v8h-4zM17 10h3v8h-3zM2 20h20v2H2z',gallery:'M3 4h18v16H3zm2 12h14l-5-7-4 5-2-2z',historic:'M4 21V3h3v3h3V3h4v3h3V3h3v18h-6v-6h-4v6z',cave:'M2 20C2 2 22 2 22 20h-6c0-9-8-9-8 0z',other:'M12 2l3 7h7l-6 4 3 8-7-5-7 5 3-8-6-4h7z'};
 function things(m,cat){
  if(!m.things){m.things=fetch(B+'attractions.json').then(function(r){return r.ok?r.json():{features:[]}}).catch(function(){return {features:[]}})}
- m.things.then(function(g){if(m.sel!=='things:'+cat)return;var list=g.features.filter(function(f){return !cat||String(f.properties.category).toLowerCase()===cat});
-  var data={type:'FeatureCollection',features:list};
-  if(m.map.getSource('things'))m.map.getSource('things').setData(data);
-  else{m.map.addSource('things',{type:'geojson',data:data});m.map.addLayer({id:'things',type:'circle',source:'things',paint:{'circle-radius':7,'circle-color':'#E65100','circle-stroke-color':'#fff','circle-stroke-width':2}});
-   m.map.on('click','things',function(e){var f=e.features[0],p=f.properties,c=f.geometry.coordinates.slice(),web=/^https?:/.test(p.website||'')?p.website:'';
-    pop(m,c,'<h3>'+esc(p.name)+'</h3><p><strong>'+esc(p.subtitle||p.category)+'</strong></p><p>'+esc(p.description||'')+'</p>'+(web?'<p><a href="'+esc(web)+'" target="_blank" rel="noopener">Website</a></p>':'')+(p.wikiUrl?'<p><a href="'+esc(p.wikiUrl)+'" target="_blank" rel="noopener">Wikipedia</a></p>':'')+'<p><a href="https://www.getyourguide.com/s/?q='+encodeURIComponent(p.region||'Australia')+'" target="_blank" rel="noopener sponsored">Tours in '+esc(p.region||'Australia')+' on GetYourGuide</a></p>')});
-   m.map.on('mouseenter','things',function(){m.map.getCanvas().style.cursor='pointer'});m.map.on('mouseleave','things',function(){m.map.getCanvas().style.cursor=''})}
-  m.map.setLayoutProperty('things','visibility','visible')})}
+ m.things.then(function(g){if(m.sel!=='things:'+cat)return;m.marks.forEach(function(x){x.remove()});m.marks=[];
+  g.features.forEach(function(f){var p=f.properties,k=String(p.category).toLowerCase();if(cat&&k!==cat)return;
+   var c=f.geometry.coordinates,web=/^https?:/.test(p.website||'')?p.website:'',box=el('div',{className:'bb-marker bbr-mine',innerHTML:'<svg width="26" height="26" viewBox="-6 -6 36 36"><circle cx="12" cy="12" r="17" fill="#E65100" stroke="#fff" stroke-width="2"/><path fill="#fff" d="'+(TI[k]||TI.other)+'"/></svg>'});
+   function a(u,x){return '<p><a style="color:#005F8A;text-decoration:underline;font-weight:bold" href="'+esc(u)+'" target="_blank" rel="noopener">'+x+' &#8599;</a></p>'}
+   box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name);
+   box.onclick=function(ev){ev.stopPropagation();pop(m,c,'<h3>'+esc(p.name)+'</h3><p><strong>'+esc(p.subtitle||p.category)+'</strong></p><p>'+esc(p.description||'')+'</p>'+(web?a(web,'Website'):'')+(p.wikiUrl?a(p.wikiUrl,'Wikipedia'):'')+'<p>Find top-rated day trips on</p><a class="bb-popup-btn" style="display:block;text-align:center;background:#FF5533;color:#fff;font-weight:bold;padding:10px;border-radius:6px;text-decoration:none" href="https://www.getyourguide.com/s/?q='+encodeURIComponent(p.region||'Australia')+'" target="_blank" rel="noopener sponsored">GetYourGuide.com</a>')};
+   m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))})})}
 function lineVis(m,id,v){m.map.setLayoutProperty(id,'visibility',v);m.map.setLayoutProperty('edge-'+id,'visibility',v)}
 function show(m,id){
  if(m.map.getLayer&&m.map.getLayer('things'))m.map.setLayoutProperty('things','visibility','none');
  if(id.indexOf('things')===0){show(m,'none');var cat=id.split(':')[1]||'';m.sel='things:'+cat;return things(m,cat)}
  if(id.indexOf('hosts')===0){var keys=(id.split(':')[1]||'').split(',').filter(Boolean);show(m,'none');m.hostels.filter(function(f){return keys.every(function(k){return featureMatches(f.properties,k)})}).forEach(function(f){var c=f.geometry.coordinates,p=f.properties,box=el('div',{className:'bb-marker bbr-mine'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:24,height:24});
   box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);box.onclick=function(ev){ev.stopPropagation();pop(m,c,hostel(p))};m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))});
-  m.sel='hosts';if(m.box.hasAttribute('data-auto'))m.map.easeTo({center:[134,-27],zoom:phone()?2.6:3.4,duration:800});return}
+  m.sel='hosts';m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','visible')})});if(m.box.hasAttribute('data-auto'))m.map.easeTo({center:[134,-27],zoom:phone()?2.6:3.4,duration:800});return}
  if(id==='none'){close(m);if(m.panel){m.panel.remove();m.panel=null}m.marks.forEach(function(x){x.remove()});m.marks=[];
   m.routes.forEach(function(r){lineVis(m,r.id,'none')});m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','none')})});return}
  if(id.indexOf('work')===0)return showWork(m,id);
@@ -237,6 +237,10 @@ function attach(map,box){
   var m={box:box,routes:res[0],hostels:res[1].features,work:res[3].features,marks:[],map:map};
   function go(){draw(m,res);ok(m)}
   if(map.isStyleLoaded())go();else map.once('idle',go)})}))}
+function full(m){var b=m.box,d=document.documentElement,bar=document.querySelector('.map-filter-bar'),x=el('button',{id:'bb-map-close',type:'button'});x.setAttribute('aria-label','Close full-screen map');
+ d.classList.add('bb-map-locked');b.classList.add('bb-map--full');b.appendChild(x);m.map.cooperativeGestures.disable();
+ function fit(){b.style.setProperty('top',(bar?bar.offsetHeight:0)+'px','important');m.map.resize()}fit();setTimeout(fit,300);
+ x.onclick=function(){d.classList.remove('bb-map-locked');b.classList.remove('bb-map--full');b.style.removeProperty('top');x.remove();if(matchMedia('(pointer:coarse)').matches)m.map.cooperativeGestures.enable();b.m=Promise.resolve(m);m.map.resize();b.scrollIntoView();var r=el('button',{type:'button',className:'load-map-btn bbr-reopen',textContent:'Open Interactive Map'});r.onclick=function(ev){ev.stopPropagation();r.remove();full(m)};b.appendChild(r)}}
 function make(box){
  if(box.m)return box.m;
  return box.m=load().then(function(res){return new Promise(function(ok){
@@ -252,7 +256,7 @@ window.BBR={make:make,show:show,attach:attach};
 function press(id){document.querySelectorAll('[data-r]').forEach(function(x){var on=x.dataset.r===id;x.classList.toggle('map-filter-btn--active',on);x.setAttribute('aria-pressed',on)})}
 document.addEventListener('click',function(e){
  var t=e.target.closest('.load-map-btn,[data-r],[data-hostel],[data-go]');if(!t||(!hero&&!t.closest('.bbr-map')))return;
- if(t.matches('.load-map-btn'))return make(t.parentNode);
+ if(t.matches('.load-map-btn')){var h=t.parentNode,p=make(h);if(h===hero&&phone())p.then(full);return p}
  e.preventDefault();
  var box=t.closest('.bbr-map')||hero;
  if(t.dataset.hostel&&!t.closest('.bbr-map'))hero.scrollIntoView();
