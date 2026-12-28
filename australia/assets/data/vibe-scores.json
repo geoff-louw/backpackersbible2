@@ -583,5 +583,14 @@
     "activities": 6,
     "value": 9.3,
     "friendliness": 9.8
+  },
+  "mad-monkey-melbourne": {
+    "name": "MAD MONKEY MELBOURNE",
+    "location": 9.0,
+    "partyness": 7.5,
+    "cleanliness": 9.0,
+    "activities": 8,
+    "value": 8.8,
+    "friendliness": 9.4
   }
 }
