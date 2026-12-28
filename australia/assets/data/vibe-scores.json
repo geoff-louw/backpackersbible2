@@ -664,5 +664,41 @@
     "activities": 2,
     "value": 9,
     "friendliness": 9.7
+  },
+  "elizabeth-hostel": {
+    "name": "ELIZABETH HOSTEL",
+    "location": 8.7,
+    "partyness": 3,
+    "cleanliness": 6,
+    "activities": 1.5,
+    "value": 4.7,
+    "friendliness": 4.7
+  },
+  "yha-apollo-bay-eco": {
+    "name": "YHA APOLLO BAY ECO",
+    "location": 9.7,
+    "partyness": 2,
+    "cleanliness": 9.1,
+    "activities": 4,
+    "value": 9.4,
+    "friendliness": 10
+  },
+  "city-centre-budget-hotel": {
+    "name": "CITY CENTRE BUDGET HOTEL",
+    "location": 9,
+    "partyness": 2.5,
+    "cleanliness": 6,
+    "activities": 1.5,
+    "value": 7,
+    "friendliness": 8
+  },
+  "victoria-hotel": {
+    "name": "VICTORIA HOTEL",
+    "location": 10,
+    "partyness": 5.5,
+    "cleanliness": 10,
+    "activities": 5.5,
+    "value": 10,
+    "friendliness": 10
   }
 }
