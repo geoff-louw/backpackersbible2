@@ -700,5 +700,41 @@
     "activities": 5.5,
     "value": 10,
     "friendliness": 10
+  },
+  "wake-up-sydney": {
+    "name": "WAKE UP! SYDNEY",
+    "location": 9.6,
+    "partyness": 7,
+    "cleanliness": 8.9,
+    "activities": 8,
+    "value": 8.8,
+    "friendliness": 9.4
+  },
+  "yha-sydney-central": {
+    "name": "YHA SYDNEY CENTRAL",
+    "location": 9.3,
+    "partyness": 3.5,
+    "cleanliness": 8,
+    "activities": 6,
+    "value": 8.5,
+    "friendliness": 9.3
+  },
+  "yha-sydney-harbour-the-rocks": {
+    "name": "YHA SYDNEY HARBOUR - THE ROCKS",
+    "location": 9.7,
+    "partyness": 3,
+    "cleanliness": 9.6,
+    "activities": 6,
+    "value": 9.3,
+    "friendliness": 9.9
+  },
+  "wake-up-bondi-beach": {
+    "name": "WAKE UP! BONDI BEACH",
+    "location": 9.7,
+    "partyness": 7,
+    "cleanliness": 8.4,
+    "activities": 8,
+    "value": 8.6,
+    "friendliness": 9.4
   }
 }

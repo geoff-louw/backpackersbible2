@@ -1959,7 +1959,7 @@
         "address": "110 Campbell Parade, Bondi Beach NSW 2026, Australia",
         "phone": "+61291304660",
         "website": "www.wakeup.com.au",
-        "info": "",
+        "info": "You can hardly get closer to Bondi Beach. A young, social crowd fills the rooftop, with its sauna, ice bath and sea views, and there are daily activities from yoga to wine nights. Beds have privacy curtains and there are female dorms. Guests love the staff and location, but it gets noisy, rooms can run hot and some found there were too few toilets or felt the team cliquey.",
         "anchor": "/australia/en/hostels/sydney#wake-up-bondi-beach",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/274311/wake-up-bondi-beach/",
@@ -1969,7 +1969,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bondi-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/bondi-backpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2017,7 +2032,7 @@
         "address": "ATM 7232/509 Pitt St, Haymarket NSW 2000, Australia",
         "phone": "+61292887888",
         "website": "www.wakeup.com.au",
-        "info": "",
+        "info": "Right opposite Central Station, this big, busy hostel is an easy first stop in Sydney. There is a bar, a gym, pub crawls and a packed events calendar, so meeting people takes little effort. Security is a real strength, with key cards, lockers and floor access controls, and there are female dorms. Guests rate the location and staff superbly, though its size can feel anonymous and light sleepers may meet snorers.",
         "anchor": "/australia/en/hostels/sydney#wake-up-sydney",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/1704/wake-up-sydney-central/",
@@ -2027,7 +2042,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/wake-up-sydney-central.html"
+        "booking": "https://www.booking.com/hotel/au/wake-up-sydney-central.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2160,7 +2190,7 @@
         "address": "11 Rawson Place Corner of Pitt St and, Rawson Pl, Haymarket NSW 2000, Australia",
         "phone": "+61292189000",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A large, sustainability-certified YHA in a heritage building beside Central Station, with big kitchens, lockers, female dorms and plenty of events. Security, staff and location all score above nine, and it suits solo travellers who want comfort and an early train to the Blue Mountains or the airport. Do not expect much buzz: guests score the atmosphere low, and some mention thin soundproofing and uneven cleaning.",
         "anchor": "/australia/en/hostels/sydney#yha-sydney-central",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/20849/yha-sydney-central/",
@@ -2170,7 +2200,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-central-yha.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-central-yha.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2189,7 +2234,7 @@
         "address": "110 Cumberland St, The Rocks NSW 2000, Australia",
         "phone": "+61282720900",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "Wake up in The Rocks with a rooftop view of the Harbour Bridge and Opera House. This smart, calm YHA has ensuite rooms, female dorms, large kitchens and history literally underfoot, and guests score security, staff, cleanliness and location close to full marks. It is more relaxed than rowdy. The catch is the hill and stairs, so travel light if you are arriving from Circular Quay on foot.",
         "anchor": "/australia/en/hostels/sydney#yha-sydney-harbour-the-rocks",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/38843/yha-sydney-harbour/",
@@ -2199,7 +2244,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-harbour-yha.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-harbour-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": true,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
