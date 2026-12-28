@@ -15,25 +15,25 @@
     "cleanliness": 8.1,
     "activities": 3,
     "value": 8.4,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "the-alabama-hotel": {
     "name": "THE ALABAMA HOTEL",
     "location": 9.7,
     "partyness": 3.5,
-    "cleanliness": 9.0,
+    "cleanliness": 9,
     "activities": 4,
-    "value": 9.0,
+    "value": 9,
     "friendliness": 9.5
   },
   "the-fenway-hostel": {
     "name": "THE FENWAY HOSTEL",
-    "location": 8.0,
+    "location": 8,
     "partyness": 3,
     "cleanliness": 9.5,
     "activities": 3,
     "value": 7.5,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "the-pickled-frog": {
     "name": "THE PICKLED FROG",
@@ -57,7 +57,7 @@
     "name": "YHA HOBART CENTRAL",
     "location": 9.5,
     "partyness": 4,
-    "cleanliness": 8.0,
+    "cleanliness": 8,
     "activities": 6.5,
     "value": 7.8,
     "friendliness": 9.5
@@ -95,7 +95,7 @@
     "partyness": 1,
     "cleanliness": 8.2,
     "activities": 1.5,
-    "value": 8.0,
+    "value": 8,
     "friendliness": 8.5
   },
   "port-adelaide-backpackers": {
@@ -111,9 +111,9 @@
     "name": "SHINGO'S BACKPACKERS",
     "location": 7.5,
     "partyness": 3,
-    "cleanliness": 6.0,
+    "cleanliness": 6,
     "activities": 2,
-    "value": 7.0,
+    "value": 7,
     "friendliness": 6.5
   },
   "tequila-sunrise-hostel-adelaide": {
@@ -127,12 +127,12 @@
   },
   "yha-adelaide-central": {
     "name": "YHA ADELAIDE CENTRAL",
-    "location": 10.0,
+    "location": 10,
     "partyness": 4,
     "cleanliness": 9.3,
     "activities": 6,
     "value": 9.5,
-    "friendliness": 10.0
+    "friendliness": 10
   },
   "yha-port-elliot-beach-house": {
     "name": "YHA PORT ELLIOT BEACH HOUSE",
@@ -140,7 +140,7 @@
     "partyness": 2.5,
     "cleanliness": 9.6,
     "activities": 7.5,
-    "value": 9.0,
+    "value": 9,
     "friendliness": 9.6
   },
   "alices-secret-travellers-inn": {
@@ -150,20 +150,20 @@
     "cleanliness": 9.2,
     "activities": 5,
     "value": 9.8,
-    "friendliness": 10.0
+    "friendliness": 10
   },
   "comfort-inn-darwin": {
     "name": "COMFORT INN DARWIN",
-    "location": 8.0,
+    "location": 8,
     "partyness": 2,
-    "cleanliness": 7.0,
+    "cleanliness": 7,
     "activities": 1.5,
-    "value": 7.0,
+    "value": 7,
     "friendliness": 7.7
   },
   "darwin-hostel": {
     "name": "DARWIN HOSTEL",
-    "location": 6.0,
+    "location": 6,
     "partyness": 5,
     "cleanliness": 4.5,
     "activities": 4,
@@ -177,7 +177,7 @@
     "cleanliness": 6.9,
     "activities": 7,
     "value": 7.4,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "outback-hotel": {
     "name": "OUTBACK HOTEL",
@@ -217,12 +217,12 @@
   },
   "fremantle-old-fire-station-hostel": {
     "name": "FREMANTLE OLD FIRE STATION HOSTEL",
-    "location": 9.0,
+    "location": 9,
     "partyness": 8,
-    "cleanliness": 5.0,
+    "cleanliness": 5,
     "activities": 5,
-    "value": 5.0,
-    "friendliness": 7.0
+    "value": 5,
+    "friendliness": 7
   },
   "sundancer-backpackers-fremantle": {
     "name": "SUNDANCER BACKPACKERS FREMANTLE",
@@ -248,7 +248,7 @@
     "partyness": 2.5,
     "cleanliness": 9.7,
     "activities": 5,
-    "value": 9.0,
+    "value": 9,
     "friendliness": 9.3
   },
   "cable-beach-backpackers": {
@@ -266,7 +266,7 @@
     "partyness": 5,
     "cleanliness": 7.7,
     "activities": 6,
-    "value": 8.0,
+    "value": 8,
     "friendliness": 9.7
   },
   "roey-backpackers-and-party-bar": {
@@ -285,7 +285,7 @@
     "cleanliness": 6.6,
     "activities": 3,
     "value": 6.9,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "albany-bayview-lodge": {
     "name": "ALBANY BAYVIEW LODGE",
@@ -293,7 +293,7 @@
     "partyness": 2.5,
     "cleanliness": 6.8,
     "activities": 2,
-    "value": 7.0,
+    "value": 7,
     "friendliness": 6.8
   },
   "ningaloo-coral-bay-backpackers": {
@@ -302,12 +302,12 @@
     "partyness": 5.5,
     "cleanliness": 7.8,
     "activities": 6,
-    "value": 7.0,
+    "value": 7,
     "friendliness": 8.4
   },
   "billabong-backpackers-resort-hostel": {
     "name": "BILLABONG BACKPACKERS RESORT HOSTEL",
-    "location": 7.0,
+    "location": 7,
     "partyness": 5,
     "cleanliness": 6.8,
     "activities": 3,
@@ -329,17 +329,17 @@
     "partyness": 4.5,
     "cleanliness": 7.9,
     "activities": 3,
-    "value": 8.0,
+    "value": 8,
     "friendliness": 8.7
   },
   "spinners-backpackers": {
     "name": "SPINNERS BACKPACKERS",
-    "location": 9.0,
+    "location": 9,
     "partyness": 4,
     "cleanliness": 9.6,
     "activities": 3,
     "value": 9.4,
-    "friendliness": 10.0
+    "friendliness": 10
   },
   "downtown-backpackers-hostel": {
     "name": "DOWNTOWN BACKPACKERS HOSTEL",
@@ -348,7 +348,7 @@
     "cleanliness": 7.5,
     "activities": 2,
     "value": 7.5,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "emu-backpackers-perth": {
     "name": "EMU BACKPACKERS PERTH",
@@ -357,11 +357,11 @@
     "cleanliness": 6.9,
     "activities": 2,
     "value": 6.9,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "haus-accommodation": {
     "name": "HAUS ACCOMMODATION",
-    "location": 8.0,
+    "location": 8,
     "partyness": 2.5,
     "cleanliness": 7.3,
     "activities": 2,
@@ -375,7 +375,7 @@
     "cleanliness": 8.2,
     "activities": 3,
     "value": 7.5,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "kangaroo-inn": {
     "name": "KANGAROO INN",
@@ -383,7 +383,7 @@
     "partyness": 4,
     "cleanliness": 7.4,
     "activities": 3,
-    "value": 8.0,
+    "value": 8,
     "friendliness": 7.4
   },
   "perth-city-backpackers-hostel": {
@@ -393,7 +393,7 @@
     "cleanliness": 3.3,
     "activities": 2.5,
     "value": 4.3,
-    "friendliness": 4.0
+    "friendliness": 4
   },
   "quokka-backpackers-hostel-perth": {
     "name": "QUOKKA BACKPACKERS HOSTEL PERTH",
@@ -426,7 +426,7 @@
     "name": "SPIRAL BACKPACKERS HOSTEL",
     "location": 8.5,
     "partyness": 6,
-    "cleanliness": 5.0,
+    "cleanliness": 5,
     "activities": 4,
     "value": 6.5,
     "friendliness": 5.5
@@ -528,13 +528,13 @@
     "cleanliness": 8.2,
     "activities": 5,
     "value": 8.4,
-    "friendliness": 8.0
+    "friendliness": 8
   },
   "yha-melbourne-central": {
     "name": "YHA MELBOURNE CENTRAL",
     "location": 9.1,
     "partyness": 4,
-    "cleanliness": 8.0,
+    "cleanliness": 8,
     "activities": 4,
     "value": 8.1,
     "friendliness": 8.9
@@ -561,16 +561,16 @@
     "name": "QUEEN VICTORIA HOSTEL",
     "location": 9.1,
     "partyness": 4,
-    "cleanliness": 8.0,
+    "cleanliness": 8,
     "activities": 4,
     "value": 8.1,
     "friendliness": 8.6
   },
   "bayside-house": {
     "name": "BAYSIDE HOUSE",
-    "location": 8.0,
+    "location": 8,
     "partyness": 6,
-    "cleanliness": 8.0,
+    "cleanliness": 8,
     "activities": 4,
     "value": 7.7,
     "friendliness": 8.7
@@ -579,18 +579,90 @@
     "name": "PINT ON PUNT BACKPACKERS ST KILDA",
     "location": 8.8,
     "partyness": 7,
-    "cleanliness": 8.0,
+    "cleanliness": 8,
     "activities": 6,
     "value": 9.3,
     "friendliness": 9.8
   },
   "mad-monkey-melbourne": {
     "name": "MAD MONKEY MELBOURNE",
-    "location": 9.0,
+    "location": 9,
     "partyness": 7.5,
-    "cleanliness": 9.0,
+    "cleanliness": 9,
     "activities": 8,
     "value": 8.8,
     "friendliness": 9.4
+  },
+  "barkly-backpackers": {
+    "name": "BARKLY BACKPACKERS",
+    "location": 10,
+    "partyness": 5,
+    "cleanliness": 9,
+    "activities": 6,
+    "value": 10,
+    "friendliness": 10
+  },
+  "bev-and-micks-backpackers": {
+    "name": "BEV & MICKS BACKPACKERS",
+    "location": 9.4,
+    "partyness": 7.5,
+    "cleanliness": 7.9,
+    "activities": 7,
+    "value": 9.1,
+    "friendliness": 9.4
+  },
+  "little-drifter-north-melbourne": {
+    "name": "LITTLE DRIFTER NORTH MELBOURNE",
+    "location": 8.3,
+    "partyness": 4,
+    "cleanliness": 8.1,
+    "activities": 6.5,
+    "value": 8,
+    "friendliness": 8.4
+  },
+  "little-drifter-melbourne": {
+    "name": "LITTLE DRIFTER MELBOURNE",
+    "location": 9.2,
+    "partyness": 4.5,
+    "cleanliness": 8.6,
+    "activities": 5,
+    "value": 8.4,
+    "friendliness": 9.2
+  },
+  "landing-pads-brunswick": {
+    "name": "LANDING PADS BRUNSWICK",
+    "location": 10,
+    "partyness": 4,
+    "cleanliness": 10,
+    "activities": 6,
+    "value": 10,
+    "friendliness": 10
+  },
+  "roamer-st-kilda": {
+    "name": "ROAMER ST KILDA",
+    "location": 9.3,
+    "partyness": 7.5,
+    "cleanliness": 8.2,
+    "activities": 7.5,
+    "value": 9,
+    "friendliness": 9.5
+  },
+  "tramstop-14-backpackers": {
+    "name": "TRAMSTOP 14 BACKPACKERS",
+    "location": 9.3,
+    "partyness": 3.5,
+    "cleanliness": 8.7,
+    "activities": 4,
+    "value": 9.7,
+    "friendliness": 9.7
+  },
+  "the-wandering-whale-guesthouse": {
+    "name": "THE WANDERING WHALE GUESTHOUSE",
+    "location": 9,
+    "partyness": 2,
+    "cleanliness": 9.3,
+    "activities": 2,
+    "value": 9,
+    "friendliness": 9.7
   }
 }

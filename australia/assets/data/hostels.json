@@ -5661,7 +5661,7 @@
         "address": "102 Barkly St, St Kilda VIC 3182, Australia",
         "phone": "+61399137286",
         "website": "barklybackpackers.com",
-        "info": "",
+        "info": "A homely St Kilda base that guests currently score remarkably highly, with full marks for location, staff, value and security. There is a kitchen, a lounge, a big rooftop and female-only dorms, and the beach and trams are a short stroll away. Expect a sociable mix of chilled evenings and nights out, plus some long-stayers. A few reviewers mention that the hob and bathrooms could do with some maintenance.",
         "anchor": "/australia/en/hostels/melbourne#barkly-backpackers",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/83218/barkly-backpackers/",
@@ -5670,7 +5670,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/barkly-backpackers-melbourne.html"
+        "booking": "https://www.booking.com/hotel/au/barkly-backpackers-melbourne.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5731,7 +5746,7 @@
         "name": "BEV & MICKS BACKPACKERS",
         "address": "575 Spencer St, West Melbourne VIC 3003, Australia",
         "phone": "+61399399596",
-        "info": "",
+        "info": "Upstairs from a pub near North Melbourne station, this is a proper old-school backpackers with cheap beer, a beer garden, free barbecues, trivia and pool nights. Guests rate the staff, location and value very highly, and it is an easy place to make mates. The building is dated, though, cleanliness gets mixed comments and the bar can be loud late on, so light sleepers should think twice.",
         "anchor": "/australia/en/hostels/melbourne#bev-and-micks-backpackers",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/89943/bev-and-micks-international-backpackers/",
@@ -5739,7 +5754,22 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6117,7 +6147,7 @@
         "address": "13 Blyth St, Brunswick VIC 3056, Australia",
         "phone": "+61488467835",
         "website": "landingpads.com.au",
-        "info": "",
+        "info": "Less hostel, more big shared house, Landing Pads is built for backpackers settling in to work in Melbourne. There is a jobs board, live-in crew, family-style dinners, barbecues and a house cat, with Brunswick’s cafés and bars on the doorstep and trams into town. Recent guest scores are exceptional. It suits people staying weeks or months and looking for a community far more than anyone chasing a big night out.",
         "anchor": "/australia/en/hostels/melbourne#landing-pads-brunswick",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/74370/landing-pads-brunswick/",
@@ -6126,7 +6156,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/landing-pads-brunswick.html"
+        "booking": "https://www.booking.com/hotel/au/landing-pads-brunswick.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6172,7 +6217,7 @@
         "address": "167 Franklin St, Melbourne VIC 3000, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "Right in the city on Franklin Street, this is a tidy, comfortable choice for solo travellers who want to meet people without a full-on party. Guests praise the friendly staff, often by name, and the curtained beds that give you some privacy in the dorms. Location, staff and security all score above nine, making it an easy landing spot for your first few nights in Melbourne.",
         "anchor": "/australia/en/hostels/melbourne#little-drifter-melbourne",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/328551/little-drifter-melbourne/",
@@ -6181,7 +6226,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-melbourne.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-melbourne.html",
+        "is_best_overall": true,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6200,7 +6260,7 @@
         "address": "78 Howard St, North Melbourne VIC 3051, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "Curtained bunks, lockers, a communal kitchen and a rooftop with city views are the draws at this modern North Melbourne hostel, a walk or short tram ride from the centre. Security scores well and there are female-only dorms and regular events. Plenty of guests are on working holidays, so it can feel more settled than sociable, and opinions differ on how clean the bathrooms and kitchen are kept.",
         "anchor": "/australia/en/hostels/melbourne#little-drifter-north-melbourne",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/322133/little-drifter-north-melbourne/",
@@ -6209,7 +6269,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-north-melbourne.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-north-melbourne.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6525,7 +6600,7 @@
         "address": "24 Grey St, St Kilda VIC 3182, Australia",
         "phone": "+61411714827",
         "website": "www.roamerhostels.com",
-        "info": "",
+        "info": "Roamer packs a lot under one roof: a rooftop bar with live music, a cinema room, co-working space, a wellness deck and a busy events calendar. Dorm beds come with curtains, lockers and charging points, and the beach and tram stops are close. Staff and security score highly. It is lively and a little pricier than some, and a few guests report tired or blocked showers.",
         "anchor": "/australia/en/hostels/melbourne#roamer-st-kilda",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/312748/roamer-st-kilda/",
@@ -6534,7 +6609,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/roamer-stkilda.html"
+        "booking": "https://www.booking.com/hotel/au/roamer-stkilda.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": true,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6815,7 +6905,7 @@
         "address": "8 Cox St, Port Fairy VIC 3284, Australia",
         "phone": "+61486048925",
         "website": "www.wanderingwhale.com.au",
-        "info": "",
+        "info": "Formerly Port Fairy’s YHA, this heritage guesthouse has a whale and nautical theme, a well-equipped kitchen, a garden and a quiet, homely feel. It makes a lovely overnight stop on a Great Ocean Road trip, with the shops and river a short walk away. Guests rate the staff and cleanliness superbly. Some say the beds are old and the larger dorms could use more attention.",
         "anchor": "/australia/en/hostels/victoria#the-wandering-whale-guesthouse",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/au/port-fairy-yha.html",
@@ -6823,7 +6913,22 @@
         "regions": [
           "victoria"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6842,7 +6947,7 @@
         "address": "151 Brunswick St, Fitzroy VIC 3065, Australia",
         "phone": "+61418513067",
         "website": "www.tramstop14.com.au",
-        "info": "",
+        "info": "Small and personal, this Fitzroy favourite wins guests over with a real sense of community rather than flashy facilities. Staff and value score close to full marks, and there is a kitchen, comfy beds and space to stretch out. The tram into town runs from nearby, or you can walk it. Brunswick Street’s bars and cafés are right outside, while the hostel itself stays friendly and fairly relaxed.",
         "anchor": "/australia/en/hostels/melbourne#tramstop-14-backpackers",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/69219/tram-stop-14-backpackers/",
@@ -6850,7 +6955,22 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
