@@ -1150,5 +1150,167 @@
     "activities": 5,
     "value": 7.8,
     "friendliness": 8.7
+  },
+  "space-q-capsule-hotel": {
+    "name": "SPACE Q CAPSULE HOTEL",
+    "location": 9.5,
+    "partyness": 2,
+    "cleanliness": 5.5,
+    "activities": 1,
+    "value": 6.5,
+    "friendliness": 7
+  },
+  "the-pod-sydney": {
+    "name": "THE POD SYDNEY",
+    "location": 9.5,
+    "partyness": 2,
+    "cleanliness": 9.3,
+    "activities": 1,
+    "value": 9.3,
+    "friendliness": 9.6
+  },
+  "azzurro-pod-hotel-potts-point": {
+    "name": "AZZURRO POD HOTEL - POTTS POINT",
+    "location": 8,
+    "partyness": 2.5,
+    "cleanliness": 6,
+    "activities": 2,
+    "value": 6,
+    "friendliness": 9
+  },
+  "azzurro-pod-hotel-city-darling-harbour": {
+    "name": "AZZURRO POD HOTEL - CITY DARLING HARBOUR",
+    "location": 9.1,
+    "partyness": 3,
+    "cleanliness": 8.5,
+    "activities": 3,
+    "value": 8.8,
+    "friendliness": 8.7
+  },
+  "azzurro-pod-hotel-central-sydney": {
+    "name": "AZZURRO POD HOTEL - CENTRAL SYDNEY",
+    "location": 7.9,
+    "partyness": 3,
+    "cleanliness": 6.8,
+    "activities": 3,
+    "value": 7.1,
+    "friendliness": 7
+  },
+  "secret-garden-backpackers": {
+    "name": "SECRET GARDEN BACKPACKERS",
+    "location": 8.8,
+    "partyness": 6,
+    "cleanliness": 7.6,
+    "activities": 8,
+    "value": 8.2,
+    "friendliness": 8.6
+  },
+  "coogee-beach-house": {
+    "name": "COOGEE BEACH HOUSE",
+    "location": 9.1,
+    "partyness": 3.5,
+    "cleanliness": 8.9,
+    "activities": 3,
+    "value": 8.9,
+    "friendliness": 8.9
+  },
+  "katoomba-mountain-lodge": {
+    "name": "KATOOMBA MOUNTAIN LODGE",
+    "location": 9,
+    "partyness": 4,
+    "cleanliness": 5.5,
+    "activities": 2,
+    "value": 7,
+    "friendliness": 7
+  },
+  "nates-place-backpackers": {
+    "name": "NATE'S PLACE BACKPACKERS",
+    "location": 8.8,
+    "partyness": 5,
+    "cleanliness": 8.2,
+    "activities": 7,
+    "value": 8.3,
+    "friendliness": 8.3
+  },
+  "urban-nomad-kings-cross": {
+    "name": "URBAN NOMAD - KINGS CROSS",
+    "location": 9,
+    "partyness": 3,
+    "cleanliness": 3.7,
+    "activities": 2,
+    "value": 4.3,
+    "friendliness": 6.3
+  },
+  "the-entrance-backpackers": {
+    "name": "THE ENTRANCE BACKPACKERS",
+    "location": 8.9,
+    "partyness": 2,
+    "cleanliness": 8.4,
+    "activities": 2,
+    "value": 8.3,
+    "friendliness": 8.9
+  },
+  "pad-hostel": {
+    "name": "PAD HOSTEL",
+    "location": 8.6,
+    "partyness": 6,
+    "cleanliness": 7.6,
+    "activities": 5,
+    "value": 8.2,
+    "friendliness": 8.9
+  },
+  "newtown-backpackers": {
+    "name": "NEWTOWN BACKPACKERS",
+    "location": 7.8,
+    "partyness": 5,
+    "cleanliness": 5.2,
+    "activities": 3,
+    "value": 6.4,
+    "friendliness": 6
+  },
+  "little-coogee-hotel": {
+    "name": "LITTLE COOGEE HOTEL",
+    "location": 10,
+    "partyness": 3,
+    "cleanliness": 10,
+    "activities": 5,
+    "value": 10,
+    "friendliness": 10
+  },
+  "lord-wolseley-hotel": {
+    "name": "LORD WOLSELEY HOTEL",
+    "location": 10,
+    "partyness": 2,
+    "cleanliness": 10,
+    "activities": 2,
+    "value": 10,
+    "friendliness": 10
+  },
+  "coogee-beachside-hostel": {
+    "name": "COOGEE BEACHSIDE HOSTEL",
+    "location": 9,
+    "partyness": 5,
+    "cleanliness": 7.4,
+    "activities": 3,
+    "value": 7.6,
+    "friendliness": 8.2
+  },
+  "the-capsule-hotel": {
+    "name": "THE CAPSULE HOTEL",
+    "location": 8,
+    "partyness": 4,
+    "cleanliness": 7.4,
+    "activities": 2,
+    "value": 6.3,
+    "friendliness": 6.6
+  },
+  "boardrider-backpacker-and-budget-motel": {
+    "name": "BOARDRIDER BACKPACKER & BUDGET MOTEL",
+    "location": 10,
+    "partyness": 6,
+    "cleanliness": 6,
+    "activities": 4,
+    "value": 5.1,
+    "friendliness": 10
   }
 }

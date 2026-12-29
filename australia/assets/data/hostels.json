@@ -149,7 +149,7 @@
         "address": "90 Wentworth Ave, Surry Hills NSW 2010, Australia",
         "phone": "+61440133104",
         "website": "www.azzurrohotels.com",
-        "info": "",
+        "info": "Cheap pods close to Central Station and Chinatown, with free dinners, a kitchen and code access to the rooms. The price and position are the reasons to stay. There are few staff on site and check-in may be by video, while reviews repeatedly criticise the hygiene of the shared bathrooms, along with noise and crowding. Treat it as a short, budget stop and check recent comments.",
         "anchor": "/australia/en/hostels/sydney#azzurro-pod-hotel-central-sydney",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/319027/azzurro-pod-hotel-central-sydney/",
@@ -159,7 +159,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/venus-surry-hills.html"
+        "booking": "https://www.booking.com/hotel/au/venus-surry-hills.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -178,7 +193,7 @@
         "address": "22 Allen St, Pyrmont NSW 2009, Australia",
         "phone": "+61440133104",
         "website": "www.azzurrohotels.com",
-        "info": "",
+        "info": "Curtained pods on Allen Street in Pyrmont, a short walk from Darling Harbour and the light rail, with free breakfast and dinner that stretch a budget a long way. Guests like the location, comfortable mattresses, helpful staff and calm nights. It is an older building, and opinions on room cleanliness are mixed. It suits value hunters and early sleepers more than anyone after a big night.",
         "anchor": "/australia/en/hostels/sydney#azzurro-pod-hotel-city-darling-harbour",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/322032/azzurro-pod-hotel-darling-harbour/",
@@ -188,7 +203,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/chateau-de-venus.html"
+        "booking": "https://www.booking.com/hotel/au/chateau-de-venus.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -207,7 +237,7 @@
         "address": "141 Victoria St, Potts Point NSW 2011, Australia",
         "phone": "+61440133104",
         "website": "www.azzurrohotels.com",
-        "info": "",
+        "info": "Pod dorms on leafy Victoria Street in Potts Point, within reach of Kings Cross station and the city. The beds offer some privacy and guests who like the place single out the friendly staff. Recent scores are otherwise modest, with complaints about dirty, smelly rooms, noise and air conditioning, and photos that flatter. It is one to consider on price, after reading the newest reviews.",
         "anchor": "/australia/en/hostels/sydney#azzurro-pod-hotel-potts-point",
         "googleRating": "3.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/318108/azzurro-pod-hotel-potts-point/",
@@ -217,7 +247,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/venus-potts-point-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/venus-potts-point-sydney.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -378,7 +423,7 @@
         "address": "63 The Corso, Manly NSW 2095, Australia",
         "phone": "+61299776077",
         "website": "boardrider.com.au",
-        "info": "",
+        "info": "You are only steps from Manly Beach here, with the ferry wharf a short walk away. There is free breakfast, a rooftop terrace, a bar and large lockers, with surfing on the doorstep and dorms for ages 18 to 35. Guests find it very social and rate the location and staff highly. Cleanliness and facilities score poorly and it can feel dated, so keep expectations simple.",
         "anchor": "/australia/en/hostels/sydney#boardrider-backpacker-and-budget-motel",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/3770/boardrider-backpacker-and-budget-accommodation/",
@@ -388,7 +433,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/boardrider-backpackers-and-budget-motel.html"
+        "booking": "https://www.booking.com/hotel/au/boardrider-backpackers-and-budget-motel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -509,7 +569,7 @@
         "address": "171 Arden St, Coogee NSW 2034, Australia",
         "phone": "+61296651162",
         "website": "coogeebeachhouse.com",
-        "info": "",
+        "info": "A small, simple hostel on Arden Street, about a minute from Coogee Beach and close to cafés, bars, buses and the coastal walk to Bondi. Recent guests score location, cleanliness, staff and value highly and describe a friendly, relaxed stay. It is basic and can feel a little gloomy or run down, and it is some way from central Sydney, which suits beach lovers more than city sightseers.",
         "anchor": "/australia/en/hostels/sydney#coogee-beach-house",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/29369/coogee-beach-house/",
@@ -519,7 +579,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/coogee-beach-house.html"
+        "booking": "https://www.booking.com/hotel/au/coogee-beach-house.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -538,7 +613,7 @@
         "address": "178 Coogee Bay Rd, Coogee NSW 2034, Australia",
         "phone": "+61428881624",
         "website": "www.coogee.stayoz.au",
-        "info": "",
+        "info": "An adults’ hostel on Coogee Bay Road, a few minutes’ walk from the beach, with pod-style beds in places, a garden, a terrace, a games room and barbecue grills. Guests like the position and many find it homely and easy for meeting people. Scores vary a lot between sites, with older reviews very critical of cleanliness, so check the latest comments before you commit to a stay.",
         "anchor": "/australia/en/hostels/sydney#coogee-beachside-hostel",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/341876/coogee-beachside-hostel/",
@@ -548,7 +623,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/coogee-beachside-budget-accommodation.html"
+        "booking": "https://www.booking.com/hotel/au/coogee-beachside-budget-accommodation.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -696,7 +786,7 @@
         "address": "31 Lurline St, Katoomba NSW 2780, Australia",
         "phone": "+61422411190",
         "website": "www.katoombamountainlodge.com.au",
-        "info": "",
+        "info": "A basic, cheap guesthouse on Lurline Street, right in the middle of Katoomba and a short walk from the station, cafés and shops. There is a shared kitchen, a lounge with a fire and dorms or private rooms, handy for walks to the Three Sisters. Location is the clear strength. Recent guests criticise dirty kitchens and bathrooms, cold rooms and staff who can be hard to find.",
         "anchor": "/australia/en/hostels/new-south-wales#katoomba-mountain-lodge",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/43349/katoomba-mountain-lodge/",
@@ -704,7 +794,22 @@
           "new-south-wales"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/katoomba-mountain-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/katoomba-mountain-lodge.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -778,7 +883,7 @@
         "address": "272 Clovelly Rd, Coogee NSW 2034, Australia",
         "phone": "+61280659796",
         "website": "littlecoogeehotel.com",
-        "info": "",
+        "info": "A fresh, locally run hotel and hostel on Clovelly Road, with refurbished dorms and private rooms that have their own bathrooms, air conditioning and fridges. Two rooftop terraces look to the ocean, there is a shared kitchen and regular events, and several beaches are within walking distance. Recent guest scores are close to perfect. It is relaxed rather than rowdy, there is no lift and dorms are for ages 18 to 35.",
         "anchor": "/australia/en/hostels/sydney#little-coogee-hotel",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/313114/little-coogee-hotel/",
@@ -788,7 +893,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/litte-hotel-coogee.html"
+        "booking": "https://www.booking.com/hotel/au/litte-hotel-coogee.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1009,7 +1129,7 @@
         "name": "LORD WOLSELEY HOTEL",
         "address": "265 Bulwara Rd, Ultimo NSW 2007, Australia",
         "phone": "+61296601736",
-        "info": "",
+        "info": "Rooms above one of Sydney’s oldest and smallest pubs, running since 1881, on a leafy corner of Ultimo near Darling Harbour, Chinatown and Central. These are simple, clean private rooms rather than dorms, with small kitchenettes, a park next door for barbecues and a discount in the bar and restaurant. Guests praise the helpful staff and quiet nights. There is no lift and reception hours are limited.",
         "anchor": "/australia/en/hostels/sydney#lord-wolseley-hotel",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/30335/lord-wolseley/",
@@ -1019,7 +1139,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/lord-wolseley.html"
+        "booking": "https://www.booking.com/hotel/au/lord-wolseley.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1433,7 +1568,7 @@
         "name": "NATE'S PLACE BACKPACKERS",
         "address": "141 William St, Darlinghurst NSW 2010, Australia",
         "phone": "+61292660021",
-        "info": "",
+        "info": "A modern, mid-sized hostel in Darlinghurst, close to Kings Cross station and a walk from the city. The rooftop is the place to meet people, there are planned activities and breakfast is included. Guests praise the friendly staff, updated bathrooms and regular cleaning. The kitchen and common areas are small and busy, there is no lift and a few reviewers report heat, noise and much poorer experiences.",
         "anchor": "/australia/en/hostels/sydney#nates-place-backpackers",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/318718/nate-s-place-backpackers/",
@@ -1443,7 +1578,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/boomerang-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/boomerang-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1462,7 +1612,7 @@
         "address": "5/11 Egan St, Newtown NSW 2042, Australia",
         "phone": "+61295503236",
         "website": "www.newtownbackpackers.com.au",
-        "info": "",
+        "info": "A long-running, homely hostel on Egan Street, just off King Street, with Newtown’s cheap eats, bars, theatres and live music on the doorstep. It suits travellers who want the bohemian inner west rather than the harbour sights, and some find a social household here. Guest scores are low, especially for cleanliness and facilities, so see recent reviews and expect things to be very basic.",
         "anchor": "/australia/en/hostels/sydney#newtown-backpackers",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/3301/newtown-backpackers/",
@@ -1472,7 +1622,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/newtown-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/newtown-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1664,7 +1829,7 @@
         "address": "162 Flinders St, Paddington NSW 2021, Australia",
         "phone": "+61450876676",
         "website": "www.padhostel.com.au",
-        "info": "",
+        "info": "An adults’ hostel for 18 to 35s on Flinders Street in Darlinghurst and Paddington territory, neatly placed between the city and Bondi. There is a rooftop terrace, a bar and a friendly crowd, and guests rate the staff and security highly. It suits travellers who want to meet people without a huge hostel. The kitchen is small and can get busy, and some mention noise.",
         "anchor": "/australia/en/hostels/sydney#pad-hostel",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/329103/pad-hostel/",
@@ -1674,7 +1839,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/pad-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/pad-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1747,7 +1927,7 @@
         "address": "243 Cleveland St, Redfern NSW 2016, Australia",
         "phone": "+61291894173",
         "website": "secretgardenbackpackers.site",
-        "info": "",
+        "info": "A very social hostel on Cleveland Street, opposite Prince Alfred Park and a few minutes from Central Station. The garden is the heart of the place, activities run most days and solo travellers tend to make friends fast. Guests like the friendly staff and lockers. Rooms can be hot, cleanliness reports are mixed and some reviews raise serious complaints about pests and management, so read the latest before booking.",
         "anchor": "/australia/en/hostels/sydney#secret-garden-backpackers",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/270788/secret-garden-backpackers-sydney/",
@@ -1757,7 +1937,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/secret-garden-backpackers-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/secret-garden-backpackers-sydney.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1804,7 +1999,7 @@
         "address": "752 George St, Haymarket NSW 2000, Australia",
         "phone": "+61292117784",
         "website": "apac.littlehotelier.com",
-        "info": "",
+        "info": "Futuristic sleeping capsules on George Street, a few minutes from Central Station and Chinatown. Each pod gives you more privacy than a bunk, and there is a shared kitchen and laundry. The location is superb, but that is the best of it. Recent guests mark cleanliness down badly and report tired fittings, cramped bathrooms and doors that do not lock, so check the latest reviews before booking.",
         "anchor": "/australia/en/hostels/sydney#space-q-capsule-hotel",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/284777/the-spaceq-capsule-hotel/",
@@ -1814,7 +2009,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/space-q-capsule.et.html"
+        "booking": "https://www.booking.com/hotel/au/space-q-capsule.et.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2123,7 +2333,7 @@
         "address": "Level 3/640 George St, Sydney NSW 2000, Australia",
         "phone": "+61415936805",
         "website": "www.thecapsulehotel.com.au",
-        "info": "",
+        "info": "Capsule-style beds on the third floor of a heritage building at George and Liverpool Streets, two minutes from Town Hall station and close to Darling Harbour and Chinatown. The pods give solo travellers some privacy and the position is the main draw. Guest scores are modest and atmosphere is weak. There is no lift, bathrooms can be stretched, and the entrance is round the corner on Liverpool Street.",
         "anchor": "/australia/en/hostels/sydney#the-capsule-hotel",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/277421/the-capsule-hotel/",
@@ -2133,7 +2343,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-capsule.html"
+        "booking": "https://www.booking.com/hotel/au/the-capsule.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2150,7 +2375,7 @@
         "id": "the-entrance-backpackers",
         "name": "THE ENTRANCE BACKPACKERS",
         "address": "2/56 The Entrance Rd, The Entrance NSW 2261, Australia",
-        "info": "",
+        "info": "A small, quiet backpackers on The Entrance Road, moments from the lake, shops and places to eat, with the beach a short walk away. There is a shared kitchen, lounge and laundry, and guests often praise the helpful, welcoming person running it. It is a relaxed coastal stop rather than a social hub. Check-in hours are limited and reviews of cleanliness are not unanimous.",
         "anchor": "/australia/en/hostels/east-coast#the-entrance-backpackers",
         "regions": [
           "new-south-wales",
@@ -2161,7 +2386,22 @@
         "phone": "+61243343147",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/68874/the-entrance-backpackers/",
-        "booking": "https://www.booking.com/hotel/au/the-entrance-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/the-entrance-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2251,7 +2491,7 @@
         "address": "F6/396 Pitt St, Sydney NSW 2000, Australia",
         "phone": "+61289591293",
         "website": "www.thepodsydney.com.au",
-        "info": "",
+        "info": "A quiet, spotless pod-style hostel on Pitt Street, a short walk from Central Station, Chinatown and Hyde Park. Curtained sleeping pods give real privacy, entry is by swipe card and there is a modern kitchen, laundry and lounge. Guests rave about the cleanliness, staff and value. It is not a social or party hostel, which makes it ideal if what you want is a proper night’s sleep.",
         "anchor": "/australia/en/hostels/sydney#the-pod-sydney",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/270360/the-pod-sydney/",
@@ -2261,7 +2501,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-pod-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/the-pod-sydney.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2353,7 +2608,7 @@
         "address": "107-109 Darlinghurst Rd, Potts Point NSW 2011, Australia",
         "phone": "+61285300925",
         "website": "urbannomad.com",
-        "info": "",
+        "info": "The one thing in its favour is the position, right beside Kings Cross station, with a rooftop terrace and some friendly reception staff. Recent guest scores are very poor for cleanliness, value and facilities, and reviews describe dirty bathrooms and kitchen, bad smells, rooms without windows and worries about safety. There are better options nearby. Read the latest reviews carefully before considering a booking here.",
         "anchor": "/australia/en/hostels/sydney#urban-nomad-kings-cross",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/337894/urban-nomad-potts-point/",
@@ -2363,7 +2618,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/urban-nomad-sydney.ca.html"
+        "booking": "https://www.booking.com/hotel/au/urban-nomad-sydney.ca.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
