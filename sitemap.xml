@@ -797,27 +797,27 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>1.0</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/new-south-wales</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/sydney</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/victoria</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/melbourne</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
@@ -827,52 +827,52 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/brisbane</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/western-australia</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/perth</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/south-australia</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/adelaide</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/tasmania</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/northern-territory</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/darwin-top-end</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/regions/east-coast</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://www.backpackersbible.com/australia/en/work/</ns0:loc>
-    <ns0:lastmod>2026-12-24</ns0:lastmod>
+    <ns0:lastmod>2026-12-29</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
   </ns0:url>
   <ns0:url>
@@ -894,5 +894,10 @@
     <ns0:loc>https://www.backpackersbible.com/australia/en/itineraries/</ns0:loc>
     <ns0:lastmod>2026-12-24</ns0:lastmod>
     <ns0:priority>0.8</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://www.backpackersbible.com/australia/assets/pdf/Backacking-Australia-Map.pdf</ns0:loc>
+    <ns0:lastmod>2026-11-25</ns0:lastmod>
+    <ns0:priority>0.6</ns0:priority>
   </ns0:url>
 </ns0:urlset>
