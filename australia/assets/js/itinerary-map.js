@@ -193,16 +193,17 @@ function things(m,cat){
  if(!m.things){m.things=fetch(B+'attractions.json').then(function(r){return r.ok?r.json():{features:[]}}).catch(function(){return {features:[]}})}
  m.things.then(function(g){if(m.sel!=='things:'+cat)return;m.marks.forEach(function(x){x.remove()});m.marks=[];
   g.features.forEach(function(f){var p=f.properties,k=String(p.category).toLowerCase();if(cat&&k!==cat)return;
-   var c=f.geometry.coordinates,web=/^https?:/.test(p.website||'')?p.website:'',box=el('div',{className:'bb-marker bbr-mine',innerHTML:'<svg width="26" height="26" viewBox="-6 -6 36 36"><circle cx="12" cy="12" r="17" fill="#E65100" stroke="#fff" stroke-width="2"/><path fill="#fff" d="'+(TI[k]||TI.other)+'"/></svg>'});
+   var c=f.geometry.coordinates,web=/^https?:/.test(p.website||'')?p.website:'',box=el('div',{className:'bb-marker bbr-mine',innerHTML:'<svg width="26" height="26" viewBox="-6 -6 36 36"><circle cx="12" cy="12" r="17" fill="#7DD3FC" stroke="#00293D" stroke-width="2"/><path fill="#00293D" d="'+(TI[k]||TI.other)+'"/></svg>'});
    function a(u,x){return '<p><a style="color:#005F8A;text-decoration:underline;font-weight:bold" href="'+esc(u)+'" target="_blank" rel="noopener">'+x+' &#8599;</a></p>'}
    box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name);
-   box.onclick=function(ev){ev.stopPropagation();pop(m,c,'<h3>'+esc(p.name)+'</h3><p><strong>'+esc(p.subtitle||p.category)+'</strong></p><p>'+esc(p.description||'')+'</p>'+(web?a(web,'Website'):'')+(p.wikiUrl?a(p.wikiUrl,'Wikipedia'):'')+'<p>Find top-rated day trips on</p><a class="bb-popup-btn" style="display:block;text-align:center;background:#FF5533;color:#fff;font-weight:bold;padding:10px;border-radius:6px;text-decoration:none" href="https://www.getyourguide.com/s/?q='+encodeURIComponent(p.region||'Australia')+'" target="_blank" rel="noopener sponsored">GetYourGuide.com</a>')};
+   box.onclick=function(ev){ev.stopPropagation();pop(m,c,'<h3>'+esc(p.name)+'</h3><p><strong>'+esc(p.subtitle||p.category)+'</strong></p><p>'+esc(p.description||'')+'</p>'+(web?a(web,'Website'):'')+(p.wikiUrl?a(p.wikiUrl,'Wikipedia'):'')+'<p style="margin:16px 0 12px">Find top-rated day trips on</p><a class="bb-popup-btn" style="display:block;text-align:center;margin:0 0 8px;background:#FF5533;color:#fff;font-weight:bold;padding:10px;border-radius:6px;text-decoration:none" href="https://www.getyourguide.com/s/?q='+encodeURIComponent(p.region||'Australia')+'" target="_blank" rel="noopener sponsored">GetYourGuide.com</a>')};
    m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))})})}
 function lineVis(m,id,v){m.map.setLayoutProperty(id,'visibility',v);m.map.setLayoutProperty('edge-'+id,'visibility',v)}
 function show(m,id){
  if(m.map.getLayer&&m.map.getLayer('things'))m.map.setLayoutProperty('things','visibility','none');
  if(id.indexOf('things')===0){show(m,'none');var cat=id.split(':')[1]||'';m.sel='things:'+cat;return things(m,cat)}
  if(id.indexOf('hosts')===0){var keys=(id.split(':')[1]||'').split(',').filter(Boolean);show(m,'none');m.hostels.filter(function(f){return keys.every(function(k){return featureMatches(f.properties,k)})}).forEach(function(f){var c=f.geometry.coordinates,p=f.properties,box=el('div',{className:'bb-marker bbr-mine'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:24,height:24});
+  seen(box,p.id);
   box.setAttribute('role','button');box.tabIndex=0;box.setAttribute('aria-label',p.name+', click for details');box.appendChild(img);box.onclick=function(ev){ev.stopPropagation();pop(m,c,hostel(p))};m.marks.push(new maplibregl.Marker({element:box}).setLngLat(c).addTo(m.map))});
   m.sel='hosts';m.regions.forEach(function(x){x.ids.forEach(function(l){m.map.setLayoutProperty(l,'visibility','visible')})});if(m.box.hasAttribute('data-auto'))m.map.easeTo({center:[134,-27],zoom:phone()?2.6:3.4,duration:800});return}
  if(id==='none'){close(m);if(m.panel){m.panel.remove();m.panel=null}m.marks.forEach(function(x){x.remove()});m.marks=[];
@@ -218,6 +219,7 @@ function show(m,id){
  function mark(c,txt,label,rest,html,off){put(el('button',{type:'button',className:'bbr-day'+(rest?' bbr-day--rest':''),textContent:txt}),c,label,html,{offset:off||[0,0]})}
  m.hostels.forEach(function(f){var c=f.geometry.coordinates,p=f.properties;if(id==='all'||!sel[0].days.some(function(d){return Math.hypot(d.c[0]-c[0],d.c[1]-c[1])<.15}))return;
   var box=el('div',{className:'bb-marker'}),img=el('img',{src:p.icon||(p.is_best_overall?'/assets/icons/hostel-pin-best.svg':'/assets/icons/hostel-pin.svg'),className:'bb-marker-icon',alt:'',width:32,height:32});
+  seen(box,p.id);
   box.setAttribute('role','button');box.tabIndex=0;box.appendChild(img);box.appendChild(el('div',{className:'bb-marker-label',textContent:p.name}));put(box,c,p.name+', click for details',hostel(p),{anchor:'left'})});
  var pinOff={};sel.forEach(function(r){var prev,i=0;if(r.kml)r.line.forEach(function(l){l.forEach(function(q){b.extend(q)})});r.days.forEach(function(d){b.extend(d.c);var c=d.c,off;if(d.spot){}else if(d.km&&prev)c=d.at||[(prev[0]+d.c[0])/2,(prev[1]+d.c[1])/2];else{off=[28*(i%4)-42,-28-28*Math.floor(i/4)];i++}
   pinOff[d.n]=off||[0,0];if(d.km)i=0;prev=d.c;if(id!=='all')mark(c,d.n,'Day '+d.n+', '+d.place,!d.km&&d.n>1,day(r,d,m),off)})});
@@ -243,18 +245,27 @@ function full(m){var b=m.box,d=document.documentElement,bar=document.querySelect
  var x=el('button',{id:'bb-map-close',type:'button'});x.setAttribute('aria-label','Close full-screen map');
  d.classList.add('bb-map-locked');b.classList.add('bb-map--full');b.appendChild(x);m.map.cooperativeGestures.disable();
  function fit(){b.style.setProperty('top',(bar?bar.offsetHeight:0)+'px','important');m.map.resize()}fit();setTimeout(fit,300);
- x.onclick=function(){close(m);d.classList.remove('bb-map-locked');b.classList.remove('bb-map--full');b.style.removeProperty('top');x.remove();if(matchMedia('(pointer:coarse)').matches)m.map.cooperativeGestures.enable();b.m=Promise.resolve(m);m.map.resize();b.scrollIntoView();var r=el('button',{type:'button',className:'load-map-btn bbr-reopen',textContent:'Open Interactive Map'});r.onclick=function(ev){ev.stopPropagation();r.remove();full(m)};b.appendChild(r)}}
+ x.onclick=function(){close(m);d.classList.remove('bb-map-locked');b.classList.remove('bb-map--full');b.style.removeProperty('top');
+  b.m=null;m.map.remove();b.innerHTML=b._poster;b.scrollIntoView({block:'center'});document.dispatchEvent(new Event('bbr-closed'))}}
 window.BBR_full=full;
 if(!document.getElementById('bbr-fullcss')){var fc=document.createElement('style');fc.id='bbr-fullcss';fc.textContent='.bbr-map.bb-map--full{background:#fff}.bbr-map.bb-map--full .bbr-live{height:100%!important}';document.head.appendChild(fc)}
+function seen(box,id){if(!id)return;var k='bb-viewed-hostels',get=function(){try{return JSON.parse(sessionStorage.getItem(k)||'[]')}catch(e){return []}};
+ function paint(){box.classList.add('bb-marker--viewed');var i=box.querySelector('.bb-marker-icon'),v=i&&i.getAttribute('src').replace(/(-viewed)?\.svg$/,'-viewed.svg'),t=new Image();if(v){t.onload=function(){i.src=v};t.src=v}}
+ if(get().indexOf(id)>-1)setTimeout(paint);
+ box.addEventListener('click',function(){var a=get();if(a.indexOf(id)<0){a.push(id);try{sessionStorage.setItem(k,JSON.stringify(a))}catch(e){}}paint()})}
 function make(box){
  if(box.m)return box.m;
+ if(box._poster===undefined)box._poster=box.innerHTML;
  return box.m=load().then(function(res){return new Promise(function(ok){
   var d=el('div',{className:'bbr-live'});d.setAttribute('role','region');d.setAttribute('aria-label','Interactive itinerary map of Australia with daily distances, costs, activities and hostels. The routes are also written out on this page.');box.innerHTML='';box.appendChild(d);
-  var m={box:box,routes:res[0],work:res[3].features,hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,cooperativeGestures:matchMedia('(pointer:coarse)').matches})};
+  var m={box:box,routes:res[0],work:res[3].features,hostels:res[1].features,marks:[],map:new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/liberty',center:[134,-26],zoom:3,attributionControl:false,cooperativeGestures:matchMedia('(pointer:coarse)').matches})};
   m.map.scrollZoom.setWheelZoomRate(1/120);m.map.scrollZoom.setZoomRate(1/40);
   var tip=el('div',{textContent:'Hold Ctrl and scroll'}),timer;tip.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.75);color:#fff;padding:10px 16px;border-radius:8px;z-index:5;pointer-events:none;display:none';box.appendChild(tip);
   d.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey){tip.style.display='none';return}if(!(e.deltaMode===1||(!e.deltaX&&Number.isInteger(e.deltaY)&&Math.abs(e.deltaY)>=40))){e.stopPropagation();tip.style.display='block';clearTimeout(timer);timer=setTimeout(function(){tip.style.display='none'},1500)}},{capture:true,passive:true});
   m.map.addControl(new maplibregl.NavigationControl());
+  m.map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-right');
+  function shut(){[].forEach.call(d.querySelectorAll('.maplibregl-ctrl-attrib'),function(a){a.classList.remove('maplibregl-compact-show');a.removeAttribute('open')})}
+  m.map.on('load',shut);m.map.once('idle',shut);
   m.map.on('load',function(){draw(m,res);controls(m);show(m,box.dataset.route);ok(m)})})})}
 var hero=document.querySelector('[data-auto]');
 window.BBR={make:make,show:show,attach:attach};
