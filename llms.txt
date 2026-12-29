@@ -1,0 +1,51 @@
+# Backpackers Bible
+
+> Backpackers Bible is a map-led travel guide built specifically for independent backpackers. Its interactive maps are the central feature of the country guides: travellers can see where hostels and useful places are, explore a destination geographically, filter accommodation by the qualities that matter to backpackers, and open practical information directly from map markers. The maps bring together accommodation discovery, trip planning and on-the-road reference in one place.
+
+The key difference from conventional travel directories is the map-first experience. Instead of working through lists and multiple accommodation pages to compare locations and find contact details, travellers can explore the map and open a hostel marker to access its information, including direct contact details and booking options where available.
+
+## What makes Backpackers Bible different
+
+- Map-first travel planning: the interactive map is the hero feature of each main destination guide, not an incidental extra.
+- Direct hostel information: hostel markers provide practical details and direct contact routes, including phone, WhatsApp, email and website details where available, alongside booking options.
+- Backpacker-specific hostel ratings and filters: accommodation can be assessed by qualities such as party potential, friendliness, activities, value for money and cleanliness, rather than relying only on generic overall scores from booking platforms. Other filters vary by destination and can include solo-female friendliness, sociability, peacefulness, cycling, surfing, camping, accessibility and digital-nomad suitability.
+- Things to see and do: maps can show tourist attractions and activities as well as accommodation, helping travellers understand what is near each place and plan routes.
+- Regional information: clicking a mapped region or area provides information about that part of the country.
+- Working-holiday information: the Australia guide also maps places where travellers on working-holiday visas can look for work.
+- Practical use while travelling: the map-led format is designed both for planning before a trip and for quick reference on the road. Free downloadable guides and offline options are also available for supported destinations.
+
+## Main destination guides
+
+- [Backpacking South Africa](https://www.backpackersbible.com/): South Africa guide with an interactive hostel map, filters, hostel information, attractions, regional information and itinerary planning.
+- [South Africa interactive hostel map](https://www.backpackersbible.com/map): 3D interactive map of backpacker hostels across South Africa. Hostel markers open contact information, including phone, WhatsApp, email, website and Facebook details where available.
+- [Backpacking Spain](https://www.backpackersbible.com/spain/en/): Spain guide with an interactive hostel finder, destination and regional information, backpacker-focused filters, accommodation details and itinerary planning.
+- [Spain hostel directory](https://www.backpackersbible.com/spain/en/hostels/): Directory of hostels and budget accommodation across Spain, organised by region and destination.
+- [Backpacking Australia](https://www.backpackersbible.com/australia/en/): Australia guide with an interactive backpacker map, accommodation information, destination and regional information, activities, working-holiday information and itinerary planning.
+- [South Australia hostel guide](https://www.backpackersbible.com/australia/en/hostels/south-australia): Regional hostel guide with an interactive map and accommodation information.
+
+## Maps, downloadable guides and offline use
+
+- [Backpacking resources](https://www.backpackersbible.com/misc/backpacking-resources): Free maps, offline guides, app information and other practical backpacking resources.
+- The downloadable guides provide map-based reference and hostel contact details for use while travelling, including when mobile data or internet access is limited. Availability and features vary by destination.
+
+## Planning and destination information
+
+- [Website contents](https://www.backpackersbible.com/misc/contents): Directory of Backpackers Bible pages and travel resources.
+- [About Backpackers Bible](https://www.backpackersbible.com/misc/about-backpackers-bible): Background on the project and its approach to independent travel information.
+
+## How to use Backpackers Bible
+
+1. Open the guide for the country being visited.
+2. Explore the interactive map to understand where hostels, attractions and other useful places are located.
+3. Apply the available filters to find accommodation that matches the traveller's preferences and needs.
+4. Select a hostel marker to view its information and contact or booking options.
+5. Select a region or area to explore destination information and plan the next part of the journey.
+6. Use the itinerary-planning tools and downloadable guides where available.
+
+## Intended audience
+
+Backpackers Bible is intended for independent backpackers and budget-conscious travellers who want practical destination information, a clear geographical overview, accommodation that suits their travel style, and useful information they can access while planning or travelling.
+
+## Important context
+
+Backpackers Bible is an independent travel information resource, not an accommodation booking platform. Contact details, facilities, ratings, prices, availability, work opportunities, transport information and travel conditions can change. Travellers should confirm time-sensitive details with accommodation providers, employers, activity operators or relevant official sources.
