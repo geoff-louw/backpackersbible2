@@ -736,5 +736,230 @@
     "activities": 8,
     "value": 8.6,
     "friendliness": 9.4
+  },
+  "sow-and-piglets-guest-house": {
+    "name": "SOW & PIGLETS GUEST HOUSE",
+    "location": 8.8,
+    "partyness": 5,
+    "cleanliness": 10,
+    "activities": 3,
+    "value": 9.2,
+    "friendliness": 10
+  },
+  "st-kilda-accommodation": {
+    "name": "ST. KILDA ACCOMMODATION",
+    "location": 10,
+    "partyness": 4,
+    "cleanliness": 9.6,
+    "activities": 4,
+    "value": 10,
+    "friendliness": 10
+  },
+  "flinders-backpackers": {
+    "name": "FLINDERS BACKPACKERS",
+    "location": 9.4,
+    "partyness": 5,
+    "cleanliness": 8.1,
+    "activities": 4,
+    "value": 8.4,
+    "friendliness": 9.1
+  },
+  "carrichouse": {
+    "name": "CARRICHOUSE",
+    "location": 8.5,
+    "partyness": 2,
+    "cleanliness": 6.5,
+    "activities": 1,
+    "value": 7.2,
+    "friendliness": 7.5
+  },
+  "lili-hostel": {
+    "name": "LILI HOSTEL",
+    "location": 8,
+    "partyness": 2,
+    "cleanliness": 7.5,
+    "activities": 1,
+    "value": 7.6,
+    "friendliness": 8.6
+  },
+  "sorrento-lodge": {
+    "name": "SORRENTO LODGE",
+    "location": 9,
+    "partyness": 3.5,
+    "cleanliness": 8.7,
+    "activities": 1.5,
+    "value": 8.6,
+    "friendliness": 8.7
+  },
+  "alpine-hotel-warburton": {
+    "name": "ALPINE HOTEL, WARBURTON",
+    "location": 9.5,
+    "partyness": 4,
+    "cleanliness": 9.2,
+    "activities": 2,
+    "value": 8.4,
+    "friendliness": 9.2
+  },
+  "como-court": {
+    "name": "COMO COURT",
+    "location": 8.4,
+    "partyness": 2.5,
+    "cleanliness": 8,
+    "activities": 1,
+    "value": 7,
+    "friendliness": 8.2
+  },
+  "georgian-court-inn": {
+    "name": "GEORGIAN COURT INN",
+    "location": 9.1,
+    "partyness": 2,
+    "cleanliness": 7.4,
+    "activities": 1.5,
+    "value": 8.3,
+    "friendliness": 8.5
+  },
+  "hotel-sophia": {
+    "name": "HOTEL SOPHIA",
+    "location": 7.6,
+    "partyness": 2.5,
+    "cleanliness": 7.2,
+    "activities": 1.5,
+    "value": 6.4,
+    "friendliness": 6.6
+  },
+  "park-inn-by-radisson-melbourne-carlton": {
+    "name": "PARK INN BY RADISSON MELBOURNE CARLTON",
+    "location": 8,
+    "partyness": 2,
+    "cleanliness": 7.2,
+    "activities": 2,
+    "value": 6.8,
+    "friendliness": 7.6
+  },
+  "wake-up-byron-bay": {
+    "name": "WAKE UP! BYRON BAY",
+    "location": 8.8,
+    "partyness": 7.5,
+    "cleanliness": 9.2,
+    "activities": 9,
+    "value": 9.4,
+    "friendliness": 9.6
+  },
+  "the-surf-house-byron-bay": {
+    "name": "THE SURF HOUSE BYRON BAY",
+    "location": 10,
+    "partyness": 7,
+    "cleanliness": 8.9,
+    "activities": 8.5,
+    "value": 9.4,
+    "friendliness": 9.5
+  },
+  "yha-byron-bay": {
+    "name": "YHA BYRON BAY",
+    "location": 9.7,
+    "partyness": 3,
+    "cleanliness": 9.4,
+    "activities": 6,
+    "value": 9.4,
+    "friendliness": 9.4
+  },
+  "arts-factory-by-nomads": {
+    "name": "ARTS FACTORY BY NOMADS",
+    "location": 8.8,
+    "partyness": 8,
+    "cleanliness": 8.3,
+    "activities": 9,
+    "value": 8.6,
+    "friendliness": 8.8
+  },
+  "yha-cape-byron": {
+    "name": "YHA CAPE BYRON",
+    "location": 10,
+    "partyness": 3,
+    "cleanliness": 9.7,
+    "activities": 7,
+    "value": 8.9,
+    "friendliness": 8.3
+  },
+  "drifter-byron-bay": {
+    "name": "DRIFTER BYRON BAY",
+    "location": 9.7,
+    "partyness": 6,
+    "cleanliness": 6.9,
+    "activities": 6,
+    "value": 8.3,
+    "friendliness": 8.7
+  },
+  "aquarius-backpackers-resort": {
+    "name": "AQUARIUS BACKPACKERS RESORT",
+    "location": 9.7,
+    "partyness": 8,
+    "cleanliness": 7.3,
+    "activities": 6,
+    "value": 8.4,
+    "friendliness": 9
+  },
+  "yha-blue-mountains-katoomba": {
+    "name": "YHA BLUE MOUNTAINS - KATOOMBA",
+    "location": 9.6,
+    "partyness": 3,
+    "cleanliness": 8.8,
+    "activities": 5,
+    "value": 9.2,
+    "friendliness": 9.6
+  },
+  "mad-monkey-hostel-coogee-beach-sydney-australia": {
+    "name": "MAD MONKEY HOSTEL, COOGEE BEACH, SYDNEY, AUSTRALIA",
+    "location": 9.4,
+    "partyness": 7.5,
+    "cleanliness": 8.5,
+    "activities": 8,
+    "value": 8.5,
+    "friendliness": 9.3
+  },
+  "the-flying-fox-backpackers-hostel": {
+    "name": "THE FLYING FOX BACKPACKERS HOSTEL",
+    "location": 9.5,
+    "partyness": 2.5,
+    "cleanliness": 8.9,
+    "activities": 3,
+    "value": 9.4,
+    "friendliness": 9.7
+  },
+  "nomads-sydney": {
+    "name": "NOMADS SYDNEY",
+    "location": 9.7,
+    "partyness": 8,
+    "cleanliness": 8.4,
+    "activities": 8,
+    "value": 8.6,
+    "friendliness": 9.1
+  },
+  "mad-monkey-kings-cross": {
+    "name": "MAD MONKEY KINGS CROSS",
+    "location": 9.4,
+    "partyness": 7.5,
+    "cleanliness": 8.8,
+    "activities": 8,
+    "value": 9,
+    "friendliness": 9.5
+  },
+  "summer-house-kings-cross": {
+    "name": "SUMMER HOUSE KINGS CROSS",
+    "location": 9.1,
+    "partyness": 6,
+    "cleanliness": 7.4,
+    "activities": 5,
+    "value": 7.8,
+    "friendliness": 8.6
+  },
+  "summer-house-sydney-city": {
+    "name": "SUMMER HOUSE SYDNEY CITY",
+    "location": 9.4,
+    "partyness": 6,
+    "cleanliness": 8.2,
+    "activities": 6,
+    "value": 8.4,
+    "friendliness": 8.9
   }
 }

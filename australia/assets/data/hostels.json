@@ -46,7 +46,7 @@
         "address": "16 Lawson St, Byron Bay NSW 2481, Australia",
         "phone": "+61266857663",
         "website": "aquariusbyronbay.com.au",
-        "info": "",
+        "info": "A big, long-running resort-style backpackers on Lawson Street, a short walk from Main Beach and the pubs, with a pool, bar and lots of people to meet. Guests rate the staff, location and social buzz highly, which makes it a good pick for solo travellers who like noise and company. Bathrooms get mixed reviews for cleanliness and dorm bunks lack curtains.",
         "anchor": "/australia/en/hostels/east-coast#aquarius-backpackers-resort",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/47926/aquarius-backpackers-byron-bay/",
@@ -56,7 +56,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/aquarius-backpackers-resort.html"
+        "booking": "https://www.booking.com/hotel/au/aquarius-backpackers-resort.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -75,7 +90,7 @@
         "address": "1 Skinners Shoot Rd, Byron Bay NSW 2481, Australia",
         "phone": "+61266857709",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "Byron’s original backpacker playground sprawls across five acres of tropical garden, with dorms, teepees and private rooms, a pool, volleyball, yoga and a lively garden bar. Nights bring themed parties, karaoke and the well-known Monday talent show. It is bohemian, loud and great for meeting people. Rooms are not soundproof, smoking is common and shared areas can get grubby, so light sleepers beware.",
         "anchor": "/australia/en/hostels/east-coast#arts-factory-by-nomads",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/364/arts-factory-by-nomads/",
@@ -85,7 +100,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/arts-factory-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/arts-factory-lodge.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -506,7 +536,7 @@
         "address": "1 Lateen Ln, Byron Bay NSW 2481, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "Right in the middle of town, Drifter is a modern, design-led hostel with private rooms and dorms, including female-only ones, keyless entry and a pool. The location and security score very well, and there are regular events. The sticking point is cleanliness, which recent guests mark down sharply, and some feel it is pricey for what you get, so read the latest reviews before booking.",
         "anchor": "/australia/en/hostels/east-coast#drifter-byron-bay",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/322817/drifter-byron-bay/",
@@ -516,7 +546,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/drifter-byron-bay.html"
+        "booking": "https://www.booking.com/hotel/au/drifter-byron-bay.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -989,7 +1034,7 @@
         "address": "186 Arden St, Coogee NSW 2034, Australia",
         "phone": "+61293157888",
         "website": "www.madmonkeycoogeebeach.com",
-        "info": "",
+        "info": "Across the road from Coogee Beach, this lively Mad Monkey has a bar and restaurant, nightly entertainment and a free evening social, plus the coastal walk to Bondi on the doorstep. Guests praise the staff, location and easy, friendly atmosphere. Rooms can get warm without air conditioning, bathrooms draw some grumbles and one recent review reports cockroaches.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-hostel-coogee-beach-sydney-australia",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/285693/mad-monkey-coogee-beach/",
@@ -999,7 +1044,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/surfside-coogee-beach.html"
+        "booking": "https://www.booking.com/hotel/au/surfside-coogee-beach.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1018,7 +1078,7 @@
         "address": "34-36A Darlinghurst Rd, Potts Point NSW 2011, Australia",
         "phone": "+61280049947",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "A social favourite in Kings Cross, within walking distance of the city, Surry Hills and Rushcutters Bay. There are free events most days, a cosy common room and female dorms, and guests rate the staff superbly, so solo arrivals tend to find friends quickly. Recent scores are strong all round, though a few reviewers report cockroaches, noise or a grubby kitchen.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-kings-cross",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/79928/mad-monkey-kings-cross/",
@@ -1028,7 +1088,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-kings-cross.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-kings-cross.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1247,7 +1322,7 @@
         "address": "477 Kent St, Sydney NSW 2000, Australia",
         "phone": "+61292677718",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "A big, buzzing hostel on Kent Street, a short walk from Town Hall, with its own bar, regular events and an easy route to meeting people on your first night in Sydney. Dorms have privacy curtains and storage, there is a female-only option and security scores well. Guests love the location and staff. Bathrooms draw some complaints, and club noise can reach certain rooms.",
         "anchor": "/australia/en/hostels/sydney#nomads-sydney",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/905/nomads-sydney/",
@@ -1257,7 +1332,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/base-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/base-sydney.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1558,7 +1648,7 @@
         "address": "153 Forbes St, Woolloomooloo NSW 2011, Australia",
         "phone": "+61291897360",
         "website": "staysummerhouse.com",
-        "info": "",
+        "info": "A relaxed, sociable base on Forbes Street, close to Kings Cross station and a walk from the city. Guests like the friendly staff and the location, and some settle in for months while finding their feet in Australia. It is simple rather than smart. Reviews mention a shortage of bathrooms and a recurring cockroach problem, so check recent comments before booking a long stay.",
         "anchor": "/australia/en/hostels/sydney#summer-house-kings-cross",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/88181/summer-house-kings-cross/",
@@ -1568,7 +1658,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/summer-house-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/summer-house-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1587,7 +1692,7 @@
         "address": "7 Wilmot St, Sydney NSW 2000, Australia",
         "phone": "+61292677772",
         "website": "staysummerhouse.com",
-        "info": "",
+        "info": "Formerly Sydney Backpackers, this central hostel is close to Town Hall, Museum Station and Hyde Park. There is a rooftop terrace, a big kitchen, a television room, curtained beds and free events such as the Friday barbecue and Sunday pancakes. Guests praise the location and helpful staff. Street noise carries at night, and bathrooms can mean queues.",
         "anchor": "/australia/en/hostels/sydney#summer-house-sydney-city",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/291676/summer-house-sydney-city/",
@@ -1597,7 +1702,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1760,7 +1880,7 @@
         "address": "190 Bathurst Rd, Katoomba NSW 2780, Australia",
         "phone": "+61466543800",
         "website": "www.theflyingfox.com.au",
-        "info": "",
+        "info": "A small, old-school hostel in a characterful house five minutes from Katoomba Station, with log fires, outdoor fire pits, no television, free breakfast and resident cats. Guests love the knowledgeable, friendly hosting and the easy way people get talking. It is a lovely base for Blue Mountains walks. Bathrooms are few and it can feel chilly in winter, so pack a warm layer.",
         "anchor": "/australia/en/hostels/new-south-wales#the-flying-fox-backpackers-hostel",
         "googleRating": "4.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/8421/the-flying-fox/",
@@ -1768,7 +1888,22 @@
           "new-south-wales"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/flying-fox-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/flying-fox-backpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1874,7 +2009,7 @@
         "address": "23 Lawson St, Byron Bay NSW 2481, Australia",
         "phone": "+61266858750",
         "website": "thesurfhouse.com.au",
-        "info": "",
+        "info": "You cannot get much more central: Main Beach is a two-minute stroll from this smart, surf-flavoured hostel. Expect a rooftop bar, free surfboards, yoga, two ice baths, a big sauna and a large kitchen, with curtained bunks in the dorms. Guests give the location full marks and love the staff. There is a nightclub next door, so pack earplugs if a big event is on.",
         "anchor": "/australia/en/hostels/east-coast#the-surf-house-byron-bay",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/274345/the-surf-house/",
@@ -1884,7 +2019,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/byron-bay-beach-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/byron-bay-beach-hostel.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2003,7 +2153,7 @@
         "address": "25 Childe St, Byron Bay NSW 2481, Australia",
         "phone": "+61266857868",
         "website": "wakeup.com.au",
-        "info": "",
+        "info": "More resort than hostel, opposite Belongil Beach, with a pool bar, sauna, ice bath, free yoga, free surfboards and a regular shuttle into town. The social calendar is packed, so it is very easy to make friends, and there are female-only rooms. Guests rate staff and atmosphere superbly. Dorm beds lack curtains, and a few recent reviews complain about cleaning and bugs.",
         "anchor": "/australia/en/hostels/east-coast#wake-up-byron-bay",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/284218/wake-up-byron-bay/",
@@ -2013,7 +2163,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/wake-up-byron-bay.html"
+        "booking": "https://www.booking.com/hotel/au/wake-up-byron-bay.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2076,7 +2241,7 @@
         "address": "207 Katoomba St, Katoomba NSW 2780, Australia",
         "phone": "+61247821416",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A cosy, sustainability-certified YHA on Katoomba Street, ideally placed for bushwalks, lookouts and the Three Sisters. There is a big clean kitchen, lounges to swap trail tips in and plenty of bathrooms. Guests score security, staff and location superbly and love the warm, homely atmosphere. It is a place for early boots and quiet evenings more than late nights.",
         "anchor": "/australia/en/hostels/new-south-wales#yha-blue-mountains-katoomba",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/15796/yha-blue-mountains-katoomba/",
@@ -2084,7 +2249,22 @@
           "new-south-wales"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/blue-mountains-yha.html"
+        "booking": "https://www.booking.com/hotel/au/blue-mountains-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2103,7 +2283,7 @@
         "address": "7 Carlyle St, Byron Bay NSW 2481, Australia",
         "phone": "+61266858853",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A stylish, sustainability-certified YHA a short walk from Main Beach and the coach stop, with a tropical garden, swimming pool, games room and a well-equipped outdoor kitchen. Guests score security, location, value and cleanliness very highly, and surfboards can be hired. It suits travellers who want to sleep well and dip into the odd activity, as it is not the most social place in Byron.",
         "anchor": "/australia/en/hostels/east-coast#yha-byron-bay",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16577/yha-byron-bay/",
@@ -2113,7 +2293,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/byron-bay-yha.html"
+        "booking": "https://www.booking.com/hotel/au/byron-bay-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2132,7 +2327,7 @@
         "address": "Corner of Byron St, 7/4 Middleton St, Byron Bay NSW 2481, Australia",
         "phone": "+61266858788",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A block from Main Beach and right in town, this sustainability-certified YHA has a solar-heated pool, a huge kitchen, free body boards, yoga, lighthouse walks and a weekly barbecue. Guests give the location full marks and rave about the cleanliness. It is a more low-key choice than Byron’s party hostels, which suits anyone wanting a friendly base with a decent night’s sleep.",
         "anchor": "/australia/en/hostels/east-coast#yha-cape-byron",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/43020/yha-cape-byron/",
@@ -2142,7 +2337,22 @@
           "byron-bay"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cape-byron-hostel-yha.html"
+        "booking": "https://www.booking.com/hotel/au/cape-byron-hostel-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5694,7 +5904,7 @@
         "address": "3340 Warburton Hwy, Warburton VIC 3799, Australia",
         "phone": "+61359662411",
         "website": "alpinehotelwarburton.com.au",
-        "info": "",
+        "info": "A refurbished country pub with rooms in the middle of Warburton, handy for the rail trail and the Yarra River. Guests love the location, the friendly staff and very clean rooms and shared bathrooms, and there is a restaurant, beer garden and fireplace downstairs. It is more cosy inn than backpackers, so come for cycling, walking and a good meal rather than a dorm crowd.",
         "anchor": "/australia/en/hostels/victoria#alpine-hotel-warburton",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/327797/alpine-retreat-hotel-warburton/",
@@ -5702,7 +5912,22 @@
           "victoria"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/alpine-warburton.html"
+        "booking": "https://www.booking.com/hotel/au/alpine-warburton.html",
+        "is_best_overall": true,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5922,7 +6147,7 @@
         "address": "38 Howard St, North Melbourne VIC 3051, Australia",
         "phone": "+61497996666",
         "website": "carrichouse.com",
-        "info": "",
+        "info": "A low-key, adults-only place to sleep on a quiet North Melbourne street, a few minutes from Queen Victoria Market and close to the free tram zone. There is a shared kitchen, laundry and terrace, and the price is modest. Do not expect much social life or a staffed desk. Guests often say staff are hard to reach and that bathrooms and shared areas need more cleaning.",
         "anchor": "/australia/en/hostels/melbourne#carrichouse",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/309866/carrichouse/",
@@ -5931,7 +6156,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/carrichouse.html"
+        "booking": "https://www.booking.com/hotel/au/carrichouse.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5993,7 +6233,7 @@
         "address": "53 Barkly St, Melbourne VIC 3182, Australia",
         "phone": "+61395371788",
         "website": "www.comocourt.com.au",
-        "info": "",
+        "info": "Budget hotel rooms in an Art Deco building on Barkly Street, within reach of Fitzroy Street’s trams, St Kilda’s beach and Luna Park. It suits travellers who want their own door more than a social scene, and there is a café on site. Note that check-in is at a different address, 47 Barkly Street. Reviews are mixed, with friendly staff praised but some complaints about cleanliness.",
         "anchor": "/australia/en/hostels/melbourne#como-court",
         "hostelworld": "https://www.hostelworld.com/hotels/p/266681/como-court/",
         "regions": [
@@ -6001,7 +6241,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/como-court-by-crest.html"
+        "booking": "https://www.booking.com/hotel/au/como-court-by-crest.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6153,7 +6408,7 @@
         "address": "35 Elizabeth St, Melbourne VIC 3000, Australia",
         "phone": "+61396205100",
         "website": "flindersbackpackers.com.au",
-        "info": "",
+        "info": "You cannot get much more central than this Elizabeth Street hostel, a short walk from Flinders Street Station with trams on the doorstep. Guests praise the location above all, along with friendly staff and good value, and there is a bar and plenty of seating. Rooms are simple. Noise comes with the address, and some reviewers found the shared bathrooms grubby or the hot water unreliable.",
         "anchor": "/australia/en/hostels/melbourne#flinders-backpackers",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/26970/flinders-backpackers-melbourne/",
@@ -6162,7 +6417,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/flinders-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/flinders-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6181,7 +6451,7 @@
         "address": "21 George St, East Melbourne VIC 3002, Australia",
         "phone": "+61394158221",
         "website": "georgiancourt.com.au",
-        "info": "",
+        "info": "An old-fashioned guesthouse on a quiet East Melbourne street, close to the MCG, Fitzroy Gardens and the city. Guests like the location, the friendly welcome, free parking and the cooked breakfast, which makes it handy for match days and concerts. Do not expect polish or a backpacker crowd. The building is showing its age, and comments on room condition and cleanliness vary quite a bit.",
         "anchor": "/australia/en/hostels/melbourne#georgian-court-inn",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/bed-and-breakfasts/p/340251/georgian-court-inn/",
@@ -6190,7 +6460,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/georgian-court-b.html"
+        "booking": "https://www.booking.com/hotel/au/georgian-court-b.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6209,7 +6494,7 @@
         "address": "277-287 King St, Melbourne VIC 3000, Australia",
         "phone": "+61390816635",
         "website": "www.hotelsophia.com.au",
-        "info": "",
+        "info": "A basic hotel on King Street, a few minutes’ walk from Southern Cross and Flagstaff stations, with free trams close by and plenty of cheap places to eat nearby. It works as a practical stopover before an early train or airport bus. Guest scores are modest: rooms are small, street noise can be a nuisance and service gets very mixed reports, so check recent reviews first.",
         "anchor": "/australia/en/hostels/melbourne#hotel-sophia",
         "googleRating": "2.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/282781/hotel-sophia/",
@@ -6218,7 +6503,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sophia.html"
+        "booking": "https://www.booking.com/hotel/au/sophia.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6279,7 +6579,7 @@
         "name": "LILI HOSTEL",
         "address": "18 Russell St, Essendon VIC 3040, Australia",
         "phone": "+61417536356",
-        "info": "",
+        "info": "A simple, quiet hostel right by Essendon Station, handy for Essendon Fields and for travellers who want a cheaper base outside the city with easy trains in. There is a shared kitchen with labelled fridge space, a lounge and free parking behind the building. Guests find the staff friendly and welcoming. Walls are thin, and this is not the place to come looking for a lively crowd.",
         "anchor": "/australia/en/hostels/melbourne#lili-hostel",
         "googleRating": "3.7 / 5",
         "booking": "https://www.booking.com/hotel/au/lilihostel-essendon.html",
@@ -6288,7 +6588,22 @@
           "victoria",
           "melbourne"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6528,7 +6843,7 @@
         "address": "441 Royal Parade, Parkville VIC 3052, Australia",
         "phone": "+61393809222",
         "website": "www.radissonhotels.com",
-        "info": "",
+        "info": "A mid-range hotel on Royal Parade in Parkville, facing Royal Park and close to Melbourne Zoo and the university. There is a restaurant, bar, seasonal outdoor pool and paid parking, with public transport into the city. It is a comfortable private-room option rather than a hostel, so there is little backpacker atmosphere. Staff and location are liked, though road noise bothers some guests.",
         "anchor": "/australia/en/hostels/melbourne#park-inn-by-radisson-melbourne-carlton",
         "googleRating": "3.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/328094/park-inn-by-radisson/",
@@ -6537,7 +6852,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/vibe-carlton.html"
+        "booking": "https://www.booking.com/hotel/au/vibe-carlton.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6733,7 +7063,7 @@
         "address": "211 Ocean Beach Rd, Sorrento VIC 3943, Australia",
         "phone": "+61493631119",
         "website": "sorrentolodge.com.au",
-        "info": "",
+        "info": "A simple, good-value base between Sorrento’s main street and the wild back beach, used by young people working on the Mornington Peninsula as much as by travellers passing through. There are dorms and private rooms, a lounge, a shared kitchen and parking. Guests praise the location and cleanliness. The Wi-Fi scores badly, the kitchen gets crowded in peak season and service reports are mixed.",
         "anchor": "/australia/en/hostels/victoria#sorrento-lodge",
         "googleRating": "4.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/325130/sorrento-lodge/",
@@ -6741,7 +7071,22 @@
           "victoria"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sorrento-lodge-sorrento1.html"
+        "booking": "https://www.booking.com/hotel/au/sorrento-lodge-sorrento1.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6760,7 +7105,7 @@
         "address": "18 Tregea St, Port Campbell VIC 3269, Australia",
         "phone": "+61488216432",
         "website": "sowandpigletsguesthouse.com.au",
-        "info": "",
+        "info": "A guesthouse with its own microbrewery and brewpub, a few minutes’ walk from Port Campbell’s beach and a short drive from the Twelve Apostles. It makes a sociable Great Ocean Road stopover, with a good kitchen, spacious rooms and free parking. Guests score cleanliness and staff at full marks. Dorms lack curtains and bedside storage, and outside alcohol is not allowed on the premises.",
         "anchor": "/australia/en/hostels/great-ocean-road#sow-and-piglets-guest-house",
         "googleRating": "4.3 / 5",
         "booking": "https://www.booking.com/hotel/au/port-campbell-hostel.html",
@@ -6769,7 +7114,22 @@
           "victoria",
           "great-ocean-road"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6834,7 +7194,7 @@
         "name": "ST. KILDA ACCOMMODATION",
         "address": "55B Fitzroy St, St Kilda VIC 3182, Australia",
         "website": "accommodationstkilda.com.au",
-        "info": "",
+        "info": "Basic, budget dorms above the bustle of Fitzroy Street, with the tram just outside and the beach, bars and cafés close by. Recent Hostelworld scores are close to perfect and guests mention quick, attentive staff. Be aware that other review sites rate it far lower, and some feedback reports grime in the kitchen and shared areas, patchy staff availability and security worries, so read recent reviews.",
         "anchor": "/australia/en/hostels/melbourne#st-kilda-accommodation",
         "googleRating": "3.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/304077/st-kilda-accommodation/",
@@ -6843,7 +7203,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/st-kilda-accommodation.html"
+        "booking": "https://www.booking.com/hotel/au/st-kilda-accommodation.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
