@@ -961,5 +961,194 @@
     "activities": 6,
     "value": 8.4,
     "friendliness": 8.9
+  },
+  "maze-backpackers": {
+    "name": "MAZE BACKPACKERS",
+    "location": 8.3,
+    "partyness": 6.5,
+    "cleanliness": 6.1,
+    "activities": 6,
+    "value": 6.8,
+    "friendliness": 7.6
+  },
+  "mad-monkey-downtown": {
+    "name": "MAD MONKEY DOWNTOWN",
+    "location": 9.6,
+    "partyness": 7,
+    "cleanliness": 8.2,
+    "activities": 8,
+    "value": 8.6,
+    "friendliness": 9.1
+  },
+  "little-drifter-surry-hills": {
+    "name": "LITTLE DRIFTER SURRY HILLS",
+    "location": 7.8,
+    "partyness": 4,
+    "cleanliness": 5.7,
+    "activities": 4,
+    "value": 7,
+    "friendliness": 7.5
+  },
+  "yha-pittwater-eco": {
+    "name": "YHA PITTWATER ECO",
+    "location": 10,
+    "partyness": 1.5,
+    "cleanliness": 8.7,
+    "activities": 6,
+    "value": 10,
+    "friendliness": 10
+  },
+  "manly-bunkhouse": {
+    "name": "MANLY BUNKHOUSE",
+    "location": 9.2,
+    "partyness": 3,
+    "cleanliness": 9.5,
+    "activities": 4,
+    "value": 9,
+    "friendliness": 9.3
+  },
+  "stoke-beach-house-manly": {
+    "name": "STOKE BEACH HOUSE, MANLY",
+    "location": 10,
+    "partyness": 7,
+    "cleanliness": 9.1,
+    "activities": 8,
+    "value": 9.6,
+    "friendliness": 10
+  },
+  "mad-monkey-broadway": {
+    "name": "MAD MONKEY BROADWAY",
+    "location": 9,
+    "partyness": 5,
+    "cleanliness": 8.1,
+    "activities": 7,
+    "value": 8.3,
+    "friendliness": 9.4
+  },
+  "backpackers-newcastle": {
+    "name": "BACKPACKERS NEWCASTLE",
+    "location": 7.3,
+    "partyness": 4,
+    "cleanliness": 8.7,
+    "activities": 4,
+    "value": 8.3,
+    "friendliness": 9.1
+  },
+  "790-on-george-backpackers": {
+    "name": "790 ON GEORGE BACKPACKERS",
+    "location": 9.4,
+    "partyness": 4,
+    "cleanliness": 7.7,
+    "activities": 4,
+    "value": 8.1,
+    "friendliness": 8.7
+  },
+  "bondi-beach-backpackers": {
+    "name": "BONDI BEACH BACKPACKERS",
+    "location": 9.4,
+    "partyness": 7,
+    "cleanliness": 8.7,
+    "activities": 8,
+    "value": 8.8,
+    "friendliness": 9.2
+  },
+  "big-backpackers-hostel": {
+    "name": "BIG BACKPACKERS HOSTEL",
+    "location": 9.1,
+    "partyness": 3,
+    "cleanliness": 7.5,
+    "activities": 3,
+    "value": 8,
+    "friendliness": 7.9
+  },
+  "little-drifter-glebe": {
+    "name": "LITTLE DRIFTER GLEBE",
+    "location": 8,
+    "partyness": 3.5,
+    "cleanliness": 7,
+    "activities": 4,
+    "value": 7.5,
+    "friendliness": 9
+  },
+  "mad-monkey-bayswater": {
+    "name": "MAD MONKEY BAYSWATER",
+    "location": 9.7,
+    "partyness": 7,
+    "cleanliness": 9.4,
+    "activities": 8,
+    "value": 9.5,
+    "friendliness": 9.7
+  },
+  "little-drifter-bondi-beach": {
+    "name": "LITTLE DRIFTER BONDI BEACH",
+    "location": 9.6,
+    "partyness": 3,
+    "cleanliness": 7.9,
+    "activities": 3,
+    "value": 6.7,
+    "friendliness": 9.1
+  },
+  "little-drifter-canberra": {
+    "name": "LITTLE DRIFTER CANBERRA",
+    "location": 10,
+    "partyness": 3,
+    "cleanliness": 8.6,
+    "activities": 4,
+    "value": 8.8,
+    "friendliness": 9
+  },
+  "sydney-central-inn": {
+    "name": "SYDNEY CENTRAL INN",
+    "location": 8.8,
+    "partyness": 2,
+    "cleanliness": 8,
+    "activities": 1,
+    "value": 7.9,
+    "friendliness": 8.4
+  },
+  "tequila-sunrise-hostel-sydney": {
+    "name": "TEQUILA SUNRISE HOSTEL SYDNEY",
+    "location": 9.4,
+    "partyness": 4,
+    "cleanliness": 8.9,
+    "activities": 5,
+    "value": 9,
+    "friendliness": 9.1
+  },
+  "tequila-sunrise-potts-point": {
+    "name": "TEQUILA SUNRISE POTTS POINT",
+    "location": 9.4,
+    "partyness": 4,
+    "cleanliness": 9.2,
+    "activities": 5,
+    "value": 9.2,
+    "friendliness": 9.3
+  },
+  "mad-monkey-potts-point": {
+    "name": "MAD MONKEY POTTS POINT",
+    "location": 9.3,
+    "partyness": 6.5,
+    "cleanliness": 8.7,
+    "activities": 8,
+    "value": 9.1,
+    "friendliness": 9.2
+  },
+  "mad-monkey-east-side": {
+    "name": "MAD MONKEY EAST SIDE",
+    "location": 9.4,
+    "partyness": 7.5,
+    "cleanliness": 8.6,
+    "activities": 8,
+    "value": 8.8,
+    "friendliness": 9.4
+  },
+  "original-backpackers-hostel-sydney-australia": {
+    "name": "ORIGINAL BACKPACKERS HOSTEL SYDNEY AUSTRALIA",
+    "location": 8.8,
+    "partyness": 5,
+    "cleanliness": 7.1,
+    "activities": 5,
+    "value": 7.8,
+    "friendliness": 8.7
   }
 }

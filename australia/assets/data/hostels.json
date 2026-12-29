@@ -17,7 +17,7 @@
         "address": "790 George St, Haymarket NSW 2000, Australia",
         "phone": "+61467851179",
         "website": "790ongeorge.com.au",
-        "info": "",
+        "info": "A big, practical budget base on George Street in Haymarket, a few minutes from Central Station, Chinatown and Darling Harbour. Guests like the location, friendly staff, lockers and the included breakfast, and there is a basement kitchen and a common room. It is an older building, with mixed comments on bathroom cleanliness, maintenance and the lift, so set your expectations to simple.",
         "anchor": "/australia/en/hostels/sydney#790-on-george-backpackers",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/20285/790-on-george/",
@@ -27,7 +27,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/on-george-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/on-george-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -221,7 +236,7 @@
         "address": "42 Denison St, Hamilton East NSW 2303, Australia",
         "phone": "+61249693436",
         "website": "www.backpackersnewcastle.com.au",
-        "info": "",
+        "info": "A homely hostel in an old timber house in Hamilton, close to Newcastle’s transport interchange, with a sun-warmed pool, hammocks, barbecue, pool table and a full kitchen. Guests praise the staff and the clean common areas and bathrooms. Many residents are long-stayers, which can make it harder to break in, and rooms are cramped, without lockers or air conditioning.",
         "anchor": "/australia/en/hostels/east-coast#backpackers-newcastle",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/35625/backpackers-newcastle/",
@@ -230,7 +245,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/backpackers-newcastle.html"
+        "booking": "https://www.booking.com/hotel/au/backpackers-newcastle.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -276,7 +306,7 @@
         "address": "212 Elizabeth St, Surry Hills NSW 2010, Australia",
         "phone": "+61292816030",
         "website": "bighostel.com",
-        "info": "",
+        "info": "A straightforward, central base on Elizabeth Street in Surry Hills, within walking distance of Central Station, Hyde Park and much of the city. There is a big kitchen, lockers, a laundry, a rooftop terrace and private rooms alongside dorms. Guests like the location and price. It is more of a place to sleep than to party, and cleanliness and upkeep get mixed comments.",
         "anchor": "/australia/en/hostels/sydney#big-backpackers-hostel",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/7503/big-hostel/",
@@ -286,7 +316,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/big.html"
+        "booking": "https://www.booking.com/hotel/au/big.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -362,7 +407,7 @@
         "address": "35a Hall St, Bondi Beach NSW 2026, Australia",
         "phone": "+61293654900",
         "website": "bondibeachbackpackers.com.au",
-        "info": "",
+        "info": "A small, sociable hostel on Hall Street, seconds from Bondi’s sand, with surfboards to borrow, a kitchen, an outdoor hangout and a busy run of events. There are female-only dorms and round-the-clock security. Recent guests praise the atmosphere, staff and location, and say it is easy to make friends. Older reviews were much harsher, and room cleanliness still draws the occasional complaint.",
         "anchor": "/australia/en/hostels/sydney#bondi-beach-backpackers",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/259/bondi-beach-backpackers/",
@@ -372,7 +417,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/surfside-bondi-beach.html"
+        "booking": "https://www.booking.com/hotel/au/surfside-bondi-beach.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -747,7 +807,7 @@
         "address": "19 Lamrock Ave, Bondi Beach NSW 2026, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "You can be on Bondi’s sand in a few minutes from this Lamrock Avenue hostel, with cafés, shops and city buses close by. Rooms have their own bathrooms and check-in is handled online. Guests rate the location and staff highly, but rooms and bathrooms are tiny, and reviews are split on cleanliness and value for money. Come for the beach rather than the hostel.",
         "anchor": "/australia/en/hostels/sydney#little-drifter-bondi-beach",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/327758/little-drifter-bondi-beach/",
@@ -757,7 +817,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-bondi.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-bondi.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -776,7 +851,7 @@
         "address": "7 Akuna St, Canberra ACT 2601, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "Formerly the city YHA, this modern hostel sits right in the middle of Canberra, close to shops, restaurants and the bus interchange. There is a big kitchen, a rooftop terrace, app-controlled entry and roomy dorms. Guests give the location full marks and rate security and staff highly. The mood is calm rather than rowdy, though noise can carry late in the evening.",
         "anchor": "/australia/en/hostels/new-south-wales#little-drifter-canberra",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/314130/little-drifter-canberra/",
@@ -784,7 +859,22 @@
           "new-south-wales"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-canberra.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-canberra.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -803,7 +893,7 @@
         "address": "262 Glebe Point Rd, Glebe NSW 2037, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "A recently renovated hostel on Glebe Point Road, among cafés, shops and parks, with buses into the city from nearby. Expect curtained beds, a rooftop terrace with great views, a large basement kitchen and friendly staff. Guests give security full marks, though from a small number of reviews. Cleanliness is the main gripe, especially the kitchen and shared bathrooms.",
         "anchor": "/australia/en/hostels/sydney#little-drifter-glebe",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/334211/little-drifter-glebe/",
@@ -813,7 +903,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-glebe.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-glebe.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -832,7 +937,7 @@
         "address": "203 Cleveland St, Surry Hills NSW 2010, Australia",
         "phone": "+611800180288",
         "website": "thedrifter.com",
-        "info": "",
+        "info": "A budget option facing a park in Surry Hills, within walking distance of Central and Redfern stations and plenty of good cafés and bars. There are dorms, including female ones, private rooms, a kitchen and a lounge. Recent guest scores are weak, with cleanliness the main complaint, alongside small rooms and tired fittings. The staff are often described as friendly. Check current reviews before booking.",
         "anchor": "/australia/en/hostels/sydney#little-drifter-surry-hills",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/328846/little-drifter-surry-hills/",
@@ -842,7 +947,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/little-drifter-surry-hills.html"
+        "booking": "https://www.booking.com/hotel/au/little-drifter-surry-hills.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -918,7 +1038,7 @@
         "address": "79 Bayswater Rd, Sydney NSW 2011, Australia",
         "phone": "+61293310520",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "A standout Kings Cross hostel with a big rooftop for barbecue nights, a cosy television room, female-only rooms and something on most evenings. Recent guests score security, location and staff close to full marks and repeatedly mention how clean it is kept. It is very easy to make friends here, yet people describe quiet nights too. Older reviews were far weaker, so things have clearly improved.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-bayswater",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/51800/mad-monkey-bayswater/",
@@ -928,7 +1048,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-bayswater.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-bayswater.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -947,7 +1082,7 @@
         "address": "20 City Rd, Chippendale NSW 2008, Australia",
         "phone": "+61287053762",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "The calmer Mad Monkey, on City Road near Central Station, Broadway shopping centre and Newtown. It offers air-conditioned dorms, modern bathrooms, free local gym access and organised events and nights out every week. Staff score especially well and it is easy to make friends without a full-on party. The building is older, and some guests mention thin walls, stuffy rooms and uneven cleaning.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-broadway",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/101683/mad-monkey-on-broadway/",
@@ -957,7 +1092,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-backpackers-on-broadway.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-backpackers-on-broadway.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -976,7 +1126,7 @@
         "address": "23 Darlinghurst Rd, Potts Point NSW 2011, Australia",
         "phone": "+61283633346",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "A sociable Kings Cross hostel with a rooftop, a courtyard, a big television and games room, and organised events every day of the week. Dorms have privacy screens and their own power points, and the station is close by for quick trips into the city or out to Bondi. Guests like the staff and location. Some mention cockroaches, grubby bathrooms and prices that climb when busy.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-downtown",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/315728/mad-monkey-downtown/",
@@ -986,7 +1136,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-downtown.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-downtown.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1005,7 +1170,7 @@
         "address": "40 Darlinghurst Rd, Potts Point NSW 2011, Australia",
         "phone": "+61293269675",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "A lively Kings Cross hostel on Darlinghurst Road, moments from the station, with a courtyard known for its parties, a cosy television room and big events most weeks. Guests praise the location and friendly staff and say it is easy to meet people. It suits travellers who want nightlife on the doorstep. Expect some noise, and reviews of the bathrooms and cleanliness are not unanimous.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-east-side",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/79595/mad-monkey-east-side/",
@@ -1015,7 +1180,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-east-side.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-east-side.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1122,7 +1302,7 @@
         "address": "27 Orwell St, Potts Point NSW 2011, Australia",
         "phone": "+61283633347",
         "website": "www.madmonkey.com.au",
-        "info": "",
+        "info": "The draw here is the free family dinner every night, backed by organised events seven days a week, air conditioning, free barista coffee and privacy dividers on every bunk. It is small and social, with parties at sister hostels nearby at weekends. Recent guests rate value and security highly. Many residents are long-stayers, so newcomers can find it cliquey, and rooms and common space are tight.",
         "anchor": "/australia/en/hostels/sydney#mad-monkey-potts-point",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/316508/mad-monkey-potts-point/",
@@ -1132,7 +1312,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/mad-monkey-potts-point.html"
+        "booking": "https://www.booking.com/hotel/au/mad-monkey-potts-point.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1151,7 +1346,7 @@
         "address": "35 Pine St, Manly NSW 2095, Australia",
         "phone": "+61431154061",
         "website": "www.bunkhouse.com.au",
-        "info": "",
+        "info": "A family-run, home-like hostel five minutes from Manly Beach, popular with long-stayers on working holidays. Rooms have their own bathrooms, there is a female dorm, a big kitchen, a courtyard with a barbecue and surfboards to borrow. Guests score security and cleanliness superbly and say friends come easily. It is friendly rather than rowdy, though shared areas draw the odd grumble.",
         "anchor": "/australia/en/hostels/sydney#manly-bunkhouse",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/35756/manly-bunkhouse/",
@@ -1161,7 +1356,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/manly-bunkhouse.html"
+        "booking": "https://www.booking.com/hotel/au/manly-bunkhouse.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1180,7 +1390,7 @@
         "address": "417 Pitt St, Haymarket NSW 2000, Australia",
         "phone": "+61292115115",
         "website": "www.mazebackpackers.com",
-        "info": "",
+        "info": "A huge, old-school backpackers in a heritage building in Haymarket, a few minutes’ walk from Central Station. There is a big kitchen, a games room, nightly security and regular events, so solo arrivals can find company. It is cheap, basic and tired, though. Recent guests mark cleanliness down and mention hot rooms without air conditioning, too few power points and lockers that do not lock.",
         "anchor": "/australia/en/hostels/sydney#maze-backpackers",
         "googleRating": "3.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/908/the-maze-backpackers/",
@@ -1190,7 +1400,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/maze-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/maze-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1366,7 +1591,7 @@
         "address": "162 Victoria St, Potts Point NSW 2011, Australia",
         "phone": "+61293563232",
         "website": "www.originalbackpackers.com.au",
-        "info": "",
+        "info": "A long-running hostel in a heritage building on Victoria Street, about two hundred metres from Kings Cross station. There is a sunny courtyard, a big kitchen, a television lounge and free dinners three nights a week, which makes mingling easy. Guests like the location and friendly staff. The facilities are old, and complaints about cleanliness, noise and cockroaches recur, so read recent reviews before you book.",
         "anchor": "/australia/en/hostels/sydney#original-backpackers-hostel-sydney-australia",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/431/the-original-backpackers-hostel/",
@@ -1376,7 +1601,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/original-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/original-backpackers.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1593,7 +1833,7 @@
         "address": "24-28 Raglan St, Manly NSW 2095, Australia",
         "phone": "+61299773411",
         "website": "stokebeachhouse.com.au",
-        "info": "",
+        "info": "Two minutes from Manly Beach, Stoke is a lively, well-kept beach house with an in-house bar, free breakfast, yoga, a cinema room and events most days. Guests give staff and location full marks and rate value and atmosphere very highly. Weekend parties make it easy to join in, but it can be noisy after midnight and rooms get hot without air conditioning.",
         "anchor": "/australia/en/hostels/sydney#stoke-beach-house-manly",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/8779/stoke-beach-house/",
@@ -1603,7 +1843,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/manly-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/manly-backpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1736,7 +1991,7 @@
         "address": "428 Pitt St, Haymarket NSW 2000, Australia",
         "phone": "+61292117323",
         "website": "www.sydneycentralinn.com.au",
-        "info": "",
+        "info": "Small and simple, with around fifteen rooms on Pitt Street, a few minutes from Central Station, Thai Town and Chinatown. Expect private rooms, shared bathrooms, key card access and a very basic kitchen, with check-in along the corridor of another building at 396 Pitt Street. The location is the draw. There is little common space, no lift and reviews vary widely, so it is a bed rather than a social base.",
         "anchor": "/australia/en/hostels/sydney#sydney-central-inn",
         "googleRating": "3.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/36319/sydney-central-inn/",
@@ -1746,7 +2001,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-central-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-central-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1765,7 +2035,7 @@
         "address": "611 George St, Haymarket NSW 2000, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "A central Sydney base where breakfast and dinner come included, which makes a real dent in your budget and gets people talking. Beds have privacy curtains, there is laundry on site and security scores well. Guests praise the staff, location and value. Space is tight, with limited common areas and bathrooms, and a few recent reviews are scathing about cleanliness, so read the latest before booking.",
         "anchor": "/australia/en/hostels/sydney#tequila-sunrise-hostel-sydney",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/318490/tequila-sunrise-hostel-sydney/",
@@ -1775,7 +2045,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-sydney.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1794,7 +2079,7 @@
         "address": "16 Orwell St, Potts Point NSW 2011, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "The Potts Point branch keeps the Tequila Sunrise formula, with free breakfast and dinner, curtained beds and helpful staff. Recent guests score security, cleanliness, location and value very highly and describe a friendly, easygoing atmosphere. Many residents are on working holidays, so the mood can be quieter than you expect, and rooms, bathrooms and common space are on the small side.",
         "anchor": "/australia/en/hostels/sydney#tequila-sunrise-potts-point",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323354/tequila-sunrise-potts-point-hostel/",
@@ -1804,7 +2089,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-central-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-central-backpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2371,7 +2671,7 @@
         "address": "37 Bona Cres Trl, Morning Bay NSW 2105, Australia",
         "phone": "+61292119390",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A sustainability-certified bush retreat above Pittwater, inside Ku-ring-gai Chase country and reached by boat and a steepish walk up from the wharf. Expect wallabies, big water views, walks, swimming, kayaking, board games and very kind hosts. Guests score it almost perfectly. There are only a few rooms and shared bathrooms, so bring your food, carry light and come to slow down.",
         "anchor": "/australia/en/hostels/sydney#yha-pittwater-eco",
         "googleRating": "4.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/29313/yha-pittwater-eco/",
@@ -2381,7 +2681,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/pittwater-yha.html"
+        "booking": "https://www.booking.com/hotel/au/pittwater-yha.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": true,
+        "is_adventure": false,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
