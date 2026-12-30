@@ -347,7 +347,7 @@
         -28.9921
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Beaches","Surfing","Hiking","Snow sports","Wine","Farm work"],
     "info": "New South Wales packs in more variety than most travellers expect. Sydney is the obvious gateway, with its harbour and beaches, but the state stretches much further. The Blue Mountains offer cliffs and waterfalls two hours from the city, while the coast runs north through surf towns to Byron Bay and south to the white sands of Jervis Bay. Inland are wineries in the Hunter Valley, farm country and the red earth of Broken Hill. The Snowy Mountains bring skiing in winter and hiking in summer. Trains and buses cover the main routes, and seasonal work is found on farms and ski fields."
   },
   "victoria": {
@@ -586,7 +586,7 @@
         -34.0053
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Culture","Coastal drives","Hiking","Wildlife","Wine","Snow sports"],
     "info": "Victoria is small by Australian standards, which makes it easy to see a lot without endless bus journeys. Melbourne supplies the coffee, music and jobs. Within a few hours you can drive the Great Ocean Road, watch penguins come ashore on Phillip Island, taste wine in the Yarra Valley or hike in the Grampians. Wilsons Promontory has some of the finest coastal walking in the south, and the High Country offers snow in winter and horse riding in summer. The weather is changeable, so pack layers. Fruit picking around Mildura and Shepparton draws working holidaymakers."
   },
   "queensland": {
@@ -953,7 +953,7 @@
         -28.9921
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Reef diving","Beaches","Rainforest","Sailing","Solo travellers","Farm work"],
     "info": "Queensland is where most backpackers find the Australia of the postcards: warm seas, palm trees and the Great Barrier Reef. The coast runs for thousands of kilometres from the Gold Coast through Noosa, K'gari, the Whitsundays and Magnetic Island to Cairns and the Daintree rainforest. Hostels are plentiful and buses frequent, so travelling alone is easy. Inland lies cattle country and true outback. Winter is the ideal season, while summer in the north is hot, wet and home to marine stingers. Farm work, especially around Bundaberg and Bowen, is a common way to fund the trip."
   },
   "south-australia": {
@@ -1140,7 +1140,7 @@
         -38.0393
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Wine","Food","Wildlife","Outback","Hiking"],
     "info": "South Australia rewards travellers who like space and good food and can live without crowds. Adelaide is an easy base, with the Barossa, McLaren Vale and Clare Valley wineries close by. Kangaroo Island is superb for wildlife, the Eyre Peninsula offers swims with sea lions and fresh oysters, and the Flinders Ranges deliver ancient red mountains and excellent walking. Further north, the underground opal town of Coober Pedy is like nowhere else. Public transport thins out quickly, so tours or a shared car are often necessary. Grape picking in late summer provides seasonal work."
   },
   "western-australia": {
@@ -1279,7 +1279,7 @@
         -14.7853
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Road trips","Beaches","Surfing","Reef snorkelling","Outback","Work"],
     "info": "Western Australia covers about a third of the continent, and distance shapes everything. Perth is the friendly starting point. South lie the vineyards, surf and tall forests around Margaret River, and the bright bays of Esperance. North are the Pinnacles, Kalbarri, Shark Bay and the Ningaloo Reef, then Broome and the wild Kimberley. You will need a vehicle, a tour or cheap flights, along with plenty of time and careful fuel planning. Wages can be good in farming, hospitality and remote towns. Visit the north in the dry season and the south in the warmer months."
   },
   "tasmania": {
@@ -1750,7 +1750,7 @@
         -40.8036
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Hiking","Wilderness","Wildlife","Arts and markets","Road trips"],
     "info": "Tasmania is the island state, cooler, greener and more compact than the mainland. It is a walker's paradise, from the Overland Track and Cradle Mountain to Freycinet and the sea cliffs of the Tasman Peninsula. Hobart has a handsome waterfront, the Saturday Salamanca Market and the provocative MONA gallery, while Launceston makes a good northern base. Wild west coast rivers, penguins and the orange rocks of the Bay of Fires add to the appeal. Buses are limited, so a shared car is the best option. Summer is busiest, and apple, cherry and grape picking provide seasonal work."
   },
   "northern-territory": {
@@ -1893,7 +1893,7 @@
         -26
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Aboriginal culture","Outback","Waterfalls","Wildlife","Stargazing"],
     "info": "The Northern Territory is the outback at full strength, split between two very different worlds. In the tropical north, Darwin is the gateway to Kakadu, Litchfield and Nitmiluk, with wetlands, waterfalls, rock art and crocodiles. In the dry centre, Alice Springs leads to Uluru, Kata Tjuta, Kings Canyon and the West MacDonnell Ranges. Aboriginal culture is especially strong here, and some areas need permits or ask visitors not to take photographs. The cooler months from May to September are best. Distances are vast, so many travellers join camping tours or share a campervan."
   },
   "sydney": {
@@ -1906,7 +1906,7 @@
     "zoom": 12,
     "pitch": 35,
     "bearing": 0,
-    "bestFor": [],
+    "bestFor": ["Beaches","Sightseeing","Coastal walks","Nightlife","Finding first jobs"],
     "info": "Most Australian trips start in Sydney, and it earns the attention. Ferries cross a huge harbour past the Opera House and the Harbour Bridge, which you can walk for free. Bondi to Coogee is a superb clifftop walk with swimming stops, and Manly is a cheap day out by boat. Hostels cluster around Central, Kings Cross, Bondi and Manly. Beds and beer are expensive, so cook in and use the free museums and walking tours. The Blue Mountains are two hours away by train. It is also a good place to sort out a bank account, tax number and first job."
   },
   "melbourne": {
@@ -1919,7 +1919,7 @@
     "zoom": 12,
     "pitch": 35,
     "bearing": 0,
-    "bestFor": [],
+    "bestFor": ["Culture","Coffee and food","Live music","Sport","Hospitality work"],
     "info": "Melbourne is the city people mean to visit for three days and stay in for three months. Its pleasures are small ones: laneway coffee, street art, live music in pubs, night markets and big sport. The free tram zone covers the city centre, and St Kilda has the beach and the penguins at dusk. Hostels are spread between the centre, St Kilda and Fitzroy. The weather changes fast, so carry a layer even in summer. Casual hospitality work is plentiful. Use it as your base for the Great Ocean Road, Phillip Island, the Yarra Valley wineries and the Grampians."
   },
   "brisbane": {
@@ -1932,7 +1932,7 @@
     "zoom": 12,
     "pitch": 35,
     "bearing": 0,
-    "bestFor": [],
+    "bestFor": ["River ferries","Nightlife","Wildlife","Budget travel","Work"],
     "info": "Brisbane is warm, relaxed and easier on the wallet than Sydney. The river winds through the middle, and the cheap ferries make a fine sightseeing trip on their own. South Bank has a free man-made beach, gardens and galleries, while Fortitude Valley looks after the nightlife. Climb or walk the Story Bridge, or visit the koalas at Lone Pine, the long-running sanctuary. Moreton Island is a popular day trip for sand tobogganing and snorkelling around wrecks. Many travellers stop here to earn money before heading north to Noosa, K'gari and the Whitsundays, or south to Byron Bay."
   },
   "perth": {
@@ -1945,7 +1945,7 @@
     "zoom": 12,
     "pitch": 35,
     "bearing": 0,
-    "bestFor": [],
+    "bestFor": ["Beaches","Sunshine","Wildlife","Cycling","Road trips"],
     "info": "Perth sits closer to Southeast Asia than to Sydney, and it has its own unhurried rhythm. The sun shines most of the year, the city beaches such as Cottesloe and Scarborough are superb, and Kings Park gives a grand view over the Swan River. Northbridge is the backpacker heart, with hostels, bars and cheap food. Take the train to Fremantle for markets, old stone streets and the prison tour, then a ferry to Rottnest Island to cycle between bays and meet quokkas. It is the natural starting point for road trips south to Margaret River or north up the Coral Coast."
   },
   "adelaide": {
@@ -1958,7 +1958,7 @@
     "zoom": 12,
     "pitch": 35,
     "bearing": 0,
-    "bestFor": [],
+    "bestFor": ["Wine","Food markets","Festivals","Wildlife","Easy city living"],
     "info": "Adelaide is compact, friendly and often skipped, which is part of its charm. The centre is ringed by parkland and easy to cross on foot or by free tram and bus. The Central Market is the place for a cheap lunch, and the tram runs down to the beach at Glenelg. The big draws lie just outside town: wine tasting in the Barossa and McLaren Vale, the German village of Hahndorf, and Kangaroo Island for sea lions, koalas and wild coast. February and March bring festival season, when beds fill early. Fruit and grape picking jobs are nearby in season."
   },
   "east-coast": {
@@ -2241,7 +2241,7 @@
         -16.5895
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["First-timers","Solo travellers","Surfing","Sailing","Reef diving","Social life"],
     "info": "This is the classic backpacker trail, running from Sydney to Cairns with more hostels, buses and fellow travellers than anywhere else in the country. Hop-on, hop-off bus passes make it easy, and you rarely need to plan far ahead outside holidays. The usual stops are Byron Bay for surf, Brisbane, Noosa, K'gari for the four-wheel-drive trip, Airlie Beach for sailing the Whitsundays, Magnetic Island and finally Cairns for the reef. Allow three weeks at the very least, and six if you can. The north is hot and wet from December to April, when marine stingers also arrive."
   },
   "byron-bay": {
@@ -2356,7 +2356,7 @@
         -32.5127
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Surfing","Nightlife","Yoga","Whale watching","Work for accommodation"],
     "info": "Byron Bay is where plans go to be postponed. A surf town with a hippie past and a smarter present, it has long beaches, yoga classes, buskers and a lively night scene. Walk up to the lighthouse for sunrise at the most easterly point of the mainland, watching for dolphins, turtles and migrating whales. Surf lessons are good value on the gentle breaks. Inland, Nimbin and the rainforest waterfalls make an easy day trip. Hostels are excellent but book out in summer and around festivals, and prices climb with them. Some travellers trade a few hours' work for a bed."
   },
   "gold-coast": {
@@ -2411,7 +2411,7 @@
         -28.1211
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Parties","Surfing","Theme parks","Rainforest walks"],
     "info": "The Gold Coast is loud, sunny and unashamed of it. High-rise towers line kilometres of golden sand, Surfers Paradise supplies the clubs, and the big theme parks are a bus ride away. Surfers should look south to Burleigh Heads and Snapper Rocks, where the point breaks are world famous and the mood is calmer. Behind the coast, Springbrook and Lamington national parks offer rainforest walks, waterfalls and glow-worms. A tram runs along the main strip, so you can stay outside the centre cheaply. It suits party people and first-time surfers, and there is casual work in hospitality and promotions."
   },
   "sunshine-coast": {
@@ -2510,7 +2510,7 @@
         -26.8439
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Learning to surf","Wildlife","Paddling","Hiking"],
     "info": "The Sunshine Coast is the quieter, greener answer to the Gold Coast. Noosa is the star, with a national park where you can walk past bays and headlands, often spotting koalas and dolphins, then swim at the end. The surf is friendly for learners, and you can paddle the Noosa Everglades by canoe or kayak. Inland, the Glass House Mountains rise sharply for short climbs and lookouts, and hinterland villages hold weekend markets. Noosa is also a handy departure point for K'gari tours. Public transport is thinner than further south, so allow extra time or share a car."
   },
   "kgari-fraser-coast": {
@@ -2589,7 +2589,7 @@
         -25.0463
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["4WD adventures","Camping","Whale watching","Freshwater lakes"],
     "info": "K'gari, once called Fraser Island, is the largest sand island in the world, with tall rainforest growing straight out of the dunes. You need a four-wheel drive, so most backpackers join a guided or tag-along trip of two or three days from Hervey Bay, Rainbow Beach or Noosa. Highlights include Lake McKenzie, floating down Eli Creek, the Maheno shipwreck and driving along the sand highway. Don't swim in the sea, and take the warnings about dingoes seriously. On the mainland, Hervey Bay is one of the best places to see humpback whales, usually from July to October."
   },
   "capricorn-coast": {
@@ -2640,7 +2640,7 @@
         -23.7476
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Quiet beaches","Snorkelling","Learning to surf","Slow travel"],
     "info": "Named for the Tropic of Capricorn, which runs through it, this is the stretch that many travellers sleep through on the night bus. Get off and you will find uncrowded beaches and a slower pace. Rockhampton is the working hub, known for cattle country, while Yeppoon is the laid-back seaside town and gateway to Great Keppel Island, with walking tracks and clear water for snorkelling. Further south, Agnes Water and the Town of 1770 offer learner surfing and boat trips to Lady Musgrave Island on the southern reef. Buses and tours are less frequent, so check times ahead."
   },
   "whitsundays": {
@@ -2711,7 +2711,7 @@
         -20.3174
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Sailing","Snorkelling","Beaches","Parties"],
     "info": "Seventy-four islands scattered across turquoise water make the Whitsundays one of the highlights of the coast. Airlie Beach is the base, a small party town packed with hostels and tour desks, with a free swimming lagoon on the front. The thing to do is sail: trips of two or three days combine snorkelling, sleeping on board and a visit to Whitehaven Beach and the swirling sands of Hill Inlet. Day boats are cheaper if time or money is short. Compare operators carefully, as party boats and calmer ones are very different. Stinger suits are worn in the warmer months."
   },
   "townsville-magnetic-island": {
@@ -2770,7 +2770,7 @@
         -19.318
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Wild koalas","Hiking","Diving","Social hostels"],
     "info": "Townsville is a sturdy, sunny working city with a long beachfront and a climb up Castle Hill, but most backpackers head straight for the ferry. Magnetic Island, just offshore, is mostly national park. The Forts walk is the best place to spot wild koalas, rock wallabies gather at Geoffrey Bay, and quiet coves are good for swimming and snorkelling. Buses link the villages, and hiring a topless car or scooter is part of the fun. Hostels are sociable and often beside the sea. Divers also use Townsville for trips to the wreck of the Yongala, one of the finest dives in Australia."
   },
   "cairns": {
@@ -3069,7 +3069,7 @@
         -10.9379
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Reef diving","Rainforest","Adventure sports","Nightlife"],
     "info": "Cairns is the end of the East Coast trail for some and the start for others. The town has no real beach, but the free Esplanade lagoon makes up for it, and hostels and bars are all close together. You come here for what surrounds it: day boats and liveaboards to the Great Barrier Reef, the Daintree rainforest and Cape Tribulation, white-water rafting, bungee jumping and the waterfalls of the Atherton Tablelands. Kuranda is a short ride by scenic railway or cableway. The dry season from May to October is the most comfortable time to visit."
   },
   "darwin-top-end": {
@@ -3220,7 +3220,7 @@
         -16.5383
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Waterfalls","Aboriginal rock art","Wildlife","Markets","Work"],
     "info": "The Top End is tropical, remote and unlike the rest of the country. Darwin is a small, easygoing city with sunset markets at Mindil Beach, wartime history and a swimming lagoon on the waterfront. The real reward lies inland: waterfall pools at Litchfield, rock art and wetlands in Kakadu, and the gorges of Nitmiluk near Katherine. Take crocodile warnings very seriously and swim only where signs allow. The dry season, May to October, brings blue skies and open roads. In the wet, storms are spectacular but many tracks close. Hospitality and farm work are often available."
   },
   "great-ocean-road": {
@@ -4140,7 +4140,7 @@
         -38.3843
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Road trips","Surfing","Coastal scenery","Wildlife"],
     "info": "The Great Ocean Road follows the Victorian coast west of Melbourne for about 240 kilometres, and it deserves more than a rushed day trip. Start at Torquay, the home of Australian surfing, pass Bells Beach, then twist along the cliffs to Lorne and Apollo Bay. Look for koalas near Kennett River, walk among giant trees in the Otways, and arrive at the Twelve Apostles limestone stacks late in the day when the coaches thin out. Hostels in the small towns are good but limited, so book ahead in summer. A shared hire car gives you the most freedom."
   },
   "red-centre": {
@@ -4179,7 +4179,7 @@
         -26
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Aboriginal culture","Stargazing","Camping","Outback","Hiking"],
     "info": "Red earth, huge skies and long silences: this is the Australia many people imagine before they arrive. Alice Springs is the service town, while Uluru, Kata Tjuta and Kings Canyon lie several hours' drive away. Most backpackers join a three-day camping tour, sleeping in swags under the stars. Watch Uluru change colour at sunrise and sunset, and learn its meaning to the Anangu people, who ask visitors not to climb it. April to September is best. Summer heat can be dangerous, winter nights can freeze, and you should carry plenty of water at any time."
   },
   "south-west-wa": {
@@ -4350,7 +4350,7 @@
         -31.4681
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Surfing","Wine","Tall forests","Whale watching","Harvest work"],
     "info": "South of Perth the country turns green, with surf beaches, vineyards and some of the tallest trees you will ever stand beneath. Margaret River is the favourite base, offering famous breaks, wine tasting, craft breweries and limestone caves. Busselton has a very long wooden jetty, Cape Naturaliste has coastal walking and whale watching, and around Albany and Esperance the bays are astonishingly white and clear. The karri forests near Pemberton are worth a detour. Vineyard work draws many travellers around harvest time, from about February to April. A car or campervan is by far the easiest way round."
   },
   "coral-coast": {
@@ -4489,7 +4489,7 @@
         -30.4835
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Reef snorkelling","Whale sharks","Dolphins","Road trips"],
     "info": "North of Perth the road runs for days past dunes, cliffs and reef. Stop at the Pinnacles desert, the gorges of Kalbarri and Shark Bay, where dolphins visit the shallows at Monkey Mia. The prize is Ningaloo Reef near Exmouth and Coral Bay, where you can snorkel straight off the beach and, usually from March to July, swim with whale sharks on a boat tour. Distances are long and fuel is dear, so most people share a van or join a tour. Avoid driving at night because of kangaroos, and book ahead during school holidays."
   },
   "broome-kimberley": {
@@ -4540,7 +4540,7 @@
         -19.75
       ]
     ],
-    "bestFor": [],
+    "bestFor": ["Wilderness","Gorges and swimming holes","4WD adventures","Sunsets","Stargazing"],
     "info": "Broome is a frontier town with a pearling past, red cliffs, turquoise water and a famous sunset at Cable Beach, often viewed from the back of a camel. Beyond it lies the Kimberley, one of the wildest regions in the country, with gorges, swimming holes and waterfalls along the Gibb River Road, the domed ranges of the Bungle Bungles and the extraordinary Horizontal Falls. You need a proper four-wheel drive or a guided tour. Visit from May to September, as floods close many roads in the wet. It is expensive, but few travellers regret coming."
   }
 }
