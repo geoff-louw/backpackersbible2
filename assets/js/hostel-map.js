@@ -591,7 +591,7 @@
       ? `<div class="bb-region-tags">${tags}</div>`
       : `<p class="bb-popup-info">No "best for" info yet for this region.</p>`;
     const more = (r.url && !isThisPage(r.url))
-      ? `<a href="${r.url}" class="bb-popup-more" onclick="window.top.location.href='${r.url}';event.preventDefault();" aria-label="More info about ${r.name}">More info ›</a>`
+      ? `<p style="margin:12px 0 4px"><a href="${r.url}" class="bb-popup-more" onclick="window.top.location.href='${r.url}';event.preventDefault();" aria-label="More info about ${r.name}">More info ›</a></p>`
       : '';
     return `
       <div class="bb-popup" role="region" aria-label="${r.name} region information">
@@ -1114,7 +1114,9 @@
         // cfg.extraRegions (data-extra-regions on the map shell): further regions.json entries drawn on a regional page, e.g. the
         // three Camino trail lines on the Camino de Santiago page, whose own key is not in regions.json. Nothing changes without it.
         const extraKeys = Array.isArray(cfg.extraRegions) ? cfg.extraRegions.filter(k => k && k !== REGION) : [];
-        const regionsToShow = REGION==='national' ? Object.keys(regions) : [REGION].concat(extraKeys);
+        // '#states' on the regions URL draws the states only (Australia work map)
+        const STATE_KEYS = ['new-south-wales','victoria','queensland','south-australia','western-australia','tasmania','northern-territory','east-coast'];
+        const regionsToShow = REGION==='national' ? Object.keys(regions).filter(k => !/#states$/.test(REGIONS_URL) || STATE_KEYS.indexOf(k) > -1) : [REGION].concat(extraKeys);
         regionsToShow.forEach(key => drawRegionPolygon(key, REGION==='national'));
 
         // ── COASTLINES (v4.3) ────────────────────────────────────────────────
@@ -1493,6 +1495,7 @@
             '<div class="bb-sheet-body"></div>';
           const body = el.querySelector('.bb-sheet-body');
           body.innerHTML = html;
+          requestAnimationFrame(() => { body.scrollTop = 0; });
           const h3 = body.querySelector('h3');
           const name = h3 ? h3.textContent.trim() : 'Details';
           if (h3) { h3.id = 'bb-sheet-title-' + id; el.setAttribute('aria-labelledby', h3.id); }
@@ -1838,7 +1841,7 @@
           wrap.style.setProperty('--bb-pop-side', popupSide() + 'px');
           setActiveMarker(markerEl);
           const open = () => {
-            const p = new maplibregl.Popup({ offset:15, closeButton:false, maxWidth:'none' })
+            const p = new maplibregl.Popup({ focusAfterOpen:false, offset:15, closeButton:false, maxWidth:'none' })
               .setHTML(html).setLngLat(coords).addTo(map);
             activePopup = p;
             setTimeout(() => { const el=p.getElement(); if(el) el.classList.add('bb-fade-in'); }, 50);
