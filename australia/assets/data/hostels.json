@@ -395,7 +395,7 @@
         "address": "19 Taloma Ave, Lurnea NSW 2170, Australia",
         "phone": "+61452020952",
         "website": "www.bluetonguehideout.com.au",
-        "info": "",
+        "info": "A small, out-of-town stay on Elizabeth Drive in Ashcroft, nearly 29 kilometres from central Sydney. There is a garden, terrace, kitchen, barbecue, board games, lockers and free Wi-Fi. It may suit someone with a reason to be in the south-west suburbs, but sightseers will find it a long way out. Only a handful of guests have reviewed it, so treat the scores with real caution.",
         "anchor": "/australia/en/hostels/sydney#bluetongue-hideout",
         "hostelworld": "https://www.hostelworld.com/hostels/p/331047/bluetongue-hideout/",
         "regions": [
@@ -404,7 +404,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bluetongue-hideout.html"
+        "booking": "https://www.booking.com/hotel/au/bluetongue-hideout.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -511,7 +526,7 @@
         "address": "109 Cambridge St, Stanmore NSW 2048, Australia",
         "phone": "+61295646822",
         "website": "cambridgelodge.com.au",
-        "info": "",
+        "info": "A budget hostel on Cambridge Street in Stanmore, in Sydney’s inner west and about five kilometres from the centre. There is a kitchen, common room, terrace, barbecue, board games, lockers and a laundry. Hostelworld shows top marks in every category, making it look a fine choice for solo travellers who want a homely, residential base. Check-in runs only from 2pm to 7pm, so time your arrival.",
         "anchor": "/australia/en/hostels/sydney#cambridge-lodge",
         "googleRating": "3.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/32085/cambridge-lodge-budget-hostel/",
@@ -521,7 +536,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cambridge-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/cambridge-lodge.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -540,7 +570,7 @@
         "address": "358 Elizabeth St, Surry Hills NSW 2010, Australia",
         "phone": "+61292121068",
         "website": "www.cphsydney.com",
-        "info": "",
+        "info": "A long-established, budget-style hotel on Elizabeth Street in Surry Hills, about five minutes on foot from Central Station and the light rail. It offers simple private rooms, some with shared bathrooms, plus laundry and free Wi-Fi. Recent Hostelworld guests give staff and location full marks and rate security and cleanliness highly. It is a quiet base rather than a social one, and other sites score it lower.",
         "anchor": "/australia/en/hostels/sydney#central-private-hotel",
         "googleRating": "3.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/6966/central-private-hotel/",
@@ -550,7 +580,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/central-private.html"
+        "booking": "https://www.booking.com/hotel/au/central-private.html",
+        "is_best_overall": true,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -657,7 +702,7 @@
         "address": "132 Bourke St, Woolloomooloo NSW 2011, Australia",
         "phone": "+61283533999",
         "website": "cozym.com.au",
-        "info": "",
+        "info": "A small, adults-only stay on Bourke Street in Woolloomooloo, within reach of Kings Cross, Hyde Park and the harbour, formerly known as Sydney Star Backpackers. Expect mainly simple rooms with shared bathrooms, air conditioning, a rooftop terrace and laundry facilities. It suits travellers who want a quiet room close to the centre more than a busy social scene. Guest ratings differ widely between booking sites.",
         "anchor": "/australia/en/hostels/sydney#cozy-m-hostel",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/325475/cozy-m-hotel/",
@@ -667,7 +712,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cozy-m-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/cozy-m-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -730,7 +790,7 @@
         "address": "256 Glebe Point Rd, Glebe NSW 2037, Australia",
         "phone": "+61430651039",
         "website": "glebeterraces.com",
-        "info": "",
+        "info": "A small, family-run hostel under new management on Glebe Point Road, about two and a half kilometres from the city centre. There are dorms and private rooms, a fully equipped kitchen, a lounge, a laundry and a courtyard, with cafés, parks and buses close by. It describes itself as quiet rather than a party hostel and welcomes long-stayers. Check-in runs from 3pm to 6pm on its Hostelworld listing.",
         "anchor": "/australia/en/hostels/sydney#glebe-terraces",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/338498/glebe-terraces/",
@@ -740,7 +800,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/vla-glebe.html"
+        "booking": "https://www.booking.com/hotel/au/vla-glebe.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -758,7 +833,7 @@
         "name": "HOME BACKPACKERS",
         "address": "238 Elizabeth St, Sydney NSW 2000, Australia",
         "phone": "+61292814597",
-        "info": "",
+        "info": "A long-running budget base with a large number of past reviews, best known for its handy position and helpful enough staff. It suits travellers who want a cheap, central-feeling place to sleep and will make their own plans. Guests score location well, but atmosphere is low and cleanliness is a real weakness, so do not expect a buzzing social scene or a spotless kitchen. Check recent reviews first.",
         "anchor": "/australia/en/hostels/sydney#home-backpackers",
         "googleRating": "3.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/1966/home-backpackers/",
@@ -767,7 +842,22 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -826,7 +916,7 @@
         "id": "keiraleagh-house",
         "name": "KEIRALEAGH HOUSE",
         "address": "60 Kembla St, Wollongong NSW 2500, Australia",
-        "info": "",
+        "info": "A relaxed heritage house on Kembla Street in central Wollongong, with a leafy garden, daybeds, barbecue, outdoor kitchen and resident dogs. Beaches, surf breaks and a surf school are close, as are cafés and bars. It takes long-stayers and workers as well as travellers, and many like the homely mood. Recent reviews are mixed, with complaints about upkeep, smells and night noise, so check before settling in.",
         "anchor": "/australia/en/hostels/east-coast#keiraleagh-house",
         "regions": [
           "new-south-wales",
@@ -837,7 +927,22 @@
         "phone": "+61242286765",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/34324/wollongong-backpackers-keiraleagh/",
-        "booking": "https://www.booking.com/hotel/au/keiraleagh-house.html"
+        "booking": "https://www.booking.com/hotel/au/keiraleagh-house.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1101,7 +1206,7 @@
         "address": "172-174 Victoria St, Potts Point NSW 2011, Australia",
         "phone": "+61450396988",
         "website": "www.londongate.com.au",
-        "info": "",
+        "info": "A backpacker hotel in Potts Point, within reach of Kings Cross station, cafés and the city. It presents itself as a modern base for exploring Sydney, but the handful of guests who have reviewed it score it very poorly, particularly for cleanliness, value, atmosphere and facilities. With so few reviews things could change, but for now we would choose another hostel nearby and read the latest comments before paying.",
         "anchor": "/australia/en/hostels/sydney#london-gate-backpackers",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/336566/london-gate-backpacker-hotel/",
@@ -1111,7 +1216,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/london-gate-backpackers-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/london-gate-backpackers-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1656,7 +1776,7 @@
         "address": "485 King St, Newtown NSW 2042, Australia",
         "phone": "+61293628029",
         "website": "newtowncozystays.com.au",
-        "info": "",
+        "info": "A small place to stay in Sydney’s inner west, listed on Hostelworld with private rooms rather than dorms and a few kilometres from the city centre. It may suit travellers who want their own space and Newtown’s cafés, pubs and live music over the harbour sights. Only a handful of guests have reviewed it so far, so check the latest comments and the exact location before you book.",
         "anchor": "/australia/en/hostels/sydney#newtown-cozy-stays",
         "googleRating": "3.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/92725/newtown-cozy-stays/",
@@ -1666,7 +1786,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/australian-sunrise-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/australian-sunrise-lodge.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1685,7 +1820,7 @@
         "address": "14 Lovel St, Katoomba NSW 2780, Australia",
         "phone": "+61247827104",
         "website": "www.14lovelst.com",
-        "info": "",
+        "info": "A homely guesthouse-style hostel on Lovel Street, about eight minutes on foot from Katoomba station. There is a large self-catering kitchen, comfortable shared areas, an outdoor spot to sit and breakfast to start a day on the trails. Guests praise the cleanliness, security, value and friendly, relaxed feel. Walls are thin and there is no air conditioning, so it suits early nights and walkers more than party people.",
         "anchor": "/australia/en/hostels/new-south-wales#no-14-lovel-st",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/62922/no-14-lovel-st-guesthouse/",
@@ -1693,7 +1828,22 @@
           "new-south-wales"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/no14.html"
+        "booking": "https://www.booking.com/hotel/au/no14.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1800,7 +1950,7 @@
         "address": "50-58 Sir John Young Cres, Woolloomooloo NSW 2011, Australia",
         "phone": "+61291914912",
         "website": "www.thepacifichouse.com",
-        "info": "",
+        "info": "A long-established hostel on Sir John Young Crescent in Woolloomooloo, within walking distance of the city, the Botanic Garden and Kings Cross. Free breakfast, lounges, a terrace and organised activities help people mix, and it is comfortable enough to work from. Guests rate security especially highly and like the staff and location. The atmosphere score is more modest, so expect friendly rather than wild, and experiences with other guests vary.",
         "anchor": "/australia/en/hostels/sydney#pacific-house-hostel",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/316269/the-pacific-house/",
@@ -1810,7 +1960,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-pacific-house.html"
+        "booking": "https://www.booking.com/hotel/au/the-pacific-house.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -1899,7 +2064,7 @@
         "name": "ROZELLE HOSTEL",
         "address": "673 Darling St, Rozelle NSW 2039, Australia",
         "phone": "+61412611827",
-        "info": "",
+        "info": "A basic hostel on Darling Street in Rozelle, a few kilometres west of the city centre, with a kitchen, common room, terrace, laundry and luggage storage. The price is very low, but guest scores are among the poorest in Sydney, particularly for cleanliness, atmosphere, staff and value. We would look elsewhere first. If you are considering it, read recent reviews carefully and avoid paying for long stays upfront.",
         "anchor": "/australia/en/hostels/sydney#rozelle-hostel",
         "googleRating": "1.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/303993/rozelle-hostel/",
@@ -1908,7 +2073,22 @@
           "sydney",
           "east-coast"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2462,7 +2642,7 @@
         "address": "2-6 City Rd, Chippendale NSW 2008, Australia",
         "phone": "+61272280021",
         "website": "www.thelansdownepub.com.au",
-        "info": "",
+        "info": "Rooms above a lively pub and live music venue on City Road in Chippendale, facing Broadway shopping centre and about ten minutes on foot from Central Station. It suits young travellers who like being near the university, cheap eats and Newtown. Guests give security full marks and like the location and tidy rooms. It is not the most sociable stay, reception hours are limited and music carries when the bar is open.",
         "anchor": "/australia/en/hostels/sydney#the-lansdowne-hotel",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/323466/the-lansdowne-hotel/",
@@ -2472,7 +2652,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/the-lansdowne-hotel.html"
+        "booking": "https://www.booking.com/hotel/au/the-lansdowne-hotel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2535,7 +2730,7 @@
         "address": "shop 2/304 Victoria St, Darlinghurst NSW 2010, Australia",
         "phone": "+61451735191",
         "website": "thesocialhotel.com.au",
-        "info": "",
+        "info": "A hybrid hostel and hotel on Victoria Street in Darlinghurst, about five minutes on foot from Kings Cross station. There are dorms with curtained beds, private rooms, free breakfast and a rooftop with views towards the Opera House and Harbour Bridge. Guests praise the friendly, helpful staff and the central position. The social scene gets mixed reports, as do damp bathrooms and doors left unlocked, so read recent comments.",
         "anchor": "/australia/en/hostels/sydney#the-social-hotel-sydney",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/318988/the-social-hotel/",
@@ -2545,7 +2740,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/morgans-of-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/morgans-of-sydney.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -2650,7 +2860,7 @@
         "id": "venus-by-the-harbour-budget-hotel",
         "name": "VENUS BY THE HARBOUR - BUDGET HOTEL",
         "address": "11 Pyrmont Bridge Rd, Pyrmont NSW 2009, Australia",
-        "info": "",
+        "info": "A women-only, adults-only budget stay in Pyrmont, a couple of minutes from Pyrmont Bay light rail and close to the ferry wharf, The Star and Darling Harbour. There is a rooftop terrace, free Wi-Fi, laundry facilities and a continental breakfast. It suits women who want a female-only base within walking distance of the city. Overall guest ratings elsewhere are modest, so read recent reviews before booking.",
         "anchor": "/australia/en/hostels/sydney#venus-by-the-harbour-budget-hotel",
         "googleRating": "3.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/321194/the-pyrmont-budget-hotel/",
@@ -2660,7 +2870,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/sydney-darling-harbour-pyrmont.html"
+        "booking": "https://www.booking.com/hotel/au/sydney-darling-harbour-pyrmont.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3073,7 +3298,7 @@
         "address": "201 Brougham St, Woolloomooloo NSW 2011, Australia",
         "phone": "+61293681822",
         "website": "zenharmonyhouse.com",
-        "info": "",
+        "info": "A deliberately calm, alcohol-free hostel near Kings Cross and Woolloomooloo, about a kilometre and a half from the city centre. There are meditations, evening activities, a garden, a shared kitchen, board games and breakfast included, with female dorms available. Guests give the staff full marks and rate security and location superbly. It suits solo travellers who want rest and good conversation, not anyone looking for a night out.",
         "anchor": "/australia/en/hostels/sydney#zen-harmony-house-sydney",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/14629/zen-harmony-house/",
@@ -3083,7 +3308,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/zen-harmony-house-sydney.html"
+        "booking": "https://www.booking.com/hotel/au/zen-harmony-house-sydney.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6713,7 +6953,22 @@
           "melbourne"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/brunsi-hostel.html"
+        "booking": "https://www.booking.com/hotel/au/brunsi-hostel.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {

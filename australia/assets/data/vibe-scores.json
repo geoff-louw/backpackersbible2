@@ -1312,5 +1312,113 @@
     "activities": 4,
     "value": 5.1,
     "friendliness": 10
+  },
+  "central-private-hotel": {
+    "name": "CENTRAL PRIVATE HOTEL",
+    "location": 10,
+    "partyness": 2,
+    "cleanliness": 9,
+    "activities": 1,
+    "value": 8,
+    "friendliness": 10
+  },
+  "cambridge-lodge": {
+    "name": "CAMBRIDGE LODGE",
+    "location": 10,
+    "partyness": 2,
+    "cleanliness": 10,
+    "activities": 3,
+    "value": 10,
+    "friendliness": 10
+  },
+  "bluetongue-hideout": {
+    "name": "BLUETONGUE HIDEOUT",
+    "location": 4.7,
+    "partyness": 2,
+    "cleanliness": 7.3,
+    "activities": 2,
+    "value": 6,
+    "friendliness": 6
+  },
+  "rozelle-hostel": {
+    "name": "ROZELLE HOSTEL",
+    "location": 5,
+    "partyness": 2,
+    "cleanliness": 2,
+    "activities": 1,
+    "value": 3,
+    "friendliness": 3
+  },
+  "zen-harmony-house-sydney": {
+    "name": "ZEN HARMONY HOUSE SYDNEY",
+    "location": 9.8,
+    "partyness": 1,
+    "cleanliness": 8.6,
+    "activities": 5,
+    "value": 9.3,
+    "friendliness": 10
+  },
+  "the-lansdowne-hotel": {
+    "name": "THE LANSDOWNE HOTEL",
+    "location": 9,
+    "partyness": 5,
+    "cleanliness": 8.4,
+    "activities": 2,
+    "value": 8.4,
+    "friendliness": 7.2
+  },
+  "pacific-house-hostel": {
+    "name": "PACIFIC HOUSE HOSTEL",
+    "location": 9,
+    "partyness": 5,
+    "cleanliness": 8.3,
+    "activities": 6,
+    "value": 8.5,
+    "friendliness": 9.1
+  },
+  "home-backpackers": {
+    "name": "HOME BACKPACKERS",
+    "location": 9,
+    "partyness": 3,
+    "cleanliness": 6.3,
+    "activities": 2,
+    "value": 7.3,
+    "friendliness": 8.3
+  },
+  "london-gate-backpackers": {
+    "name": "LONDON GATE BACKPACKERS",
+    "location": 5,
+    "partyness": 2,
+    "cleanliness": 2,
+    "activities": 1,
+    "value": 3,
+    "friendliness": 3.5
+  },
+  "no-14-lovel-st": {
+    "name": "NO.14 LOVEL ST",
+    "location": 8.8,
+    "partyness": 2.5,
+    "cleanliness": 9,
+    "activities": 3,
+    "value": 9.2,
+    "friendliness": 8.6
+  },
+  "keiraleagh-house": {
+    "name": "KEIRALEAGH HOUSE",
+    "location": 8,
+    "partyness": 4,
+    "cleanliness": 7.6,
+    "activities": 3,
+    "value": 6.8,
+    "friendliness": 7.2
+  },
+  "the-social-hotel-sydney": {
+    "name": "THE SOCIAL HOTEL SYDNEY",
+    "location": 8,
+    "partyness": 5,
+    "cleanliness": 7.6,
+    "activities": 5,
+    "value": 8,
+    "friendliness": 9
   }
 }
