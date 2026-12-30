@@ -166,7 +166,9 @@ if ('IntersectionObserver' in window && 'MutationObserver' in window) {
                     <nav class="site-header__breadcrumb" aria-label="Breadcrumb">
                         <ol>
                             <li><a href="/">Home</a></li>
-                            <li aria-current="page">Australia</li>
+                            <li><a href="/australia/en/">Australia</a></li>
+                            <li><a href="/australia/en/advice/">Advice</a></li>
+                            <li aria-current="page">In Country</li>
                         </ol>
                     </nav>
 
@@ -1841,16 +1843,27 @@ document.addEventListener('keydown', function (e) {
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Backpacking Australia: In-Country Advice", "url": "https://www.backpackersbible.com/australia/en/advice/in-country", "inLanguage": "en"}</script>
 <script src="/australia/assets/js/australia-modes.js?v=25" defer></script>
 <script>
-/* Section jumps: scroll on tap, and re-align after a cross-page arrival while the page settles */
+/* Section jumps: the headline's baseline lands 610px from the top, so the picture above shows */
 (function () {
-  function go(id) { var el = document.getElementById(id); if (el) el.scrollIntoView({ block: 'start' }); }
+  var LINE = 610, SEL = 'text-section--after-parallax';
+  function sec(id) { var el = id && document.getElementById(id); return el && el.classList.contains(SEL) ? el : null; }
+  function go(id) {
+    var el = sec(id), h = el && el.querySelector('h2');
+    if (!h) return;
+    var p = document.createElement('span');
+    p.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline;align-self:baseline';
+    h.appendChild(p);
+    el.style.scrollMarginTop = (LINE - (p.getBoundingClientRect().bottom - el.getBoundingClientRect().top)) + 'px';
+    h.removeChild(p);
+    el.scrollIntoView({ block: 'start' });
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]');
     var id = a && a.getAttribute('href').slice(1);
-    if (!id || !document.getElementById(id)) return;
+    if (!sec(id)) return;
     e.preventDefault();
     history.pushState(null, '', '#' + id);
-    setTimeout(function () { go(id); }, 0);
+    [0, 400].forEach(function (ms) { setTimeout(function () { go(id); }, ms); });
   }, true);
   var moved = false;
   ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (t) {
@@ -1858,7 +1871,7 @@ document.addEventListener('keydown', function (e) {
   });
   window.addEventListener('load', function () {
     var id = location.hash.slice(1);
-    if (id) [0, 500, 1500].forEach(function (ms) { setTimeout(function () { if (!moved) go(id); }, ms); });
+    if (sec(id)) [0, 500, 1500].forEach(function (ms) { setTimeout(function () { if (!moved) go(id); }, ms); });
   });
 })();
 </script>
