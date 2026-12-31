@@ -1420,5 +1420,59 @@
     "activities": 5,
     "value": 8,
     "friendliness": 9
+  },
+  "la-maison-boutique-hotel": {
+    "name": "LA MAISON BOUTIQUE HOTEL",
+    "location": 8.6,
+    "partyness": 2,
+    "cleanliness": 7.6,
+    "activities": 2,
+    "value": 7.4,
+    "friendliness": 7.4
+  },
+  "mad-monkey-village": {
+    "name": "MAD MONKEY VILLAGE",
+    "location": 9.1,
+    "partyness": 4,
+    "cleanliness": 9.3,
+    "activities": 7,
+    "value": 9.3,
+    "friendliness": 9.5
+  },
+  "mad-monkey-jungle": {
+    "name": "MAD MONKEY JUNGLE",
+    "location": 9.4,
+    "partyness": 8,
+    "cleanliness": 8.8,
+    "activities": 8,
+    "value": 8.7,
+    "friendliness": 9.1
+  },
+  "mad-monkey-central": {
+    "name": "MAD MONKEY CENTRAL",
+    "location": 9.4,
+    "partyness": 7,
+    "cleanliness": 8.3,
+    "activities": 7,
+    "value": 8.5,
+    "friendliness": 9.1
+  },
+  "mad-monkey-waterfront": {
+    "name": "MAD MONKEY WATERFRONT",
+    "location": 9.8,
+    "partyness": 5,
+    "cleanliness": 8.2,
+    "activities": 7,
+    "value": 8.5,
+    "friendliness": 9.2
+  },
+  "travellers-oasis": {
+    "name": "TRAVELLERS OASIS",
+    "location": 9.5,
+    "partyness": 3,
+    "cleanliness": 9.7,
+    "activities": 4,
+    "value": 9.9,
+    "friendliness": 9.8
   }
 }
