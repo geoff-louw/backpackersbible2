@@ -2133,6 +2133,15 @@ details:not([open]) {
     padding-bottom: var(--space-section-gap);
 }
 
+/* Groups of two or more buttons: keep a gap when they wrap onto
+   a second line (mainly mobile). Single buttons are unaffected. */
+.section-cta:has(.download-btn + .download-btn) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 6px;
+}
+
 /* Lead-in label above the button */
 .section-cta__label {
     font-size: var(--text-lg);        /* 1.4rem — matches .intro-p */
