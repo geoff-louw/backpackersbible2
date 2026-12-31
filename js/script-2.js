@@ -750,7 +750,7 @@
         function checkUrlAndCenter(instant) {
             var filename = window.location.pathname.split('/').pop() || 'index.html';
             var activeLink = cards.find(function (link) {
-                return link.getAttribute('href').endsWith(filename);
+                return (link.getAttribute('href') || '').endsWith(filename);
             });
             if (activeLink) {
                 centerActiveCard(activeLink, instant);
