@@ -85,6 +85,9 @@
  *   (not sent while the itinerary builder's region-select mode is on). bb-map-loader.js v2.13 listens for it and puts the poster
  *   picture back, so the page is not left with a live map that gets in the way of scrolling. Nothing else changes.
  *
+ * v6.9 change (phones): while the map is full-screen or a hostel sheet is open, a pinch zooms the map only, never the
+ *   page, so the sheets stay readable. Normal page zoom comes back as soon as the map and sheets are closed.
+ *
  * v6.4 changes (speed; nothing else changes):
  *   - The map is now created as soon as MapLibre has loaded. It used to wait until hostels.json and regions.json had finished
  *     downloading (1.8 MB for Spain), so the base map, style and tiles started loading only after all of that. They now load alongside it.
@@ -182,6 +185,21 @@
 
   const wrap = document.getElementById('bb-map-wrap');
   if (!wrap) return;
+
+  // v6.9: phones: a pinch must not zoom the page (and the sheets with it). The CSS further down does the work;
+  // this is the back-up for iPhones, which do not always obey touch-action.
+  const root = document.documentElement, vv = window.visualViewport;
+  if (vv) {   // if the page is somehow zoomed already, let go, so the visitor can pinch back out
+    const checkZoom = () => root.classList.toggle('bb-page-zoomed', vv.scale > 1.01);
+    vv.addEventListener('resize', checkZoom);
+    checkZoom();
+  }
+  function holdPinch(e) {
+    if (!e.cancelable || root.classList.contains('bb-page-zoomed') || (e.type === 'touchmove' && e.touches.length < 2)) return;
+    if (root.classList.contains('bb-map-locked') || root.classList.contains('bb-sheet-open')) e.preventDefault();
+  }
+  ['gesturestart', 'gesturechange'].forEach(n => document.addEventListener(n, holdPinch, { passive: false }));
+  [wrap, document.querySelector('.map-filter-bar')].forEach(x => { if (x) x.addEventListener('touchmove', holdPinch, { passive: false }); });
   if (!cfg.cssSized) wrap.style.cssText = 'position:relative;width:100%;height:' + (cfg.height || '590px') + ';';
 
   wrap.innerHTML = `
@@ -436,6 +454,12 @@
 
     /* v4 — full-screen map on touch devices (the wrapper itself goes fixed; the page's filter bar is pinned above it) */
     html.bb-map-locked, html.bb-map-locked body { overflow:hidden !important; overscroll-behavior:none; }
+    /* v6.9: one-finger scrolling stays, page pinch-zoom goes (the map's own pinch is not affected) */
+    html:not(.bb-page-zoomed).bb-map-locked body, html:not(.bb-page-zoomed).bb-map-locked body *,
+    html:not(.bb-page-zoomed).bb-sheet-open body, html:not(.bb-page-zoomed).bb-sheet-open body * { touch-action:pan-x pan-y; }
+    html:not(.bb-page-zoomed) .bb-sheet .bb-sheet-head, html:not(.bb-page-zoomed) .bb-sheet .bb-sheet-head *,
+    html:not(.bb-page-zoomed) .maplibregl-ctrl-group button.maplibregl-ctrl-compass,
+    html:not(.bb-page-zoomed) .maplibregl-ctrl-group button.maplibregl-ctrl-compass * { touch-action:none; }
     #bb-map-wrap.bb-map--full {
       position:fixed !important;left:0 !important;right:0 !important;bottom:0 !important;
       width:auto !important;height:auto !important;max-height:none !important;min-height:0 !important;
@@ -1469,6 +1493,7 @@
         function layoutStack() {
           const n = stack.length;
           document.documentElement.style.setProperty('--bb-strips', String(Math.max(0, n - 1)));
+          document.documentElement.classList.toggle('bb-sheet-open', n > 0);
           stack.forEach((s, i) => {
             const fromFront = n - 1 - i;
             const isFront = fromFront === 0;
@@ -1527,6 +1552,7 @@
           }, true);
 
           // swipe down on the front sheet's header closes that sheet only
+          el.addEventListener('touchmove', holdPinch, { passive: false });
           const head = el.querySelector('.bb-sheet-head');
           let startY = null, dy = 0;
           head.addEventListener('touchstart', (ev) => {
