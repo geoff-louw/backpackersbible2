@@ -1,3 +1,24 @@
+/* Phones: a pinch zooms the map only, never the page, so the sheets stay readable (hostels, work, itineraries, things to do).
+   Sits above the BB_MODES check so that it still runs if an older cached copy of this file got in first. */
+(function(){
+if(window.BB_NOZOOM||!/^\/australia\/en\//.test(location.pathname))return;window.BB_NOZOOM=1;
+var root=document.documentElement,vv=window.visualViewport,S='html:not(.bb-page-zoomed)',st=document.createElement('style');
+st.textContent=S+' .bb-sheet,'+S+' .bb-sheet *,'+S+'.bb-map-locked body,'+S+'.bb-map-locked body *{touch-action:pan-x pan-y}'+S+' .bb-sheet .bb-sheet-head,'+S+' .bb-sheet .bb-sheet-head *,'+S+' .maplibregl-ctrl-group button.maplibregl-ctrl-compass,'+S+' .maplibregl-ctrl-group button.maplibregl-ctrl-compass *{touch-action:none}';
+document.head.appendChild(st);
+// if the page is somehow zoomed already, let go, so the visitor can pinch back out
+if(vv){var zoomed=function(){root.classList.toggle('bb-page-zoomed',vv.scale>1.01)};vv.addEventListener('resize',zoomed);zoomed()}
+// back-up for iPhones, which do not always obey touch-action
+function hold(e){
+ if(!e.cancelable||root.classList.contains('bb-page-zoomed')||(e.type==='touchmove'&&e.touches.length<2))return;
+ if(root.classList.contains('bb-map-locked')||e.target.closest('.bb-sheet'))e.preventDefault()}
+function watch(x){x.addEventListener('touchmove',hold,{passive:false})}
+function bind(){
+ [].forEach.call(document.querySelectorAll('#hostel-map,#route-map,.map-filter-bar'),watch);
+ // the hostel sheets are added straight to <body>, outside the map
+ new MutationObserver(function(list){list.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.classList&&n.classList.contains('bb-sheet'))watch(n)})})}).observe(document.body,{childList:true})}
+['gesturestart','gesturechange'].forEach(function(n){document.addEventListener(n,hold,{passive:false})});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind);else bind();
+})();
 (function(){
 if(window.BB_MODES||!/^\/australia\/en\//.test(location.pathname))return;window.BB_MODES=1;
 function start(){
@@ -18,7 +39,7 @@ function start(){
  var bIt=btn('Itineraries','#6A1B9A','#fff'),bWork=btn('Work','#00796B','#fff'),bHost=btn('Hostels','#ffd400','#000'),bDo=btn('Things to do','#0047AB','#fff');
  var bar=row.closest('.map-filter-bar'),pins=document.createElement('div');pins.className='bbr-modes';pins.setAttribute('role','group');pins.setAttribute('aria-label','Choose what the map shows');
  [bHost,bIt,bWork,bDo].forEach(function(b){pins.appendChild(b)});bar.insertBefore(pins,bar.firstChild);bar.classList.add('bbr-bar');
- function load(){return lib||(lib=new Promise(function(ok,no){if(window.BBR)return ok();var s=document.createElement('script');s.src='/australia/assets/js/itinerary-map.js?v=33';s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
+ function load(){return lib||(lib=new Promise(function(ok,no){if(window.BBR)return ok();var s=document.createElement('script');s.src='/australia/assets/js/itinerary-map.js?v=35';s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
  var wrap=document.getElementById('bb-map-wrap'),hidden=[];
  function hostMap(){return new Promise(function(ok){if(window.BB_MAP)return ok(window.BB_MAP);var b=document.getElementById('bb-map-load-btn');if(b)b.click();var t=setInterval(function(){if(window.BB_MAP){clearInterval(t);ok(window.BB_MAP)}},150)})}
  function tidy(map,on){wrap.classList.toggle('bbr-modes-on',on);
@@ -43,7 +64,7 @@ function start(){
  var chosen=[],work='',sel={};
  function hosts(){onMap('hosts:'+chosen.join(','));bHost.classList.toggle('map-filter-btn--active',!chosen.length)}
  if(native!=='host')[["best_overall","Top Picks"],["party","Best Parties"],["best_value","Best Value"],["budget","Budget"],["flashpacker","Flashpackers"],["social","Most Social"],["peaceful","Peaceful"],["solo_women","Solo Women"],["digital_nomad","Digital Nomads"],["couples","Couples"],["cyclists","Cyclists"],["activities","Activities"],["accessible","Accessible"],["eco","Eco-Friendly"],["camping","Camping"],["near_airport","Near Airport"],["groups","Groups"],["surfers","Surfers"]].forEach(function(x){var b=btn(x[1],x[0]==='best_overall'?'#bc1d23':'#ffd400',x[0]==='best_overall'?'#fff':'#000');b.classList.add('bbr-hide');b.setAttribute('aria-pressed','false');
-  b.onclick=function(){var i=chosen.indexOf(x[0]),on=i<0;if(native==='it'){chosen=on?[x[0]]:[];subs.host.forEach(function(y){y.classList.remove('map-filter-btn--active');y.setAttribute('aria-pressed','false')})}else if(on)chosen.push(x[0]);else chosen.splice(i,1);b.classList.toggle('map-filter-btn--active',on);b.setAttribute('aria-pressed',on);hosts()};row.appendChild(b);subs.host.push(b)});
+  b.onclick=function(){var on=chosen[0]!==x[0];chosen=on?[x[0]]:[];subs.host.forEach(function(y){y.classList.remove('map-filter-btn--active');y.setAttribute('aria-pressed','false')});b.classList.toggle('map-filter-btn--active',on);b.setAttribute('aria-pressed',on);hosts()};row.appendChild(b);subs.host.push(b)});
  function jobs(){onMap(['work',[work,sel.state&&sel.state.value,sel.month&&sel.month.value].filter(Boolean).join(',')].join(':'))}
  if(native!=='work'){var months='January February March April May June July August September October November December'.split(' ');
   [['state','All States',['NSW','VIC','QLD','WA','SA','TAS','NT','ACT'].map(function(x){return ['st-'+x,x]})],['month','Any Month',months.map(function(x,i){return ['m'+(i+1),x]})]].forEach(function(d){
