@@ -3780,7 +3780,7 @@
         "address": "52 Captain Cook Dr, Agnes Water QLD 4677, Australia",
         "phone": "+61749747200",
         "website": "www.1770beachsidebackpacker.com.au",
-        "info": "",
+        "info": "Roll into 1770 and slow right down. This easy-going hostel is a short rainforest stroll from Agnes Water's main beach, where the surf is waiting. Dorms and privates come with en-suites and air-conditioning, plus there's a shared kitchen, laundry and outdoor hangout. Guests rave about the friendly crew, and some were whisked off to watch the sunset in a vintage limo. Free breakfast, a coffee van and a Thai restaurant handle the hunger.",
         "anchor": "/australia/en/hostels/east-coast#1770-beachside-backpackers",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/32604/1770-beachside-backpacker/",
@@ -3789,7 +3789,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/1770-beachside.html"
+        "booking": "https://www.booking.com/hotel/au/1770-beachside.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3808,7 +3823,7 @@
         "address": "7 Marine Parade, Arcadia QLD 4819, Australia",
         "phone": "+61747785418",
         "website": "www.arcadiavillagemotel.com.au",
-        "info": "",
+        "info": "Cross the road and you're at Alma Bay, one of Magnetic Island's favourite swimming spots. Arcadia Village is more beach motel than classic hostel, with two pools, a giant jumping pillow, bars, a restaurant and a dive school next door. National park walks start close by. Guests like the setting and staff, though comments on upkeep are mixed. Note the strict no-party policy.",
         "anchor": "/australia/en/hostels/east-coast#arcadia-village-motel",
         "googleRating": "3.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/330818/arcadia-village-motel/",
@@ -3818,7 +3833,22 @@
           "townsville-magnetic-island"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/hotel-arcadia.html"
+        "booking": "https://www.booking.com/hotel/au/hotel-arcadia.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3837,7 +3867,7 @@
         "address": "209 Sheridan St, Cairns North QLD 4870, Australia",
         "phone": "+61740514499",
         "website": "www.acentral.com.au",
-        "info": "",
+        "info": "Had enough of bunk ladders? This motel-style stay in Cairns North, about ten minutes' walk from the Esplanade, gives you proper rooms with air-conditioning. There's a pool with a poolside bar, an Indian restaurant on site, bikes for hire and free parking for road-trippers. Guests like the value and helpful staff, though some mention noise, firm nights' sleep and tired corners.",
         "anchor": "/australia/en/hostels/east-coast#aspect-central-cairns",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hotels/p/32084/aspect-central/",
@@ -3847,7 +3877,22 @@
           "cairns"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/aspect-central.html"
+        "booking": "https://www.booking.com/hotel/au/aspect-central.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3865,7 +3910,7 @@
         "name": "AZTEC MIXED SHARE ACCOMMODATION",
         "address": "Brisbane City QLD 4000, Australia",
         "website": "www.bluepillow.com",
-        "info": "",
+        "info": "Not one for the bright lights. Aztec is a small share-style stay out in Brisbane's northern suburbs, more than 10 km from the city centre. Expect shared bathrooms, wardrobes in the rooms, free Wi-Fi and free parking. Reviews are few and mixed, so think of it as a suburban base while you work or house-hunt rather than a social hostel, and check the set-up before booking.",
         "anchor": "/australia/en/hostels/brisbane#aztec-mixed-share-accommodation",
         "hostelworld": "https://www.hostelworld.com/hostels/p/340325/aztec-mixed-share-accommodation/",
         "regions": [
@@ -3874,7 +3919,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/aztec-mixed-share-accommodation-mcdowall.html"
+        "booking": "https://www.booking.com/hotel/au/aztec-mixed-share-accommodation-mcdowall.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3936,7 +3996,7 @@
         "address": "12 Hermitage Dr, Airlie Beach QLD 4802, Australia",
         "phone": "+61749467267",
         "website": "www.backpackersbythebay.com",
-        "info": "",
+        "info": "This is the quieter side of Airlie, a short walk from the Port of Airlie with the bars and lagoon a stroll further on. Flop on a lounger by the pool, wander the leafy gardens, grab a drink at the bar or challenge someone in the games room. Staff get the warmest praise and plenty love the relaxed, friendly feel. It's a simple place, so come for the people, not the polish.",
         "anchor": "/australia/en/hostels/east-coast#backpackers-by-the-bay",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/356/airlie-beach-backpackers-by-the-bay/",
@@ -3946,7 +4006,22 @@
           "whitsundays"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/backpackers-by-the-bay.html"
+        "booking": "https://www.booking.com/hotel/au/backpackers-by-the-bay.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -3965,7 +4040,7 @@
         "address": "40 Peninsular Dr, Surfers Paradise QLD 4217, Australia",
         "phone": "+61755384344",
         "website": "www.backpackersinparadise.com",
-        "info": "",
+        "info": "Going since 1986 and still rocking an 80s vibe, this 18 to 35 hostel sits in the thick of Surfers Paradise. The beach, buses, trams and clubs are practically on the doorstep, and there's a tour desk and a pool table to fill the gaps. Guests like the location, social feel and friendly staff, but cleanliness draws regular grumbles. Pick it for nights out, not a spa day.",
         "anchor": "/australia/en/hostels/east-coast#backpackers-in-paradise",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/2763/backpackers-in-paradise-resort/",
@@ -3975,7 +4050,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/backpackers-in-paradise.html"
+        "booking": "https://www.booking.com/hotel/au/backpackers-in-paradise.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {

@@ -1600,5 +1600,41 @@
     "activities": 6,
     "value": 9.9,
     "friendliness": 10
+  },
+  "1770-beachside-backpackers": {
+    "name": "1770 BEACHSIDE BACKPACKERS",
+    "location": 9.5,
+    "partyness": 3,
+    "cleanliness": 9.4,
+    "activities": 6.5,
+    "value": 9.7,
+    "friendliness": 10
+  },
+  "aspect-central-cairns": {
+    "name": "ASPECT CENTRAL CAIRNS",
+    "location": 8.2,
+    "partyness": 2.5,
+    "cleanliness": 8,
+    "activities": 3,
+    "value": 8.5,
+    "friendliness": 8.7
+  },
+  "backpackers-by-the-bay": {
+    "name": "BACKPACKERS BY THE BAY",
+    "location": 7.9,
+    "partyness": 4.5,
+    "cleanliness": 7.3,
+    "activities": 5.5,
+    "value": 7.7,
+    "friendliness": 8.9
+  },
+  "backpackers-in-paradise": {
+    "name": "BACKPACKERS IN PARADISE",
+    "location": 8.6,
+    "partyness": 7,
+    "cleanliness": 6.5,
+    "activities": 6.5,
+    "value": 7,
+    "friendliness": 8.1
   }
 }
