@@ -1474,5 +1474,131 @@
     "activities": 4,
     "value": 9.9,
     "friendliness": 9.8
+  },
+  "backpackers-1770": {
+    "name": "BACKPACKERS @ 1770",
+    "location": 9.1,
+    "partyness": 3,
+    "cleanliness": 8.3,
+    "activities": 5,
+    "value": 8.5,
+    "friendliness": 9.1
+  },
+  "bounce-airlie-beach": {
+    "name": "BOUNCE AIRLIE BEACH",
+    "location": 9.5,
+    "partyness": 6.5,
+    "cleanliness": 9.8,
+    "activities": 8,
+    "value": 9.3,
+    "friendliness": 9.6
+  },
+  "bounce-magnetic-island": {
+    "name": "BOUNCE MAGNETIC ISLAND",
+    "location": 9.4,
+    "partyness": 6,
+    "cleanliness": 9.3,
+    "activities": 8,
+    "value": 9.3,
+    "friendliness": 9.5
+  },
+  "bounce-noosa": {
+    "name": "BOUNCE NOOSA",
+    "location": 9.4,
+    "partyness": 6.5,
+    "cleanliness": 9.8,
+    "activities": 8,
+    "value": 9.7,
+    "friendliness": 9.9
+  },
+  "cool-bananas-backpackers-1770": {
+    "name": "COOL BANANAS BACKPACKERS 1770",
+    "location": 9.4,
+    "partyness": 3,
+    "cleanliness": 9.5,
+    "activities": 8,
+    "value": 9.6,
+    "friendliness": 9.4
+  },
+  "cstay-guest-house-on-magnetic-island": {
+    "name": "CSTAY GUEST HOUSE ON MAGNETIC ISLAND",
+    "location": 8,
+    "partyness": 2.5,
+    "cleanliness": 8.3,
+    "activities": 4,
+    "value": 8.7,
+    "friendliness": 9
+  },
+  "dolphins-beach-house-noosa": {
+    "name": "DOLPHINS BEACH-HOUSE NOOSA",
+    "location": 8,
+    "partyness": 3,
+    "cleanliness": 8.7,
+    "activities": 5,
+    "value": 7.5,
+    "friendliness": 9.1
+  },
+  "flashpackers-noosa": {
+    "name": "FLASHPACKERS NOOSA",
+    "location": 8.6,
+    "partyness": 5,
+    "cleanliness": 9.8,
+    "activities": 7,
+    "value": 9.8,
+    "friendliness": 9.9
+  },
+  "freedom-rainbow-beach": {
+    "name": "FREEDOM RAINBOW BEACH",
+    "location": 9,
+    "partyness": 6,
+    "cleanliness": 7.6,
+    "activities": 7,
+    "value": 7.8,
+    "friendliness": 8.5
+  },
+  "halse-lodge-noosa-heads": {
+    "name": "HALSE LODGE NOOSA HEADS",
+    "location": 9.8,
+    "partyness": 5,
+    "cleanliness": 9.7,
+    "activities": 6,
+    "value": 9.4,
+    "friendliness": 9.7
+  },
+  "magnums-accommodation-airlie-beach": {
+    "name": "MAGNUMS ACCOMMODATION AIRLIE BEACH",
+    "location": 10,
+    "partyness": 7,
+    "cleanliness": 8.8,
+    "activities": 6.5,
+    "value": 8.8,
+    "friendliness": 9.5
+  },
+  "nomads-airlie-beach-hostel": {
+    "name": "NOMADS AIRLIE BEACH HOSTEL",
+    "location": 9.8,
+    "partyness": 7,
+    "cleanliness": 8.6,
+    "activities": 7,
+    "value": 8.9,
+    "friendliness": 9.4
+  },
+  "nomads-noosa-youth-resort": {
+    "name": "NOMADS NOOSA YOUTH RESORT",
+    "location": 8.7,
+    "partyness": 7,
+    "cleanliness": 7.3,
+    "activities": 7,
+    "value": 7.8,
+    "friendliness": 8.8
+  },
+  "summer-house-magnetic-island": {
+    "name": "SUMMER HOUSE MAGNETIC ISLAND",
+    "location": 9.8,
+    "partyness": 3,
+    "cleanliness": 9.9,
+    "activities": 6,
+    "value": 9.9,
+    "friendliness": 10
   }
 }

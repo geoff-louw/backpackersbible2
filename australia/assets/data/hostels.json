@@ -3893,7 +3893,7 @@
         "address": "22 Grahame Colyer Dr, Agnes Water QLD 4677, Australia",
         "phone": "+61408533851",
         "website": "backpackers1770.com.au",
-        "info": "",
+        "info": "A small, homely hostel beside the shops and bus stop on Grahame Colyer Drive in Agnes Water, about five minutes' walk from the beach. Guests talk warmly about the owner and staff, and security scores are very high. There is a garden, shared kitchen, barbecue, outdoor fireplace, pool table, movie nights and bike hire, plus free parking. Come to slow down for a few days on the East Coast run.",
         "anchor": "/australia/en/hostels/east-coast#backpackers-1770",
         "googleRating": "4.6 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/78497/backpackers-1770/",
@@ -3902,7 +3902,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/backpackers-at-1770.html"
+        "booking": "https://www.booking.com/hotel/au/backpackers-at-1770.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4066,7 +4081,7 @@
         "address": "13 Waterson Way, Airlie Beach QLD 4802, Australia",
         "phone": "+61748045505",
         "website": "staybounce.com",
-        "info": "",
+        "info": "Opened in 2024 on Waterson Way, steps from the lagoon, Bounce is Airlie's sleek modern option. Guests rave about how clean it is, and security, staff and location all score highly. There is a bar with happy hour and games, a garden, a shared kitchen and people on hand to help arrange reef and sailing trips. It is social without being chaotic, which suits solo travellers nicely.",
         "anchor": "/australia/en/hostels/east-coast#bounce-airlie-beach",
         "googleRating": "4.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/324851/bounce-airlie-beach/",
@@ -4076,7 +4091,22 @@
           "whitsundays"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bounce-airlie-beach.html"
+        "booking": "https://www.booking.com/hotel/au/bounce-airlie-beach.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4095,7 +4125,7 @@
         "address": "40 Horseshoe Bay Rd, Horseshoe Bay QLD 4819, Australia",
         "phone": "+61400555956",
         "website": "staybounce.com",
-        "info": "",
+        "info": "Bounce Magnetic Island, in Horseshoe Bay, comes with a koala park next door, which is not something most dorms can claim. Guests score it highly across the board for staff, security, cleanliness and value. There is a pool, restaurant and bar, hammocks to collapse into, and walking trails and the beach a few minutes away. One warning from reviewers: the neighbours' morning music can wake you early.",
         "anchor": "/australia/en/hostels/east-coast#bounce-magnetic-island",
         "googleRating": "4.5 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/317211/bounce-magnetic-island-and-koala-park/",
@@ -4105,7 +4135,22 @@
           "townsville-magnetic-island"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/selina-magnetic-island-horseshoe-bay.html"
+        "booking": "https://www.booking.com/hotel/au/selina-magnetic-island-horseshoe-bay.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4124,7 +4169,7 @@
         "address": "14 Mary St, Noosaville QLD 4566, Australia",
         "phone": "+61752318838",
         "website": "staybounce.com",
-        "info": "",
+        "info": "A modern, sociable hostel on Mary Street in Noosaville, with an outdoor pool, bar, restaurant, shared kitchen and free parking. Guest scores are outstanding, especially for security, staff and cleanliness, and the team gets particular credit for its busy events calendar. Hastings Street and the main beach are a drive away rather than on the doorstep. Choose it if you want polished facilities and an easy way to meet people.",
         "anchor": "/australia/en/hostels/east-coast#bounce-noosa",
         "googleRating": "4.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/310069/bounce-noosa/",
@@ -4134,7 +4179,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bounce-noosa.html"
+        "booking": "https://www.booking.com/hotel/au/bounce-noosa.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4471,7 +4531,7 @@
         "address": "2 Springs Rd, Agnes Water QLD 4677, Australia",
         "phone": "+61749747660",
         "website": "www.coolbananasbackpackers.com",
-        "info": "",
+        "info": "Cool Bananas in Agnes Water is the sort of place people mean to leave and then don't. The beach is a three-minute walk and the shops two, rooms have free lockers, and tea and coffee are on all day. Guests praise the welcoming staff, clean facilities, easy-going mood and organised activities, including surf lessons. One thing to note: a reviewer mentioned that dorm doors have no locks.",
         "anchor": "/australia/en/hostels/east-coast#cool-bananas-backpackers-1770",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/40657/cool-bananas/",
@@ -4480,7 +4540,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cool-bananas-backpackers.html"
+        "booking": "https://www.booking.com/hotel/au/cool-bananas-backpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4499,7 +4574,7 @@
         "address": "32 Picnic St, Picnic Bay QLD 4819, Australia",
         "phone": "+61747581616",
         "website": "www.cstay.com.au",
-        "info": "",
+        "info": "CStay is a small, relaxed guest house in Picnic Bay, the quieter end of Magnetic Island and the closest to Townsville. Guests mention friendly staff, good value, a convenient bus stop nearby and a much-photographed dog called Louie. Facilities score well for a place of this size. Pick it if you would rather read, swim and watch the island go by than queue for the next party game.",
         "anchor": "/australia/en/hostels/east-coast#cstay-guest-house-on-magnetic-island",
         "googleRating": "4.4 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/83851/cstay-magnetic-island/",
@@ -4509,7 +4584,22 @@
           "townsville-magnetic-island"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/cstay.html"
+        "booking": "https://www.booking.com/hotel/au/cstay.html",
+        "is_best_overall": false,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4528,7 +4618,7 @@
         "address": "14/16 Duke St, Sunshine Beach QLD 4567, Australia",
         "phone": "+61754472100",
         "website": "dolphinsbeachhouse.com",
-        "info": "",
+        "info": "Surfers will like Dolphins, on Duke Street in Sunshine Beach, where surfboard and bodyboard hire is free and so is your linen. Kitchens and bathrooms are shared within each unit, which makes it feel more like a beach house than a big hostel. Shops, cafés and the sand are close by, with a bus ride to Noosa's main beach. The mood is relaxed and guests praise the staff.",
         "anchor": "/australia/en/hostels/east-coast#dolphins-beach-house-noosa",
         "googleRating": "4.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/1917/dolphins-beach-house/",
@@ -4538,7 +4628,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/dolphins-beach-house.html"
+        "booking": "https://www.booking.com/hotel/au/dolphins-beach-house.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": true,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4586,7 +4691,7 @@
         "address": "102 Pacific Ave, Sunshine Beach QLD 4567, Australia",
         "phone": "+61754554088",
         "website": "www.flashpackersnoosa.com",
-        "info": "",
+        "info": "Flashpackers sits on Pacific Avenue in Sunshine Beach and scores close to top marks with guests for staff, cleanliness, security and value. Breakfast and parking are free, beds have reading lights and power points, and there are lockers, locked gates at night and CCTV. Regular events help solo travellers settle in, and a resident dog has fans of its own. It is a little way out of central Noosa.",
         "anchor": "/australia/en/hostels/east-coast#flashpackers-noosa",
         "googleRating": "4.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/43760/noosa-flashpackers/",
@@ -4596,7 +4701,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/noosa-flashpackers.html"
+        "booking": "https://www.booking.com/hotel/au/noosa-flashpackers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4615,7 +4735,7 @@
         "address": "20 Spectrum St, Rainbow Beach QLD 4581, Australia",
         "phone": "+61753633808",
         "website": "freedomrainbowbeach.com.au",
-        "info": "",
+        "info": "Freedom is a handy launch pad for K'gari tours, on Spectrum Street close to the beach in Rainbow Beach. The resort-style layout has a pool area that guests love, a bar and gardens for swapping stories before an early start. Rooms are fairly basic and some travellers say the kitchen could be better equipped, so it works best for a short, sociable stay built around the island.",
         "anchor": "/australia/en/hostels/east-coast#freedom-rainbow-beach",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/8883/freedom-hostels-rainbow-beach/",
@@ -4625,7 +4745,22 @@
           "kgari-fraser-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/frasers-on-rainbow-rainbow-beach.html"
+        "booking": "https://www.booking.com/hotel/au/frasers-on-rainbow-rainbow-beach.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": true,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4758,7 +4893,7 @@
         "address": "2 Halse Ln, Noosa Heads QLD 4567, Australia",
         "phone": "+61755413333",
         "website": "www.halselodgenoosa.com.au",
-        "info": "",
+        "info": "Hard to beat for position, Halse Lodge is on Halse Lane, just a couple of hundred metres from the centre of Noosa Heads. Guests rate its location, cleanliness, security and staff very highly, and there is a restaurant and bar on site, plus newer female-only rooms that reviewers describe as spotless. Expect a friendly, comfortable base for the beach and the national park, more relaxed than rowdy.",
         "anchor": "/australia/en/hostels/east-coast#halse-lodge-noosa-heads",
         "googleRating": "4.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/325330/halse-lodge-noosa-heads/",
@@ -4768,7 +4903,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/halse-lodge.html"
+        "booking": "https://www.booking.com/hotel/au/halse-lodge.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": true,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5193,7 +5343,7 @@
         "address": "370 Shute Harbour Rd, Airlie Beach QLD 4802, Australia",
         "phone": "+61749641199",
         "website": "www.magnums.com.au",
-        "info": "",
+        "info": "Adults only and in the thick of Airlie Beach, Magnums scores a perfect ten for location. Choose from dorms, private rooms or ensuite cabins with air conditioning, set in jungle-like gardens with a gym, kiosk, laundry and tour desk. A popular bar is connected, so the fun is never far from your pillow. Guests single out the helpful staff, making it a solid pick before or after a sailing trip.",
         "anchor": "/australia/en/hostels/east-coast#magnums-accommodation-airlie-beach",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/35454/airlie-beach-magnums-adults-only/",
@@ -5203,7 +5353,22 @@
           "whitsundays"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/airlie-beach-magnums.html"
+        "booking": "https://www.booking.com/hotel/au/airlie-beach-magnums.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5393,7 +5558,7 @@
         "address": "336/354 Shute Harbour Rd, Airlie Beach QLD 4802, Australia",
         "phone": "+61749996600",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "Right opposite the swimming lagoon, Nomads is about as central as Airlie Beach gets. Rooms sit among tropical gardens with a pool and volleyball court, there is a tour desk for Whitsundays sailing trips, and campers can pitch here too, which is rare in the middle of town. Guests score the location and staff especially highly. Expect a social, outdoorsy stay with plenty of people planning their next boat.",
         "anchor": "/australia/en/hostels/east-coast#nomads-airlie-beach-hostel",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/45642/nomads-airlie-beach/",
@@ -5403,7 +5568,22 @@
           "whitsundays"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/nomads-airlie-beach.html"
+        "booking": "https://www.booking.com/hotel/au/nomads-airlie-beach.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": true
       }
     },
     {
@@ -5451,7 +5631,7 @@
         "address": "44 Noosa Dr, Noosa Heads QLD 4567, Australia",
         "phone": "+61754473355",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "Nomads puts you on Noosa Drive in Noosa Heads, within reach of Hastings Street, the main beach and the national park. There is a pool, a restaurant, free parking, ensuite dorms and a female-only option, with no curfew and a lively social scene. Staff and location score well. Cleanliness is the weak spot, with recent guests wanting better upkeep in shared areas, so pick it for company rather than polish.",
         "anchor": "/australia/en/hostels/east-coast#nomads-noosa-youth-resort",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/40649/nomads-noosa/",
@@ -5461,7 +5641,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/nomads-noosa.html"
+        "booking": "https://www.booking.com/hotel/au/nomads-noosa.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5738,7 +5933,7 @@
         "address": "27 Marine Parade, Arcadia QLD 4819, Australia",
         "phone": "+61721478840",
         "website": "www.staysummerhouse.com",
-        "info": "",
+        "info": "Few places anywhere score like this: Summer House has near-perfect guest ratings for staff, cleanliness, security and value. Set on the waterfront at Arcadia, it offers free extras including kayaks, and you may spot turtles right out front. There are self-catering facilities, free Wi-Fi, laundry and CCTV in common areas. Travellers describe rooms of hotel standard, so book it for calm, comfort and wildlife.",
         "anchor": "/australia/en/hostels/east-coast#summer-house-magnetic-island",
         "googleRating": "5.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/337384/summer-house-magnetic-island/",
@@ -5748,7 +5943,22 @@
           "townsville-magnetic-island"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/summer-house-magnetic-island.html"
+        "booking": "https://www.booking.com/hotel/au/summer-house-magnetic-island.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": true,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": true,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
