@@ -720,6 +720,27 @@ body {
     border-radius: 2px;
 }
 
+/* -- Mega menus slide down on opening (closing stays instant) --
+   Uses "translate", not "transform", so the downloads panel keeps its
+   translateX(-50%) centring. The clip hides whatever is still above the header
+   line, and the -60px leaves room for the drop shadow. Reduced-motion users
+   get an instant menu via the global prefers-reduced-motion rule. */
+@keyframes bbbMegaSlide {
+    from {
+        translate: 0 -100%;
+        clip-path: inset(100% -60px -60px -60px);
+    }
+    to {
+        translate: 0 0;
+        clip-path: inset(0 -60px -60px -60px);
+    }
+}
+
+.site-nav__item:hover .site-nav__mega-menu,
+.site-nav__mega-menu[data-open] {
+    animation: bbbMegaSlide 0.18s ease-out;
+}
+
 /* -- Downloads Mega Menu -- */
 
 /* Attention pulse: starts orange, eases to the normal bright yellow, and
