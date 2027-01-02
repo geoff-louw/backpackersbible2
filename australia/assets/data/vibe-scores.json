@@ -1681,5 +1681,95 @@
     "activities": 2,
     "value": 7.2,
     "friendliness": 8.2
+  },
+  "tequila-sunrise-podstel-brisbane": {
+    "name": "TEQUILA SUNRISE PODSTEL BRISBANE",
+    "location": 9.8,
+    "partyness": 4.5,
+    "cleanliness": 9.5,
+    "activities": 6,
+    "value": 9.3,
+    "friendliness": 9.4
+  },
+  "tequila-sunrise-podstel": {
+    "name": "TEQUILA SUNRISE PODSTEL",
+    "location": 9.5,
+    "partyness": 5.5,
+    "cleanliness": 9.2,
+    "activities": 7,
+    "value": 9.3,
+    "friendliness": 9.3
+  },
+  "yha-brisbane-city": {
+    "name": "YHA BRISBANE CITY",
+    "location": 8,
+    "partyness": 3.5,
+    "cleanliness": 8.4,
+    "activities": 6,
+    "value": 8,
+    "friendliness": 8.9
+  },
+  "bunk-surfers-paradise": {
+    "name": "BUNK SURFERS PARADISE",
+    "location": 8.8,
+    "partyness": 7,
+    "cleanliness": 6.5,
+    "activities": 7,
+    "value": 7.6,
+    "friendliness": 8.7
+  },
+  "bounce-surfers-paradise": {
+    "name": "BOUNCE SURFERS PARADISE",
+    "location": 9.7,
+    "partyness": 6,
+    "cleanliness": 9.9,
+    "activities": 7,
+    "value": 9.9,
+    "friendliness": 9.9
+  },
+  "backpackers-in-paradise": {
+    "name": "BACKPACKERS IN PARADISE",
+    "location": 8.6,
+    "partyness": 7,
+    "cleanliness": 6.5,
+    "activities": 7,
+    "value": 7,
+    "friendliness": 8.1
+  },
+  "mummas-hostel-surfers-paradise": {
+    "name": "MUMMA'S HOSTEL - SURFERS PARADISE",
+    "location": 8.1,
+    "partyness": 3,
+    "cleanliness": 5.2,
+    "activities": 3,
+    "value": 6.9,
+    "friendliness": 8.2
+  },
+  "tequila-sunrise-hostel-surfers-paradise": {
+    "name": "TEQUILA SUNRISE HOSTEL SURFERS PARADISE",
+    "location": 9.4,
+    "partyness": 5,
+    "cleanliness": 8.6,
+    "activities": 7,
+    "value": 9,
+    "friendliness": 9
+  },
+  "nomads-noosa-youth-resort": {
+    "name": "NOMADS NOOSA YOUTH RESORT",
+    "location": 8.7,
+    "partyness": 6.5,
+    "cleanliness": 7.3,
+    "activities": 7,
+    "value": 7.8,
+    "friendliness": 8.8
+  },
+  "nomads-magnetic-island": {
+    "name": "NOMADS MAGNETIC ISLAND",
+    "location": 8.2,
+    "partyness": 8,
+    "cleanliness": 7,
+    "activities": 7,
+    "value": 8.4,
+    "friendliness": 8.2
   }
 }

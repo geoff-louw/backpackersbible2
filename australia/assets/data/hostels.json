@@ -3950,7 +3950,7 @@
         "address": "40 Peninsular Dr, Surfers Paradise QLD 4217, Australia",
         "phone": "+61755384344",
         "website": "www.backpackersinparadise.com",
-        "info": "",
+        "info": "One of the longest-running hostels on the Gold Coast, going since 1986, with a resort feel, a much-liked pool, a bar and café and plenty of activities. It is for travellers aged 18 to 35. Guests enjoy the social vibe and the staff and find it easy to meet people. The building shows its age and cleanliness scores are low, so come for the company rather than the comforts.",
         "anchor": "/australia/en/hostels/east-coast#backpackers-in-paradise",
         "googleRating": "3.7 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/2763/backpackers-in-paradise-resort/",
@@ -3960,7 +3960,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/backpackers-in-paradise.html"
+        "booking": "https://www.booking.com/hotel/au/backpackers-in-paradise.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4198,7 +4213,7 @@
         "address": "10 Pine Ave, Surfers Paradise QLD 4217, Australia",
         "phone": "+61756385340",
         "website": "staybounce.com",
-        "info": "",
+        "info": "A newer Bounce hostel in Surfers Paradise that is drawing near-perfect scores, with full marks for security and superb ratings for cleanliness, staff, value and location. Guests describe a friendly, social but comfortable stay that suits solo travellers and groups alike. It is a fine pick if you want the beach and the nightlife close by without giving up clean rooms. The review count is still fairly small.",
         "anchor": "/australia/en/hostels/east-coast#bounce-surfers-paradise",
         "googleRating": "5.0 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/339049/bounce-surfers/",
@@ -4208,7 +4223,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bounce-surfers.html"
+        "booking": "https://www.booking.com/hotel/au/bounce-surfers.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -4329,7 +4359,7 @@
         "address": "6 Beach Rd, Surfers Paradise QLD 4217, Australia",
         "phone": "+61756766418",
         "website": "bunksurfersparadise.com.au",
-        "info": "",
+        "info": "A big international backpacker hostel just off Cavill Avenue, a few minutes’ walk from Surfers Paradise beach, with an outdoor pool, hot tub, bar and daily activities. It is for travellers aged 18 to 35. Guests love the location and friendly staff, and curtained bed pods give some privacy. Cleanliness is the weak spot, especially in bathrooms and the kitchen, and some raise security concerns, so lock your things.",
         "anchor": "/australia/en/hostels/east-coast#bunk-surfers-paradise",
         "googleRating": "4.2 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/4575/bunk-surfers-paradise/",
@@ -4339,7 +4369,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/bunk-surfers-paradise.html"
+        "booking": "https://www.booking.com/hotel/au/bunk-surfers-paradise.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5503,7 +5548,7 @@
         "name": "MUMMA'S HOSTEL - SURFERS PARADISE",
         "address": "18 Peninsular Dr, Surfers Paradise QLD 4217, Australia",
         "phone": "+61478299413",
-        "info": "",
+        "info": "A relaxed hostel on Peninsular Drive, about twelve minutes’ walk from Surfers Paradise beach, with an outdoor pool, garden, sun terrace, shared kitchen and free parking. There is a free pizza night on Saturdays and the staff are well liked. Guest scores for cleanliness, atmosphere and facilities are low, though, so it is one for a tight budget. Read the latest reviews before you commit to a long stay.",
         "anchor": "/australia/en/hostels/east-coast#mummas-hostel-surfers-paradise",
         "googleRating": "3.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/302280/mumma-s-hostel/",
@@ -5512,7 +5557,22 @@
           "east-coast",
           "gold-coast"
         ],
-        "tags": []
+        "tags": [],
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5647,7 +5707,7 @@
         "address": "1 Nelly Bay Rd, Magnetic Island QLD 4819, Australia",
         "phone": "+61747785777",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "A beachfront hostel on Nelly Bay Road with huts looking over the water, an outdoor pool, restaurant, bar and nightclub, and a female-only dorm. There is entertainment most nights, so it suits travellers in their early twenties who want a lively time as much as a view. The location wins praise. Rooms are small and basic, music can run late, and several reviewers wanted far better cleaning and maintenance.",
         "anchor": "/australia/en/hostels/east-coast#nomads-magnetic-island",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/961/nomads-magnetic-island/",
@@ -5657,7 +5717,22 @@
           "townsville-magnetic-island"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/base-backpackers-magnetic-island.html"
+        "booking": "https://www.booking.com/hotel/au/base-backpackers-magnetic-island.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": true,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -5676,7 +5751,7 @@
         "address": "44 Noosa Dr, Noosa Heads QLD 4567, Australia",
         "phone": "+61754473355",
         "website": "nomadsworld.com",
-        "info": "",
+        "info": "A big, sociable Nomads resort on Noosa Drive in Noosa Heads, a popular place to meet people on the way up or down the east coast. Guests enjoy the lively atmosphere and rate the staff, security and location well. Cleanliness and facilities score more modestly, so think of it as a place for company and activities rather than polish. Hastings Street and the beach are within reach, and recent reviews are worth a look.",
         "anchor": "/australia/en/hostels/east-coast#nomads-noosa-youth-resort",
         "googleRating": "4.3 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/40649/nomads-noosa/",
@@ -5686,7 +5761,22 @@
           "sunshine-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/nomads-noosa.html"
+        "booking": "https://www.booking.com/hotel/au/nomads-noosa.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6124,7 +6214,7 @@
         "address": "Unit 3/3298 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "A friendly hostel on Surfers Paradise Boulevard with included breakfast and dinner that turn mealtimes into the easiest way to meet people. There are curtained beds, air conditioning, a terrace, shared kitchen and activities on many evenings, about ten minutes’ walk from the beach. Guests praise the helpful staff, location and value. The dorm set-up is large and shared, so light sleepers may want earplugs.",
         "anchor": "/australia/en/hostels/east-coast#tequila-sunrise-hostel-surfers-paradise",
         "googleRating": "4.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/309748/tequila-sunrise-hostel-surfers-paradise/",
@@ -6134,7 +6224,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-surfers-paradise.html"
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-hostel-surfers-paradise.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": false,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6153,7 +6258,7 @@
         "address": "70 Remembrance Dr, Surfers Paradise QLD 4217, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "A social capsule hostel on Remembrance Drive in Surfers Paradise, with private, comfortable pods, a small gym, terrace, lounge and fast Wi-Fi. Breakfast and dinner are included, and guests make a point of praising the friendly staff and the activities they organise. It scores highly for value, cleanliness and location, and is a good place to meet people on the Gold Coast without being in the thick of the party.",
         "anchor": "/australia/en/hostels/east-coast#tequila-sunrise-podstel",
         "googleRating": "4.8 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/329861/tequila-sunrise-podstel/",
@@ -6163,7 +6268,22 @@
           "gold-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel.html"
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": false,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6182,7 +6302,7 @@
         "address": "428 George St, Brisbane City QLD 4000, Australia",
         "phone": "+61468031915",
         "website": "www.tequilasunrisehostels.com",
-        "info": "",
+        "info": "A very clean, central capsule hostel on George Street, with curtained pods, a terrace, lounge, kitchen, coworking space, jobs board and monitored access around the clock. Breakfast and dinner are included, which stretches a travel budget a long way. Guests praise the friendly staff and say it suits solo travellers and people on working holidays. Some find noise carries and the showers temperamental, so pack earplugs.",
         "anchor": "/australia/en/hostels/brisbane#tequila-sunrise-podstel-brisbane",
         "googleRating": "4.9 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/331761/tequila-sunrise-podstel-brisbane/",
@@ -6192,7 +6312,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel-brisbane.html"
+        "booking": "https://www.booking.com/hotel/au/tequila-sunrise-podstel-brisbane.html",
+        "is_best_overall": true,
+        "is_value": true,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": true,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": false,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
@@ -6430,7 +6565,7 @@
         "address": "392 Upper Roma St, Brisbane City QLD 4000, Australia",
         "phone": "+61732361004",
         "website": "www.yha.com.au",
-        "info": "",
+        "info": "A large, modern YHA on Upper Roma Street with a rooftop pool and bar looking over the city and river, a big kitchen, coworking space, games room and 24-hour reception. Security scores superbly, with key card access, and staff and cleanliness are well rated. It is about a kilometre and a half from the centre, near Caxton Street’s pubs. Some guests find it quiet socially and mention train noise.",
         "anchor": "/australia/en/hostels/brisbane#yha-brisbane-city",
         "googleRating": "4.1 / 5",
         "hostelworld": "https://www.hostelworld.com/hostels/p/16582/yha-brisbane-city/",
@@ -6440,7 +6575,22 @@
           "east-coast"
         ],
         "tags": [],
-        "booking": "https://www.booking.com/hotel/au/brisbane-city-yha.html"
+        "booking": "https://www.booking.com/hotel/au/brisbane-city-yha.html",
+        "is_best_overall": false,
+        "is_value": false,
+        "is_party": false,
+        "is_chill": false,
+        "is_solo_women": false,
+        "is_digital_nomad": true,
+        "is_surfer": false,
+        "is_safety": true,
+        "is_amenities": true,
+        "is_ethical": false,
+        "is_adventure": false,
+        "is_nature": false,
+        "is_cultural": false,
+        "is_cheapest": false,
+        "is_camping": false
       }
     },
     {
