@@ -756,6 +756,13 @@ body {
     display: grid;
 }
 
+/* One offer only (Australia: app, no PDF): single narrow column */
+.site-nav__mega-menu--downloads:not(:has(> .site-nav__mega-col ~ .site-nav__mega-col)) {
+    grid-template-columns: 1fr;
+    width: 360px;
+    min-width: 0;
+}
+
 .site-nav__mega-desc {
     color: var(--color-black);
     font-size: var(--text-sm);
@@ -2140,6 +2147,36 @@ details:not([open]) {
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px 6px;
+}
+
+/* Mobile: side space, so long labels never touch the screen edges.
+   Buttons that no longer fit side by side drop onto separate lines,
+   and long labels wrap inside the button. */
+@media (max-width: 600px) {
+    .section-cta {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .section-cta:has(.hostel-dir-btn + .hostel-dir-btn) {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 6px;
+    }
+
+    /* .hostel-dir-btn is fixed-height and one line by default */
+    .section-cta .hostel-dir-btn {
+        box-sizing: border-box;
+        flex-shrink: 1;
+        max-width: 100%;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        white-space: normal;
+        line-height: 1.2;
+        text-align: center;
+    }
 }
 
 /* Lead-in label above the button */
