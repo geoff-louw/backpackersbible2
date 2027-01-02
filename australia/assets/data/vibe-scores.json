@@ -1475,104 +1475,86 @@
     "value": 9.9,
     "friendliness": 9.8
   },
-  "backpackers-1770": {
-    "name": "BACKPACKERS @ 1770",
-    "location": 9.1,
-    "partyness": 3,
-    "cleanliness": 8.3,
-    "activities": 5,
-    "value": 8.5,
-    "friendliness": 9.1
-  },
-  "bounce-airlie-beach": {
-    "name": "BOUNCE AIRLIE BEACH",
-    "location": 9.5,
-    "partyness": 6.5,
-    "cleanliness": 9.8,
-    "activities": 8,
-    "value": 9.3,
-    "friendliness": 9.6
-  },
-  "bounce-magnetic-island": {
-    "name": "BOUNCE MAGNETIC ISLAND",
-    "location": 9.4,
+  "the-jack-hotel-and-backpackers": {
+    "name": "THE JACK HOTEL & BACKPACKERS",
+    "location": 8.4,
     "partyness": 6,
-    "cleanliness": 9.3,
-    "activities": 8,
-    "value": 9.3,
-    "friendliness": 9.5
+    "cleanliness": 4.9,
+    "activities": 4,
+    "value": 6,
+    "friendliness": 8.7
   },
-  "bounce-noosa": {
-    "name": "BOUNCE NOOSA",
-    "location": 9.4,
-    "partyness": 6.5,
-    "cleanliness": 9.8,
-    "activities": 8,
-    "value": 9.7,
-    "friendliness": 9.9
-  },
-  "cool-bananas-backpackers-1770": {
-    "name": "COOL BANANAS BACKPACKERS 1770",
-    "location": 9.4,
+  "wanna-stay-hostel": {
+    "name": "WANNA STAY HOSTEL",
+    "location": 9.3,
     "partyness": 3,
-    "cleanliness": 9.5,
+    "cleanliness": 7.3,
+    "activities": 2,
+    "value": 8,
+    "friendliness": 8
+  },
+  "global-backpackers-cairns": {
+    "name": "GLOBAL BACKPACKERS CAIRNS",
+    "location": 10,
+    "partyness": 5,
+    "cleanliness": 9.3,
+    "activities": 4,
+    "value": 10,
+    "friendliness": 10
+  },
+  "dreamtime-hostel": {
+    "name": "DREAMTIME HOSTEL",
+    "location": 9.6,
+    "partyness": 3,
+    "cleanliness": 9.6,
+    "activities": 4,
+    "value": 10,
+    "friendliness": 10
+  },
+  "gilligans-hotel-and-resort": {
+    "name": "GILLIGAN'S HOTEL & RESORT",
+    "location": 9.3,
+    "partyness": 9,
+    "cleanliness": 8.6,
     "activities": 8,
-    "value": 9.6,
+    "value": 8.7,
+    "friendliness": 9.2
+  },
+  "yha-cairns-central": {
+    "name": "YHA CAIRNS CENTRAL",
+    "location": 9,
+    "partyness": 3,
+    "cleanliness": 8.4,
+    "activities": 5,
+    "value": 8.4,
+    "friendliness": 8.6
+  },
+  "summer-house-cairns": {
+    "name": "SUMMER HOUSE CAIRNS",
+    "location": 8.1,
+    "partyness": 6.5,
+    "cleanliness": 7.9,
+    "activities": 7,
+    "value": 8.4,
+    "friendliness": 8.9
+  },
+  "mummas-hostel-cairns": {
+    "name": "MUMMA’S HOSTEL CAIRNS",
+    "location": 9.6,
+    "partyness": 2.5,
+    "cleanliness": 9.2,
+    "activities": 3,
+    "value": 8.3,
     "friendliness": 9.4
   },
-  "cstay-guest-house-on-magnetic-island": {
-    "name": "CSTAY GUEST HOUSE ON MAGNETIC ISLAND",
-    "location": 8,
+  "little-drifter-cairns": {
+    "name": "LITTLE DRIFTER CAIRNS",
+    "location": 9.9,
     "partyness": 2.5,
-    "cleanliness": 8.3,
-    "activities": 4,
-    "value": 8.7,
-    "friendliness": 9
-  },
-  "dolphins-beach-house-noosa": {
-    "name": "DOLPHINS BEACH-HOUSE NOOSA",
-    "location": 8,
-    "partyness": 3,
-    "cleanliness": 8.7,
-    "activities": 5,
-    "value": 7.5,
-    "friendliness": 9.1
-  },
-  "flashpackers-noosa": {
-    "name": "FLASHPACKERS NOOSA",
-    "location": 8.6,
-    "partyness": 5,
-    "cleanliness": 9.8,
-    "activities": 7,
-    "value": 9.8,
-    "friendliness": 9.9
-  },
-  "freedom-rainbow-beach": {
-    "name": "FREEDOM RAINBOW BEACH",
-    "location": 9,
-    "partyness": 6,
-    "cleanliness": 7.6,
-    "activities": 7,
-    "value": 7.8,
-    "friendliness": 8.5
-  },
-  "halse-lodge-noosa-heads": {
-    "name": "HALSE LODGE NOOSA HEADS",
-    "location": 9.8,
-    "partyness": 5,
-    "cleanliness": 9.7,
-    "activities": 6,
-    "value": 9.4,
-    "friendliness": 9.7
-  },
-  "magnums-accommodation-airlie-beach": {
-    "name": "MAGNUMS ACCOMMODATION AIRLIE BEACH",
-    "location": 10,
-    "partyness": 7,
-    "cleanliness": 8.8,
-    "activities": 6.5,
-    "value": 8.8,
-    "friendliness": 9.5
+    "cleanliness": 8.4,
+    "activities": 2,
+    "value": 8.2,
+    "friendliness": 9.2
   },
   "nomads-airlie-beach-hostel": {
     "name": "NOMADS AIRLIE BEACH HOSTEL",
@@ -1583,14 +1565,23 @@
     "value": 8.9,
     "friendliness": 9.4
   },
-  "nomads-noosa-youth-resort": {
-    "name": "NOMADS NOOSA YOUTH RESORT",
-    "location": 8.7,
-    "partyness": 7,
-    "cleanliness": 7.3,
-    "activities": 7,
-    "value": 7.8,
-    "friendliness": 8.8
+  "bounce-airlie-beach": {
+    "name": "BOUNCE AIRLIE BEACH",
+    "location": 9.5,
+    "partyness": 4,
+    "cleanliness": 9.8,
+    "activities": 6,
+    "value": 9.3,
+    "friendliness": 9.6
+  },
+  "bounce-magnetic-island": {
+    "name": "BOUNCE MAGNETIC ISLAND",
+    "location": 9.4,
+    "partyness": 5,
+    "cleanliness": 9.3,
+    "activities": 8,
+    "value": 9.3,
+    "friendliness": 9.5
   },
   "summer-house-magnetic-island": {
     "name": "SUMMER HOUSE MAGNETIC ISLAND",
@@ -1601,40 +1592,94 @@
     "value": 9.9,
     "friendliness": 10
   },
-  "1770-beachside-backpackers": {
-    "name": "1770 BEACHSIDE BACKPACKERS",
-    "location": 9.5,
-    "partyness": 3,
-    "cleanliness": 9.4,
-    "activities": 6.5,
+  "bounce-noosa": {
+    "name": "BOUNCE NOOSA",
+    "location": 9.4,
+    "partyness": 6.5,
+    "cleanliness": 9.8,
+    "activities": 8,
     "value": 9.7,
-    "friendliness": 10
+    "friendliness": 9.9
   },
-  "aspect-central-cairns": {
-    "name": "ASPECT CENTRAL CAIRNS",
-    "location": 8.2,
-    "partyness": 2.5,
-    "cleanliness": 8,
-    "activities": 3,
-    "value": 8.5,
-    "friendliness": 8.7
-  },
-  "backpackers-by-the-bay": {
-    "name": "BACKPACKERS BY THE BAY",
-    "location": 7.9,
-    "partyness": 4.5,
-    "cleanliness": 7.3,
-    "activities": 5.5,
-    "value": 7.7,
-    "friendliness": 8.9
-  },
-  "backpackers-in-paradise": {
-    "name": "BACKPACKERS IN PARADISE",
+  "flashpackers-noosa": {
+    "name": "FLASHPACKERS NOOSA",
     "location": 8.6,
+    "partyness": 4,
+    "cleanliness": 9.8,
+    "activities": 7,
+    "value": 9.8,
+    "friendliness": 9.9
+  },
+  "halse-lodge-noosa-heads": {
+    "name": "HALSE LODGE NOOSA HEADS",
+    "location": 9.8,
+    "partyness": 4,
+    "cleanliness": 9.7,
+    "activities": 4,
+    "value": 9.4,
+    "friendliness": 9.7
+  },
+  "pippies-beachhouse-backpackers": {
+    "name": "PIPPIES BEACHHOUSE BACKPACKERS",
+    "location": 9,
+    "partyness": 4,
+    "cleanliness": 7.3,
+    "activities": 4,
+    "value": 7.8,
+    "friendliness": 8.2
+  },
+  "freedom-rainbow-beach": {
+    "name": "FREEDOM RAINBOW BEACH",
+    "location": 9.4,
+    "partyness": 6,
+    "cleanliness": 7.6,
+    "activities": 5,
+    "value": 7.8,
+    "friendliness": 9
+  },
+  "cool-bananas-backpackers-1770": {
+    "name": "COOL BANANAS BACKPACKERS 1770",
+    "location": 9.4,
+    "partyness": 6,
+    "cleanliness": 9.5,
+    "activities": 8,
+    "value": 9.6,
+    "friendliness": 9.4
+  },
+  "bunk-brisbane": {
+    "name": "BUNK BRISBANE",
+    "location": 7.8,
+    "partyness": 8,
+    "cleanliness": 7.6,
+    "activities": 6,
+    "value": 7.8,
+    "friendliness": 8.2
+  },
+  "city-backpackers-hq": {
+    "name": "CITY BACKPACKERS HQ",
+    "location": 8.9,
     "partyness": 7,
-    "cleanliness": 6.5,
-    "activities": 6.5,
-    "value": 7,
-    "friendliness": 8.1
+    "cleanliness": 8.2,
+    "activities": 8,
+    "value": 8.6,
+    "friendliness": 9.5
+  },
+  "summer-house-brisbane": {
+    "name": "SUMMER HOUSE BRISBANE",
+    "location": 8.3,
+    "partyness": 5,
+    "cleanliness": 8.5,
+    "activities": 6,
+    "value": 8.3,
+    "friendliness": 8.6
+  },
+  "somewhere-to-stay-backpackers": {
+    "name": "SOMEWHERE TO STAY BACKPACKERS",
+    "location": 7.2,
+    "partyness": 3,
+    "cleanliness": 7.3,
+    "activities": 2,
+    "value": 7.2,
+    "friendliness": 8.2
   }
 }
